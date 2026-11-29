@@ -1546,5 +1546,157 @@
    "2026-11-11",
    "2026-11-12"
   ]
+ },
+ {
+  "at": "2026-11-29T16:53:30+09:00",
+  "source": "api",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "WhiYFFcHzsA",
+  "title": "【実話】もとは偽札を追う係だった…大統領を3人失ったアメリカが、たった1.7秒のために作った「守り」の結末",
+  "format": "long",
+  "publish_at": "2026-11-26T20:00:22+09:00",
+  "hours": 68.9,
+  "ana_window": [
+   "2026-11-26",
+   "2026-11-27"
+  ],
+  "views": 435,
+  "likes": 0,
+  "comments": 0,
+  "duration_sec": 477,
+  "ana_views": 12,
+  "engaged_views": 8,
+  "avg_view_pct": 12.89,
+  "avg_view_sec": 61,
+  "subs_gained": 0,
+  "keep_30s": null
+ },
+ {
+  "at": "2026-11-29T16:53:30+09:00",
+  "source": "api",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "BEkrumXUp_A",
+  "title": "大統領を撃った銃は、ハンカチの中にあった #実話 #歴史",
+  "format": "short",
+  "publish_at": "2026-11-26T12:00:00+09:00",
+  "hours": 76.9,
+  "ana_window": [
+   "2026-11-26",
+   "2026-11-27"
+  ],
+  "views": 568,
+  "likes": 6,
+  "comments": 0,
+  "duration_sec": 46,
+  "ana_views": 77,
+  "engaged_views": 35,
+  "avg_view_pct": 48.63,
+  "avg_view_sec": 22,
+  "subs_gained": 0
+ },
+ {
+  "at": "2026-11-29T16:53:30+09:00",
+  "source": "api",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "M0v-fSpZ9do",
+  "title": "海の底の船で、60時間息ができた理由 #実話 #サバイバル",
+  "format": "short",
+  "publish_at": "2026-11-22T12:00:19+09:00",
+  "hours": 172.9,
+  "ana_window": [
+   "2026-11-22",
+   "2026-11-28"
+  ],
+  "views": 1370,
+  "likes": 29,
+  "comments": 0,
+  "duration_sec": 43,
+  "ana_views": 182,
+  "engaged_views": 108,
+  "avg_view_pct": 78.32,
+  "avg_view_sec": 33,
+  "subs_gained": 1
+ },
+ {
+  "at": "2026-11-29T16:53:30+09:00",
+  "source": "api",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "AW2h5XS_l38",
+  "title": "銃殺刑の銃は、1丁だけ空砲になっている #実話 #雑学",
+  "format": "short",
+  "publish_at": "2026-11-21T19:00:04+09:00",
+  "hours": 189.9,
+  "ana_window": [
+   "2026-11-21",
+   "2026-11-27"
+  ],
+  "views": 1758,
+  "likes": 11,
+  "comments": 0,
+  "duration_sec": 43,
+  "ana_views": 1757,
+  "engaged_views": 1080,
+  "avg_view_pct": 73.84,
+  "avg_view_sec": 31,
+  "subs_gained": 0
+ },
+ {
+  "at": "2026-11-29T16:53:34+09:00",
+  "source": "reporting",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "WhiYFFcHzsA",
+  "title": "【実話】もとは偽札を追う係だった…大統領を3人失ったアメリカが、たった1.7秒のために作った「守り」の結末",
+  "format": "long",
+  "impressions": 1656,
+  "ctr_pct": 4.71,
+  "reach_days": [
+   "2026-11-26",
+   "2026-11-27"
+  ]
+ },
+ {
+  "at": "2026-11-29T16:53:34+09:00",
+  "source": "reporting",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "M0v-fSpZ9do",
+  "title": "海の底の船で、60時間息ができた理由 #実話 #サバイバル",
+  "format": "short",
+  "impressions": 17,
+  "ctr_pct": 0.0,
+  "reach_days": [
+   "2026-11-21",
+   "2026-11-22",
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-26",
+   "2026-11-27"
+  ]
+ },
+ {
+  "at": "2026-11-29T16:53:34+09:00",
+  "source": "reporting",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "AW2h5XS_l38",
+  "title": "銃殺刑の銃は、1丁だけ空砲になっている #実話 #雑学",
+  "format": "short",
+  "impressions": 81,
+  "ctr_pct": 2.47,
+  "reach_days": [
+   "2026-11-21",
+   "2026-11-22",
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-26",
+   "2026-11-27"
+  ]
  }
 ]
