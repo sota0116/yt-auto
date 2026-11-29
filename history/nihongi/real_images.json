@@ -1213,5 +1213,29 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-11-30",
+  "回": "S161_r056",
+  "カット": "n07",
+  "題": "File:Edo P2.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Edo_P2.jpg/1920px-Edo_P2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Edo_P2.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Edo_P2.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-11-30",
+  "回": "S161_r056",
+  "カット": "n14",
+  "題": "File:Kasuga no tsubone.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Kasuga_no_tsubone.jpg/1920px-Kasuga_no_tsubone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Kasuga_no_tsubone.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Kasuga_no_tsubone.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
  }
 ]
