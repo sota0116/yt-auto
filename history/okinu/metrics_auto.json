@@ -1196,6 +1196,15 @@
    "直す所": [],
    "取った日": "2026-11-25",
    "再生（公開ページ）": 1271
+  },
+  "d7": {
+   "views": 1346,
+   "averageViewPercentage": 116.48,
+   "averageViewDuration": 51,
+   "subscribersGained": 2,
+   "直す所": [],
+   "取った日": "2026-11-29",
+   "再生（公開ページ）": 1365
   }
  },
  "S130_上の階を人が歩く神棚": {
@@ -1275,11 +1284,31 @@
  },
  "S133_神社にお参りする時お金が": {
   "type": null,
-  "video_id": "MRlmJQMlv68"
+  "video_id": "MRlmJQMlv68",
+  "h72": {
+   "views": 535,
+   "averageViewPercentage": 84.16,
+   "averageViewDuration": 37,
+   "subscribersGained": 2,
+   "直す所": [
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る"
+   ],
+   "取った日": "2026-11-29",
+   "再生（公開ページ）": 1034
+  }
  },
  "S138_神棚の無い家でお祀りする": {
   "type": null,
-  "video_id": "J2P-pk3mxSI"
+  "video_id": "J2P-pk3mxSI",
+  "h72": {
+   "views": 713,
+   "averageViewPercentage": 113.42000000000002,
+   "averageViewDuration": 52,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-11-29",
+   "再生（公開ページ）": 1201
+  }
  },
  "S134_神社でやるとお金が逃げる": {
   "type": null,
@@ -1296,5 +1325,17 @@
  "S141_盛り塩をこう置くとお金が": {
   "type": null,
   "video_id": "QAZmTWhYqp8"
+ },
+ "S135_神棚の前でやるとお金が逃": {
+  "type": null,
+  "video_id": "5MP22ypCJ9g"
+ },
+ "S142_毎日持ち歩くとお金が逃げ": {
+  "type": null,
+  "video_id": "l6i1yVC3Bvw"
+ },
+ "S152_台所で使い続けるとお金が": {
+  "type": null,
+  "video_id": "DVbAhMz2Af8"
  }
 }
