@@ -1,0 +1,1216 @@
+{
+ "format": "long",
+ "distort": "時代ワープ",
+ "title": "もしも現代の会社員が、江戸の大工と同じ昼めしを食べたら｜1日5合の白い飯が大工の足を止めた【もしも歴史】",
+ "promise": "江戸の男が1日に5合も食べた白い飯が、今の茶碗で何杯分になるのか、沢庵・おやつ・焼き芋の江戸の食べ方と、その白い飯が江戸患い（脚気）を招き、明治の海軍が麦を混ぜた飯で減らすまでが、1本で分かる",
+ "desc": "もしも今の会社員が、江戸の普請場で大工と同じ量の飯を食べたら。昼めしだけで、今の茶碗4杯分。おかずは沢庵が2切れ。八つ刻には焼き芋。そして、毎日5合の白い飯を食べる大工の足に、江戸患いが出る。\n\nあなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※今の会社員が江戸の普請場で大工と同じ量を食べる話、大工が江戸患いになり、麦を混ぜた飯で足場に戻る場面、大工と会社員のセリフ、最後の2つの未来は作り話です。江戸の男が1日に米を5合ほど食べたといわれること、扶持米の目安、今の米の消費量、沢庵漬け、おやつと八つ刻、江戸の焼き芋屋、江戸患い（脚気）、高木兼寛と練習艦筑波の話は、農林水産省・宮崎県・国立国会図書館・川越市の公開資料や辞典、歴史の解説をもとにしています（説や見方に幅があるものは「といわれる」「伝わる」としました）。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "もしも歴史",
+  "歴史IF",
+  "日本史",
+  "江戸時代",
+  "江戸の食事",
+  "大工",
+  "沢庵",
+  "おやつ",
+  "焼き芋",
+  "江戸患い",
+  "タイムスリップ"
+ ],
+ "thumb": {
+  "top": "大工の1日5合を食べたら",
+  "big": "会社員は昼で茶碗4杯",
+  "hl_top": "1日5合",
+  "hl_big": "4杯",
+  "bg": "A01"
+ },
+ "futures": {
+  "良い": "次の冬から、普請場の昼めしに麦を混ぜるのが職人の決まりになり、明治の海軍より何十年も早く、江戸の職人の江戸患いが減っていった。",
+  "悪い": "会社員が江戸を去ると普請場はすぐ白い飯に戻り、次の冬、大工はまた、はしごの前で足を止めた。"
+ },
+ "competitor_note": "TTP：題材・章の並び・題の型｜題材は元のショート S145（8,940回）と競合メモ『伸びている題材』の暮らしの1日（coWDBfcXKhI・dXTFXSS8e0g の朝から夜の順）。章の並びは L110・L107 と同じ時刻の順（朝の長屋→昼→八つ→ひと月後）。つかみの型は数字の結果の言い切り（S110 寿司の型）。谷と山は m6wU6P107o4（昔の船乗りの食事が命取りだった）の『食べ物が体をむしばむ→原因が分かる』。題は手順書 §7 の『もしも＜検索語＞｜＜結果＞』。見せ方の違い：大工と会社員の5種目の勝負を章の終わりに1つずつ札で出し、最後に合計を見せる。山場の絵（H10）を北斎『遠江山中』と同じ形（斜めの大きな材木と高い台）にし、直後に本物の浮世絵（H11）を出す",
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯や夕日の暖かい色。表情は大げさに。横長の画面で1枚の絵に1つの場面（コマ割り・枠を付けない）。人物は真ん中より少し右。有名なアニメ・漫画・ゲームの絵柄に似せない。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "bgm": null,
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "characters_dir": "../../characters",
+ "characters": {
+  "kaishain": {
+   "name": "今の会社員（30代・S145／L112）",
+   "desc_en": "A modern Japanese office worker in his early thirties: slim build, short neat black hair, mild tired face with thin rimless glasses, plain white dress shirt with rolled-up sleeves and a loosened plain navy tie, plain grey suit trousers, no badge, logo or lanyard."
+  },
+  "daiku": {
+   "name": "江戸の大工（40代・S145／L112）",
+   "desc_en": "An Edo-period master carpenter about forty: broad muscular shoulders, sun-tanned square face, thick eyebrows, cheerful grin, chonmage topknot with shaved pate, rolled white towel headband, short plain brown work kimono with tied-up sleeves, dark tight work trousers."
+  }
+ },
+ "fiction": true,
+ "world_rules": [
+  "足すルールは1つだけ：今の会社員が1人、江戸の後期の冬の普請場に大工の手伝いとして入り、大工と同じ量の飯を食べる",
+  "会社員が持って来たのは、今の暮らしの知識（ふだんの昼はおにぎり2個・朝はコーヒー1杯・学校で習った脚気とビタミンB1の話）だけ。道具は持っていない。江戸患いの侍が国元で治った話は、江戸の町で聞いて知った",
+  "大工は江戸の人で、会社員を新入りの手伝いだと思っている。今の茶碗・グラム・キロ・ビタミン・明治の海軍・高木兼寛は知らない。麦飯・江戸患い・八つ・焼き芋は江戸の言葉として知っている",
+  "比べる数（茶碗〇杯・グラム・キロ・今の日本人の米の量）と、ビタミンB1・明治の海軍・慈恵の病院食の話は、語り手だけが言う",
+  "作り話は、会社員が江戸に居合わせて食べる・話す場面、5種目の勝ち負け、大工が江戸患いになって麦を混ぜた飯で足場に戻る場面、最後の章の2つの未来だけ。1日5合・扶持米・今の米の量・沢庵漬け・八つ刻とおやつ・焼き芋屋と十三里・江戸患い・龍驤と筑波・海軍の麦飯は本当の歴史（説や見方に幅がある物は、といわれる・伝わると言う）",
+  "現実へ戻る『本当の歴史では』は、I章の終わりの1回だけ"
+ ],
+ "world_terms": [
+  "会社員",
+  "茶碗",
+  "杯",
+  "グラム",
+  "キロ",
+  "ビタミン",
+  "学校",
+  "麦",
+  "今の"
+ ],
+ "voices": {
+  "kaishain": 11,
+  "daiku": 52
+ },
+ "facts": [
+  "江戸の男は1日に5合ほどのご飯を食べた（へえの主役）：Discover Japan「江戸料理研究家 うすいはなこ」監修の記事 https://discoverjapan-web.com/article/109864 の本文（2026-11-30 WebFetch で読んだ）「当時、大人一人が一日に食べるご飯の量は、なんと５合！」。同じ記事：白米が庶民の日常食になり山盛りのご飯を食べた食生活で脚気が広まり「江戸わずらい」と呼ばれた／「昼は冷飯と一品か二品のおかずで、外出する労働者はおにぎりを持参。」／おかずは「棒手振が持ってくる豆腐や納豆と、鍋で加熱調理する煮物や汁物が中心」／朝の汁は「ネギを使った根深汁や細かくたたいた納豆を入れる納豆汁が人気だった」。一般向けの解説なので台本は「といわれる」「という」",
+  "扶持米の目安：デジタル大辞泉「扶持」（weblio の本文 https://www.weblio.jp/content/扶持）「江戸時代には、一人1日玄米5合を標準とし、この1年分を米または金で給与した。」",
+  "今の米の量：農林水産省『令和元年度 食料・農業・農村白書』 https://www.maff.go.jp/j/wpaper/w_maff/r1/r1_h/trend/part1/chap3/c3_4_00.html の本文「米の1人当たりの年間消費量は、昭和37（1962）年度の118.3kgをピークとして、平成30（2018）年度は…53.8kgとなる」。台本は「1年に1人54キロほど」。1日に直すと約147g＝ほぼ1合（計算）。令和6年度の概算53.4kg（kome-syouhi_siryou-103.pdf）は 403 で本文を開けず、検索の抜粋だけなので使わない",
+  "量の計算（S145 と同じ出どころ）：米1合は約150グラム（農林水産省 aff 2011年 https://www.maff.go.jp/j/pr/aff/2011/spe1_04.html）、炊き上がりは米の重さの2.2倍前後（農林水産省 OKOME-SUMMARY）、ごはん1杯は150グラム（農林水産省 aff 2025年11月号 https://www.maff.go.jp/j/pr/aff/2511/spe1_03.html）。5合×150g×2.2＝約1650g、3食に分けて1食約550g＝約3.7杯（台本は『4杯分近く』『4杯分』）。昼の量を史料で言うのではなく、1日5合を3つに割った計算だと台本で言う（C09・C10）",
+  "大工の稼ぎ：磯田道史監修『新版 江戸の家計簿』の抜粋（東洋経済オンライン 2024年 https://toyokeizai.net/articles/-/811137 の2ページ目の本文）「賃金は現代感覚で換算すると、日給にして2万7000円、年収にして800万円近くにもなった。」「職人中、大工は最も高収入で生活レベルも高い。」",
+  "仕事の時間：山崎光夫「休みについて考える（その２）」東洋経済オンライン 2012-01-24 https://toyokeizai.net/articles/-/8478 の本文「江戸時代の職人の場合、朝8時ころから仕事を始め、夕方の6時ころに作業を終える。午前と午後に休憩時間があり」。作家の連載なので台本は「といわれる」",
+  "沢庵漬け：農林水産省「うちの郷土料理 たくあん漬」 https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/takuan_zuke.html の本文（要約で読んだ）：沢庵和尚が1629年に上山へ流され、大根を保存するために漬けた『たくわえ漬』が始まりとされる／三代将軍家光との親交で名が広まったと伝わる／米ぬかと塩で6〜12か月漬ける／当時の塩分は現在の3〜5倍ほど塩辛かったとされる。名前の由来は東海寺の家光の話・墓の形の話など諸説あるので、台本は「伝わる」「とされる」",
+  "おかずを減らして白い飯：新晴正『謎と疑問にズバリ答える! 日本史の新視点』の抜粋（ニューズウィーク日本版 https://www.newsweekjapan.jp/articles/-/42802?page=2 の本文）「おかずを削ってでも白ご飯を食べることを好んだ。」／江戸患いは「参勤交代で江戸に暮らす勤番侍に多かったことから「江戸患い」とも呼ばれた。」／国元で「玄米に近い分づき米に雑穀や大根などを混ぜて炊いたご飯（「かてめし」という）を食べていると、いつのまにか体調不良がケロッと治ってしまった」／「ぬかは精米時に玄米から取り除いたもの」。作家の本の抜粋なので台本は「といわれる」「という」",
+  "おやつ：農林水産省「子どもの食育」クイズ 問4の答え https://www.maff.go.jp/j/syokuiku/kodomo_navi/oneday/quiz_a4.html の本文（要約で読んだ）「「おやつ」という言葉は、「八つ刻（やつどき）」に由来します。」八つ刻は午後3時ごろ、江戸時代の中ごろまでは1日2食で、午後3時ごろに間食をとっていた。ほかの解説では八つを午後2時ごろとする物もあるので、台本は農水省の『午後3時ごろ』だけを言う",
+  "焼き芋：日本大百科全書（コトバンク「焼きいも」 https://kotobank.jp/word/焼きいも-1601785 の本文）「江戸の町に焼きいも屋が現れたのは、1793年（寛政5）の冬で、本郷の木戸番が焙烙で蒸し焼きにしたいもを売り、「八里半」と書いた行灯を看板にしたという。」「栗（九里）に近い味という謎である。」「その後、栗より（九里四里）うまいという意味で「十三里」と書いた看板も現れた」。川越市「川越とサツマイモ」 https://www.city.kawagoe.saitama.jp/kurashi/nogyo/1003193/1003197.html の本文：寛政のころ江戸で焼きいもが大ヒット、川越イモが最高級とされた",
+  "江戸患い（脚気）の病気の説明：MSD マニュアル家庭版「チアミン欠乏症」（主に白米を常食とする人に多い。重いと神経・心臓に及ぶ。検索の抜粋で確認）。農林水産省「明治150年 日本の食卓 栄養」 https://www.maff.go.jp/j/meiji150/eiyo/01.html は 403 で本文を開けず、検索の抜粋（江戸時代、玄米を食べていた江戸の人々にも白米食が広がった・地方の武士が江戸で体調を崩し故郷へ戻ると治ったので「江戸わずらい」・重くなると心不全で亡くなることも）で確認。台本は「といわれる」「人もいた」",
+  "高木兼寛と筑波：宮崎県「宮崎県郷土先覚者 高木兼寛」 https://www.pref.miyazaki.lg.jp/contents/org/kenmin/kokusai/senkaku/pioneer/takaki/ の本文（要約で読んだ）：1883年 練習航海中の龍驤で脚気が大量に出て死者も出た／1884年 練習艦筑波に改善した食事を積んで同じ航路をたどり、肉やミルクを口にしなかった者を除き患者が出なかった／海軍は主食をパンから日本人が食べやすい麦飯へ切り替え、1885年に脚気が激減／陸軍では日清戦争で患者34,783名、日露戦争で患者211,600名（死者27,800名）（台本 I07 は『21万人をこえる患者が出たとされる』だけを言う）。国立国会図書館「近代日本人の肖像 高木兼寛」 https://www.ndl.go.jp/portrait/datas/6052：海軍の兵食を改善して脚気の撲滅に成功、1881年に成医会講習所（のちの東京慈恵会医科大学）を設立",
+  "慈恵の病院食の麦飯：東京慈恵会医科大学附属病院の大麦の案内（検索の抜粋）「創始者・高木兼寛翁が「麦飯」で難病であった脚気を予防して以来、病院食に麦飯を取り入れるなど」。PDF の本文は pdftoppm が無く読めなかったので、台本は抜粋の言い方の範囲（病院食に麦飯を取り入れている）だけ",
+  "本物の画像（2026-11-30 台本を書く前に Commons の API で幅と許可を確かめた）：B11 北斎『富嶽三十六景 本所立川』Honjo Tatekawa, the timberyard at Honjo.jpg 4477px・PD／C03 初、秋田杉曲げわっぱ (2914609193).jpg 3072px・CC BY-SA 2.0／D05 Atsumi Takuan ac.jpg 1593px・CC BY-SA 4.0／D07 Takuan Sōhō.jpg 3014px・PD／E10 広重『名所江戸百景 びくにはし雪中』Hiroshige, Bikuni bridge in snow, Meisho Edo Hyakkei 114.jpg 5495px・PD（焼き芋の十三里の看板が描かれている）／F01 広重『名所江戸百景 深川木場』Fukagawa kiba LCCN2009631892.jpg 5681px・PD／H12 北斎『富嶽三十六景 遠江山中』MET DP140988 3839px・CC0／I05 TsukubaWarship.jpg 1600px・PD／I07 Mugimeshi.jpg 3648px・CC0。高木兼寛の肖像は Commons で 700px が最大で800px未満なので使わず、船（筑波）の写真にした",
+  "使わない：朝に1日分を炊く・夜の茶漬け・大坂は昼に炊く（S141 で使った）、二八そば・屋台の天ぷら（L110 で使った）、江戸の三職・明暦の大火と3食の始まり（S145 で使った）、将軍家の脚気の話（実在の人の病気を出さない）、江戸の男の背丈（国立科学博物館の数を本文で確かめられなかった）、鈴木梅太郎のオリザニン（農水省の本文を開けなかった）"
+ ],
+ "cuts": [
+  {
+   "id": "A01",
+   "narration": "もしも会社員が江戸の大工と同じ量を食べたら、足が止まる江戸患いは防げたのか。昼だけで茶碗4杯分。",
+   "tts_text": "もしも会社員が江戸の大工と同じ量を食べたら、足が止まる、えどわずらいは防げたのか。昼だけで、茶碗よんはいぶん。",
+   "image_en": "At an Edo-period construction site in winter, the office worker in a borrowed plain indigo work coat sits on a pile of timber holding a huge wooden rice bowl heaped impossibly high with white rice, eyes bulging, while four small modern white rice bowls stand in a row on the timber in front of him at the same scale; pale bluish-green winter light falls from above. Place the main person slightly right of center.",
+   "image": "At an Edo-period construction site in winter, the office worker in a borrowed plain indigo work coat sits on a pile of timber holding a huge wooden rice bowl heaped impossibly high with white rice, eyes bulging, while four small modern white rice bowls stand in a row on the timber in front of him at the same scale; pale bluish-green winter light falls from above. Place the main person slightly right of center.",
+   "label": "昼だけで茶碗4杯分",
+   "strong": true,
+   "chars": [
+    "kaishain"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "A02",
+   "narration": "江戸の男は1日に米を5合ほど食べたといわれる。",
+   "tts_text": "江戸の男は、1日に米を、ごごうほど食べたといわれる。",
+   "image_en": "Inside a dim Edo-period rice shop, a shopkeeper pours polished white rice from a square wooden measuring box into a cloth bag, a tall heap of straw rice sacks behind him, cool light from a high window above. Place the main person slightly right of center.",
+   "image": "Inside a dim Edo-period rice shop, a shopkeeper pours polished white rice from a square wooden measuring box into a cloth bag, a tall heap of straw rice sacks behind him, cool light from a high window above. Place the main person slightly right of center.",
+   "label": "1日5合",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "A03",
+   "narration": "冬の普請場へ、会社員が1人、手伝いに入った。",
+   "tts_text": "冬のふしんばへ、会社員が1人、手伝いに入った。",
+   "image_en": "the office worker, in his white shirt and tie, standing bewildered at the entrance of the snowy Edo construction site among carpenters carrying timber, pale bluish-green morning light. Place the main person slightly right of center.",
+   "image": "the office worker, in his white shirt and tie, standing bewildered at the entrance of the snowy Edo construction site among carpenters carrying timber, pale bluish-green morning light. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ]
+  },
+  {
+   "id": "A04",
+   "narration": "足すルールは1つだけ。会社員が大工と同じ量を食べる。",
+   "same_as": "A03",
+   "chars": []
+  },
+  {
+   "id": "A05",
+   "narration": "会社員のほかは本当の歴史です。",
+   "image_en": "On the earthen floor of an Edo row house, an empty round wooden rice tub, a square wooden rice measuring box and a brush beside a blank old ledger, pale bluish-green dawn light from a small window above. No people.",
+   "image": "On the earthen floor of an Edo row house, an empty round wooden rice tub, a square wooden rice measuring box and a brush beside a blank old ledger, pale bluish-green dawn light from a small window above. No people.",
+   "chars": []
+  },
+  {
+   "id": "A06",
+   "narration": "では、足を止めた大工は、足場に戻れるのか。",
+   "image_en": "A wide view of a winter construction site in Edo, the wooden frame of a new townhouse rising; carpenters sit on beams shoveling heaped white rice into their mouths from big bowls, breath steaming, pale bluish-green light falling from a cloudy sky.",
+   "image": "A wide view of a winter construction site in Edo, the wooden frame of a new townhouse rising; carpenters sit on beams shoveling heaped white rice into their mouths from big bowls, breath steaming, pale bluish-green light falling from a cloudy sky.",
+   "label": "大工は足場に戻れるのか",
+   "strong": true,
+   "chars": []
+  },
+  {
+   "id": "B01",
+   "chapter": "朝の長屋と納豆汁",
+   "narration": "朝。会社員が目を開けると、そこは江戸の長屋だった。",
+   "image_en": "the office worker, waking up on a thin futon on the tatami of a cramped Edo row house, sitting up in shock, morning light through a paper sliding door. Place the main person slightly right of center.",
+   "image": "the office worker, waking up on a thin futon on the tatami of a cramped Edo row house, sitting up in shock, morning light through a paper sliding door. Place the main person slightly right of center.",
+   "label": "江戸の長屋",
+   "chars": [
+    "kaishain"
+   ]
+  },
+  {
+   "id": "B02",
+   "narration": "路地に、納豆売りの声が響く。",
+   "image_en": "A narrow muddy alley between Edo row houses on a frosty morning, a peddler carrying two baskets hung from a pole on his shoulder calls out, a housewife steps out of a doorway with a small bowl. Place the main person slightly right of center.",
+   "image": "A narrow muddy alley between Edo row houses on a frosty morning, a peddler carrying two baskets hung from a pole on his shoulder calls out, a housewife steps out of a doorway with a small bowl. Place the main person slightly right of center.",
+   "chars": []
+  },
+  {
+   "id": "B03",
+   "narration": "江戸のおかずは、棒手振りが売りに来る豆腐や納豆が中心だったという。",
+   "tts_text": "江戸のおかずは、ぼてふりが売りに来る豆腐や納豆が中心だったという。",
+   "image_en": "Close view of a peddler's open wooden baskets on a frosty morning: white blocks of tofu floating in water and small straw bundles of natto, a woman's hands receiving one. No faces.",
+   "image": "Close view of a peddler's open wooden baskets on a frosty morning: white blocks of tofu floating in water and small straw bundles of natto, a woman's hands receiving one. No faces.",
+   "label": "豆腐と納豆",
+   "chars": []
+  },
+  {
+   "id": "B04",
+   "narration": "大工が出したのは、納豆をたたいて入れた味噌汁。納豆汁だ。",
+   "image_en": "the carpenter, grinning and holding out a steaming bowl of miso soup with chopped natto and green onion to the office worker across a low tray in the row house. Place the main person slightly right of center.",
+   "image": "the carpenter, grinning and holding out a steaming bowl of miso soup with chopped natto and green onion to the office worker across a low tray in the row house. Place the main person slightly right of center.",
+   "label": "納豆汁",
+   "chars": [
+    "daiku",
+    "kaishain"
+   ]
+  },
+  {
+   "id": "B05",
+   "narration": "江戸の朝の汁は、ネギの根深汁や、この納豆汁が好まれたという。",
+   "tts_text": "江戸の朝の汁は、ネギのねぶかじるや、この納豆汁が好まれたという。",
+   "image_en": "Top-down view of two simple Edo-period breakfast bowls on a worn wooden tray: one miso soup with thick slices of green onion, one miso soup with chopped natto, steam rising. No people.",
+   "image": "Top-down view of two simple Edo-period breakfast bowls on a worn wooden tray: one miso soup with thick slices of green onion, one miso soup with chopped natto, steam rising. No people.",
+   "chars": []
+  },
+  {
+   "id": "B06",
+   "narration": "会社員の朝は、いつもコーヒー1杯だけだった。",
+   "image_en": "the office worker, standing half asleep in a small modern apartment kitchen at dawn, holding a plain white mug of black coffee, no food on the counter. Place the main person slightly right of center.",
+   "image": "the office worker, standing half asleep in a small modern apartment kitchen at dawn, holding a plain white mug of black coffee, no food on the counter. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ]
+  },
+  {
+   "id": "B07",
+   "narration": "朝を抜いて普請場へ出る気かい。昼までもたねえぞ。",
+   "tts_text": "朝を抜いて、ふしんばへ出る気かい。昼までもたねえぞ。",
+   "voice": "daiku",
+   "image_en": "the carpenter, laughing and slapping the office worker on the back, pushing the natto soup bowl into his hands. Place the main person slightly right of center.",
+   "image": "the carpenter, laughing and slapping the office worker on the back, pushing the natto soup bowl into his hands. Place the main person slightly right of center.",
+   "chars": [
+    "daiku",
+    "kaishain"
+   ]
+  },
+  {
+   "id": "B08",
+   "narration": "職人の仕事は朝8時ごろに始まり、夕方6時ごろに終わったといわれる。",
+   "image_en": "Carpenters and plasterers walking out of an Edo row-house alley at sunrise with wooden tool boxes on their shoulders, heading to work, frost on the roofs.",
+   "image": "Carpenters and plasterers walking out of an Edo row-house alley at sunrise with wooden tool boxes on their shoulders, heading to work, frost on the roofs.",
+   "label": "朝8時から夕方6時",
+   "chars": []
+  },
+  {
+   "id": "B09",
+   "narration": "大工は職人でいちばん稼ぎ、日給は今の感覚で2万7000円ほどともいわれる。",
+   "tts_text": "大工は職人でいちばん稼ぎ、日給は今の感覚で、にまんななせんえんほどともいわれる。",
+   "image_en": "the carpenter, planing a long wooden beam with powerful strokes at the construction site, curls of wood flying, proud confident face. Place the main person slightly right of center.",
+   "image": "the carpenter, planing a long wooden beam with powerful strokes at the construction site, curls of wood flying, proud confident face. Place the main person slightly right of center.",
+   "label": "日給2万7000円",
+   "chars": [
+    "daiku"
+   ]
+  },
+  {
+   "id": "B10",
+   "narration": "江戸の材木置き場で働く職人たちを、北斎も描いている。",
+   "real": "File:Honjo Tatekawa, the timberyard at Honjo.jpg",
+   "image_en": "An Edo-period timber yard by a canal with tall stacks of long timber standing upright and workers tossing boards up to a man on top, Mount Fuji small in the distance.",
+   "label": "北斎『本所立川』",
+   "chars": [],
+   "real_src": {
+    "題": "File:Honjo Tatekawa, the timberyard at Honjo.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Honjo_Tatekawa%2C_the_timberyard_at_Honjo.jpg/1920px-Honjo_Tatekawa%2C_the_timberyard_at_Honjo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Honjo_Tatekawa,_the_timberyard_at_Honjo.jpg",
+    "検索語": "File:Honjo Tatekawa, the timberyard at Honjo.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "B11",
+   "narration": "会社員は材木を1本運んだだけで、もう息が上がった。",
+   "image_en": "the office worker, in a borrowed plain indigo work coat over his white shirt, staggering under one end of a heavy timber beam, face red, glasses slipping, knees buckling. Place the main person slightly right of center.",
+   "image": "the office worker, in a borrowed plain indigo work coat over his white shirt, staggering under one end of a heavy timber beam, face red, glasses slipping, knees buckling. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "B12",
+   "narration": "大工は同じ材木を、片方の肩に乗せて笑っていた。朝の力仕事は、大工の勝ち。",
+   "image_en": "the carpenter, carrying a heavy timber beam alone on one shoulder with an easy grin, while the office worker sits exhausted on the ground behind him. Place the main person slightly right of center.",
+   "image": "the carpenter, carrying a heavy timber beam alone on one shoulder with an easy grin, while the office worker sits exhausted on the ground behind him. Place the main person slightly right of center.",
+   "label": "1種目め 大工の勝ち",
+   "chars": [
+    "daiku",
+    "kaishain"
+   ]
+  },
+  {
+   "id": "C01",
+   "chapter": "昼めしは5合の山",
+   "narration": "昼。大工が、木の弁当箱のふたを開けた。",
+   "image_en": "Noon at the Edo construction site: the carpenter sits on a timber pile and lifts the lid of a big round bentwood lunch box packed to the brim with white rice, the office worker leaning in beside him. Place the main person slightly right of center.",
+   "image": "Noon at the Edo construction site: the carpenter sits on a timber pile and lifts the lid of a big round bentwood lunch box packed to the brim with white rice, the office worker leaning in beside him. Place the main person slightly right of center.",
+   "chars": [
+    "daiku",
+    "kaishain"
+   ]
+  },
+  {
+   "id": "C02",
+   "narration": "中は、すき間なく詰めた白い飯。すみに、黄色い漬物が2切れ。",
+   "tts_text": "中は、すき間なく詰めた白いめし。すみに、黄色い漬物が2切れ。",
+   "image_en": "Close-up of the open bentwood lunch box: white rice pressed tightly to the rim, only two slices of yellow pickled radish tucked in one corner, steam faintly rising in the cold air. No faces.",
+   "image": "Close-up of the open bentwood lunch box: white rice pressed tightly to the rim, only two slices of yellow pickled radish tucked in one corner, steam faintly rising in the cold air. No faces.",
+   "label": "おかずは漬物2切れ",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "C03",
+   "narration": "木の板を曲げて作る、曲げわっぱ。今も使われる弁当箱だ。",
+   "real": "File:初、秋田杉曲げわっぱ (2914609193).jpg",
+   "image_en": "A traditional round Japanese bentwood lunch box made of thin bent cedar on a wooden table, lid beside it. No people.",
+   "label": "曲げわっぱ",
+   "chars": [],
+   "real_src": {
+    "題": "File:初、秋田杉曲げわっぱ (2914609193).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/%E5%88%9D%E3%80%81%E7%A7%8B%E7%94%B0%E6%9D%89%E6%9B%B2%E3%81%92%E3%82%8F%E3%81%A3%E3%81%B1_%282914609193%29.jpg/1920px-%E5%88%9D%E3%80%81%E7%A7%8B%E7%94%B0%E6%9D%89%E6%9B%B2%E3%81%92%E3%82%8F%E3%81%A3%E3%81%B1_%282914609193%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:%E5%88%9D%E3%80%81%E7%A7%8B%E7%94%B0%E6%9D%89%E6%9B%B2%E3%81%92%E3%82%8F%E3%81%A3%E3%81%B1_(2914609193).jpg",
+    "検索語": "File:初、秋田杉曲げわっぱ (2914609193).jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "C04",
+   "narration": "会社員のいつもの昼は、おにぎり2個だった。",
+   "image_en": "the office worker, eating one small rice ball wrapped in seaweed alone at a modern office desk, a second small rice ball beside the keyboard, the computer screen turned away from the viewer. Place the main person slightly right of center.",
+   "image": "the office worker, eating one small rice ball wrapped in seaweed alone at a modern office desk, a second small rice ball beside the keyboard, the computer screen turned away from the viewer. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ]
+  },
+  {
+   "id": "C05",
+   "narration": "江戸でも外で働く人は、おにぎりを持って出たという。",
+   "image_en": "An Edo-period porter resting by a roadside at noon, unwrapping a bamboo-leaf bundle with two large rice balls, his carrying pole leaning against a tree. Place the main person slightly right of center.",
+   "image": "An Edo-period porter resting by a roadside at noon, unwrapping a bamboo-leaf bundle with two large rice balls, his carrying pole leaning against a tree. Place the main person slightly right of center.",
+   "chars": []
+  },
+  {
+   "id": "C06",
+   "narration": "ただ、量がちがった。武士に配る扶持米も、1人1日、玄米5合が目安だった。",
+   "tts_text": "ただ、量がちがった。武士に配るふちまいも、ひとり1日、げんまい、ごごうが目安だった。",
+   "image_en": "An Edo-period storehouse where a samurai official watches clerks measure brown rice from straw sacks with square wooden boxes into rows of small bags. Place the main person slightly right of center.",
+   "image": "An Edo-period storehouse where a samurai official watches clerks measure brown rice from straw sacks with square wooden boxes into rows of small bags. Place the main person slightly right of center.",
+   "label": "扶持米は1日5合",
+   "chars": []
+  },
+  {
+   "id": "C07",
+   "narration": "農林水産省の白書では、今の日本人が食べる米は、1年に1人54キロほど。",
+   "tts_text": "のうりんすいさんしょうの白書では、今の日本人が食べる米は、1年にひとり、ごじゅうよんキロほど。",
+   "image_en": "A modern Japanese family dinner table seen from above with small rice bowls, many side dishes and a salad, warm kitchen light. No faces, no text.",
+   "image": "A modern Japanese family dinner table seen from above with small rice bowls, many side dishes and a salad, warm kitchen light. No faces, no text.",
+   "label": "今は1年54キロ",
+   "chars": []
+  },
+  {
+   "id": "C08",
+   "narration": "1日に直すと、およそ1合。江戸の男は、その5倍だ。",
+   "tts_text": "1日に直すと、およそいちごう。江戸の男は、その5倍だ。",
+   "image_en": "One small modern white rice bowl with an everyday serving of rice set on a wooden board beside a towering heaped Edo wooden bowl of rice drawn at the same scale, soft daylight. No people.",
+   "image": "One small modern white rice bowl with an everyday serving of rice set on a wooden board beside a towering heaped Edo wooden bowl of rice drawn at the same scale, soft daylight. No people.",
+   "label": "今の5倍",
+   "chars": []
+  },
+  {
+   "id": "C09",
+   "narration": "米1合は約150グラム。炊くと重さは2.2倍ほどになる。",
+   "tts_text": "こめいちごうは、やく、ひゃくごじゅうグラム。炊くと重さは、にてんにばいほどになる。",
+   "image_en": "Inside an Edo row house kitchen, a big iron rice pot on a clay stove with its wooden lid lifted, a cloud of steam rising from swollen glossy white rice. No people.",
+   "image": "Inside an Edo row house kitchen, a big iron rice pot on a clay stove with its wooden lid lifted, a cloud of steam rising from swollen glossy white rice. No people.",
+   "label": "炊くと2.2倍",
+   "chars": []
+  },
+  {
+   "id": "C10",
+   "narration": "5合を3食に分けると、1食で550グラムほどの飯になる。",
+   "tts_text": "ごごうを、さんしょくに分けると、いっしょくで、ごひゃくごじゅうグラムほどのめしになる。",
+   "image_en": "Three huge heaped wooden bowls of white rice lined up on a low tray in the row house, morning, noon and night, each piled into a tall white mound. No people.",
+   "image": "Three huge heaped wooden bowls of white rice lined up on a low tray in the row house, morning, noon and night, each piled into a tall white mound. No people.",
+   "label": "1食550グラム",
+   "chars": []
+  },
+  {
+   "id": "C11",
+   "narration": "ごはん1杯は150グラム。昼だけで、今の茶碗4杯分近くだ。",
+   "tts_text": "ごはんいっぱいは、ひゃくごじゅうグラム。昼だけで、今の茶碗よんはいぶん近くだ。",
+   "image_en": "the office worker, staring down in horror at the carpenter's full bentwood lunch box held out to him, while four small modern white rice bowls stand in a row on the timber beside it at the same scale. Place the main person slightly right of center.",
+   "image": "the office worker, staring down in horror at the carpenter's full bentwood lunch box held out to him, while four small modern white rice bowls stand in a row on the timber beside it at the same scale. Place the main person slightly right of center.",
+   "label": "今の茶碗4杯分",
+   "strong": true,
+   "chars": [
+    "kaishain"
+   ]
+  },
+  {
+   "id": "C12",
+   "narration": "会社員の箸は、2杯分を食べたところで止まった。",
+   "tts_text": "会社員の箸は、にはいぶんを食べたところで止まった。",
+   "image_en": "the office worker, slumped over the still half-full lunch box, chopsticks frozen in mid-air, cheeks puffed, pale face, holding his stomach. Place the main person slightly right of center.",
+   "image": "the office worker, slumped over the still half-full lunch box, chopsticks frozen in mid-air, cheeks puffed, pale face, holding his stomach. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ]
+  },
+  {
+   "id": "C13",
+   "narration": "もう、入らない……。",
+   "voice": "kaishain",
+   "image_en": "Close-up of the office worker, cheeks puffed, glasses askew, eyes watering, pushing the lunch box away with one trembling hand. Place the main person slightly right of center.",
+   "image": "Close-up of the office worker, cheeks puffed, glasses askew, eyes watering, pushing the lunch box away with one trembling hand. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ]
+  },
+  {
+   "id": "C14",
+   "narration": "大工は涼しい顔で、2つ目の弁当箱を空にした。昼めしの量は、大工の勝ち。",
+   "image_en": "the carpenter, calmly tipping up a second empty bentwood lunch box with a satisfied grin, two empty boxes stacked beside him, the groaning office worker behind. Place the main person slightly right of center.",
+   "image": "the carpenter, calmly tipping up a second empty bentwood lunch box with a satisfied grin, two empty boxes stacked beside him, the groaning office worker behind. Place the main person slightly right of center.",
+   "label": "2種目め 大工の勝ち",
+   "chars": [
+    "daiku",
+    "kaishain"
+   ]
+  },
+  {
+   "id": "C15",
+   "narration": "ここで問題です。おやつの、やつとは何のことでしょう。",
+   "image_en": "A wooden bell tower of Edo rising above snowy rooftops in the afternoon, a big bronze bell hanging inside, crows flying past.",
+   "image": "A wooden bell tower of Edo rising above snowy rooftops in the afternoon, a big bronze bell hanging inside, crows flying past.",
+   "label": "問題 おやつの「やつ」とは？",
+   "strong": true,
+   "tease": true,
+   "chars": []
+  },
+  {
+   "id": "D01",
+   "chapter": "沢庵1切れで1杯",
+   "narration": "箸の止まった会社員に、大工が漬物を指さした。",
+   "image_en": "the carpenter, pointing with his chopsticks at the two yellow pickle slices in the office worker's lunch box, winking. Place the main person slightly right of center.",
+   "image": "the carpenter, pointing with his chopsticks at the two yellow pickle slices in the office worker's lunch box, winking. Place the main person slightly right of center.",
+   "chars": [
+    "daiku",
+    "kaishain"
+   ]
+  },
+  {
+   "id": "D02",
+   "narration": "漬物1切れで、飯は1杯いける。おかずは、それで足りらあ。",
+   "tts_text": "漬物ひときれで、めしはいっぱいいける。おかずは、それで足りらあ。",
+   "voice": "daiku",
+   "image_en": "the carpenter, biting a tiny corner off a yellow pickle slice and then scooping a huge mouthful of white rice, cheeks full, eyes laughing. Place the main person slightly right of center.",
+   "image": "the carpenter, biting a tiny corner off a yellow pickle slice and then scooping a huge mouthful of white rice, cheeks full, eyes laughing. Place the main person slightly right of center.",
+   "chars": [
+    "daiku"
+   ]
+  },
+  {
+   "id": "D03",
+   "narration": "江戸の人は、おかずを削ってでも白い飯を食べたがったといわれる。",
+   "tts_text": "江戸の人は、おかずを削ってでも、白いめしを食べたがったといわれる。",
+   "image_en": "Edo townspeople in a row house eating meals of nothing but tall heaps of white rice with a single pickle slice each, happy faces, lantern light.",
+   "image": "Edo townspeople in a row house eating meals of nothing but tall heaps of white rice with a single pickle slice each, happy faces, lantern light.",
+   "chars": []
+  },
+  {
+   "id": "D04",
+   "narration": "黄色い漬物は、沢庵漬け。干した大根を、米ぬかと塩で漬けこむ。",
+   "tts_text": "黄色い漬物は、たくあんづけ。干した大根を、こめぬかと塩で漬けこむ。",
+   "image_en": "Inside an Edo storehouse, a woman presses rows of dried white radishes into a big wooden barrel layered with brown rice bran and salt, a heavy round stone waiting beside it. Place the main person slightly right of center.",
+   "image": "Inside an Edo storehouse, a woman presses rows of dried white radishes into a big wooden barrel layered with brown rice bran and salt, a heavy round stone waiting beside it. Place the main person slightly right of center.",
+   "label": "沢庵漬け",
+   "chars": []
+  },
+  {
+   "id": "D05",
+   "narration": "重しをのせて、半年から1年も漬けて作る。",
+   "real": "File:Atsumi Takuan ac.jpg",
+   "image_en": "Slices of yellow pickled daikon radish on a small plate. No people.",
+   "label": "半年から1年",
+   "chars": [],
+   "real_src": {
+    "題": "File:Atsumi Takuan ac.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Atsumi_Takuan_ac.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Atsumi_Takuan_ac.jpg",
+    "検索語": "File:Atsumi Takuan ac.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "D06",
+   "narration": "名前は、江戸の初めの僧、沢庵和尚から来たと伝わる。大根を蓄える、たくわえ漬けがもとという話もある。",
+   "tts_text": "名前は、江戸の初めの僧、たくあんおしょうから来たと伝わる。大根をたくわえる、たくわえづけがもとという話もある。",
+   "label": "沢庵和尚？たくわえ漬け？",
+   "image_en": "An elderly Zen monk in plain black robes at a simple mountain hermitage, watching villagers bring baskets of white radishes, calm smile. Place the main person slightly right of center.",
+   "image": "An elderly Zen monk in plain black robes at a simple mountain hermitage, watching villagers bring baskets of white radishes, calm smile. Place the main person slightly right of center.",
+   "chars": []
+  },
+  {
+   "id": "D07",
+   "narration": "3代将軍の家光とも親しく、その名が広まったといわれる。",
+   "real": "File:Takuan Sōhō.jpg",
+   "image_en": "An old hanging-scroll portrait of a seated Zen monk in black robes. No text.",
+   "label": "沢庵和尚",
+   "chars": [],
+   "real_src": {
+    "題": "File:Takuan Sōhō.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Takuan_S%C5%8Dh%C5%8D.jpg/1920px-Takuan_S%C5%8Dh%C5%8D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Takuan_S%C5%8Dh%C5%8D.jpg",
+    "検索語": "File:Takuan Sōhō.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "D08",
+   "narration": "昔の沢庵は、今の3倍から5倍も塩辛かったとされる。1切れで飯が進むわけだ。",
+   "tts_text": "昔のたくあんは、今の3倍から5倍も塩辛かったとされる。ひときれで、めしが進むわけだ。",
+   "image_en": "Extreme close-up of a thick slice of deep yellow pickled radish glistening with coarse salt crystals on a rough wooden board. No people.",
+   "image": "Extreme close-up of a thick slice of deep yellow pickled radish glistening with coarse salt crystals on a rough wooden board. No people.",
+   "label": "塩は今の3〜5倍",
+   "chars": []
+  },
+  {
+   "id": "D09",
+   "narration": "塩辛い1切れをかじると、飯が進む。会社員は3杯目に手をのばした。",
+   "tts_text": "塩辛いひときれをかじると、めしが進む。会社員は、さんばいめに手をのばした。",
+   "image_en": "the office worker, wincing at the salty bite of a pickle slice, then shoveling rice into his mouth with new energy, glasses fogged with steam. Place the main person slightly right of center.",
+   "image": "the office worker, wincing at the salty bite of a pickle slice, then shoveling rice into his mouth with new energy, glasses fogged with steam. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "D10",
+   "narration": "そして4杯分の飯を、漬物2切れで平らげた。完食は、引き分け。",
+   "tts_text": "そして、よんはいぶんのめしを、漬物ふたきれで平らげた。完食は、引き分け。",
+   "image_en": "the office worker, raising the empty bentwood lunch box overhead in triumph, glasses steamed, while the carpenter laughs and claps beside him. Place the main person slightly right of center.",
+   "image": "the office worker, raising the empty bentwood lunch box overhead in triumph, glasses steamed, while the carpenter laughs and claps beside him. Place the main person slightly right of center.",
+   "label": "3種目め 引き分け",
+   "chars": [
+    "kaishain",
+    "daiku"
+   ]
+  },
+  {
+   "id": "E01",
+   "chapter": "八つ刻の焼き芋",
+   "narration": "午後。日が傾きはじめたころ、大工が手を止めた。",
+   "image_en": "the carpenter, setting down his plane on a half-built wooden frame in the slanting afternoon winter sun and stretching his back. Place the main person slightly right of center.",
+   "image": "the carpenter, setting down his plane on a half-built wooden frame in the slanting afternoon winter sun and stretching his back. Place the main person slightly right of center.",
+   "chars": [
+    "daiku"
+   ]
+  },
+  {
+   "id": "E02",
+   "narration": "おう、八つだ。ひと休みしようぜ。",
+   "tts_text": "おう、やっつだ。ひと休みしようぜ。",
+   "voice": "daiku",
+   "image_en": "the carpenter, cupping a hand to his mouth and calling out to the other workers on the scaffolding, a distant bell tower behind him in the afternoon sun. Place the main person slightly right of center.",
+   "image": "the carpenter, cupping a hand to his mouth and calling out to the other workers on the scaffolding, a distant bell tower behind him in the afternoon sun. Place the main person slightly right of center.",
+   "chars": [
+    "daiku"
+   ]
+  },
+  {
+   "id": "E03",
+   "narration": "さっきの問題の答え。おやつのやつは、八つ刻のことだ。",
+   "tts_text": "さっきの問題の答え。おやつのやつは、やつどきのことだ。",
+   "image_en": "Carpenters and plasterers sitting down together on timber at the site in the afternoon sun, pouring tea from an iron kettle, relaxed faces.",
+   "image": "Carpenters and plasterers sitting down together on timber at the site in the afternoon sun, pouring tea from an iron kettle, relaxed faces.",
+   "label": "おやつ＝八つ刻",
+   "strong": true,
+   "payoff": true,
+   "chars": []
+  },
+  {
+   "id": "E04",
+   "narration": "八つ刻は、今の午後3時ごろ。",
+   "tts_text": "やつどきは、今の午後3時ごろ。",
+   "same_as": "C15",
+   "label": "午後3時ごろ",
+   "chars": []
+  },
+  {
+   "id": "E05",
+   "narration": "江戸の中ごろまでは1日2食で、この刻に軽く食べていた。それが、おやつと呼ばれるようになった。",
+   "tts_text": "江戸の中ごろまでは、1日にしょくで、このときに軽く食べていた。それが、おやつと呼ばれるようになった。",
+   "image_en": "An Edo farmer family resting on the edge of a field in the afternoon, sharing small snacks and tea from a basket, warm low sunlight.",
+   "image": "An Edo farmer family resting on the edge of a field in the afternoon, sharing small snacks and tea from a basket, warm low sunlight.",
+   "label": "1日2食",
+   "chars": []
+  },
+  {
+   "id": "E06",
+   "narration": "大工が買ってきたのは、湯気の立つ焼き芋。江戸では、川越の芋が一番とされた。",
+   "tts_text": "大工が買ってきたのは、湯気の立つ焼き芋。江戸では、かわごえの芋が一番とされた。",
+   "image_en": "the carpenter, coming back with a paper-wrapped bundle of steaming roasted sweet potatoes, breaking one in half to show the golden inside. Place the main person slightly right of center.",
+   "image": "the carpenter, coming back with a paper-wrapped bundle of steaming roasted sweet potatoes, breaking one in half to show the golden inside. Place the main person slightly right of center.",
+   "chars": [
+    "daiku"
+   ]
+  },
+  {
+   "id": "E07",
+   "narration": "江戸に焼き芋屋が出たのは1793年の冬。本郷の木戸番が売り出したという。",
+   "tts_text": "江戸に焼き芋屋が出たのは、せんななひゃくきゅうじゅうさんねんの冬。ほんごうの、きどばんが売り出したという。",
+   "image_en": "A small wooden guardhouse at a ward gate of Edo on a snowy evening, the old gatekeeper roasting sweet potatoes in a shallow clay pan over coals, a blank paper lantern glowing. Place the main person slightly right of center.",
+   "image": "A small wooden guardhouse at a ward gate of Edo on a snowy evening, the old gatekeeper roasting sweet potatoes in a shallow clay pan over coals, a blank paper lantern glowing. Place the main person slightly right of center.",
+   "label": "1793年",
+   "chars": []
+  },
+  {
+   "id": "E08",
+   "narration": "行灯の看板は八里半。栗の九里に近い味、というしゃれだ。",
+   "tts_text": "あんどんの看板は、はちりはん。栗のくりに近い味、というしゃれだ。",
+   "same_as": "E07",
+   "label": "八里半",
+   "chars": []
+  },
+  {
+   "id": "E09",
+   "narration": "やがて、栗より4里うまい、十三里の看板も出た。十三里は、焼き芋の呼び名にもなった。",
+   "tts_text": "やがて、くりより、よりうまい、じゅうさんりの看板も出た。じゅうさんりは、焼き芋の呼び名にもなった。",
+   "image_en": "A cozy Edo sweet potato shop on a winter street, a big clay roasting pan steaming at the front, customers lining up, the lantern sign left blank.",
+   "image": "A cozy Edo sweet potato shop on a winter street, a big clay roasting pan steaming at the front, customers lining up, the lantern sign left blank.",
+   "label": "九里＋四里＝十三里",
+   "chars": []
+  },
+  {
+   "id": "E10",
+   "narration": "雪の江戸を描いた広重の絵にも、十三里の看板が立っている。",
+   "tts_text": "雪の江戸を描いたひろしげの絵にも、じゅうさんりの看板が立っている。",
+   "real": "File:Hiroshige, Bikuni bridge in snow, Meisho Edo Hyakkei 114.jpg",
+   "image_en": "A snowy Edo street by a bridge with tall shop signs standing in the snow, a stone wall and a moat beyond.",
+   "label": "広重『びくにはし雪中』",
+   "chars": [],
+   "real_src": {
+    "題": "File:Hiroshige, Bikuni bridge in snow, Meisho Edo Hyakkei 114.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Hiroshige%2C_Bikuni_bridge_in_snow%2C_Meisho_Edo_Hyakkei_114.jpg/1920px-Hiroshige%2C_Bikuni_bridge_in_snow%2C_Meisho_Edo_Hyakkei_114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Hiroshige,_Bikuni_bridge_in_snow,_Meisho_Edo_Hyakkei_114.jpg",
+    "検索語": "File:Hiroshige, Bikuni bridge in snow, Meisho Edo Hyakkei 114.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "E11",
+   "narration": "甘い物なら、会社員の手は止まらない。焼き芋を2本平らげた。",
+   "tts_text": "甘い物なら、会社員の手は止まらない。焼き芋をにほん平らげた。",
+   "image_en": "the office worker, happily devouring a steaming roasted sweet potato with both hands, a second empty peel in his lap, while the carpenter stares at him in disbelief holding a half-eaten one. Place the main person slightly right of center.",
+   "image": "the office worker, happily devouring a steaming roasted sweet potato with both hands, a second empty peel in his lap, while the carpenter stares at him in disbelief holding a half-eaten one. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain",
+    "daiku"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "E12",
+   "narration": "大工は1本で、もう腹いっぱいだった。おやつは、会社員の勝ち。",
+   "tts_text": "大工はいっぽんで、もう腹いっぱいだった。おやつは、会社員の勝ち。",
+   "same_as": "E11",
+   "label": "4種目め 会社員の勝ち",
+   "chars": []
+  },
+  {
+   "id": "E13",
+   "narration": "ここまで見てくださって、ありがとうございます。このチャンネルでは、毎回1つだけ歴史を変えてみています。面白いと思った方は、チャンネル登録で応援してください。",
+   "tts_text": "ここまで見てくださって、ありがとうございます。このチャンネルでは、毎回1つだけ歴史を変えてみています。面白いと思ったかたは、チャンネル登録で応援してください。",
+   "same_as": "A03",
+   "label": "チャンネル登録",
+   "chars": []
+  },
+  {
+   "id": "F01",
+   "chapter": "ひと月後の足場",
+   "narration": "ひと月がたった。広重が描いた深川の材木置き場にも、雪が積もる季節だ。",
+   "tts_text": "ひと月がたった。ひろしげが描いた、ふかがわの材木置き場にも、雪が積もる季節だ。",
+   "real": "File:Fukagawa kiba LCCN2009631892.jpg",
+   "image_en": "An Edo timber yard covered in deep snow, logs floating in the canals, umbrellas of passers-by.",
+   "label": "広重『深川木場』",
+   "chars": [],
+   "real_src": {
+    "題": "File:Fukagawa kiba LCCN2009631892.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Fukagawa_kiba_LCCN2009631892.jpg/1920px-Fukagawa_kiba_LCCN2009631892.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Fukagawa_kiba_LCCN2009631892.jpg",
+    "検索語": "File:Fukagawa kiba LCCN2009631892.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "F02",
+   "narration": "会社員は毎日、大工と同じ量を食べた。茶碗4杯分の昼にも、体が慣れた。",
+   "tts_text": "会社員は毎日、大工と同じ量を食べた。茶碗よんはいぶんの昼にも、体が慣れた。",
+   "image_en": "the office worker, now sturdier and sun-tanned, calmly eating a full bentwood lunch box of white rice at the snowy site, sitting shoulder to shoulder with the carpenter. Place the main person slightly right of center.",
+   "image": "the office worker, now sturdier and sun-tanned, calmly eating a full bentwood lunch box of white rice at the snowy site, sitting shoulder to shoulder with the carpenter. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain",
+    "daiku"
+   ]
+  },
+  {
+   "id": "F03",
+   "narration": "ところが、ある朝。大工が、はしごの前で立ち止まった。",
+   "image_en": "the carpenter, standing frozen at the foot of a tall wooden ladder leaning against the frame of the house, one hand on a rung, frowning down at his own legs, snowy morning. Place the main person slightly right of center.",
+   "image": "the carpenter, standing frozen at the foot of a tall wooden ladder leaning against the frame of the house, one hand on a rung, frowning down at his own legs, snowy morning. Place the main person slightly right of center.",
+   "chars": [
+    "daiku"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "F04",
+   "narration": "足がしびれる。ひざに、力が入らない。",
+   "image_en": "Close-up of the carpenter's legs in dark work trousers trembling on the bottom rung of a wooden ladder, his big hand gripping his knee. No face.",
+   "image": "Close-up of the carpenter's legs in dark work trousers trembling on the bottom rung of a wooden ladder, his big hand gripping his knee. No face.",
+   "chars": []
+  },
+  {
+   "id": "F05",
+   "narration": "なあに、ちょいと足が重いだけよ。",
+   "voice": "daiku",
+   "image_en": "the carpenter, forcing a stiff grin and waving off the worried office worker, sweat on his forehead despite the cold. Place the main person slightly right of center.",
+   "image": "the carpenter, forcing a stiff grin and waving off the worried office worker, sweat on his forehead despite the cold. Place the main person slightly right of center.",
+   "chars": [
+    "daiku",
+    "kaishain"
+   ]
+  },
+  {
+   "id": "F06",
+   "narration": "大工は笑ったが、はしごの2段目で足がすべった。",
+   "image_en": "the carpenter, slipping off the second rung of the ladder and landing hard in the snow on his back, tools scattering, the office worker rushing toward him. Place the main person slightly right of center.",
+   "image": "the carpenter, slipping off the second rung of the ladder and landing hard in the snow on his back, tools scattering, the office worker rushing toward him. Place the main person slightly right of center.",
+   "chars": [
+    "daiku",
+    "kaishain"
+   ]
+  },
+  {
+   "id": "F07",
+   "narration": "その日から、大工は足場に上がれなくなった。",
+   "image_en": "The empty wooden scaffolding of the half-built house in falling snow, a carpenter's plane and hammer left lying on the top beam, no one working. No people.",
+   "image": "The empty wooden scaffolding of the half-built house in falling snow, a carpenter's plane and hammer left lying on the top beam, no one working. No people.",
+   "label": "足場に上がれない",
+   "strong": true,
+   "chars": []
+  },
+  {
+   "id": "G01",
+   "chapter": "江戸患い",
+   "narration": "同じ足の病は、江戸の町のあちこちで見られた。",
+   "image_en": "A dim Edo street in winter dusk, a few men limping with walking sticks, one rubbing his swollen shin on a doorstep, lantern light.",
+   "image": "A dim Edo street in winter dusk, a few men limping with walking sticks, one rubbing his swollen shin on a doorstep, lantern light.",
+   "chars": []
+  },
+  {
+   "id": "G02",
+   "narration": "江戸患い。今でいう、脚気だ。",
+   "tts_text": "えどわずらい。今でいう、かっけだ。",
+   "image_en": "Close view of an Edo townsman's bare swollen leg resting on a folded cloth, a worried family member pressing it with a thumb, lantern light. No blood.",
+   "image": "Close view of an Edo townsman's bare swollen leg resting on a folded cloth, a worried family member pressing it with a thumb, lantern light. No blood.",
+   "label": "江戸患い＝脚気",
+   "strong": true,
+   "chars": []
+  },
+  {
+   "id": "G03",
+   "narration": "参勤交代で江戸に住む侍に多く、江戸患いと呼ばれたといわれる。",
+   "tts_text": "さんきんこうたいで江戸に住む侍に多く、えどわずらいと呼ばれたといわれる。",
+   "image_en": "A procession of country samurai in travel clothes entering Edo through a large gate, gazing wide-eyed at the bustling rice shops. Faded old-memory colors.",
+   "image": "A procession of country samurai in travel clothes entering Edo through a large gate, gazing wide-eyed at the bustling rice shops. Faded old-memory colors.",
+   "chars": []
+  },
+  {
+   "id": "G04",
+   "narration": "国元では、玄米に近い米に、雑穀や大根を混ぜて食べていた。",
+   "tts_text": "くにもとでは、げんまいに近い米に、ざっこくや大根を混ぜて食べていた。",
+   "image_en": "A country farmhouse hearth with a pot of brownish rice cooked with millet and chopped white radish, a family scooping it into wooden bowls. Faded old-memory colors.",
+   "image": "A country farmhouse hearth with a pot of brownish rice cooked with millet and chopped white radish, a family scooping it into wooden bowls. Faded old-memory colors.",
+   "label": "雑穀と大根の飯",
+   "chars": []
+  },
+  {
+   "id": "G05",
+   "narration": "国元ではめったに食べられない白い飯が、江戸ではいくらでも食べられた。",
+   "tts_text": "くにもとでは、めったに食べられない白いめしが、江戸ではいくらでも食べられた。",
+   "image_en": "A young country samurai in Edo lodgings eating a towering bowl of pure white rice with delight, an empty bowl already beside him. Place the main person slightly right of center. Faded old-memory colors.",
+   "image": "A young country samurai in Edo lodgings eating a towering bowl of pure white rice with delight, an empty bowl already beside him. Place the main person slightly right of center. Faded old-memory colors.",
+   "chars": []
+  },
+  {
+   "id": "G06",
+   "narration": "ところが国元へ帰って元の飯を食べると、いつのまにか治ったという。",
+   "tts_text": "ところが、くにもとへ帰って元のめしを食べると、いつのまにか治ったという。",
+   "image_en": "The same young country samurai walking briskly home along a mountain road in spring, stride strong and light, a village with thatched roofs ahead. Place the main person slightly right of center. Faded old-memory colors.",
+   "image": "The same young country samurai walking briskly home along a mountain road in spring, stride strong and light, a village with thatched roofs ahead. Place the main person slightly right of center. Faded old-memory colors.",
+   "chars": []
+  },
+  {
+   "id": "G07",
+   "narration": "重くなると心臓が弱り、亡くなる人もいたといわれる。",
+   "image_en": "A quiet dim row house at night, an empty futon and a small lit candle before a plain wooden memorial tablet, solemn, no people. No blood.",
+   "image": "A quiet dim row house at night, an empty futon and a small lit candle before a plain wooden memorial tablet, solemn, no people. No blood.",
+   "chars": []
+  },
+  {
+   "id": "G08",
+   "narration": "大工は布団から、起き上がれなくなった。",
+   "image_en": "the carpenter, lying weakly on a thin futon in his dark row house, legs under a blanket, staring at his tool box in the corner, while the office worker kneels beside him with a worried face. Place the main person slightly right of center.",
+   "image": "the carpenter, lying weakly on a thin futon in his dark row house, legs under a blanket, staring at his tool box in the corner, while the office worker kneels beside him with a worried face. Place the main person slightly right of center.",
+   "chars": [
+    "daiku",
+    "kaishain"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "G09",
+   "narration": "足場に上がれねえ大工なんざ、もうおしまいだ。",
+   "voice": "daiku",
+   "image_en": "Close-up of the carpenter on his futon, turning his face to the wall, jaw clenched, eyes wet, his calloused hand resting on the handle of his plane. Place the main person slightly right of center.",
+   "image": "Close-up of the carpenter on his futon, turning his face to the wall, jaw clenched, eyes wet, his calloused hand resting on the handle of his plane. Place the main person slightly right of center.",
+   "chars": [
+    "daiku"
+   ]
+  },
+  {
+   "id": "G10",
+   "narration": "会社員は、学校で習った病気の名前を思い出した。",
+   "image_en": "the office worker, sitting alone in the dark doorway of the row house, eyes suddenly wide with realization, staring at the empty bentwood lunch box in his hands. Place the main person slightly right of center.",
+   "image": "the office worker, sitting alone in the dark doorway of the row house, eyes suddenly wide with realization, staring at the empty bentwood lunch box in his hands. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ]
+  },
+  {
+   "id": "G11",
+   "narration": "脚気は、白い米ばかり食べて、ビタミンB1が足りなくなる病気だ。",
+   "tts_text": "かっけは、白い米ばかり食べて、ビタミンビーワンが足りなくなる病気だ。",
+   "image_en": "Close-up of two handfuls of rice side by side in a man's palms: glossy polished white rice in one hand, brownish unpolished rice with bran in the other, dim lantern light. No face.",
+   "image": "Close-up of two handfuls of rice side by side in a man's palms: glossy polished white rice in one hand, brownish unpolished rice with bran in the other, dim lantern light. No face.",
+   "label": "ビタミンB1",
+   "chars": []
+  },
+  {
+   "id": "G12",
+   "narration": "米を白くする時に削り取る、ぬかの方に多い。",
+   "image_en": "An Edo rice-polishing shop where a worker treads a big wooden pestle, a heap of brown rice bran piling up on the floor beside sacks of white rice.",
+   "image": "An Edo rice-polishing shop where a worker treads a big wooden pestle, a heap of brown rice bran piling up on the floor beside sacks of white rice.",
+   "label": "ぬか",
+   "chars": []
+  },
+  {
+   "id": "G13",
+   "narration": "1日5合の白い飯は、大工の力のもとで、足を止めたもとでもあった。",
+   "tts_text": "1日ごごうの白いめしは、大工の力のもとで、足を止めたもとでもあった。",
+   "image_en": "the carpenter's empty bentwood lunch box and a towering heaped bowl of white rice set beside his idle tool box in the dark row house, lantern light, his plane lying unused. No people.",
+   "image": "the carpenter's empty bentwood lunch box and a towering heaped bowl of white rice set beside his idle tool box in the dark row house, lantern light, his plane lying unused. No people.",
+   "label": "白い飯が足を止めた",
+   "strong": true,
+   "chars": []
+  },
+  {
+   "id": "H01",
+   "chapter": "麦を混ぜた飯",
+   "narration": "次の日、会社員は米屋で麦を買ってきた。",
+   "image_en": "the office worker, walking out of an Edo grain shop in the snow carrying a small straw bag of barley in both arms, determined face. Place the main person slightly right of center.",
+   "image": "the office worker, walking out of an Edo grain shop in the snow carrying a small straw bag of barley in both arms, determined face. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ]
+  },
+  {
+   "id": "H02",
+   "narration": "白い飯に、麦を混ぜて炊きましょう。",
+   "tts_text": "白いめしに、麦を混ぜて炊きましょう。",
+   "voice": "kaishain",
+   "image_en": "the office worker, kneeling by the carpenter's futon and opening the bag of barley to show him the pale grains. Place the main person slightly right of center.",
+   "image": "the office worker, kneeling by the carpenter's futon and opening the bag of barley to show him the pale grains. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain",
+    "daiku"
+   ]
+  },
+  {
+   "id": "H03",
+   "narration": "麦飯なんざ、田舎の飯だ。江戸っ子が食えるかい。",
+   "tts_text": "むぎめしなんざ、田舎のめしだ。江戸っ子が食えるかい。",
+   "voice": "daiku",
+   "image_en": "the carpenter, propped on one elbow on his futon, turning his nose up at the barley with a stubborn scowl. Place the main person slightly right of center.",
+   "image": "the carpenter, propped on one elbow on his futon, turning his nose up at the barley with a stubborn scowl. Place the main person slightly right of center.",
+   "chars": [
+    "daiku"
+   ]
+  },
+  {
+   "id": "H04",
+   "narration": "会社員は、江戸の町で聞いた侍の話を持ち出した。",
+   "image_en": "the office worker, standing at a busy Edo street corner in the snow, listening intently to two old townsmen gossiping and pointing toward the road out of the city. Place the main person slightly right of center.",
+   "image": "the office worker, standing at a busy Edo street corner in the snow, listening intently to two old townsmen gossiping and pointing toward the road out of the city. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ]
+  },
+  {
+   "id": "H05",
+   "narration": "国元へ帰った侍は、田舎の飯で治ったそうですよ。",
+   "tts_text": "くにもとへ帰った侍は、田舎のめしで治ったそうですよ。",
+   "voice": "kaishain",
+   "image_en": "Close-up of the office worker, speaking earnestly to the carpenter, holding up a handful of barley grains in the lantern light. Place the main person slightly right of center.",
+   "image": "Close-up of the office worker, speaking earnestly to the carpenter, holding up a handful of barley grains in the lantern light. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ]
+  },
+  {
+   "id": "H06",
+   "narration": "大工は黙って、麦の混じった飯を口に運んだ。",
+   "tts_text": "大工は黙って、麦の混じっためしを口に運んだ。",
+   "image_en": "the carpenter, sitting up on his futon and silently eating a bowl of rice speckled with pale barley grains, grumpy but chewing, the office worker watching hopefully. Place the main person slightly right of center.",
+   "image": "the carpenter, sitting up on his futon and silently eating a bowl of rice speckled with pale barley grains, grumpy but chewing, the office worker watching hopefully. Place the main person slightly right of center.",
+   "chars": [
+    "daiku",
+    "kaishain"
+   ]
+  },
+  {
+   "id": "H07",
+   "narration": "白い飯は4杯分から3杯分へ。空いた所には、納豆と豆腐を足した。",
+   "tts_text": "白いめしは、よんはいぶんから、さんばいぶんへ。空いた所には、納豆と豆腐を足した。",
+   "image_en": "Top-down view of the carpenter's new lunch box: rice mixed with pale barley, a small heap of natto, a block of tofu and a slice of pickle, beside the old box of pure white rice. No people.",
+   "image": "Top-down view of the carpenter's new lunch box: rice mixed with pale barley, a small heap of natto, a block of tofu and a slice of pickle, beside the old box of pure white rice. No people.",
+   "label": "麦と納豆と豆腐",
+   "chars": []
+  },
+  {
+   "id": "H08",
+   "narration": "さらにひと月。大工は、あのはしごの前に立った。",
+   "image_en": "the carpenter, standing again at the foot of the same tall wooden ladder against the house frame in bright late-winter sunlight, taking a deep breath, the office worker behind him holding his breath. Place the main person slightly right of center.",
+   "image": "the carpenter, standing again at the foot of the same tall wooden ladder against the house frame in bright late-winter sunlight, taking a deep breath, the office worker behind him holding his breath. Place the main person slightly right of center.",
+   "chars": [
+    "daiku",
+    "kaishain"
+   ]
+  },
+  {
+   "id": "H09",
+   "narration": "1段、また1段。ひざは、もうふるえていない。",
+   "tts_text": "いちだん、またいちだん。ひざは、もうふるえていない。",
+   "image_en": "Close-up of the carpenter's legs in dark work trousers climbing the wooden ladder rung by rung, strong and steady, bright sunlight. No face.",
+   "image": "Close-up of the carpenter's legs in dark work trousers climbing the wooden ladder rung by rung, strong and steady, bright sunlight. No face.",
+   "chars": []
+  },
+  {
+   "id": "H10",
+   "narration": "大工は、斜めに組んだ太い材木のてっぺんに、もう一度立った。",
+   "image_en": "the carpenter, standing triumphantly on top of a huge square timber propped diagonally on a tall wooden trestle, a big saw in his hand, while the office worker below raises both fists in joy and other carpenters look up cheering, Mount Fuji small in the distance under a clear blue sky. Place the main person slightly right of center.",
+   "image": "the carpenter, standing triumphantly on top of a huge square timber propped diagonally on a tall wooden trestle, a big saw in his hand, while the office worker below raises both fists in joy and other carpenters look up cheering, Mount Fuji small in the distance under a clear blue sky. Place the main person slightly right of center.",
+   "label": "大工が足場に戻った",
+   "strong": true,
+   "highlight": [
+    "もう一度立った"
+   ],
+   "chars": [
+    "daiku",
+    "kaishain"
+   ],
+   "anim": "kling",
+   "peak": true,
+   "motion": true
+  },
+  {
+   "id": "H11",
+   "narration": "北斎も、材木の上でのこぎりを引く職人を、同じ形で描いている。",
+   "real": "File:冨嶽三十六景 遠江山中-In the Mountains of Tōtomi Province (Tōtomi sanchū), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) MET DP140988.jpg",
+   "image_en": "Sawyers cutting a huge square timber propped diagonally on a tall wooden trestle, one man standing on top, Mount Fuji in the distance.",
+   "label": "北斎『遠江山中』",
+   "chars": [],
+   "real_src": {
+    "題": "File:冨嶽三十六景 遠江山中-In the Mountains of Tōtomi Province (Tōtomi sanchū), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) MET DP140988.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/%E5%86%A8%E5%B6%BD%E4%B8%89%E5%8D%81%E5%85%AD%E6%99%AF_%E9%81%A0%E6%B1%9F%E5%B1%B1%E4%B8%AD-In_the_Mountains_of_T%C5%8Dtomi_Province_%28T%C5%8Dtomi_sanch%C5%AB%29%2C_from_the_series_Thirty-six_Views_of_Mount_Fuji_%28Fugaku_sanj%C5%ABrokkei%29_MET_DP140988.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:%E5%86%A8%E5%B6%BD%E4%B8%89%E5%8D%81%E5%85%AD%E6%99%AF_%E9%81%A0%E6%B1%9F%E5%B1%B1%E4%B8%AD-In_the_Mountains_of_T%C5%8Dtomi_Province_(T%C5%8Dtomi_sanch%C5%AB),_from_the_series_Thirty-six_Views_of_Mount_Fuji_(Fugaku_sanj%C5%ABrokkei)_MET_DP140988.jpg",
+    "検索語": "File:冨嶽三十六景 遠江山中-In the Mountains of Tōtomi Province (Tōtomi sanchū), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) MET DP140988.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "H12",
+   "narration": "おめえの麦飯、まあ、悪かねえな。",
+   "tts_text": "おめえのむぎめし、まあ、悪かねえな。",
+   "voice": "daiku",
+   "image_en": "the carpenter, looking down from the top of the timber with a sheepish grin, scratching his head, the office worker laughing below. Place the main person slightly right of center.",
+   "image": "the carpenter, looking down from the top of the timber with a sheepish grin, scratching his head, the office worker laughing below. Place the main person slightly right of center.",
+   "chars": [
+    "daiku",
+    "kaishain"
+   ]
+  },
+  {
+   "id": "H13",
+   "narration": "体を守る知恵は、会社員の勝ち。",
+   "same_as": "H12",
+   "label": "5種目め 会社員の勝ち",
+   "chars": []
+  },
+  {
+   "id": "I01",
+   "chapter": "明治の海軍が確かめた",
+   "narration": "江戸患いは、明治になっても多くの人を苦しめた。",
+   "image_en": "A Meiji-era naval hospital ward with rows of iron beds, sailors in white lying weakly, a doctor in a dark uniform walking between them, pale window light. Faded old-memory colors.",
+   "image": "A Meiji-era naval hospital ward with rows of iron beds, sailors in white lying weakly, a doctor in a dark uniform walking between them, pale window light. Faded old-memory colors.",
+   "chars": []
+  },
+  {
+   "id": "I02",
+   "narration": "1883年、海軍の練習艦、龍驤で、脚気が大量に出た。重い病人が多く、亡くなった人もいた。",
+   "tts_text": "せんはっぴゃくはちじゅうさんねん、海軍の練習艦、りゅうじょうで、かっけが大量に出た。重い病人が多く、亡くなった人もいた。",
+   "image_en": "A Meiji-era wooden sailing warship at sea under grey clouds, sick sailors lying on the deck while a few others tend them. Faded old-memory colors.",
+   "image": "A Meiji-era wooden sailing warship at sea under grey clouds, sick sailors lying on the deck while a few others tend them. Faded old-memory colors.",
+   "label": "1883年 龍驤",
+   "chars": []
+  },
+  {
+   "id": "I03",
+   "narration": "海軍の軍医、高木兼寛は、細菌ではなく、食事に原因があると考えた。",
+   "tts_text": "海軍の軍医、たかきかねひろは、細菌ではなく、食事に原因があると考えた。",
+   "image_en": "A Meiji-era Japanese navy surgeon with a neat moustache in a dark uniform studying food records at a desk by lamplight, sacks of rice and barley in the corner. Place the main person slightly right of center. Faded old-memory colors.",
+   "image": "A Meiji-era Japanese navy surgeon with a neat moustache in a dark uniform studying food records at a desk by lamplight, sacks of rice and barley in the corner. Place the main person slightly right of center. Faded old-memory colors.",
+   "label": "高木兼寛",
+   "chars": []
+  },
+  {
+   "id": "I04",
+   "narration": "1884年、練習艦の筑波が、食事を変えて、龍驤と同じ道をたどった。",
+   "tts_text": "せんはっぴゃくはちじゅうよねん、練習艦のつくばが、食事を変えて、りゅうじょうと同じ道をたどった。",
+   "label": "1884年 筑波",
+   "real": "File:TsukubaWarship.jpg",
+   "image_en": "An old black-and-white photograph of a Meiji-era Japanese wooden training warship with three masts at anchor.",
+   "chars": [],
+   "real_src": {
+    "題": "File:TsukubaWarship.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/TsukubaWarship.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:TsukubaWarship.jpg",
+    "検索語": "File:TsukubaWarship.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "I05",
+   "narration": "肉やミルクを口にしなかった者のほかは、脚気が出なかったという。",
+   "tts_text": "肉やミルクを口にしなかった者のほかは、かっけが出なかったという。",
+   "image_en": "Meiji-era Japanese sailors eating a hearty meal of meat stew, bread and milk at long tables below deck, healthy cheerful faces. Faded old-memory colors.",
+   "image": "Meiji-era Japanese sailors eating a hearty meal of meat stew, bread and milk at long tables below deck, healthy cheerful faces. Faded old-memory colors.",
+   "chars": []
+  },
+  {
+   "id": "I06",
+   "narration": "パンになじめない者も多く、海軍は主食を、麦と米を混ぜた飯に変えた。",
+   "tts_text": "パンになじめない者も多く、海軍は主食を、麦と米を混ぜためしに変えた。",
+   "image_en": "A Meiji-era ship's galley where navy cooks stir a huge pot of rice mixed with pale barley, steam rising, sailors lining up with bowls. Faded old-memory colors.",
+   "image": "A Meiji-era ship's galley where navy cooks stir a huge pot of rice mixed with pale barley, steam rising, sailors lining up with bowls. Faded old-memory colors.",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "I07",
+   "narration": "翌1885年、海軍の脚気は大きく減った。陸軍では、日露戦争で21万人をこえる患者が出たとされる。",
+   "tts_text": "よく、せんはっぴゃくはちじゅうごねん、海軍のかっけは大きく減った。陸軍では、にちろせんそうで、にじゅういちまんにんをこえる患者が出たとされる。",
+   "real": "File:Mugimeshi.jpg",
+   "image_en": "A bowl of Japanese rice cooked with barley. No people.",
+   "label": "1885年 大きく減った",
+   "chars": [],
+   "real_src": {
+    "題": "File:Mugimeshi.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Mugimeshi.jpg/1920px-Mugimeshi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Mugimeshi.jpg",
+    "検索語": "File:Mugimeshi.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "I08",
+   "narration": "高木は、のちの東京慈恵会医科大学のもとになる学校も開いた。その病院では、今も病院食に麦飯を取り入れている。",
+   "tts_text": "たかきは、のちの、とうきょうじけいかいいかだいがくのもとになる学校も開いた。その病院では、今も病院食に、むぎめしを取り入れている。",
+   "label": "今も病院食に麦飯",
+   "image_en": "A modern hospital meal tray seen from above with a bowl of barley rice, miso soup and small side dishes, soft daylight. No people, no text.",
+   "image": "A modern hospital meal tray seen from above with a bowl of barley rice, miso soup and small side dishes, soft daylight. No people, no text.",
+   "chars": []
+  },
+  {
+   "id": "I09",
+   "narration": "本当の歴史では、麦を混ぜた飯で脚気を減らしたのは、明治の海軍だった。",
+   "tts_text": "本当の歴史では、麦を混ぜためしで、かっけを減らしたのは、明治の海軍だった。",
+   "same_as": "I06",
+   "label": "麦の飯は明治の海軍",
+   "chars": []
+  },
+  {
+   "id": "J01",
+   "chapter": "どっちの江戸になったか",
+   "narration": "会社員と大工の勝負は、5つ。",
+   "image_en": "the office worker, and the carpenter, sitting side by side on the finished wooden frame of the new townhouse at sunset, two empty bentwood lunch boxes between them. Place the main person slightly right of center.",
+   "image": "the office worker, and the carpenter, sitting side by side on the finished wooden frame of the new townhouse at sunset, two empty bentwood lunch boxes between them. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain",
+    "daiku"
+   ]
+  },
+  {
+   "id": "J02",
+   "narration": "大工が2勝、会社員も2勝。1つは引き分け。",
+   "same_as": "J01",
+   "label": "2勝2敗1分け",
+   "strong": true,
+   "chars": []
+  },
+  {
+   "id": "J03",
+   "narration": "食べる力で勝ったのは大工。体を守る知恵で勝ったのは会社員だった。",
+   "image_en": "Two bowls side by side at the same size on a sunlit wooden board: one heaped tall with pure white rice, one of rice speckled with pale barley, a slice of yellow pickle between them. No people.",
+   "image": "Two bowls side by side at the same size on a sunlit wooden board: one heaped tall with pure white rice, one of rice speckled with pale barley, a slice of yellow pickle between them. No people.",
+   "chars": []
+  },
+  {
+   "id": "J04",
+   "narration": "もし会社員の麦飯が、普請場から江戸の町へ広まっていたら。",
+   "tts_text": "もし会社員のむぎめしが、ふしんばから江戸の町へ広まっていたら。",
+   "image_en": "the carpenter, handing out bowls of barley rice to a crowd of other carpenters and plasterers at a busy construction site, some skeptical, some curious. Place the main person slightly right of center.",
+   "image": "the carpenter, handing out bowls of barley rice to a crowd of other carpenters and plasterers at a busy construction site, some skeptical, some curious. Place the main person slightly right of center.",
+   "chars": [
+    "daiku"
+   ]
+  },
+  {
+   "id": "J05",
+   "narration": "良い未来。次の冬から、普請場の昼めしに麦を混ぜるのが、職人の決まりになった。",
+   "tts_text": "良い未来。次の冬から、ふしんばの昼めしに麦を混ぜるのが、職人の決まりになった。",
+   "image_en": "Many Edo construction crews at noon across a snowy town, every worker eating rice speckled with barley from bentwood boxes, strong healthy figures on the scaffolds.",
+   "image": "Many Edo construction crews at noon across a snowy town, every worker eating rice speckled with barley from bentwood boxes, strong healthy figures on the scaffolds.",
+   "label": "良い未来",
+   "chars": []
+  },
+  {
+   "id": "J06",
+   "narration": "明治の海軍より何十年も早く、江戸の職人の江戸患いが減っていった。",
+   "tts_text": "明治の海軍より何十年も早く、江戸の職人の、えどわずらいが減っていった。",
+   "image_en": "Edo carpenters climbing ladders and walking along high beams with sure steps over a rebuilt townscape in spring sunshine.",
+   "image": "Edo carpenters climbing ladders and walking along high beams with sure steps over a rebuilt townscape in spring sunshine.",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "J07",
+   "narration": "悪い未来。会社員が江戸を去ると、普請場はすぐ白い飯に戻った。",
+   "tts_text": "悪い未来。会社員が江戸を去ると、ふしんばは、すぐ白いめしに戻った。",
+   "image_en": "the carpenter, alone at the construction site at noon, pushing aside the barley bag and happily scooping pure white rice from a tall heaped bowl again. Place the main person slightly right of center.",
+   "image": "the carpenter, alone at the construction site at noon, pushing aside the barley bag and happily scooping pure white rice from a tall heaped bowl again. Place the main person slightly right of center.",
+   "label": "悪い未来",
+   "chars": [
+    "daiku"
+   ]
+  },
+  {
+   "id": "J08",
+   "narration": "次の冬、大工はまた、はしごの前で足を止めた。",
+   "image_en": "the carpenter, alone in falling snow at the foot of a tall wooden ladder, gripping his knee and staring up at the high beam he cannot reach, an empty barley bag half buried in the snow. Place the main person slightly right of center.",
+   "image": "the carpenter, alone in falling snow at the foot of a tall wooden ladder, gripping his knee and staring up at the high beam he cannot reach, an empty barley bag half buried in the snow. Place the main person slightly right of center.",
+   "chars": [
+    "daiku"
+   ]
+  },
+  {
+   "id": "J09",
+   "narration": "あなたは、どっちの江戸になったと思いますか。",
+   "same_as": "J03",
+   "label": "どっちの江戸？",
+   "strong": true,
+   "chars": []
+  },
+  {
+   "id": "J10",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えてください。",
+   "image_en": "the office worker, and the carpenter, walking home side by side along a snowy Edo street at dusk, each carrying an empty bentwood lunch box, laughing, lanterns glowing. Place the main person slightly right of center.",
+   "image": "the office worker, and the carpenter, walking home side by side along a snowy Edo street at dusk, each carrying an empty bentwood lunch box, laughing, lanterns glowing. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain",
+    "daiku"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "J11",
+   "narration": "それでは、また次の世界線で。",
+   "same_as": "J01",
+   "chars": []
+  }
+ ],
+ "tempo": 1.15,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}

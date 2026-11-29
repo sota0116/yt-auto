@@ -1,1 +1,23 @@
-{}
+{
+ "work": "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/L112_long_s145",
+ "done": [
+  "pick",
+  "write",
+  "gate_script",
+  "voice",
+  "images",
+  "motion",
+  "gate_images",
+  "build",
+  "gate_video"
+ ],
+ "started": "2026-11-30T02:45:23+09:00",
+ "tries": 1,
+ "code": "ea3b5ddd4da8",
+ "stage": "thumb",
+ "updated": "2026-11-30T05:58:40+09:00",
+ "video_swapped": {
+  "J05": "J04"
+ },
+ "video_redo": 2
+}
