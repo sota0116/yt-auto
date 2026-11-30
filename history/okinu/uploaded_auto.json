@@ -18,7 +18,7 @@
   "seconds": 38,
   "title_now": "【60代】財布の底に、使えない10円玉がある人へ",
   "synthetic_on": null,
-  "views_now": 1193,
+  "views_now": 1194,
   "published": true,
   "published_at": "2026-11-01T19:00:00+09:00",
   "comment_id": "Ugy0EVapQkJuL77B9aR4AaABAg",
@@ -612,7 +612,7 @@
   "seconds": 37,
   "title_now": "【60代】重い小銭入れ、お札の財布に絶対入れないで",
   "synthetic_on": null,
-  "views_now": 40,
+  "views_now": 42,
   "published": true,
   "published_at": "2026-11-19T12:00:28+09:00",
   "comment_id": "UgyBHKVS7zvyj0_sTUJ4AaABAg",
@@ -716,7 +716,7 @@
   "seconds": 44,
   "title_now": "【60代】神棚の置き場所で貧乏になる家の特徴3選、1位は",
   "synthetic_on": null,
-  "views_now": 1376,
+  "views_now": 1394,
   "published": true,
   "published_at": "2026-11-22T19:00:14+09:00"
  },
@@ -739,7 +739,7 @@
   "seconds": 37,
   "title_now": "【60代】2階の真下に神棚を置いてる人、天井を見て",
   "synthetic_on": null,
-  "views_now": 1670,
+  "views_now": 1672,
   "published": true,
   "published_at": "2026-11-23T12:00:28+09:00"
  },
@@ -762,7 +762,7 @@
   "seconds": 44,
   "title_now": "【60代】神棚の向きと高さでお金が逃げる置き方3選",
   "synthetic_on": null,
-  "views_now": 1089,
+  "views_now": 1090,
   "published": true,
   "published_at": "2026-11-24T19:00:01+09:00"
  },
@@ -785,7 +785,7 @@
   "seconds": 46,
   "title_now": "【60代】神棚はきれいでも真下にあるとお金が逃げる物3選",
   "synthetic_on": null,
-  "views_now": 519,
+  "views_now": 522,
   "published": true,
   "published_at": "2026-11-25T12:00:15+09:00"
  },
@@ -808,7 +808,7 @@
   "seconds": 45,
   "title_now": "【60代】神社にお参りする時お金が逃げる服装3選",
   "synthetic_on": null,
-  "views_now": 1033,
+  "views_now": 1038,
   "published": true,
   "published_at": "2026-11-26T19:00:13+09:00"
  },
@@ -831,7 +831,7 @@
   "seconds": 43,
   "title_now": "【60代】神社でやるとお金が逃げるお参りの仕方3選",
   "synthetic_on": null,
-  "views_now": 1835,
+  "views_now": 1844,
   "published": true,
   "published_at": "2026-11-27T12:00:05+09:00"
  },
@@ -858,7 +858,7 @@
   "seconds": 1003,
   "title_now": "【60代】御札を●●にしまっていませんか？神棚が無い家のNG5選【金運】",
   "synthetic_on": null,
-  "views_now": 131,
+  "views_now": 132,
   "published": true,
   "published_at": "2026-11-23T18:00:27+09:00"
  },
@@ -881,7 +881,7 @@
   "seconds": 42,
   "title_now": "神棚で柏手を省く人は要注意！貧乏になる拝み方3選",
   "synthetic_on": null,
-  "views_now": 1075,
+  "views_now": 1209,
   "_respaced": "2026-11-28T19:00:00+09:00 → 2026-11-29T07:00:00+09:00（respace.py。ショートは6時間・横とは3時間あける）",
   "published": true,
   "published_at": "2026-11-29T07:00:25+09:00"
@@ -927,13 +927,15 @@
    "【60代】有名な神社へ行く前に「これ」絶対忘れないで"
   ],
   "comment": "あなたの家の氏神様は、どこの神社ですか。",
-  "privacy_now": "private",
-  "publish_at": "2026-11-29T22:00:00Z",
+  "privacy_now": "public",
+  "publish_at": null,
   "seconds": 37,
   "title_now": "【60代】有名な神社へ行く前に「これ」絶対忘れないで",
   "synthetic_on": null,
-  "views_now": 0,
-  "_respaced": "2026-11-29T12:00:00+09:00 → 2026-11-30T07:00:00+09:00（respace.py。ショートは6時間・横とは3時間あける）"
+  "views_now": 1144,
+  "_respaced": "2026-11-29T12:00:00+09:00 → 2026-11-30T07:00:00+09:00（respace.py。ショートは6時間・横とは3時間あける）",
+  "published": true,
+  "published_at": "2026-11-30T07:00:41+09:00"
  },
  {
   "work": "S137_神棚にこう供えるとお金が",
@@ -976,7 +978,7 @@
   "seconds": 46,
   "title_now": "【60代】神棚の無い家でお札を置くとお金が逃げる場所3選",
   "synthetic_on": null,
-  "views_now": 1224,
+  "views_now": 1230,
   "published": true,
   "published_at": "2026-11-26T07:00:22+09:00"
  },
@@ -1022,7 +1024,7 @@
   "seconds": 44,
   "title_now": "【60代】捨てられない壊れた物で貧乏になる家の特徴3選",
   "synthetic_on": null,
-  "views_now": 643,
+  "views_now": 665,
   "published": true,
   "published_at": "2026-11-28T07:00:23+09:00"
  },
@@ -1045,7 +1047,7 @@
   "seconds": 46,
   "title_now": "【60代】玄関に盛り塩してもお金が残らない人の置き方3選",
   "synthetic_on": null,
-  "views_now": 795,
+  "views_now": 998,
   "_respaced": "2026-11-28T12:00:00+09:00 → 2026-11-28T13:10:00+09:00（respace.py。ショートは6時間・横とは3時間あける）",
   "published": true,
   "published_at": "2026-11-28T13:10:39+09:00"
@@ -1069,7 +1071,7 @@
   "seconds": 45,
   "title_now": "【60代】毎日持ち歩くとお金が逃げるかばんの小物3選",
   "synthetic_on": null,
-  "views_now": 1333,
+  "views_now": 1558,
   "_respaced": "2026-11-29T07:00:00+09:00 → 2026-11-29T13:10:00+09:00（respace.py。ショートは6時間・横とは3時間あける）",
   "published": true,
   "published_at": "2026-11-29T13:10:07+09:00"
@@ -1291,7 +1293,7 @@
   "seconds": 44,
   "title_now": "【60代】まな板とやかん、使い続けると貧乏になる道具3選",
   "synthetic_on": null,
-  "views_now": 557,
+  "views_now": 819,
   "published": true,
   "published_at": "2026-11-29T19:20:02+09:00"
  },
@@ -1330,12 +1332,14 @@
    "割りばしと保冷剤、取っておくと貧乏になる台所の物3選"
   ],
   "comment": "あなたの台所には、いくつたまっていましたか。",
-  "privacy_now": "private",
-  "publish_at": "2026-11-30T10:20:00Z",
+  "privacy_now": "public",
+  "publish_at": null,
   "seconds": 45,
   "title_now": "割りばしと保冷剤、取っておくと貧乏になる台所の物3選",
   "synthetic_on": null,
-  "views_now": 0
+  "views_now": 86,
+  "published": true,
+  "published_at": "2026-11-30T19:20:17+09:00"
  },
  {
   "work": "S155_玄関で使い続けるとお金が",
@@ -1373,7 +1377,7 @@
   ],
   "comment": "あなたの部屋では、いくつ役目を終えていましたか。",
   "privacy_now": "private",
-  "publish_at": "2026-12-04T19:20:00+09:00",
+  "publish_at": "2026-12-04T10:20:00Z",
   "seconds": 46,
   "title_now": "消臭剤と加湿器、置きっぱなしで金運が逃げる部屋の物3選",
   "synthetic_on": null,
@@ -1388,11 +1392,16 @@
   "video": "short.mp4",
   "privacy": "private",
   "uploaded_at": "2026-11-30T08:23:41+09:00",
-  "missing": false,
   "type": null,
   "titles": [
    "【60代】トイレの造花と便座カバー、金運が流れる物3選"
   ],
-  "comment": "あなたのトイレには、いくつ色あせていましたか。"
+  "comment": "あなたのトイレには、いくつ色あせていましたか。",
+  "privacy_now": "private",
+  "publish_at": "2026-12-03T19:20:00+09:00",
+  "seconds": 43,
+  "title_now": "【60代】トイレの造花と便座カバー、金運が流れる物3選",
+  "synthetic_on": null,
+  "views_now": 0
  }
 ]

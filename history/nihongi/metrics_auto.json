@@ -1146,6 +1146,15 @@
    ],
    "取った日": "2026-11-26",
    "再生（公開ページ）": 2711
+  },
+  "d7": {
+   "views": 1501,
+   "averageViewPercentage": 146.15,
+   "averageViewDuration": 74,
+   "subscribersGained": 1,
+   "直す所": [],
+   "取った日": "2026-11-30",
+   "再生（公開ページ）": 2738
   }
  },
  "S135_r014": {
@@ -1161,6 +1170,18 @@
    ],
    "取った日": "2026-11-26",
    "再生（公開ページ）": 1855
+  },
+  "d7": {
+   "views": 482,
+   "averageViewPercentage": 79.87,
+   "averageViewDuration": 42,
+   "subscribersGained": 1,
+   "直す所": [
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る",
+    "最後の2割で多く離脱 → 締めを短くする（振り返りを1文に）"
+   ],
+   "取った日": "2026-11-30",
+   "再生（公開ページ）": 1863
   }
  },
  "L106_w002": {
@@ -1177,6 +1198,18 @@
    ],
    "取った日": "2026-11-26",
    "再生（公開ページ）": 833
+  },
+  "d7": {
+   "views": 1150,
+   "averageViewPercentage": 42.49,
+   "averageViewDuration": 199,
+   "subscribersGained": 2,
+   "直す所": [
+    "最初の30秒で30%以上が離脱 → つかみの型を変える（ネタ帳の次の3本で別の型のつかみ）",
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る"
+   ],
+   "取った日": "2026-11-30",
+   "再生（公開ページ）": 1154
   }
  },
  "S136_n016": {
@@ -1271,15 +1304,48 @@
  },
  "L109_w004": {
   "type": null,
-  "video_id": "dktgVEml0Wg"
+  "video_id": "dktgVEml0Wg",
+  "h72": {
+   "views": 29,
+   "averageViewPercentage": 28.410000000000004,
+   "averageViewDuration": 140,
+   "subscribersGained": 0,
+   "直す所": [
+    "最初の30秒で30%以上が離脱 → つかみの型を変える（ネタ帳の次の3本で別の型のつかみ）",
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る",
+    "最後の2割で多く離脱 → 締めを短くする（振り返りを1文に）"
+   ],
+   "取った日": "2026-11-30",
+   "再生（公開ページ）": 119
+  }
  },
  "S141_n020": {
   "type": null,
-  "video_id": "7yIc54nbFhs"
+  "video_id": "7yIc54nbFhs",
+  "h72": {
+   "views": 1557,
+   "averageViewPercentage": 106.28,
+   "averageViewDuration": 55,
+   "subscribersGained": 1,
+   "直す所": [],
+   "取った日": "2026-11-30",
+   "再生（公開ページ）": 3969
+  }
  },
  "S142_r029": {
   "type": null,
-  "video_id": "Cs55Bqh2KZ0"
+  "video_id": "Cs55Bqh2KZ0",
+  "h72": {
+   "views": 594,
+   "averageViewPercentage": 101.46,
+   "averageViewDuration": 47,
+   "subscribersGained": 0,
+   "直す所": [
+    "11%あたりで急に落ちる（11%）→ その章を後ろに回し、クイズか山場を手前に置く"
+   ],
+   "取った日": "2026-11-30",
+   "再生（公開ページ）": 1152
+  }
  },
  "S143_n021": {
   "type": null,
@@ -1300,5 +1366,13 @@
  "L110_n022": {
   "type": null,
   "video_id": "lpfuPye7wo0"
+ },
+ "S147_n024": {
+  "type": null,
+  "video_id": "3vLb0X_GNzc"
+ },
+ "S148_n004": {
+  "type": null,
+  "video_id": "b6-35CvPPos"
  }
 }
