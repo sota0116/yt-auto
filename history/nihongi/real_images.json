@@ -1249,5 +1249,17 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-01",
+  "回": "S163_n028",
+  "カット": "n02",
+  "題": "File:Chiyoda Ooku Hanami.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Chiyoda_Ooku_Hanami.jpg/1920px-Chiyoda_Ooku_Hanami.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Chiyoda_Ooku_Hanami.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Chiyoda_Ooku_Hanami.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
  }
 ]
