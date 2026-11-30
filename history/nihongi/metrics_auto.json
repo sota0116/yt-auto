@@ -1349,7 +1349,20 @@
  },
  "S143_n021": {
   "type": null,
-  "video_id": "v6o08DK7BlI"
+  "video_id": "v6o08DK7BlI",
+  "h72": {
+   "views": 391,
+   "averageViewPercentage": 63.7,
+   "averageViewDuration": 28,
+   "subscribersGained": 0,
+   "直す所": [
+    "最初の30秒で30%以上が離脱 → つかみの型を変える（ネタ帳の次の3本で別の型のつかみ）",
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る",
+    "最後の2割で多く離脱 → 締めを短くする（振り返りを1文に）"
+   ],
+   "取った日": "2026-12-01",
+   "再生（公開ページ）": 1536
+  }
  },
  "S145_n025": {
   "type": null,
@@ -1374,5 +1387,9 @@
  "S148_n004": {
   "type": null,
   "video_id": "b6-35CvPPos"
+ },
+ "S149_r038": {
+  "type": null,
+  "video_id": "MLjet5WE0q8"
  }
 }
