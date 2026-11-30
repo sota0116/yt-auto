@@ -1,0 +1,42 @@
+{
+ "ch": "shimei",
+ "work": "S040_溶ける糸",
+ "portrait": true,
+ "made": "2026-11-30 16:02",
+ "style_en": "Vertical 9:16 miniature diorama 3D CG render in an empty white space. The body is always the same smooth plain white plaster arm model with no skin texture, no wounds, no blood. The stitch thread is always bright red. Soft shadows, slightly high angle. Mostly white and gray, only key objects red. Keep the top 35% of the frame empty with no objects; place the main subject between 35% and 68% of the height, centered. No extra props, no year plaque, no caption plate.",
+ "avoid_en": "real skin, real wounds, blood, gore, surgery scenes with real people, needles piercing skin, readable text, numbers, logos, scary horror look",
+ "rules": {},
+ "characters": {},
+ "cuts": [
+  {
+   "id": "a06",
+   "image": "赤い玉が連なった鎖の模型が、ところどころで切れて、小さな粒に分かれている",
+   "image_en": "in the middle of the frame the giant magnified model of the red thread as a chain of small red beads, now broken apart in several places into short pieces and single beads, clear water droplets around them; no text, no people",
+   "en": "in the middle of the frame the giant magnified model of the red thread as a chain of small red beads, now broken apart in several places into short pieces and single beads, clear water droplets around them; no text, no people"
+  },
+  {
+   "id": "a07",
+   "image": "同じ腕の模型を同じ角度で。赤い糸は消え、細い白い線だけが残る",
+   "image_en": "in the middle of the frame the same smooth plain white plaster arm model from the same angle as the first stitched arm, but now the red stitches are completely gone and only a faint thin pale line remains on the forearm; no blood, no people, no text",
+   "en": "in the middle of the frame the same smooth plain white plaster arm model from the same angle as the first stitched arm, but now the red stitches are completely gone and only a faint thin pale line remains on the forearm; no blood, no people, no text"
+  },
+  {
+   "id": "a08",
+   "image": "赤い糸が、白い腕の模型の2つの面をしっかり引き寄せている",
+   "image_en": "in the middle of the frame a close view of the smooth plain white plaster arm model where two edges of a thin line are held tightly together by taut bright red stitches; no blood, no text",
+   "en": "in the middle of the frame a close view of the smooth plain white plaster arm model where two edges of a thin line are held tightly together by taut bright red stitches; no blood, no text"
+  },
+  {
+   "id": "a09",
+   "image": "白い空間に、太さの違う赤い糸の巻きが3つ並ぶ",
+   "image_en": "in the middle of the frame three spools of bright red thread of different thickness standing in a row on a white table in the empty white space; no labels, no text, no numbers",
+   "en": "in the middle of the frame three spools of bright red thread of different thickness standing in a row on a white table in the empty white space; no labels, no text, no numbers"
+  },
+  {
+   "id": "a10",
+   "image": "古い木の机に、茶色がかった糸の束と古いガラスびん",
+   "image_en": "in the middle of the frame an old wooden desk in the empty white space with a coiled bundle of pale brownish old-fashioned thread next to an old plain glass jar; no animals, no labels, no text",
+   "en": "in the middle of the frame an old wooden desk in the empty white space with a coiled bundle of pale brownish old-fashioned thread next to an old plain glass jar; no animals, no labels, no text"
+  }
+ ]
+}
