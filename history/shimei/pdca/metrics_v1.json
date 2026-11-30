@@ -1698,5 +1698,79 @@
    "2026-11-26",
    "2026-11-27"
   ]
+ },
+ {
+  "at": "2026-11-30T17:55:38+09:00",
+  "source": "api",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "rqqhmi1uFmk",
+  "title": "亡くなった時刻は、体温の下がり方で分かる #雑学 #法医学",
+  "format": "short",
+  "publish_at": "2026-11-27T19:00:39+09:00",
+  "hours": 70.9,
+  "ana_window": [
+   "2026-11-27",
+   "2026-11-28"
+  ],
+  "views": 1063,
+  "likes": 14,
+  "comments": 0,
+  "duration_sec": 45,
+  "ana_views": 967,
+  "engaged_views": 383,
+  "avg_view_pct": 155.94,
+  "avg_view_sec": 70,
+  "subs_gained": 1
+ },
+ {
+  "at": "2026-11-30T17:55:42+09:00",
+  "source": "reporting",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "HW6EnUv63kY",
+  "title": "漂流した男は、海の水から飲み水を作った #実話 #サバイバル",
+  "format": "short",
+  "impressions": 20,
+  "ctr_pct": 10.0,
+  "reach_days": [
+   "2026-11-27",
+   "2026-11-28"
+  ]
+ },
+ {
+  "at": "2026-11-30T17:55:42+09:00",
+  "source": "reporting",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "rqqhmi1uFmk",
+  "title": "亡くなった時刻は、体温の下がり方で分かる #雑学 #法医学",
+  "format": "short",
+  "impressions": 27,
+  "ctr_pct": 0.0,
+  "reach_days": [
+   "2026-11-27",
+   "2026-11-28"
+  ]
+ },
+ {
+  "at": "2026-11-30T17:55:42+09:00",
+  "source": "reporting",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "-WvXfvWl6E8",
+  "title": "【実話】水深30mに沈んだ船の中で…たった1人、60時間生き延びた料理人の結末",
+  "format": "long",
+  "impressions": 21,
+  "ctr_pct": 0.0,
+  "reach_days": [
+   "2026-11-22",
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-26",
+   "2026-11-27",
+   "2026-11-28"
+  ]
  }
 ]
