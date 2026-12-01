@@ -1261,5 +1261,17 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-01",
+  "回": "S164_r062",
+  "カット": "n02",
+  "題": "File:Suruga-cho LACMA M.2007.152.7.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Suruga-cho_LACMA_M.2007.152.7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Suruga-cho_LACMA_M.2007.152.7.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Suruga-cho_LACMA_M.2007.152.7.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
  }
 ]
