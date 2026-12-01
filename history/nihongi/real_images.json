@@ -1321,5 +1321,29 @@
   "源": "url",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-02",
+  "回": "S165_r008",
+  "カット": "n08",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/b/b8/The_Siege_and_Submergence_of_Takamatsu_Castle_LACMA_M.84.31.139.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/The_Siege_and_Submergence_of_Takamatsu_Castle_LACMA_M.84.31.139.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/b/b8/The_Siege_and_Submergence_of_Takamatsu_Castle_LACMA_M.84.31.139.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/b/b8/The_Siege_and_Submergence_of_Takamatsu_Castle_LACMA_M.84.31.139.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-02",
+  "回": "S165_r008",
+  "カット": "n13",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Kawazugahana_Embankment_site.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Kawazugahana_Embankment_site.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Kawazugahana_Embankment_site.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Kawazugahana_Embankment_site.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
  }
 ]

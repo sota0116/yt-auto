@@ -8,11 +8,12 @@
   "images",
   "motion",
   "gate_images",
-  "build"
+  "build",
+  "gate_video"
  ],
  "started": "2026-12-01T20:48:29+09:00",
- "tries": 0,
+ "tries": 1,
  "code": "ea3b5ddd4da8",
- "stage": "build",
- "updated": "2026-12-02T00:51:39+09:00"
+ "stage": "thumb",
+ "updated": "2026-12-02T02:18:57+09:00"
 }
