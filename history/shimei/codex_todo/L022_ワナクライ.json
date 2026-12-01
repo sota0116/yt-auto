@@ -1,0 +1,341 @@
+{
+ "ch": "shimei",
+ "work": "L022_ワナクライ",
+ "portrait": false,
+ "made": "2026-12-01 19:40",
+ "style_en": "Miniature diorama 3D CG render placed in an empty white space. Figures are smooth faceless figurines (no eyes, nose or mouth details), told apart by clothing, hairstyle and props. Soft shadows, slightly high camera angle looking down. Mostly white and gray, only the key objects in red. The virus is always shown as the same tiny glossy red bug-shaped model with six short legs. The kill-switch address is always the same small plain white server box. Computers are plain gray office desktops with blank screens, no brand. Show only the objects and people named in the scene; no extra props from other eras, no year plaque, no caption plate.",
+ "avoid_en": "logos, Windows logo, Microsoft logo, bitcoin symbol, brand names on computers, agency seals, police badges, readable text, numbers, flags, blood, guns, faces resembling real people, year plaques, caption plates, sign plates on buildings",
+ "rules": {},
+ "characters": {
+  "researcher": {
+   "desc_en": "the researcher, a lean young man around 22 as a miniature 3D figurine with a smooth featureless face (no eyes, nose or mouth details), short messy light brown curly hair, plain gray hoodie, dark blue jeans, white sneakers"
+  },
+  "agents": {
+   "desc_en": "the FBI agents, men in their 30s as miniature 3D figurines with smooth featureless faces, short dark hair, plain dark navy windbreakers over white shirts, no badges, no letters and no logos"
+  }
+ },
+ "cuts": [
+  {
+   "id": "B04",
+   "image": "白い空間に、ケーブルでつながったコンピューターの列。左端の1台だけ赤い",
+   "image_en": "A long row of plain gray desktop computers connected by gray cables in the empty white space; only the first computer on the left has a red screen. No people, no text.",
+   "en": "A long row of plain gray desktop computers connected by gray cables in the empty white space; only the first computer on the left has a red screen. No people, no text."
+  },
+  {
+   "id": "C05",
+   "image": "白い空間に、白い布の当て布の模型が置かれている",
+   "image_en": "A plain white fabric patch with neat red stitching around its edge lying flat in the empty white space under soft light. No people, no text.",
+   "en": "A plain white fabric patch with neat red stitching around its edge lying flat in the empty white space under soft light. No people, no text."
+  },
+  {
+   "id": "C06",
+   "image": "白い空間に、カレンダーの模型。1枚だけ赤い丸",
+   "image_en": "A plain desk calendar model with blank pages in the empty white space; one blank page has a bold red circle drawn on it. No readable text, no numbers, no people.",
+   "en": "A plain desk calendar model with blank pages in the empty white space; one blank page has a bold red circle drawn on it. No readable text, no numbers, no people."
+  },
+  {
+   "id": "C07",
+   "image": "白い空間に、当て布の付いたコンピューターと、付いていない赤い画面のコンピューター",
+   "image_en": "Two plain gray desktop computers side by side in the empty white space: the left one has a white fabric patch stuck on its side and a calm pale screen, the right one has no patch and a red screen. No people, no text.",
+   "en": "Two plain gray desktop computers side by side in the empty white space: the left one has a white fabric patch stuck on its side and a calm pale screen, the right one has no patch and a red screen. No people, no text."
+  },
+  {
+   "id": "C08",
+   "image": "白い空間に、98と2の割合の円の模型（大きい赤と小さい灰色）",
+   "image_en": "A large flat pie chart model in the empty white space, almost entirely red with only a tiny gray slice. No numbers, no text, no people.",
+   "en": "A large flat pie chart model in the empty white space, almost entirely red with only a tiny gray slice. No numbers, no text, no people."
+  },
+  {
+   "id": "C10",
+   "image": "白い空間に、赤い光が床を伝って広がる大きな地図の模型",
+   "image_en": "A large flat gray world map model on the white floor in the empty white space, with red glowing lines spreading across it from one corner. No text, no labels, no flags, no people.",
+   "en": "A large flat gray world map model on the white floor in the empty white space, with red glowing lines spreading across it from one corner. No text, no labels, no flags, no people."
+  },
+  {
+   "id": "D01",
+   "image": "白い空間に、海辺の丘に建つ小さな家々の模型",
+   "image_en": "Set in 2017, no year plaque, no caption plate. A small seaside town diorama on green hills by the sea in the empty white space, little white houses with gray roofs. No people, no text.",
+   "en": "Set in 2017, no year plaque, no caption plate. A small seaside town diorama on green hills by the sea in the empty white space, little white houses with gray roofs. No people, no text."
+  },
+  {
+   "id": "D02",
+   "image": "寝室の模型で、パーカーの若い男がベッドの端に座ってくつろぐ",
+   "image_en": "The researcher sitting relaxed on the edge of a bed in a small plain bedroom diorama in the empty white space, a closed laptop beside him, a surfboard leaning on the wall. Only one person, a man. No text.",
+   "chars": [
+    "researcher"
+   ],
+   "en": "The researcher sitting relaxed on the edge of a bed in a small plain bedroom diorama in the empty white space, a closed laptop beside him, a surfboard leaning on the wall. Only one person, a man. No text."
+  },
+  {
+   "id": "D03",
+   "image": "寝室の机の上に、古いパソコンが2台と細かい部品",
+   "image_en": "A small plain desk in a bedroom diorama in the empty white space with two plain computers and their screens glowing pale blue, cables and small parts neatly spread out. No people, no text.",
+   "en": "A small plain desk in a bedroom diorama in the empty white space with two plain computers and their screens glowing pale blue, cables and small parts neatly spread out. No people, no text."
+  },
+  {
+   "id": "D04",
+   "image": "研究者が寝室でノートパソコンを開き、身を乗り出す",
+   "image_en": "The researcher sitting at the small bedroom desk, leaning forward toward the laptop whose screen glows pale blue. Only one person, a man. No readable text.",
+   "chars": [
+    "researcher"
+   ],
+   "en": "The researcher sitting at the small bedroom desk, leaning forward toward the laptop whose screen glows pale blue. Only one person, a man. No readable text."
+  },
+  {
+   "id": "D05",
+   "image": "白い空間に、ガラスの小びんに入った赤い虫の模型",
+   "image_en": "A small glass sample jar with a tiny red bug-shaped model inside, standing on the bedroom desk next to the laptop, in the empty white space. No people, no text.",
+   "en": "A small glass sample jar with a tiny red bug-shaped model inside, standing on the bedroom desk next to the laptop, in the empty white space. No people, no text."
+  },
+  {
+   "id": "D06",
+   "image": "白い空間に、細い白い紙のテープが長く伸び、1か所だけ赤い",
+   "image_en": "A long thin strip of plain white paper tape unrolling across the empty white space; one short section of it is marked in red. No readable text, no letters, no people.",
+   "en": "A long thin strip of plain white paper tape unrolling across the empty white space; one short section of it is marked in red. No readable text, no letters, no people."
+  },
+  {
+   "id": "D07",
+   "image": "紙のテープの赤い部分の寄り。細かい模様が並ぶだけで読めない",
+   "image_en": "Close view of the red section of the thin paper tape in the empty white space, covered with a dense row of tiny abstract dots and dashes, nothing readable. No letters, no text, no people.",
+   "en": "Close view of the red section of the thin paper tape in the empty white space, covered with a dense row of tiny abstract dots and dashes, nothing readable. No letters, no text, no people."
+  },
+  {
+   "id": "D08",
+   "image": "白い空間に、空き地の小さな区画の模型。看板の柱だけが立つ",
+   "image_en": "A small empty plot of land model with a white picket outline and a bare wooden post with no sign on it, in the empty white space. No people, no text.",
+   "en": "A small empty plot of land model with a white picket outline and a bare wooden post with no sign on it, in the empty white space. No people, no text."
+  },
+  {
+   "id": "D09",
+   "image": "空き地の区画に、赤い旗が1本立つ",
+   "image_en": "The same small empty plot of land model with a white picket outline, now with one small red flag planted in the middle, in the empty white space. No people, no text, no symbols on the flag.",
+   "en": "The same small empty plot of land model with a white picket outline, now with one small red flag planted in the middle, in the empty white space. No people, no text, no symbols on the flag."
+  },
+  {
+   "id": "E10",
+   "image": "研究者の寝室の窓から、午後の光が差しこむ",
+   "image_en": "The small bedroom diorama in warm afternoon light coming through the window; the researcher sits at the desk facing the laptop. Only one person, a man. No text.",
+   "chars": [
+    "researcher"
+   ],
+   "en": "The small bedroom diorama in warm afternoon light coming through the window; the researcher sits at the desk facing the laptop. Only one person, a man. No text."
+  },
+  {
+   "id": "D10",
+   "image": "研究者が寝室で頬づえをつき、画面を見る",
+   "image_en": "The researcher sitting at the small bedroom desk resting his chin on one hand, calmly watching the laptop screen. Only one person, a man. No readable text.",
+   "chars": [
+    "researcher"
+   ],
+   "en": "The researcher sitting at the small bedroom desk resting his chin on one hand, calmly watching the laptop screen. Only one person, a man. No readable text."
+  },
+  {
+   "id": "D11",
+   "image": "白い空間に、灰色の地図の模型。赤い点から細い光の線が1か所へ集まる",
+   "image_en": "A flat gray world map model in the empty white space; thin red light lines run from many small red dots and all converge on one small white server box at the edge. No text, no labels, no people.",
+   "en": "A flat gray world map model in the empty white space; thin red light lines run from many small red dots and all converge on one small white server box at the edge. No text, no labels, no people."
+  },
+  {
+   "id": "E01",
+   "image": "研究者の部屋のノートパソコンの画面に、世界地図と赤い点",
+   "image_en": "Close view of the plain laptop on the bedroom desk; its screen shows a simple gray world map with many red dots, no readable words. No people in frame, no logos.",
+   "en": "Close view of the plain laptop on the bedroom desk; its screen shows a simple gray world map with many red dots, no readable words. No people in frame, no logos."
+  },
+  {
+   "id": "E02",
+   "image": "白い空間で、ヘッドホンの若い男のフィギュアが画面を指さす",
+   "image_en": "A second young man figurine with short dark hair, a plain black t-shirt and headphones around his neck, sitting at a small desk in the empty white space and pointing at his screen. Only one person, a man. No text.",
+   "en": "A second young man figurine with short dark hair, a plain black t-shirt and headphones around his neck, sitting at a small desk in the empty white space and pointing at his screen. Only one person, a man. No text."
+  },
+  {
+   "id": "E04",
+   "image": "紙のテープの先頭の部分が持ち上がり、赤い矢印が2本に分かれる",
+   "image_en": "The start of the long thin white paper tape lifted up in the empty white space, with a red arrow splitting into two branches above it. No letters, no text, no people.",
+   "en": "The start of the long thin white paper tape lifted up in the empty white space, with a red arrow splitting into two branches above it. No letters, no text, no people."
+  },
+  {
+   "id": "E05",
+   "image": "白い空間で、赤い虫の模型が小さな扉をノックしている",
+   "image_en": "The tiny red bug-shaped model standing in front of a small plain white door on the empty plot of land, knocking on it, in the empty white space. No people, no text.",
+   "en": "The tiny red bug-shaped model standing in front of a small plain white door on the empty plot of land, knocking on it, in the empty white space. No people, no text."
+  },
+  {
+   "id": "E06",
+   "image": "扉は閉じたまま。赤い虫が鍵を持って次の机へ跳ぶ",
+   "image_en": "The tiny red bug-shaped model hopping away from the closed small white door toward a plain desktop computer, carrying a small red padlock. In the empty white space. No people, no text.",
+   "en": "The tiny red bug-shaped model hopping away from the closed small white door toward a plain desktop computer, carrying a small red padlock. In the empty white space. No people, no text."
+  },
+  {
+   "id": "E07",
+   "image": "扉が開き、赤い虫が動かずに止まっている",
+   "image_en": "The small plain white door is open with soft light inside, and the tiny red bug-shaped model stands frozen in front of it, not moving. In the empty white space. No people, no text.",
+   "en": "The small plain white door is open with soft light inside, and the tiny red bug-shaped model stands frozen in front of it, not moving. In the empty white space. No people, no text."
+  },
+  {
+   "id": "E11",
+   "image": "世界地図の模型。赤い点がたくさん。（後の絵は手元で作る）",
+   "image_en": "A flat gray world map model seen from above in the empty white space, densely covered with glowing red dots spreading from Asia to Europe, the red glow at its brightest. No text, no labels, no flags, no people.",
+   "en": "A flat gray world map model seen from above in the empty white space, densely covered with glowing red dots spreading from Asia to Europe, the red glow at its brightest. No text, no labels, no flags, no people."
+  },
+  {
+   "id": "E15",
+   "image": "白い空間で、白い箱に向かって赤い矢印が四方から何本も押し寄せる",
+   "image_en": "The small white server box standing in the empty white space with dozens of red arrows rushing at it from every side. No text, no people.",
+   "en": "The small white server box standing in the empty white space with dozens of red arrows rushing at it from every side. No text, no people."
+  },
+  {
+   "id": "E16",
+   "image": "白い箱の前に、研究者が両手を広げて立つ",
+   "image_en": "The researcher standing in front of the small white server box in the empty white space with his arms spread wide, shielding it, red arrows bouncing off a pale dome around the box. Only one person, a man. No text.",
+   "chars": [
+    "researcher"
+   ],
+   "en": "The researcher standing in front of the small white server box in the empty white space with his arms spread wide, shielding it, red arrows bouncing off a pale dome around the box. Only one person, a man. No text."
+  },
+  {
+   "id": "E17",
+   "image": "白い空間に、赤い虫の模型がたくさん、透明な膜の前で止まっている",
+   "image_en": "Many tiny red bug-shaped models frozen in front of a thin transparent dome wall in the empty white space. No text, no people.",
+   "en": "Many tiny red bug-shaped models frozen in front of a thin transparent dome wall in the empty white space. No text, no people."
+  },
+  {
+   "id": "F01",
+   "image": "白い空間に、黒く塗られた顔写真が1枚、コルクボードに",
+   "image_en": "A cork board in the empty white space with one pinned photo of a figurine whose face is painted solid black, one red pin. No text, no readable letters.",
+   "en": "A cork board in the empty white space with one pinned photo of a figurine whose face is painted solid black, one red pin. No text, no readable letters."
+  },
+  {
+   "id": "F02",
+   "image": "白い空間に、新聞の束と、カメラを持つ記者のフィギュアたち",
+   "image_en": "A stack of folded newspapers with unreadable tiny print in the empty white space, and several reporter figurines holding cameras crowding around a small white house model. No readable text, no logos.",
+   "en": "A stack of folded newspapers with unreadable tiny print in the empty white space, and several reporter figurines holding cameras crowding around a small white house model. No readable text, no logos."
+  },
+  {
+   "id": "F03",
+   "image": "白い空間に、小さな台座の上に立つ研究者のフィギュアと、スポットライト",
+   "image_en": "The researcher standing on a small plain pedestal in the empty white space under a bright spotlight, his hands in his hoodie pocket, looking down shyly. Only one person, a man. No text.",
+   "chars": [
+    "researcher"
+   ],
+   "en": "The researcher standing on a small plain pedestal in the empty white space under a bright spotlight, his hands in his hoodie pocket, looking down shyly. Only one person, a man. No text."
+  },
+  {
+   "id": "F04",
+   "image": "夜のラスベガスの街の模型（看板の字は無し）",
+   "image_en": "Set in 2017, no year plaque, no caption plate. A small Las Vegas night street diorama in the empty white space with glowing tall hotel towers and bright colored lights, no readable signs, no words, no logos. No people.",
+   "en": "Set in 2017, no year plaque, no caption plate. A small Las Vegas night street diorama in the empty white space with glowing tall hotel towers and bright colored lights, no readable signs, no words, no logos. No people."
+  },
+  {
+   "id": "F06",
+   "image": "白い空間で、研究者がかばんを持って歩いている",
+   "image_en": "Set in 2017, no year plaque, no caption plate. The researcher walking alone along a plain sidewalk in front of a plain low building in the empty white space, carrying a black backpack. Only one person, a man. No logos, no sign plate on the building, blank facade, no text.",
+   "chars": [
+    "researcher"
+   ],
+   "en": "Set in 2017, no year plaque, no caption plate. The researcher walking alone along a plain sidewalk in front of a plain low building in the empty white space, carrying a black backpack. Only one person, a man. No logos, no sign plate on the building, blank facade, no text."
+  },
+  {
+   "id": "F07",
+   "image": "研究者の両側に紺の上着の捜査員2人",
+   "image_en": "The researcher being stopped by two FBI agents in plain navy windbreakers on the same plain sidewalk in the empty white space, his black backpack on the floor. Three men only. No badges, no letters, no text.",
+   "chars": [
+    "researcher",
+    "agents"
+   ],
+   "en": "The researcher being stopped by two FBI agents in plain navy windbreakers on the same plain sidewalk in the empty white space, his black backpack on the floor. Three men only. No badges, no letters, no text."
+  },
+  {
+   "id": "F08",
+   "image": "白い空間に、赤い画面のコンピューターと、灰色のコンピューターが離れて置かれる",
+   "image_en": "In the empty white space, a plain computer with a red screen on the far left and a different old beige computer on the far right, a wide empty gap between them. No people, no text.",
+   "en": "In the empty white space, a plain computer with a red screen on the far left and a different old beige computer on the far right, a wide empty gap between them. No people, no text."
+  },
+  {
+   "id": "F09",
+   "image": "白い空間に、子ども部屋の古い机と、ブラウン管のコンピューター",
+   "image_en": "A small teenage bedroom diorama in the empty white space: an old desk with a bulky beige CRT computer glowing green, school bag on the chair. No people, no text.",
+   "en": "A small teenage bedroom diorama in the empty white space: an old desk with a bulky beige CRT computer glowing green, school bag on the chair. No people, no text."
+  },
+  {
+   "id": "F11",
+   "image": "白い空間に、プログラムの箱を受け渡す2つの手のシルエット",
+   "image_en": "Two plain gray figurine hands passing a small red box across a table in the empty white space, faces not shown. No text, no logos.",
+   "en": "Two plain gray figurine hands passing a small red box across a table in the empty white space, faces not shown. No text, no logos."
+  },
+  {
+   "id": "F12",
+   "image": "白い空間に、白い紙の束が10枚並ぶ",
+   "image_en": "Ten plain white sheets of paper laid out in a neat row in the empty white space, each with a small red stamp mark with no letters. No readable text, no numbers, no people.",
+   "en": "Ten plain white sheets of paper laid out in a neat row in the empty white space, each with a small red stamp mark with no letters. No readable text, no numbers, no people."
+  },
+  {
+   "id": "F13",
+   "image": "白い空間に、研究者がひとり窓のない部屋で座る",
+   "image_en": "The researcher sitting alone on a plain chair in a small windowless room diorama in the empty white space, elbows on knees. Only one person, a man. No text.",
+   "chars": [
+    "researcher"
+   ],
+   "en": "The researcher sitting alone on a plain chair in a small windowless room diorama in the empty white space, elbows on knees. Only one person, a man. No text."
+  },
+  {
+   "id": "G01",
+   "image": "白い空間に、小さな法廷の模型",
+   "image_en": "A small plain courtroom diorama in the empty white space, wooden benches and the judge's bench empty. No people, no seals, no flags, no text.",
+   "en": "A small plain courtroom diorama in the empty white space, wooden benches and the judge's bench empty. No people, no seals, no flags, no text."
+  },
+  {
+   "id": "G02",
+   "image": "10枚の紙のうち、2枚だけが前に出る",
+   "image_en": "The same ten plain white sheets of paper in a row in the empty white space; two of them are pulled forward and marked with a red outline. No readable text, no numbers, no people.",
+   "en": "The same ten plain white sheets of paper in a row in the empty white space; two of them are pulled forward and marked with a red outline. No readable text, no numbers, no people."
+  },
+  {
+   "id": "G04",
+   "image": "法廷の模型に、白髪で黒い服の判事が座る",
+   "image_en": "The small plain courtroom diorama in the empty white space; an older judge with short white hair in a plain black robe sits at the bench, the researcher stands before him in a plain dark jacket. Two men only. No seals, no flags, no text.",
+   "chars": [
+    "researcher"
+   ],
+   "en": "The small plain courtroom diorama in the empty white space; an older judge with short white hair in a plain black robe sits at the bench, the researcher stands before him in a plain dark jacket. Two men only. No seals, no flags, no text."
+  },
+  {
+   "id": "G06",
+   "image": "鉄格子の扉が開いて、外の白い光",
+   "image_en": "The small iron-barred cell door model standing in the empty white space, now swung open with bright white light behind it. No people, no text.",
+   "en": "The small iron-barred cell door model standing in the empty white space, now swung open with bright white light behind it. No people, no text."
+  },
+  {
+   "id": "G08",
+   "image": "白い空間に、道が直角に曲がる模型。曲がった先は白く明るい",
+   "image_en": "A narrow gray path model on the white floor that turns a sharp right-angle corner; beyond the corner, the path continues bright and white. One small figurine of the researcher walking just past the corner. Only one person, a man. No text.",
+   "chars": [
+    "researcher"
+   ],
+   "en": "A narrow gray path model on the white floor that turns a sharp right-angle corner; beyond the corner, the path continues bright and white. One small figurine of the researcher walking just past the corner. Only one person, a man. No text."
+  },
+  {
+   "id": "G11",
+   "image": "白い空間に、2つの演台の模型と、向かい合う小さな演台",
+   "image_en": "Two plain empty speaker podiums standing side by side in the empty white space, facing a third plain empty podium across a gap. No people, no flags, no seals, no text.",
+   "en": "Two plain empty speaker podiums standing side by side in the empty white space, facing a third plain empty podium across a gap. No people, no flags, no seals, no text."
+  },
+  {
+   "id": "H01",
+   "image": "白い空間に、小さな白い箱が静かに光る",
+   "image_en": "The small white server box standing alone in the empty white space glowing softly, a few faint red arrows still drifting toward it. No people, no text.",
+   "en": "The small white server box standing alone in the empty white space glowing softly, a few faint red arrows still drifting toward it. No people, no text."
+  },
+  {
+   "id": "H06",
+   "image": "白い空間に、3枚の大きなカードの模型が並ぶ",
+   "image_en": "Three large blank cards standing in a row in the empty white space, each with a simple red icon: a circular arrow, a small calendar, and a gray old computer with an X. No text.",
+   "en": "Three large blank cards standing in a row in the empty white space, each with a simple red icon: a circular arrow, a small calendar, and a gray old computer with an X. No text."
+  },
+  {
+   "id": "H07",
+   "image": "白い空間に、スマホの模型。画面に灰色の知らせの帯が1本",
+   "image_en": "A plain modern smartphone model lying on a white table in the empty white space, its screen showing one gray notification banner with a small red dot, no readable words. No people, no logos.",
+   "en": "A plain modern smartphone model lying on a white table in the empty white space, its screen showing one gray notification banner with a small red dot, no readable words. No people, no logos."
+  }
+ ]
+}

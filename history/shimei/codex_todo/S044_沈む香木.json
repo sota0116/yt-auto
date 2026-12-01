@@ -1,0 +1,48 @@
+{
+ "ch": "shimei",
+ "work": "S044_沈む香木",
+ "portrait": true,
+ "made": "2026-12-01 19:40",
+ "style_en": "Vertical 9:16 miniature diorama 3D CG render in an empty white space. The tree is always the same slender pale gray tree trunk model with smooth light bark. The resin is always dark reddish-brown. Soft shadows, slightly high angle. Mostly white and gray, only key objects red or reddish-brown. Keep the top 35% of the frame empty with no objects; place the main subject between 35% and 68% of the height, centered. No extra props, no year plaque, no caption plate.",
+ "avoid_en": "readable text, numbers, logos, price tags, blood, people's faces, smoke filling the frame, fire",
+ "rules": {},
+ "characters": {},
+ "cuts": [
+  {
+   "id": "a01",
+   "image": "水の入ったガラスの水槽の底に、濃い茶色の木片が沈んでいる",
+   "image_en": "in the middle of the frame a clear glass water tank on a white table in the empty white space; one dark reddish-brown chunk of wood rests on the bottom of the tank while a pale normal wood block floats at the top; no people, no text",
+   "en": "in the middle of the frame a clear glass water tank on a white table in the empty white space; one dark reddish-brown chunk of wood rests on the bottom of the tank while a pale normal wood block floats at the top; no people, no text"
+  },
+  {
+   "id": "a02",
+   "image": "白い台の上に、濃い茶色の香木のかけらがいくつか",
+   "image_en": "in the middle of the frame several dark resinous agarwood chips lying on a white surface; no people, no text, no price tags",
+   "en": "in the middle of the frame several dark resinous agarwood chips lying on a white surface; no people, no text, no price tags"
+  },
+  {
+   "id": "a03",
+   "image": "白い空間に、細い灰色の木の幹の模型が1本立つ",
+   "image_en": "in the middle of the frame the slender pale gray tree trunk model standing alone on a small patch of green moss in the empty white space, a few small leaves at the top edge; no people, no text",
+   "en": "in the middle of the frame the slender pale gray tree trunk model standing alone on a small patch of green moss in the empty white space, a few small leaves at the top edge; no people, no text"
+  },
+  {
+   "id": "a04",
+   "image": "幹に赤い裂け目の傷がある",
+   "image_en": "in the middle of the frame the slender pale gray tree trunk model with one fresh red split-shaped wound in its bark, a few tiny red specks around it; no people, no text",
+   "en": "in the middle of the frame the slender pale gray tree trunk model with one fresh red split-shaped wound in its bark, a few tiny red specks around it; no people, no text"
+  },
+  {
+   "id": "a05",
+   "image": "幹の断面の模型。中心近くに赤い傷の筋があり、まわりはまだ白い",
+   "image_en": "in the middle of the frame a cutaway model of the slender pale gray tree trunk showing smooth pale cream wood inside, with one thin red wound line reaching in from the bark; the wood around it is still clean and pale; no people, no text",
+   "en": "in the middle of the frame a cutaway model of the slender pale gray tree trunk showing smooth pale cream wood inside, with one thin red wound line reaching in from the bark; the wood around it is still clean and pale; no people, no text"
+  },
+  {
+   "id": "a08",
+   "image": "白い空間に、大きな老木の幹の模型と、そばに砂時計",
+   "image_en": "in the middle of the frame a thick old gnarled pale gray tree trunk model with dark reddish-brown streaks in its bark, a small hourglass standing beside it in the empty white space; no people, no text",
+   "en": "in the middle of the frame a thick old gnarled pale gray tree trunk model with dark reddish-brown streaks in its bark, a small hourglass standing beside it in the empty white space; no people, no text"
+  }
+ ]
+}
