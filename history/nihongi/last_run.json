@@ -1,10 +1,11 @@
 {
  "ch": "nihongi",
- "started": "2026-12-02T01:22:04+09:00",
+ "started": "2026-12-02T07:10:03+09:00",
  "made": [
-  "S165_r008"
+  "S166_r064",
+  "L113_w003"
  ],
- "stopped": "thumb で止まりました（終了コード 1）：保存 /home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/L113_w003/thumb_a.jpg\n点検：いちばん大きい字の横幅 96%（めやす70%以上）／字の面積 約27%（めやす30〜60%）／行数 2（めやす4行まで）\n  NG 字が少なすぎて目に入らない（面積30%未満）\n小さい版 /home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/L113_w003/thumb_a_small.jpg（long）",
+ "stopped": null,
  "在庫": {
   "short": 14,
   "long": 1
@@ -13,6 +14,6 @@
   "short": 1,
   "long": 1
  },
- "ended": "2026-12-02T02:19:34+09:00",
+ "ended": "2026-12-02T08:03:12+09:00",
  "今月の制作費_円": 0.0
 }

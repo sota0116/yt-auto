@@ -1345,5 +1345,29 @@
   "源": "url",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-02",
+  "回": "S166_r064",
+  "カット": "n06",
+  "題": "File:Takasugi Sinsaku.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Takasugi_Sinsaku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Takasugi_Sinsaku.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Takasugi_Sinsaku.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-02",
+  "回": "S166_r064",
+  "カット": "n13",
+  "題": "File:Keiheitai.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Keiheitai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Keiheitai.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Keiheitai.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
  }
 ]
