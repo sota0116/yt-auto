@@ -1,0 +1,1054 @@
+{
+ "format": "long",
+ "title": "もしもペリーが来なかったら｜30年後も、横浜の浜には網が干してあった【もしも歴史】",
+ "promise": "ペリーの4隻が来なかったら、日本は最初にどの国へ扉を開き、横浜・下田・箱館・対馬で何が変わったのかが、本当にあった出来事を根拠に1本でたどれる",
+ "desc": "もしもペリーの艦隊が、1853年の夏に日本へ来なかったら。浦賀の沖が空っぽのままだったら、横浜は港になったのか。日本が最初に扉を開く相手は、どの国だったのか。\n長崎に来たロシアのプチャーチン、イギリスのスターリング、雪の桜田門、対馬のロシア軍艦。ペリーと関わりなく起きた出来事を手がかりに、黒船の来ない日本を1853年から追いました。\n\nあなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※1853年にペリーの艦隊が日本へ来なかったことから先は作り話です（幕府が大名に意見を聞かない・長崎だけを開く・桜田門外の変が起きない・横浜が漁村のまま・対馬の結末など）。それより前は史実をもとにしています。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "もしも歴史",
+  "歴史IF",
+  "日本史",
+  "幕末",
+  "ペリー来航",
+  "黒船",
+  "開国",
+  "横浜",
+  "プチャーチン",
+  "井伊直弼"
+ ],
+ "thumb": {
+  "top": "もしもペリーが来なかったら",
+  "big": "横浜は漁村のまま",
+  "hl_top": "来なかった",
+  "hl_big": "漁村",
+  "bg": "H07"
+ },
+ "futures": {
+  "良い": "1862年の生麦事件は起きず、翌年、鹿児島の町がイギリスの艦隊に撃たれることも無かった。",
+  "悪い": "1861年に対馬へ来たロシアの軍艦は帰らず、対馬の湾にロシアの旗が立ち続けた。"
+ },
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯や夕日の暖かい色。表情は大げさに。横長の画面で1枚の絵に1つの場面（コマ割り・枠を付けない）。人物は真ん中より少し右。有名なアニメ・漫画・ゲームの絵柄に似せない。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "bgm": null,
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "characters_dir": "../../characters",
+ "distort": "分かれ道",
+ "era": "幕末",
+ "fiction": true,
+ "world_rules": [
+  "変えたのは、ペリーの艦隊が日本に来なかった（1853年・嘉永6年6月3日に浦賀へ着かなかった）の1点だけ",
+  "ペリーの艦隊が浦賀に来るはずの日より前は史実どおり（アヘン戦争・ビッドルの来航・ペリーの出発まで）",
+  "ペリーの艦隊が来なかったことから先は作り話。ただし、ペリーと関わりなく起きた出来事（家慶の病死・プチャーチンの長崎来航・クリミア戦争・スターリングの長崎来航・安政7年3月3日（1860年3月24日）の大雪・1861年の対馬のロシア軍艦）は、この世界でも起きる",
+  "この世界の幕府・阿部・井伊・漁師は、ペリーが来るはずだったことを知らない。それを知っているのは語り手だけ。人物のセリフでペリーや黒船に触れない",
+  "この世界では、アメリカとの約束（和親条約・修好通商条約）が無いので、大船の禁は解かれず、ハリスは下田に来ず、横浜は開港しない"
+ ],
+ "world_terms": [
+  "ペリー",
+  "黒船",
+  "この世界",
+  "実際の歴史",
+  "知ら",
+  "来るはず"
+ ],
+ "voices": {
+  "abe": 11,
+  "putyatin": 53,
+  "ii": 21,
+  "ryoshi": 12
+ },
+ "characters": {
+  "abe": {
+   "name": "阿部正弘（老中）",
+   "desc_en": "Abe Masahiro, a Japanese senior councilor in his mid thirties: round full face, gentle intelligent eyes, clean-shaven, chonmage topknot with shaved pate, formal dark green kamishimo over a grey kimono."
+  },
+  "putyatin": {
+   "name": "プチャーチン（ロシアの提督）",
+   "desc_en": "Yevfimiy Putyatin, a Russian admiral about fifty: high balding forehead, grey hair at the sides, long grey sideburns joined to a moustache, dark navy 19th-century naval coat with gold epaulettes and plain gold buttons, no medals with writing."
+  },
+  "ii": {
+   "name": "井伊直弼（大老）",
+   "desc_en": "Ii Naosuke, a Japanese lord in his mid forties: long oval face, heavy eyelids, firm closed mouth, chonmage topknot with shaved pate, formal black kamishimo with a small plain white round crest."
+  },
+  "ryoshi": {
+   "name": "横浜村の漁師（30代）",
+   "desc_en": "A Yokohama village fisherman in his thirties: sun-tanned lean face, short stubble, chonmage topknot, white twisted headband, faded indigo short work kimono tied at the waist, bare legs and straw sandals."
+  }
+ },
+ "competitor_note": "TTP：題材（史実の1点を逆にする『もしも』）・章の並び（年の順に、直後→数年後→数十年後→今）・つかみの型（結果の言い切り）・題の型（もしも＜検索語＞｜目に浮かぶ結果）｜競合メモ eE2nFGD1VKA（今も〇〇が続いていたら）・competitors.json の qfeiltXVZOw（もし家康が関ヶ原で負けてたら 24万回）・tjwM_TKOha4（アメリカと戦争していなかった世界線）・見本 L002。見せ方で足した物：横浜村の浜を同じ構図で5回（A01・C11 1853年・E09 1854年・H04 1859年・H07 1889年）出し、年が進んでも浜が変わらないことを絵だけで見せる",
+ "facts": [
+  "ペリー来航：嘉永6年6月3日（1853年7月8日）、米国東インド艦隊が浦賀沖に投錨し国書の授受を申し入れた。老中阿部正弘は国書と関係書翰の和文訳を諸侯に示し、意見を募った。日米和親条約は全12か条で、下田・箱館の開港・薪水の給与・領事官駐在の容認など。安政2年正月5日（1855年2月21日）の批准書交換で発効し、日本の鎖国政策は終わった。出どころ：国立国会図書館「史料にみる日本の近代」ペリー来航 www.ndl.go.jp/modern/cha1/description01.html（本文で確認）",
+  "艦隊4隻のうち蒸気船はサスケハナ・ミシシッピの2隻、サラトガ・プリマスは帆船。国書の引き渡しは嘉永6年6月9日（1853年7月14日）久里浜。ペリー上陸記念碑は横須賀市久里浜7丁目。出どころ：外務省 外交史料館の解説・横須賀市の記念碑の説明（検索の抜粋で確認。外務省のページは403で本文は読めず）",
+  "2度目：嘉永7年正月16日（1854年2月13日）小柴沖に錨。会見場所は横浜に決まり、第一回日米会談は2月10日（3月8日）、ペリーはこの日初めて横浜村に上陸。3月3日（3月31日）日米和親条約調印。4年5か月後に日米修好通商条約が調印され、応接地だった横浜が開港地に選ばれ、安政6年6月2日（1859年7月1日）横浜開港。出どころ：横浜市立図書館「ペリー来航」www.city.yokohama.lg.jp/kurashi/kyodo-manabi/library/shiru/sakoku/perry.html（本文で確認）",
+  "開港直前の横浜村は漁村で、30年を経て戸数25,849戸・人口116,193人の大都市になったとされる（横浜市中区の沿革資料 PDF。検索の抜粋で確認。PDF本文は圧縮されて読めず）。戸数（80戸余〜100戸余）は資料で分かれるので台本では言わない",
+  "ビッドル：1846年7月20日、軍艦コロンバス・ヴィンセンスの2隻で浦賀水道に投錨し通商を求めたが、約1週間で幕府の拒絶を受けて去った（英語版事典・USNI Proceedings 1905 の紹介。検索の抜粋で確認）",
+  "アヘン戦争：英国は1840年6月に遠征を始め、1842年8月までに清軍を破った。1842年8月29日の南京条約で清は香港島を割譲（MIT Visualizing Cultures の解説。検索の抜粋で確認）",
+  "徳川家慶：嘉永6年6月22日（1853年7月27日）死去。病で外交は阿部正弘らに任せ、あとは家定（横浜市立図書館「嘉永の江戸」の解説・事典。検索の抜粋で確認）。この世界でも病死は起きるとした",
+  "プチャーチン：1853年8月（嘉永6年7月）、国境の画定と開国・通商を求める国書を持ってパルラダ号で長崎に来航（外務省の解説、検索の抜粋）。秘書官としてゴンチャロフが乗っていた（一橋論叢の論文 hermes-ir.lib.hit-u.ac.jp。検索の抜粋）。最初の3か月は回答なし、1853年10月にクリミア戦争が始まり長崎をいったん退去（上智大学 OCW の資料ほか。検索の抜粋）。日露和親条約は1855年2月（安政元年12月21日）下田で調印、長崎・下田・箱館を開き、択捉と得撫の間を国境（外務省の解説・y-history.net。検索の抜粋）",
+  "スターリング：1854年9月7日（嘉永7年7月15日）長崎入港。ロシア艦隊を追う目的。英国船が長崎・箱館で薪水食料を得られること等を約束（外務省『日英交流史』解説 PDF。検索の抜粋で確認）。台本ではこの世界で長崎だけにした（作り話）",
+  "大船建造の禁：寛永12年（1635）からの禁。幕府はペリー来航を機に1853（嘉永6）年9月に解き、諸大名に造船を奨励した（山口県文書館の解説 PDF・兵庫県の幕末年表。検索の抜粋で確認）。この世界では解かれない（作り話）",
+  "ハリス：1856年8月21日（安政3年7月21日）、下田駐在総領事として着任。和親条約が領事駐在の根拠。下田柿崎の玉泉寺に臨時の領事館（外務省の解説・米国大使館の資料。検索の抜粋で確認）",
+  "井伊直弼：安政5年（1858）大老となり、日米修好通商条約に勅許を得ず調印。1860年3月24日（安政7年3月3日）、季節外れの大雪の朝、桜田門外で水戸浪士らに襲われ死去（事典・一般の解説。検索の抜粋で確認）",
+  "対馬：1861年2月、ロシア軍艦ポサドニック号が修理を理由に来航し、兵営の建設などを求めて居座った。幕府の退去要求に応じず、7月に英国軍艦2隻が来て抗議し、8月に退去（立命館大学の論文ほか。検索の抜粋で確認。月は和暦か西暦か抜粋では分からないので、台本では『1861年の春』『半年ほどで』と言う）。この世界の結末は作り話",
+  "生麦事件：文久2年8月21日（1862年9月14日）、生麦村で島津久光の行列に入った英国商人リチャードソンが斬られた。翌1863年8月、薩英戦争で英国艦隊が鹿児島を砲撃（事典。検索の抜粋で確認）。良い未来の『起きなかった』は作り話",
+  "本物の画像（Commons の API で幅を確かめた）：B03 Duncan『Destroying Chinese war junks』1040px／B07 Japanese 1854 print Commodore Perry 1392px／C04 Tokugawa Ieyoshi.JPG 2400px／D02 Putyatin.jpg 1514px／D04 川原慶賀『Nagasaki Harbour』7393px／E10 Heine『Hakodadi Conference Room』6334px／F12 Ii Naosuke Portrait by Ii Naoyasu 1500px／H10 橋本貞秀『大港橫濱之圖』1868 8999px",
+  "使わない：S102（黒船の反転）・S116（あわて度・上喜撰の狂歌・久里浜上陸の石版画）・S153（黒船の知らせを1年前に聞く）と同じ主役。横浜村の戸数・阿部の年齢（出どころが割れる・読めていない）"
+ ],
+ "cuts": [
+  {
+   "id": "A01",
+   "narration": "もしもペリーが来なかったら、横浜は港にならず、漁村のままだった。",
+   "image_en": "Dawn in pale blue-green light over the small beach of Yokohama village seen from a low sand dune: a curved sandy shore, a row of a dozen thatched fishermen's huts on the left, wooden fishing boats pulled up on the sand, bamboo racks of drying fishing nets in the foreground, a calm open bay on the right, a low green hill at the far end. The bay is empty with no ships at all, soft light falling from above.",
+   "image": "Dawn in pale blue-green light over the small beach of Yokohama village",
+   "chars": [],
+   "label": "横浜は漁村のまま",
+   "strong": true,
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "A02",
+   "narration": "1853年の夏、浦賀の沖に、アメリカの軍艦4隻が現れた。",
+   "image_en": "Misty blue-green morning at the mouth of a Japanese bay: four large black Western warships, two of them paddle steamers trailing black smoke, anchored off green hills, small Japanese guard boats watching from a distance.",
+   "image": "Misty blue-green morning at the mouth of a Japanese bay: four large bl",
+   "chars": [],
+   "label": "1853年 浦賀",
+   "anim": "kling",
+   "tts_text": "1853年の夏、うらがの沖に、アメリカの軍艦4隻が現れた。",
+   "motion": true
+  },
+  {
+   "id": "A03",
+   "narration": "翌年、日本は下田と箱館の港を開き、鎖国が終わった。",
+   "image_en": "Edo-period samurai officials in formal kamishimo and American naval officers in dark blue uniforms seated face to face at long tables in a plain wooden hall, papers with no visible writing between them, cool light from high windows.",
+   "image": "Edo-period samurai officials in formal kamishimo and American naval o",
+   "chars": [],
+   "label": "日米和親条約",
+   "tts_text": "翌年、日本は下田とはこだての港を開き、鎖国が終わった。"
+  },
+  {
+   "id": "A04",
+   "narration": "変えるのは1つだけ。ペリーの艦隊が日本に来なかった。",
+   "image_en": "The same misty bay mouth in blue-green morning light, a completely empty sea, only a few small white-sailed Japanese fishing boats, green hills, no warships.",
+   "image": "The same misty bay mouth in blue-green morning light, a completely emp",
+   "chars": [],
+   "label": "ペリーの艦隊が来なかった",
+   "strong": true
+  },
+  {
+   "id": "A05",
+   "narration": "ペリーが来る日までは本当の歴史。そこから先が作り話です。",
+   "same_as": "A04",
+   "chars": []
+  },
+  {
+   "id": "A06",
+   "narration": "では、黒船の来ない日本は、どの国に扉を開くのか。",
+   "image_en": "A great wooden sea gate of an Edo-period harbor standing closed at dawn, mist on the water, faint shapes of distant sailing ships on the horizon. No people.",
+   "image": "A great wooden sea gate of an Edo-period harbor standing closed at daw",
+   "chars": [],
+   "label": "黒船の来ない日本は、どの国に扉を開くのか"
+  },
+  {
+   "id": "B01",
+   "chapter": "黒船の前の海",
+   "narration": "ペリーより前にも、日本の近くの海には、外国の船が来ていた。",
+   "image_en": "A lonely Edo-period coastal lookout post on a cliff, a samurai guard shading his eyes and gazing at a distant Western sailing ship on the sea, wind in the pines. Place the main person slightly right of center.",
+   "image": "A lonely Edo-period coastal lookout post on a cliff, a samurai guard s",
+   "chars": [],
+   "label": "ペリーより前"
+  },
+  {
+   "id": "B02",
+   "narration": "1840年、海の向こうの清で、イギリスとのアヘン戦争が始まった。",
+   "image_en": "A Chinese harbor in the 1840s: a British steam warship and sailing warships firing cannons at Chinese wooden junks, thick smoke over the water, seen from far away, no blood.",
+   "image": "A Chinese harbor in the 1840s: a British steam warship and sailing war",
+   "chars": [],
+   "label": "1840年 アヘン戦争"
+  },
+  {
+   "id": "B03",
+   "narration": "鉄の蒸気船が、清の木の船を、次々に打ち破った。",
+   "image_en": "A dark iron paddle steamer attacking old wooden Chinese war junks in a bay, smoke and splashes, seen from far away, no blood.",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/8/89/Destroying_Chinese_war_junks%2C_by_E._Duncan_%281843%29.jpg",
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/8/89/Destroying_Chinese_war_junks%2C_by_E._Duncan_%281843%29.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Destroying_Chinese_war_junks%2C_by_E._Duncan_%281843%29.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/8/89/Destroying_Chinese_war_junks%2C_by_E._Duncan_%281843%29.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/8/89/Destroying_Chinese_war_junks%2C_by_E._Duncan_%281843%29.jpg",
+    "源": "url",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "B04",
+   "narration": "1842年、負けた清は、香港の島をイギリスに渡した。",
+   "image_en": "Edo-period samurai officials kneeling in a dim castle room, reading a long report scroll with no visible writing, faces pale with alarm. Place the main person slightly right of center.",
+   "image": "Edo-period samurai officials kneeling in a dim castle room, reading a ",
+   "chars": [],
+   "label": "1842年 香港"
+  },
+  {
+   "id": "B05",
+   "narration": "1846年には、アメリカの軍艦2隻が浦賀に来て、商いを求めた。",
+   "image_en": "Two large Western sailing warships at anchor at the mouth of a Japanese bay, surrounded by dozens of small Japanese guard boats with plain banners. Faded old-memory colors.",
+   "image": "Two large Western sailing warships at anchor at the mouth of a Japanes",
+   "chars": [],
+   "label": "1846年",
+   "tts_text": "1846年には、アメリカの軍艦2隻がうらがに来て、商いを求めた。"
+  },
+  {
+   "id": "B06",
+   "narration": "幕府は断り、2隻は1週間ほどで帰っていった。",
+   "image_en": "Two Western sailing warships leaving a Japanese bay under a grey sky, small Japanese boats staying behind. Faded old-memory colors.",
+   "image": "Two Western sailing warships leaving a Japanese bay under a grey sky, ",
+   "chars": []
+  },
+  {
+   "id": "B07",
+   "narration": "そして1853年。ペリーが、4隻の艦隊を率いて現れる。",
+   "image_en": "An old Japanese woodblock-style portrait of an American naval commodore with a stern heavy face and dark uniform.",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Japanese_1854_print_Commodore_Perry.jpg",
+   "label": "ペリー",
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Japanese_1854_print_Commodore_Perry.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Japanese_1854_print_Commodore_Perry.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Japanese_1854_print_Commodore_Perry.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Japanese_1854_print_Commodore_Perry.jpg",
+    "源": "url",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "B08",
+   "narration": "大きな2隻は、黒い煙を吐く蒸気船だった。",
+   "image_en": "Two huge black paddle steam warships with tall funnels belching black smoke, sailing into a Japanese bay, tiny Japanese fishing boats in the foreground, low sun.",
+   "image": "Two huge black paddle steam warships with tall funnels belching black ",
+   "chars": [],
+   "label": "蒸気船",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "B08b",
+   "narration": "旗艦はサスケハナ。残る2隻、サラトガとプリマスは帆船だった。",
+   "image_en": "A large Western sailing warship with three masts and furled sails anchored beside a black paddle steamer in a Japanese bay, seen from a small Japanese boat. Faded old-memory colors.",
+   "image": "A large Western sailing warship with three masts and furled sails anch",
+   "chars": []
+  },
+  {
+   "id": "B09",
+   "narration": "1853年7月14日、ペリーは久里浜に上陸し、大統領の手紙を幕府に渡した。",
+   "image_en": "American sailors and officers landing on a sandy Japanese beach lined with plain cloth curtains, samurai in formal dress waiting in rows. Faded old-memory colors.",
+   "image": "American sailors and officers landing on a sandy Japanese beach lined ",
+   "chars": [],
+   "label": "久里浜",
+   "tts_text": "1853年7月14日、ペリーはくりはまに上陸し、大統領の手紙を幕府に渡した。"
+  },
+  {
+   "id": "B10",
+   "narration": "そして、翌年また来ると言い残して、日本を去った。",
+   "image_en": "Four black warships sailing away out of a Japanese bay at sunset, smoke trailing, samurai officials watching from the shore. Faded old-memory colors.",
+   "image": "Four black warships sailing away out of a Japanese bay at sunset, smok",
+   "chars": []
+  },
+  {
+   "id": "B11",
+   "narration": "ここで問題です。2度目に来たペリーが、幕府と会った村はどこでしょう。",
+   "image_en": "A wide quiet Japanese bay in the Edo period seen from a hill, small villages along the shore, distant warships at anchor, calm water.",
+   "image": "A wide quiet Japanese bay in the Edo period seen from a hill, small vi",
+   "chars": [],
+   "label": "問題",
+   "tease": true
+  },
+  {
+   "id": "C01",
+   "chapter": "空っぽの浦賀",
+   "narration": "嘉永6年6月3日、1853年7月8日。この世界の浦賀の沖には、何も来なかった。",
+   "image_en": "Summer morning at the mouth of a Japanese bay with green hills, a completely empty sea under a clear sky, gentle waves, a small guard post on the shore.",
+   "image": "Summer morning at the mouth of a Japanese bay with green hills, a comp",
+   "chars": [],
+   "label": "1853年7月8日",
+   "strong": true,
+   "tts_text": "かえい6年6月3日、1853年7月8日。この世界のうらがの沖には、何も来なかった。"
+  },
+  {
+   "id": "C02",
+   "narration": "見張りの役人は、いつものように、白い帆の漁船を数えていた。",
+   "image_en": "An Edo-period samurai lookout official sitting relaxed at a wooden coastal watch post, fanning himself, looking at small white-sailed fishing boats on a calm sea. Place the main person slightly right of center.",
+   "image": "An Edo-period samurai lookout official sitting relaxed at a wooden coa",
+   "chars": []
+  },
+  {
+   "id": "C03",
+   "narration": "江戸の町も、いつもと同じ夏だった。",
+   "image_en": "A lively Edo street in summer, people with paper fans, a wind-chime seller, merchants and children, relaxed faces, bright sunlight.",
+   "image": "A lively Edo street in summer, people with paper fans, a wind-chime se",
+   "chars": []
+  },
+  {
+   "id": "C04",
+   "narration": "その19日後、12代将軍の家慶が、病で亡くなった。",
+   "image_en": "An old Japanese painted portrait of a shogun seated in formal court robes.",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Tokugawa_Ieyoshi.JPG",
+   "label": "家慶",
+   "tts_text": "その19日後、12代将軍のいえよしが、病で亡くなった。",
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Tokugawa_Ieyoshi.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Tokugawa_Ieyoshi.JPG",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Tokugawa_Ieyoshi.JPG",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Tokugawa_Ieyoshi.JPG",
+    "源": "url",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "C04b",
+   "narration": "家慶は病が重く、外国のことは、老中たちに任せていたという。",
+   "image_en": "A dim quiet sickroom in Edo castle at night, a single paper lantern, attendants kneeling silently outside a closed sliding door. No faces shown.",
+   "image": "A dim quiet sickroom in Edo castle at night, a single paper lantern, a",
+   "chars": [],
+   "tts_text": "いえよしは病が重く、外国のことは、ろうじゅうたちに任せていたという。"
+  },
+  {
+   "id": "C05",
+   "narration": "あとを継いだのは、息子の家定だった。",
+   "image_en": "A young pale shogun seated alone on a raised platform in a vast castle hall, rows of bowing retainers in front of him. Place the main person slightly right of center.",
+   "image": "A young pale shogun seated alone on a raised platform in a vast castle",
+   "chars": [],
+   "tts_text": "あとを継いだのは、息子のいえさだだった。"
+  },
+  {
+   "id": "C06",
+   "narration": "幕府を動かしていたのは、老中の阿部正弘だ。",
+   "image_en": "abe, seated at a low desk in a castle office, looking up thoughtfully, papers with no visible writing beside him. Place the main person slightly right of center.",
+   "image": "abe, seated at a low desk in a castle office, looking up thoughtfully,",
+   "chars": [
+    "abe"
+   ],
+   "label": "老中 阿部正弘",
+   "tts_text": "幕府を動かしていたのは、ろうじゅうのあべまさひろだ。"
+  },
+  {
+   "id": "C07",
+   "narration": "アメリカからの手紙は、届かなかった。",
+   "image_en": "An empty lacquered letter box with its lid open on a tatami floor in a quiet castle room, light from a paper window. No people.",
+   "image": "An empty lacquered letter box with its lid open on a tatami floor in a",
+   "chars": []
+  },
+  {
+   "id": "C08",
+   "narration": "だから阿部は、大名たちに意見を聞くこともなかった。",
+   "image_en": "abe, closing a folding fan calmly and turning away from a row of empty cushions in a large castle hall. Place the main person slightly right of center.",
+   "image": "abe, closing a folding fan calmly and turning away from a row of empty",
+   "chars": [
+    "abe"
+   ],
+   "tts_text": "だからあべは、大名たちに意見を聞くこともなかった。"
+  },
+  {
+   "id": "C09",
+   "narration": "外の国のことは、これまでどおり、幕府が決める。",
+   "image_en": "abe, speaking firmly with a closed fan raised, seated in a castle office. Place the main person slightly right of center.",
+   "image": "abe, speaking firmly with a closed fan raised, seated in a castle offi",
+   "chars": [
+    "abe"
+   ],
+   "voice": "abe"
+  },
+  {
+   "id": "C10",
+   "narration": "大きな船を造るなという、200年あまり前の決まりも、そのまま残った。",
+   "image_en": "A small Edo-period shipyard by the sea where carpenters build only small wooden fishing boats, no large ships anywhere.",
+   "image": "A small Edo-period shipyard by the sea where carpenters build only sma",
+   "chars": [],
+   "label": "大船の禁"
+  },
+  {
+   "id": "C10b",
+   "narration": "この決まりは、3代将軍家光のころ、1635年にできたものだ。",
+   "image_en": "An Edo-period official reading out an order to kneeling ship carpenters in front of a large unfinished wooden hull, the carpenters lowering their tools. Faded old-memory colors.",
+   "image": "An Edo-period official reading out an order to kneeling ship carpente",
+   "chars": [],
+   "label": "1635年",
+   "tts_text": "この決まりは、3代将軍いえみつのころ、1635年にできたものだ。"
+  },
+  {
+   "id": "C11",
+   "narration": "江戸の海の奥、横浜村の浜では、漁師が網を干していた。",
+   "image_en": "Bright summer morning, 1853. The small beach of Yokohama village seen from a low sand dune: a curved sandy shore, a row of a dozen thatched fishermen's huts on the left, wooden fishing boats pulled up on the sand, bamboo racks of drying fishing nets in the foreground, a calm open bay on the right, a low green hill at the far end. ryoshi is hanging a net on the bamboo rack, the bay is empty. Place the main person slightly right of center.",
+   "image": "Bright summer morning, 1853. The small beach of Yokohama village seen ",
+   "chars": [
+    "ryoshi"
+   ],
+   "label": "横浜村",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "C12",
+   "narration": "実際の歴史では、阿部はアメリカの手紙を訳させ、大名たちに見せて意見を求めた。",
+   "image_en": "Many Edo-period feudal lords in formal kamishimo seated in rows in a castle hall, each reading a copied letter with no visible writing, worried faces. Faded old-memory colors.",
+   "image": "Many Edo-period feudal lords in formal kamishimo seated in rows in a c",
+   "chars": [],
+   "tts_text": "実際の歴史では、あべはアメリカの手紙を訳させ、大名たちに見せて意見を求めた。"
+  },
+  {
+   "id": "D01",
+   "chapter": "長崎のロシア船",
+   "narration": "その翌月。長崎の港に、ロシアの軍艦が入ってきた。",
+   "image_en": "A Russian sailing frigate with a plain white and blue flag entering a green mountain-ringed Japanese harbor in summer, many small Japanese guard boats around it.",
+   "image": "A Russian sailing frigate with a plain white and blue flag entering a ",
+   "chars": [],
+   "label": "1853年8月 長崎",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "D02",
+   "narration": "率いていたのは、ロシアの提督プチャーチン。",
+   "image_en": "An old portrait of a 19th-century Russian admiral with grey sideburns in a dark naval uniform.",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Putyatin.jpg",
+   "label": "プチャーチン",
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Putyatin.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Putyatin.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Putyatin.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Putyatin.jpg",
+    "源": "url",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "D03",
+   "narration": "手には、国の境を決め、国を開いてほしいという国書があった。",
+   "image_en": "putyatin, standing on the deck of a sailing warship holding a sealed letter case, looking toward the Japanese shore with determination. Place the main person slightly right of center.",
+   "image": "putyatin, standing on the deck of a sailing warship holding a sealed l",
+   "chars": [
+    "putyatin"
+   ]
+  },
+  {
+   "id": "D04",
+   "narration": "長崎は、それまでも外国の船を迎えてきた、日本でただ1つの港だ。",
+   "image_en": "A wide old Japanese painting of a busy harbor surrounded by mountains, with a small fan-shaped island and foreign sailing ships at anchor.",
+   "image": "A wide old Japanese painting of a busy harbor surrounded by mountains,",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Nagasaki_Harbour_%28c1833-6%29%2C_by_Kawahara_Keiga.jpg",
+   "chars": []
+  },
+  {
+   "id": "D05",
+   "narration": "船には、のちにロシアの作家となるゴンチャロフも乗っていた。",
+   "image_en": "A Russian man in a 19th-century civilian frock coat writing in a notebook at a small desk inside a ship cabin, a round window showing a Japanese harbor. Place the main person slightly right of center.",
+   "image": "A Russian man in a 19th-century civilian frock coat writing in a noteb",
+   "chars": [],
+   "label": "ゴンチャロフ"
+  },
+  {
+   "id": "D06",
+   "narration": "この世界の幕府は、少しも慌てなかった。",
+   "image_en": "abe, reading a report calmly and sipping tea in a quiet castle room, relaxed posture. Place the main person slightly right of center.",
+   "image": "abe, reading a report calmly and sipping tea in a quiet castle room, r",
+   "chars": [
+    "abe"
+   ]
+  },
+  {
+   "id": "D07",
+   "narration": "長崎で待たせよ。返事は、急がぬ。",
+   "same_as": "D06",
+   "voice": "abe",
+   "chars": []
+  },
+  {
+   "id": "D08",
+   "narration": "江戸の海に、黒船はいない。この世界の幕府には、急ぐ理由が無かった。",
+   "image_en": "The calm Edo bay seen from a hill on a clear autumn day, only small fishing boats and cargo boats on the water, no warships.",
+   "image": "The calm Edo bay seen from a hill on a clear autumn day, only small fi",
+   "chars": []
+  },
+  {
+   "id": "D09",
+   "narration": "プチャーチンは待ち続けた。3か月たっても、返事は1つも来ない。",
+   "image_en": "putyatin, standing alone on a cold ship deck in winter at a harbor, breath visible, looking at the silent shore with folded arms. Place the main person slightly right of center.",
+   "image": "putyatin, standing alone on a cold ship deck in winter at a harbor, br",
+   "chars": [
+    "putyatin"
+   ]
+  },
+  {
+   "id": "D10",
+   "narration": "返事は、まだか。",
+   "same_as": "D09",
+   "voice": "putyatin",
+   "chars": []
+  },
+  {
+   "id": "D11",
+   "narration": "そのころロシアは、クリミア戦争で、トルコと戦い始めていた。",
+   "image_en": "Sailing warships firing cannons at each other on a distant grey sea, heavy gunsmoke, seen from far away, no blood. Faded old-memory colors.",
+   "image": "Sailing warships firing cannons at each other on a distant grey sea, h",
+   "chars": [],
+   "label": "クリミア戦争"
+  },
+  {
+   "id": "D12",
+   "narration": "手紙の返事をもらわないまま、ロシアの船は長崎を離れた。",
+   "image_en": "A Russian sailing frigate leaving a mountain-ringed Japanese harbor in winter, sails filling with wind, Japanese guard boats staying behind.",
+   "image": "A Russian sailing frigate leaving a mountain-ringed Japanese harbor in",
+   "chars": []
+  },
+  {
+   "id": "E01",
+   "chapter": "長崎だけの扉",
+   "narration": "1854年の秋。長崎に、今度はイギリスの艦隊が現れた。",
+   "image_en": "Several British steam and sailing warships with plain red flags entering a mountain-ringed Japanese harbor in autumn, smoke from the funnels.",
+   "image": "Several British steam and sailing warships with plain red flags enteri",
+   "chars": [],
+   "label": "1854年 イギリス艦隊",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "E02",
+   "narration": "率いるのはスターリング。敵になったロシアの船を、追ってきたのだ。",
+   "image_en": "A British admiral with white side whiskers in a dark naval uniform studying a sea chart on a ship's table with officers. Place the main person slightly right of center.",
+   "image": "A British admiral with white side whiskers in a dark naval uniform stu",
+   "chars": [],
+   "label": "スターリング"
+  },
+  {
+   "id": "E02b",
+   "narration": "このときロシアとイギリスは、クリミア戦争で敵どうしだった。",
+   "image_en": "A British warship and a Russian warship far apart on a grey sea, gunports open, tense calm before a fight, seen from far away. Faded old-memory colors.",
+   "image": "A British warship and a Russian warship far apart on a grey sea, gunpo",
+   "chars": []
+  },
+  {
+   "id": "E03",
+   "narration": "スターリングは、水や食べ物を受け取れる港を求めた。",
+   "image_en": "Japanese officials in kamishimo and British naval officers in a harbor office, a translator between them, papers with no visible writing.",
+   "image": "Japanese officials in kamishimo and British naval officers in a harbor",
+   "chars": []
+  },
+  {
+   "id": "E04",
+   "narration": "この世界には、先にアメリカと結んだ約束が無い。",
+   "image_en": "A wooden table in an Edo office with an empty space where a treaty should be, only an ink stone and a brush, quiet light. No people.",
+   "image": "A wooden table in an Edo office with an empty space where a treaty sho",
+   "chars": []
+  },
+  {
+   "id": "E05",
+   "narration": "幕府が許したのは、長崎の港だけだった。",
+   "image_en": "A Japanese official in formal dress handing a folded paper to a British officer on the stone pier of a mountain-ringed harbor, warships behind. Place the main person slightly right of center.",
+   "image": "A Japanese official in formal dress handing a folded paper to a Britis",
+   "chars": [],
+   "label": "長崎だけ",
+   "strong": true
+  },
+  {
+   "id": "E06",
+   "narration": "次の年、ロシアのプチャーチンも、また長崎へやってきた。",
+   "image_en": "putyatin, stepping onto a stone pier in a mountain-ringed Japanese harbor, Japanese officials bowing to receive him. Place the main person slightly right of center.",
+   "image": "putyatin, stepping onto a stone pier in a mountain-ringed Japanese har",
+   "chars": [
+    "putyatin"
+   ]
+  },
+  {
+   "id": "E07",
+   "narration": "ロシアとの約束も長崎で結ばれた。開く港は、やはり長崎だけ。",
+   "image_en": "putyatin, and Japanese officials in kamishimo seated across a low table in a Japanese hall, signing papers with no visible writing. Place the main person slightly right of center.",
+   "image": "putyatin, and Japanese officials in kamishimo seated across a low tabl",
+   "chars": [
+    "putyatin"
+   ]
+  },
+  {
+   "id": "E07b",
+   "narration": "北の島々の境は、択捉島と得撫島の間に引かれた。",
+   "image_en": "A cold northern sea with two rugged snowy islands separated by a wide strait, seen from a ship, grey clouds. No people.",
+   "image": "A cold northern sea with two rugged snowy islands separated by a wide ",
+   "chars": [],
+   "label": "択捉と得撫の間",
+   "tts_text": "北の島々の境は、えとろふとうとうるっぷとうの間に引かれた。"
+  },
+  {
+   "id": "E08",
+   "narration": "北の箱館の港も、伊豆の下田の港も、閉じたままだった。",
+   "image_en": "A quiet northern Japanese harbor town at the foot of a mountain, only small fishing boats in the bay, no foreign ships, cool grey sky.",
+   "image": "A quiet northern Japanese harbor town at the foot of a mountain, only ",
+   "chars": [],
+   "tts_text": "北のはこだての港も、伊豆の下田の港も、閉じたままだった。"
+  },
+  {
+   "id": "E09",
+   "narration": "1854年の春。横浜村の浜では、この年も、網が干されていた。",
+   "image_en": "Spring afternoon, 1854. The small beach of Yokohama village seen from a low sand dune: a curved sandy shore, a row of a dozen thatched fishermen's huts on the left, wooden fishing boats pulled up on the sand, bamboo racks of drying fishing nets in the foreground, a calm open bay on the right, a low green hill at the far end. ryoshi is mending a net sitting on the sand, no buildings except the huts, the bay is empty. Place the main person slightly right of center.",
+   "image": "Spring afternoon, 1854. The small beach of Yokohama village seen from ",
+   "chars": [
+    "ryoshi"
+   ],
+   "label": "1854年 横浜村"
+  },
+  {
+   "id": "E10",
+   "narration": "実際の歴史では、この年のペリーとの約束で、箱館の港が開かれている。",
+   "image_en": "An old lithograph of American officers and Japanese officials meeting in a Japanese room.",
+   "image": "An old lithograph of American officers and Japanese officials meeting ",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Hakodadi_Conference_Room_by_W._Heine_and_the_Sarony_Lithography_Company%2C_1856%2C_lithograph_with_tintstone_on_paper%2C_from_the_National_Portrait_Gallery_-_NPG-S-NPG_86_80.jpg",
+   "tts_text": "実際の歴史では、この年のペリーとの約束で、はこだての港が開かれている。",
+   "chars": []
+  },
+  {
+   "id": "F01",
+   "chapter": "雪の桜田門",
+   "narration": "1856年の夏。伊豆の下田の港に、星の旗の船は来なかった。",
+   "image_en": "A small Japanese harbor town on a rocky peninsula in summer, a temple on the hill, an empty harbor with only fishing boats.",
+   "image": "A small Japanese harbor town on a rocky peninsula in summer, a temple ",
+   "chars": [],
+   "label": "1856年 下田"
+  },
+  {
+   "id": "F02",
+   "narration": "アメリカの役人を下田に置く、という約束が無いからだ。",
+   "image_en": "A quiet Japanese temple by the sea with an empty courtyard and a closed gate, summer light. No people.",
+   "image": "A quiet Japanese temple by the sea with an empty courtyard and a close",
+   "chars": []
+  },
+  {
+   "id": "F03",
+   "narration": "1858年、井伊直弼が、幕府の大老になった。",
+   "image_en": "ii, seated on a raised dais in a grand castle hall as officials bow low before him. Place the main person slightly right of center.",
+   "image": "ii, seated on a raised dais in a grand castle hall as officials bow lo",
+   "chars": [
+    "ii"
+   ],
+   "label": "大老 井伊直弼",
+   "tts_text": "1858年、いいなおすけが、幕府のたいろうになった。"
+  },
+  {
+   "id": "F04",
+   "narration": "この世界の井伊には、外国と結ぶ急ぎの約束が無い。",
+   "image_en": "ii, writing calmly with a brush at a desk in a quiet room, a garden visible outside. Place the main person slightly right of center.",
+   "image": "ii, writing calmly with a brush at a desk in a quiet room, a garden vi",
+   "chars": [
+    "ii"
+   ],
+   "tts_text": "この世界のいいには、外国と結ぶ急ぎの約束が無い。"
+  },
+  {
+   "id": "F05",
+   "narration": "外の国のことは、ゆっくり決めればよい。",
+   "same_as": "F04",
+   "voice": "ii",
+   "chars": []
+  },
+  {
+   "id": "F06",
+   "narration": "天皇の許しを待たずに、約束の判を押すことも無かった。",
+   "image_en": "An unused official seal resting in its open wooden case beside a blank sheet of paper on a lacquered desk. No people.",
+   "image": "An unused official seal resting in its open wooden case beside a blank",
+   "chars": []
+  },
+  {
+   "id": "F07",
+   "narration": "幕府を責める大きな声も、上がらなかった。",
+   "image_en": "A peaceful Kyoto street at evening, samurai and townspeople walking calmly, no gatherings and no banners.",
+   "image": "A peaceful Kyoto street at evening, samurai and townspeople walking ca",
+   "chars": []
+  },
+  {
+   "id": "F08",
+   "narration": "1860年、安政7年3月3日。江戸は、季節外れの大雪だった。",
+   "image_en": "Heavy snow falling over Edo castle stone walls and a large castle gate in the early morning, white roofs, a quiet moat.",
+   "image": "Heavy snow falling over Edo castle stone walls and a large castle gate",
+   "chars": [],
+   "label": "1860年 大雪の朝",
+   "anim": "kling",
+   "tts_text": "1860年、あんせい7年3月3日。江戸は、季節外れの大雪だった。",
+   "motion": true
+  },
+  {
+   "id": "F09",
+   "narration": "井伊の行列は、雪の中を、桜田門へ向かった。",
+   "image_en": "ii, riding in a palanquin with its window open, in a long procession of retainers in straw raincoats walking through snow toward a castle gate. Place the main person slightly right of center.",
+   "image": "ii, riding in a palanquin with its window open, in a long procession o",
+   "chars": [
+    "ii"
+   ],
+   "tts_text": "いいの行列は、雪の中を、さくらだもんへ向かった。"
+  },
+  {
+   "id": "F10",
+   "narration": "よう積もったな。",
+   "image_en": "ii, looking out of a palanquin window at the falling snow with a faint calm smile. Place the main person slightly right of center.",
+   "image": "ii, looking out of a palanquin window at the falling snow with a faint",
+   "chars": [
+    "ii"
+   ],
+   "voice": "ii"
+  },
+  {
+   "id": "F11",
+   "narration": "行列は何事もなく、雪の桜田門の中へ消えていった。",
+   "image_en": "A long samurai procession calmly passing through a great castle gate in the snow, seen from behind, footprints in the snow, peaceful.",
+   "image": "A long samurai procession calmly passing through a great castle gate i",
+   "chars": [],
+   "tts_text": "行列は何事もなく、雪のさくらだもんの中へ消えていった。"
+  },
+  {
+   "id": "F12",
+   "narration": "実際の歴史では、この朝、井伊は桜田門の外で襲われ、命を落とした。",
+   "image_en": "An old Japanese painted portrait of a feudal lord in formal robes.",
+   "image": "An old Japanese painted portrait of a feudal lord in formal robes.",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ii_Naosuke_Portrait_by_Ii_Naoyasu.jpg",
+   "tts_text": "実際の歴史では、この朝、いいはさくらだもんの外で襲われ、命を落とした。",
+   "chars": []
+  },
+  {
+   "id": "F13",
+   "narration": "ここまで見てくださって、ありがとうございます。このチャンネルでは、毎回1つだけ歴史を変えてみています。よければ、チャンネル登録で応援してください。",
+   "same_as": "A01",
+   "label": "チャンネル登録",
+   "chars": []
+  },
+  {
+   "id": "G01",
+   "chapter": "対馬の軍艦",
+   "narration": "1861年の春。九州の北の島、対馬に、ロシアの軍艦がやってきた。",
+   "image_en": "A single Russian steam warship entering a deep quiet inlet surrounded by forested hills on a Japanese island, grey winter sky.",
+   "image": "A single Russian steam warship entering a deep quiet inlet surrounded ",
+   "chars": [],
+   "label": "1861年 対馬",
+   "anim": "kling",
+   "tts_text": "1861年の春。九州の北の島、つしまに、ロシアの軍艦がやってきた。",
+   "motion": true
+  },
+  {
+   "id": "G02",
+   "narration": "船を直すため、と言って湾に入り、そのまま居座った。",
+   "image_en": "A Russian warship anchored in a narrow island inlet, sailors repairing the hull from small boats, plain flags.",
+   "image": "A Russian warship anchored in a narrow island inlet, sailors repairing",
+   "chars": []
+  },
+  {
+   "id": "G03",
+   "narration": "岸では、ロシアの兵が、建物を建て始めた。",
+   "image_en": "Russian sailors building a wooden barrack on the shore of a Japanese island inlet, stacked timber, the warship behind.",
+   "image": "Russian sailors building a wooden barrack on the shore of a Japanese i",
+   "chars": []
+  },
+  {
+   "id": "G03b",
+   "narration": "艦長は、島の土地を貸してほしい、とまで言い出した。",
+   "image_en": "A Russian naval captain in a dark coat speaking firmly to stunned Japanese island officials in a plain wooden room, a translator kneeling between them. Place the main person slightly right of center.",
+   "image": "A Russian naval captain in a dark coat speaking firmly to stunned Japa",
+   "chars": []
+  },
+  {
+   "id": "G04",
+   "narration": "島の人たちは、浜から遠巻きに見ているしかなかった。",
+   "image_en": "Japanese island villagers in plain kimono standing far back on a pebble beach, watching foreign sailors building on the shore, worried faces.",
+   "image": "Japanese island villagers in plain kimono standing far back on a pebbl",
+   "chars": []
+  },
+  {
+   "id": "G04b",
+   "narration": "もみ合いの中で、島の人が1人亡くなったと伝わる。",
+   "image_en": "A small simple wooden grave marker with a single wildflower on a quiet hillside above a grey inlet, solemn. No people.",
+   "image": "A small simple wooden grave marker with a single wildflower on a quiet",
+   "chars": []
+  },
+  {
+   "id": "G05",
+   "narration": "幕府は出ていくよう求めた。だが、軍艦は何か月たっても動かない。",
+   "image_en": "A Japanese official in formal dress on a small boat beside the tall dark hull of a warship, shouting up, sailors looking down without moving. Place the main person slightly right of center.",
+   "image": "A Japanese official in formal dress on a small boat beside the tall da",
+   "chars": []
+  },
+  {
+   "id": "G06",
+   "narration": "この世界の日本には、大きな船が1隻も無い。",
+   "image_en": "An empty Japanese harbor with only tiny wooden fishing boats, a group of samurai standing helplessly on the pier.",
+   "image": "An empty Japanese harbor with only tiny wooden fishing boats, a group ",
+   "chars": []
+  },
+  {
+   "id": "G07",
+   "narration": "大きな船を造るな、という決まりが、まだ生きていたからだ。",
+   "same_as": "C10",
+   "chars": []
+  },
+  {
+   "id": "G08",
+   "narration": "追い払う船も、大砲を積んだ船も、どこにも無かった。",
+   "image_en": "A small old Japanese coastal cannon on a stone wall facing the sea, rusted and unmanned, seen from behind, a warship far away in the inlet.",
+   "image": "A small old Japanese coastal cannon on a stone wall facing the sea, ru",
+   "chars": []
+  },
+  {
+   "id": "G09",
+   "narration": "対馬の湾には、ロシアの旗だけが揺れていた。",
+   "image_en": "A plain white and blue naval flag fluttering at the stern of a warship in a silent forested inlet at dusk, Japanese villagers tiny on the far shore.",
+   "image": "A plain white and blue naval flag fluttering at the stern of a warship",
+   "chars": [],
+   "label": "ロシアの旗",
+   "strong": true,
+   "tts_text": "つしまの湾には、ロシアの旗だけが揺れていた。"
+  },
+  {
+   "id": "G10",
+   "narration": "実際の歴史では、イギリスの軍艦2隻が来て抗議し、ロシアの船は半年ほどで去った。",
+   "image_en": "Two British warships entering an island inlet while a Russian warship raises its anchor, grey sea. Faded old-memory colors.",
+   "image": "Two British warships entering an island inlet while a Russian warship ",
+   "chars": []
+  },
+  {
+   "id": "H01",
+   "chapter": "30年後の横浜",
+   "narration": "さっきの問題。2度目のペリーが幕府と会ったのは、横浜村だった。",
+   "image_en": "Edo-period officials and American officers arriving at a temporary wooden reception hall on a sandy village beach, warships in the bay. Faded old-memory colors.",
+   "image": "Edo-period officials and American officers arriving at a temporary woo",
+   "chars": [],
+   "label": "答え：横浜村",
+   "strong": true,
+   "payoff": true
+  },
+  {
+   "id": "H01b",
+   "narration": "このときペリーたちは、横浜村の名主、石川家も訪ねている。",
+   "image_en": "American naval officers in dark uniforms bowing at the gate of a large thatched village headman's farmhouse, the headman's family greeting them politely. Faded old-memory colors.",
+   "image": "American naval officers in dark uniforms bowing at the gate of a large",
+   "chars": [],
+   "label": "名主 石川家"
+  },
+  {
+   "id": "H02",
+   "narration": "それが縁で、1859年、横浜は外国に開く港に選ばれた。",
+   "image_en": "Workers building wooden piers and long warehouses on a beach in 1859, foreign sailing ships arriving, busy scene. Faded old-memory colors.",
+   "image": "Workers building wooden piers and long warehouses on a beach in 1859, ",
+   "chars": [],
+   "label": "1859年 開港"
+  },
+  {
+   "id": "H03",
+   "narration": "だが、この世界には、その話し合いが無い。",
+   "image_en": "A sandy village beach where the reception hall would have stood, only drifting sand and an old wooden boat, quiet. No people.",
+   "image": "A sandy village beach where the reception hall would have stood, only ",
+   "chars": []
+  },
+  {
+   "id": "H04",
+   "narration": "1859年。この世界の横浜村は、まだ漁師の村だ。",
+   "image_en": "Summer morning, 1859. The small beach of Yokohama village seen from a low sand dune: a curved sandy shore, a row of a dozen thatched fishermen's huts on the left, wooden fishing boats pulled up on the sand, bamboo racks of drying fishing nets in the foreground, a calm open bay on the right, a low green hill at the far end. ryoshi is pushing a wooden fishing boat into the water, the bay is empty, no piers. Place the main person slightly right of center.",
+   "image": "Summer morning, 1859. The small beach of Yokohama village seen from a ",
+   "chars": [
+    "ryoshi"
+   ],
+   "label": "1859年 横浜村"
+  },
+  {
+   "id": "H05",
+   "narration": "この秋も、よう獲れるぞ。",
+   "image_en": "ryoshi, grinning and holding up a basket full of shining sardines in a small boat. Place the main person slightly right of center.",
+   "image": "ryoshi, grinning and holding up a basket full of shining sardines in a",
+   "chars": [
+    "ryoshi"
+   ],
+   "voice": "ryoshi"
+  },
+  {
+   "id": "H06",
+   "narration": "そして1889年。ペリーが来るはずだった夏から、36年。",
+   "image_en": "Evening light over a coastal hill with old pine trees, the sea below, a timeless quiet view.",
+   "image": "Evening light over a coastal hill with old pine trees, the sea below, ",
+   "chars": [],
+   "label": "1889年"
+  },
+  {
+   "id": "H07",
+   "narration": "横浜の浜には、網が干してあるだけだった。",
+   "image_en": "Golden sunset, 1889. The small beach of Yokohama village seen from a low sand dune: a curved sandy shore, a row of a dozen thatched fishermen's huts on the left, wooden fishing boats pulled up on the sand, bamboo racks of drying fishing nets in the foreground, a calm open bay on the right, a low green hill at the far end. An old fisherman with grey hair and his small grandson are folding a dried net together; the bay is completely empty, with no port, no piers and no ships. Place the main person slightly right of center.",
+   "image": "Golden sunset, 1889. The small beach of Yokohama village seen from a l",
+   "chars": [],
+   "label": "網が干してあるだけ",
+   "strong": true,
+   "highlight": [
+    "網が干してあるだけ"
+   ],
+   "anim": "kling",
+   "peak": true,
+   "motion": true
+  },
+  {
+   "id": "H08",
+   "narration": "港も、外国の商館も、レンガの建物も無い。あるのは、かやぶきの小屋だけ。",
+   "image_en": "A sandy path through a few thatched fishermen's huts and vegetable fields near the sea, no brick buildings and no warehouses, quiet evening.",
+   "image": "A sandy path through a few thatched fishermen's huts and vegetable fie",
+   "chars": []
+  },
+  {
+   "id": "H09",
+   "narration": "沖を通る大きな外国の船は、どれも長崎を目指していた。",
+   "image_en": "A large foreign steamship passing far out at sea beyond a quiet village beach, heading west at dusk.",
+   "image": "A large foreign steamship passing far out at sea beyond a quiet villag",
+   "chars": []
+  },
+  {
+   "id": "H10",
+   "narration": "実際の歴史では、開港から30年で、横浜は人口11万人をこえる町になったとされる。",
+   "image_en": "A wide old Japanese woodblock panorama of a great port with many foreign ships and Western buildings.",
+   "image": "A wide old Japanese woodblock panorama of a great port with many forei",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/5/54/Sadahide_Hashimoto_-_%E5%A4%A7%E6%B8%AF%E6%A9%AB%E6%BF%B1%E4%B9%8B%E5%9C%96_-_View_of_the_Great_Port_of_Yokohama_%281868%29.jpg",
+   "label": "11万人",
+   "chars": []
+  },
+  {
+   "id": "I01",
+   "chapter": "今の日本に無い物",
+   "narration": "この世界の今の日本には、無い物がいくつもある。",
+   "image_en": "A quiet present-day Japanese seaside town in the morning, small houses, a harbor with a few fishing boats, no big port.",
+   "image": "A quiet present-day Japanese seaside town in the morning, small houses",
+   "chars": []
+  },
+  {
+   "id": "I02",
+   "narration": "この世界の久里浜の浜には、ペリー上陸の碑が無い。",
+   "image_en": "A wide sandy beach in a present-day Japanese seaside town, an open grassy park with no monument, gentle waves.",
+   "image": "A wide sandy beach in a present-day Japanese seaside town, an open gra",
+   "chars": [],
+   "label": "久里浜",
+   "tts_text": "この世界のくりはまの浜には、ペリー上陸の碑が無い。"
+  },
+  {
+   "id": "I03",
+   "narration": "碑が立つはずの場所で、子どもたちが貝を拾っている。",
+   "image_en": "Present-day Japanese children collecting shells on a sandy beach in the morning, laughing, a calm sea.",
+   "image": "Present-day Japanese children collecting shells on a sandy beach in th",
+   "chars": []
+  },
+  {
+   "id": "I04",
+   "narration": "下田の玉泉寺にも、アメリカの最初の領事館は置かれなかった。",
+   "image_en": "A small old Japanese temple surrounded by trees near the sea, a quiet stone path, morning light. No people.",
+   "image": "A small old Japanese temple surrounded by trees near the sea, a quiet ",
+   "chars": [],
+   "label": "玉泉寺",
+   "tts_text": "下田のぎょくせんじにも、アメリカの最初の領事館は置かれなかった。"
+  },
+  {
+   "id": "I05",
+   "narration": "波の音が聞こえる、ただの静かな寺のままだ。",
+   "same_as": "I04",
+   "chars": []
+  },
+  {
+   "id": "I06",
+   "narration": "横浜の6月2日も、港が開いた日を祝う日にはならなかった。",
+   "image_en": "Present-day small fishing boats leaving a modest harbor at dawn, fishermen in work clothes, no ceremony and no flags.",
+   "image": "Present-day small fishing boats leaving a modest harbor at dawn, fishe",
+   "chars": [],
+   "label": "6月2日"
+  },
+  {
+   "id": "I07",
+   "narration": "その代わり、この世界の長崎は、ずっと日本の玄関だった。",
+   "image_en": "A wide view of a mountain-ringed Japanese harbor with Western ships and Japanese ships side by side, lively docks, 19th century, bright day.",
+   "image": "A wide view of a mountain-ringed Japanese harbor with Western ships an",
+   "chars": []
+  },
+  {
+   "id": "I08",
+   "narration": "長崎の港には、ロシアとイギリスの船が、何隻も並んだ。",
+   "image_en": "Many Russian and British steamships and sailing ships anchored together in a mountain-ringed Japanese harbor, plain flags, smoke rising, sunset.",
+   "image": "Many Russian and British steamships and sailing ships anchored togethe",
+   "chars": [],
+   "label": "長崎が玄関",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "J01",
+   "chapter": "2つの日本",
+   "narration": "変えたのは、1853年の夏、ペリーの艦隊が来なかったことだけ。",
+   "same_as": "A04",
+   "chars": []
+  },
+  {
+   "id": "J02",
+   "narration": "網を干したままの横浜の浜。この世界の日本は、ここで2つに分かれる。",
+   "same_as": "H07",
+   "chars": []
+  },
+  {
+   "id": "J03",
+   "narration": "良い未来。横浜に外国人の町が無く、1862年の生麦事件は起きなかった。",
+   "image_en": "A peaceful country road along the sea lined with pines, a daimyo procession passing quietly, villagers bowing, no foreigners. Faded old-memory colors.",
+   "image": "A peaceful country road along the sea lined with pines, a daimyo proce",
+   "chars": [],
+   "label": "良い未来",
+   "tts_text": "良い未来。横浜に外国人の町が無く、1862年のなまむぎ事件は起きなかった。"
+  },
+  {
+   "id": "J04",
+   "narration": "翌年、鹿児島の町が、イギリスの艦隊に撃たれることも無かった。",
+   "image_en": "A peaceful Kagoshima bay town with a large smoking volcano across the water, fishing boats, warm sunny afternoon, no warships.",
+   "image": "A peaceful Kagoshima bay town with a large smoking volcano across the ",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "J05",
+   "narration": "悪い未来。1861年、対馬に来たロシアの軍艦は、帰らなかった。",
+   "image_en": "A forested island inlet with a Russian warship still at anchor and finished wooden barracks on the shore, cold grey morning.",
+   "image": "A forested island inlet with a Russian warship still at anchor and fin",
+   "chars": [],
+   "label": "悪い未来",
+   "strong": true,
+   "tts_text": "悪い未来。1861年、つしまに来たロシアの軍艦は、帰らなかった。"
+  },
+  {
+   "id": "J06",
+   "narration": "対馬の湾には、ロシアの旗が立ち続けた。",
+   "same_as": "G09",
+   "tts_text": "つしまの湾には、ロシアの旗が立ち続けた。",
+   "chars": []
+  },
+  {
+   "id": "J07",
+   "narration": "あなたは、どっちの日本になったと思いますか。",
+   "image_en": "Twilight over the small beach of Yokohama village seen from a low sand dune: a curved sandy shore, a row of a dozen thatched fishermen's huts on the left, wooden fishing boats pulled up on the sand, bamboo racks of drying fishing nets in the foreground, a calm open bay on the right, a low green hill at the far end. The empty bay glows, a single lantern in a hut, quiet and open-ended.",
+   "image": "Twilight over the small beach of Yokohama village seen from a low sand",
+   "chars": [],
+   "label": "どっちの日本？"
+  },
+  {
+   "id": "J08",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えてください。",
+   "same_as": "A06",
+   "chars": []
+  },
+  {
+   "id": "J09",
+   "narration": "それでは、また次の世界線で。",
+   "same_as": "J07",
+   "chars": []
+  }
+ ],
+ "tempo": 1.15,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}

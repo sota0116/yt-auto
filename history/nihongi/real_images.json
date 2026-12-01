@@ -1273,5 +1273,53 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-01",
+  "回": "L113_w003",
+  "カット": "B03",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/8/89/Destroying_Chinese_war_junks%2C_by_E._Duncan_%281843%29.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Destroying_Chinese_war_junks%2C_by_E._Duncan_%281843%29.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/8/89/Destroying_Chinese_war_junks%2C_by_E._Duncan_%281843%29.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/8/89/Destroying_Chinese_war_junks%2C_by_E._Duncan_%281843%29.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-01",
+  "回": "L113_w003",
+  "カット": "B07",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Japanese_1854_print_Commodore_Perry.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Japanese_1854_print_Commodore_Perry.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Japanese_1854_print_Commodore_Perry.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Japanese_1854_print_Commodore_Perry.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-01",
+  "回": "L113_w003",
+  "カット": "C04",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Tokugawa_Ieyoshi.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Tokugawa_Ieyoshi.JPG",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Tokugawa_Ieyoshi.JPG",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Tokugawa_Ieyoshi.JPG",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-01",
+  "回": "L113_w003",
+  "カット": "D02",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Putyatin.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Putyatin.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Putyatin.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Putyatin.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
  }
 ]
