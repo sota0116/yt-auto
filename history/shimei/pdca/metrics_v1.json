@@ -1772,5 +1772,182 @@
    "2026-11-27",
    "2026-11-28"
   ]
+ },
+ {
+  "at": "2026-12-02T01:33:22+09:00",
+  "source": "api",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "5LYj5g-IE-4",
+  "title": "【実話】船が9隻そばを通っても気づかれなかった…直径1.8mのゴムいかだで大西洋を漂った男の結末",
+  "format": "long",
+  "publish_at": "2026-11-28T20:00:22+09:00",
+  "hours": 77.6,
+  "ana_window": [
+   "2026-11-28",
+   "2026-11-29"
+  ],
+  "views": 132,
+  "likes": 3,
+  "comments": 0,
+  "duration_sec": 453,
+  "ana_views": 104,
+  "engaged_views": 90,
+  "avg_view_pct": 41.36,
+  "avg_view_sec": 187,
+  "subs_gained": 0,
+  "keep_30s": 0.633
+ },
+ {
+  "at": "2026-12-02T01:33:22+09:00",
+  "source": "api",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "HW6EnUv63kY",
+  "title": "漂流した男は、海の水から飲み水を作った #実話 #サバイバル",
+  "format": "short",
+  "publish_at": "2026-11-28T12:00:29+09:00",
+  "hours": 85.5,
+  "ana_window": [
+   "2026-11-28",
+   "2026-11-29"
+  ],
+  "views": 1068,
+  "likes": 17,
+  "comments": 0,
+  "duration_sec": 42,
+  "ana_views": 30,
+  "engaged_views": 12,
+  "avg_view_pct": 555.67,
+  "avg_view_sec": 233,
+  "subs_gained": 0
+ },
+ {
+  "at": "2026-12-02T01:33:22+09:00",
+  "source": "api",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "_DwGTb-6W-E",
+  "title": "【実話】CIAに5回も無視されたソ連の技術者が、たった1台のカメラで国の秘密を撮り続けた結末",
+  "format": "long",
+  "publish_at": "2026-11-24T20:00:01+09:00",
+  "hours": 173.6,
+  "ana_window": [
+   "2026-11-24",
+   "2026-11-30"
+  ],
+  "views": 347,
+  "likes": 2,
+  "comments": 0,
+  "duration_sec": 446,
+  "ana_views": 347,
+  "engaged_views": 85,
+  "avg_view_pct": 35.13,
+  "avg_view_sec": 156,
+  "subs_gained": 2,
+  "keep_30s": 0.518
+ },
+ {
+  "at": "2026-12-02T01:33:22+09:00",
+  "source": "api",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "h7Nx4snPh_c",
+  "title": "CIAがスパイ志願の手紙を5回も無視した理由 #実話 #スパイ",
+  "format": "short",
+  "publish_at": "2026-11-24T12:00:04+09:00",
+  "hours": 181.6,
+  "ana_window": [
+   "2026-11-24",
+   "2026-11-30"
+  ],
+  "views": 129,
+  "likes": 2,
+  "comments": 0,
+  "duration_sec": 45,
+  "ana_views": 99,
+  "engaged_views": 42,
+  "avg_view_pct": 51.85999999999999,
+  "avg_view_sec": 23,
+  "subs_gained": 0
+ },
+ {
+  "at": "2026-12-02T01:33:22+09:00",
+  "source": "api",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "D1m6LaDo1dg",
+  "title": "アメリカのマックのコーラは、届き方がちがう #雑学 #コーラ",
+  "format": "short",
+  "publish_at": "2026-11-23T19:00:31+09:00",
+  "hours": 198.5,
+  "ana_window": [
+   "2026-11-23",
+   "2026-11-29"
+  ],
+  "views": 1370,
+  "likes": 3,
+  "comments": 0,
+  "duration_sec": 42,
+  "ana_views": 1370,
+  "engaged_views": 741,
+  "avg_view_pct": 81.84,
+  "avg_view_sec": 34,
+  "subs_gained": 3
+ },
+ {
+  "at": "2026-12-02T01:33:30+09:00",
+  "source": "reporting",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "5LYj5g-IE-4",
+  "title": "【実話】船が9隻そばを通っても気づかれなかった…直径1.8mのゴムいかだで大西洋を漂った男の結末",
+  "format": "long",
+  "impressions": 6637,
+  "ctr_pct": 1.21,
+  "reach_days": [
+   "2026-11-28",
+   "2026-11-29"
+  ]
+ },
+ {
+  "at": "2026-12-02T01:33:30+09:00",
+  "source": "reporting",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "h7Nx4snPh_c",
+  "title": "CIAがスパイ志願の手紙を5回も無視した理由 #実話 #スパイ",
+  "format": "short",
+  "impressions": 19,
+  "ctr_pct": 0.0,
+  "reach_days": [
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-26",
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-29"
+  ]
+ },
+ {
+  "at": "2026-12-02T01:33:30+09:00",
+  "source": "reporting",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "D1m6LaDo1dg",
+  "title": "アメリカのマックのコーラは、届き方がちがう #雑学 #コーラ",
+  "format": "short",
+  "impressions": 144,
+  "ctr_pct": 2.78,
+  "reach_days": [
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-26",
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-29"
+  ]
  }
 ]
