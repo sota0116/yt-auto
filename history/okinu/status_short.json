@@ -1,18 +1,1 @@
-{
- "work": "/home/runner/work/yt-auto/yt-auto/channels/okinu/videos/S160_「ついてない」の口ぐせ",
- "done": [
-  "pick",
-  "write",
-  "gate_script",
-  "voice",
-  "images"
- ],
- "started": "2026-12-01T20:46:08+09:00",
- "tries": 0,
- "code": "ea3b5ddd4da8",
- "stage": "motion",
- "updated": "2026-12-01T21:11:07+09:00",
- "busy": {
-  "motion": 1
- }
-}
+{}
