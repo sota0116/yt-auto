@@ -280,6 +280,9 @@ def schedule_tomorrow(ch, up, dry, tom=None):
     if f"{tom.isoformat()}T{hh}:{mm}" in (jload(os.path.join(ROOT, "channels", ch, "profile.json"), {}).get("reserved_slots") or []):
         return f"明日 {hh}:{mm} は手元で作っている回のために空けてある枠（profile.json の reserved_slots）"
     long = ustore.kind_of(e) == "long"
+    same = day_slots.same_day_longs(ch, at, skip_vid=e["video_id"]) if long else []
+    if same:  # 横は同じ日に1本まで（2026-12-02）。--ahead と --book は、次の日の判定へ進む
+        return f"{e['work']} は予約しません（{tom:%m/%d} には横がもうあります：{same[0][1]} {same[0][0]:%H:%M}。day_slots.py）"
     hits = day_slots.near(ch, at, skip_vid=e["video_id"], long=long)
     if hits and not long:  # ショートは、ほかのショートと6時間・横と3時間あかなければ入れない（2026-11-28）
         return f"{e['work']} は予約しません（{hits[0][1]} {hits[0][0]:%m/%d %H:%M} と近すぎます。day_slots.py）"
@@ -334,6 +337,12 @@ def schedule_tomorrow_kinds(ch, up, dry, tom=None):
         if extra and extra not in free and f"{tom.isoformat()}T{extra}" not in taken \
                 and len(pool) - len(free) >= int(kc.get("extra_min_stock") or 99):
             free.insert(0, extra)  # 在庫があふれそうな日だけ、枠を1つ足す
+        if kind == "long" and free:  # 横は同じ日に1本まで（2026-12-02）。手で上げた分・もう片方の機械の分（YouTube）も数える
+            same = day_slots.same_day_longs(ch, day_slots.at_of(tom, free[0]), extra=new_ats)
+            if same:
+                out.append(f"{kind}：同じ日に横がもうあるので入れない（{same[0][1]} {same[0][0]:%m/%d %H:%M}）")
+                continue
+            free = free[:1]
         if rows is not None:
             ok = [x for x in free if day_slots.gap_ok(ch, day_slots.at_of(tom, x), extra=new_ats, rows=rows, long=kind == "long")]
             if kind != "long":
@@ -430,6 +439,8 @@ def move(spec, dry):
     if not e or e.get("published"):
         raise SystemExit(f"{spec}：上げた回に無いか、もう公開されています")
     long = ustore.kind_of(e) == "long"
+    if long:  # 手で移す時も、横は同じ日に1本まで（2026-12-02）
+        day_slots.check_long_day(ch, at, skip_vid=e["video_id"])
     if not long:  # 手で移す時も、ショートは6時間あける（2026-11-28）
         day_slots.check(ch, at, skip_vid=e["video_id"])
     for t, w in day_slots.near(ch, at, skip_vid=e["video_id"], long=long)[:1]:

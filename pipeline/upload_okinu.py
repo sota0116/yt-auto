@@ -4,7 +4,7 @@
 # ・15分を超える動画は、チャンネルの「長い動画」が allowed の時だけ上げる（電話番号の確認前に上げた1本目が消えた。2026-10-26）
 # ・上げた後、動画が残っていて断られていないかを数分見張る。消えた・断られた時は理由を出して止まる
 # ・非公開で上げる。--publish-at を付けるとその日時に公開の予約。AI の申告はオン、子ども向けではない
-#   60秒を超える動画（横動画）は、同じ日に横動画がもう入っていれば止まる（long_day_guard.py。2026-10-29）
+#   3分を超える動画（横動画）は、同じ日に横動画がもう入っていれば止まる（long_day_guard.py。2026-10-29）
 # ・題が、チャンネルのほかの動画の題の言い換え（似ている度合い 0.55 以上）なら止まる（title_guard.py。2026-10-30）
 # ・記録：<作業フォルダ>\<--up>\uploaded.json と history\okinu\uploaded.json（watch.py が読む）
 import argparse, datetime, json, os, subprocess, sys, time, urllib.error
@@ -100,7 +100,7 @@ def main():
     print(f"動画 {sec / 60:.1f}分・{os.path.getsize(video) / 1e6:.0f}MB｜長い動画の許可：{long_ok}")
     if sec > 15 * 60 and long_ok != "allowed":
         sys.exit("【止まりました】15分を超える動画は、チャンネルの電話番号の確認が済むまで上げられません（https://www.youtube.com/verify）")
-    if a.publish_at and sec > 60:  # 横動画は同じ日に2本以上出さない（2026-10-29）
+    if a.publish_at and sec > 180:  # 横動画は同じ日に2本以上出さない（2026-10-29。横は3分より長い物。記録の format と同じ線）
         long_day_guard.check(CH, datetime.datetime.fromisoformat(a.publish_at))
     if a.publish_at and sec <= 180:  # ショートは、ほかのショートと6時間・横と3時間あける（2026-11-28）
         day_slots.check(CH, day_slots._ts(a.publish_at))

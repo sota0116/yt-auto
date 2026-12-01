@@ -66,6 +66,8 @@ def next_slot(hist, long_, plan=()):
     times = [LONG_AT] if long_ else SHORT_AT
     live_at = [h["publish_at"] for h in hist if h.get("publish_at") and live(h)]
     taken = {p[:10] for p in live_at} if long_ else {p[:16] for p in live_at}
+    # 横は同じ日に1本まで（2026-12-02）。もう片方の機械やほかの道具が入れた日（YouTube）は飛ばすだけ。間隔の起点は自分の記録のまま
+    busy = {d.isoformat() for d in day_slots.long_dates(CH)} if long_ else set()
     day = now.date()
     if long_ and taken:
         day = max(day, datetime.date.fromisoformat(max(taken)) + datetime.timedelta(days=LONG_GAP))
@@ -74,7 +76,7 @@ def next_slot(hist, long_, plan=()):
             hh, mm = map(int, hm.split(":"))
             t = datetime.datetime(day.year, day.month, day.day, hh, mm, tzinfo=JST)
             key = day.isoformat() if long_ else t.isoformat()[:16]
-            if t > now + datetime.timedelta(hours=1) and key not in taken:
+            if t > now + datetime.timedelta(hours=1) and key not in taken and key not in busy:
                 return t
         day += datetime.timedelta(days=1)
     sys.exit("【止まりました】120日先まで枠が埋まっています")

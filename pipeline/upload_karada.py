@@ -7,18 +7,18 @@
 #   ショートの処理は写した物のまま残してあるが、使わない（day_slots.py の karada の on・off は空）
 # ・--go を付けた時だけ上げる（付けない時は、上げる物・タイトル・予約の時刻・確かめの結果だけ出す）
 # ・横動画は 1920x1080・1分以上。15分をこえる物は、チャンネルの電話番号の確認が済んでいないと上がらない
-#   作業フォルダの chapters.txt を説明文の最後に足し、サムネを付ける。同じ日に横動画がもう入っていれば止まる（long_day_guard.py）
+#   作業フォルダの chapters.txt を説明文の最後に足し、サムネを付ける。
+#   次の空き枠は、横が公開済みか予約中の日を飛ばす。--at で指定した日に横がもう入っていれば止まる（day_slots.py。2026-12-02）
 # ・説明文に、voice\_credits.txt の声のクレジット全部（VOICEVOX:青山龍星）と AI の1文が無ければ止まる
 # ・チャンネルIDはまだ無い（アカウント未作成）。ログイン中のチャンネル名に「カラダイブ」が入っているかで確かめる
 # ・非公開で上げて publishAt で公開の予約。AI の申告（containsSyntheticMedia）はオン、子ども向けではない。カテゴリは 27（教育）
 # ・script.json に "playlist" があれば、その再生リストに足す（ID は history\karada\playlists.json。まだ作っていない）
 # ・二重に上げない：history\karada\*_uploaded.json に同じ作業フォルダがある時と、チャンネルに同じタイトルがある時
-# ・同じチャンネルのショートどうしは6時間・横との間は3時間あける決まり（day_slots.py）はそのまま。横は時刻を動かさず注意だけ出す
+# ・同じチャンネルのショートどうしは6時間・横との間は3時間あける決まり（day_slots.py）はそのまま。横は時刻を動かさず、合わない時は止まる
 import argparse, datetime, glob, json, os, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from upload_job import ROOT, api, API, channel_titles
 from upload_nihongi import probe, up1440, live  # check_after は nihongi のログインで動くので借りない
-import long_day_guard
 import day_slots
 
 CH = "karada"
@@ -64,6 +64,8 @@ def next_slot(hist, long_, plan=()):
     times = [LONG_AT] if long_ else SHORT_AT
     live_at = [h["publish_at"] for h in hist if h.get("publish_at") and live(h)]
     taken = {p[:10] for p in live_at} if long_ else {p[:16] for p in live_at}
+    # 横は同じ日に1本まで（2026-12-02）。もう片方の機械やほかの道具が入れた日（YouTube）は飛ばすだけ。間隔の起点は自分の記録のまま
+    busy = {d.isoformat() for d in day_slots.long_dates(CH)} if long_ else set()
     day = now.date()
     if long_ and taken:
         day = max(day, datetime.date.fromisoformat(max(taken)) + datetime.timedelta(days=LONG_GAP))
@@ -72,7 +74,7 @@ def next_slot(hist, long_, plan=()):
             hh, mm = map(int, hm.split(":"))
             t = datetime.datetime(day.year, day.month, day.day, hh, mm, tzinfo=JST)
             key = day.isoformat() if long_ else t.isoformat()[:16]
-            if t > now + datetime.timedelta(hours=1) and key not in taken:
+            if t > now + datetime.timedelta(hours=1) and key not in taken and key not in busy:
                 return t
         day += datetime.timedelta(days=1)
     sys.exit("【止まりました】120日先まで枠が埋まっています")
@@ -122,13 +124,8 @@ def prepare(work, at_s, plan):
         sys.exit(f"【止まりました】{name}：予約の時刻 {at:%m/%d %H:%M} が近すぎるか過ぎています")
     if not long_:
         day_slots.check(CH, at, extra=[(p["publish_at"], p["format"] == "long") for p in plan])  # ショートどうしは6時間・横とは3時間
-    else:
-        for t, w in day_slots.near(CH, at, extra=[(p["publish_at"], p["format"] == "long") for p in plan], long=True)[:1]:
-            print(f"（注意）{name}：{w}（{t:%m/%d %H:%M}）と3時間あいていません。ショートを動かす（day_slots.py）")
-    if long_:
-        long_day_guard.check(CH, at)  # 横動画は同じ日に2本以上出さない
-        if any(p["format"] == "long" and p["publish_at"][:10] == at.date().isoformat() for p in plan):
-            sys.exit(f"【止めました】{name}：{at:%m/%d} には、この実行で予約する横動画がもう入っています")
+    else:  # 横は同じ日に1本まで（記録・YouTube・この実行の plan）。横だけのチャンネルなので、3時間あいていない時も止める
+        day_slots.check(CH, at, extra=[(p["publish_at"], p["format"] == "long") for p in plan], long=True)
     return dict(work=work, name=name, video=video, video_file=up["video"], long=long_, title=title, desc=desc,
                 tags=s.get("tags", []), thumb=thumb, thumb_file=up.get("thumb"), at=at, sec=sec, w=w, h=h, playlist=s.get("playlist"),
                 format="long" if long_ else "short", publish_at=at.isoformat(), live=True)

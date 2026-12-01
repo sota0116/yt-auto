@@ -65,7 +65,9 @@ def main():
         m = re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", it.get("contentDetails", {}).get("duration") or "")
         if not m or sum(int(x or 0) * w for x, w in zip(m.groups(), (3600, 60, 1))) <= 180:  # 3分以内はショート：6時間あける
             day_slots.check(CH, at, skip_vid=a.vid)
-        long_day_guard.check_vid(CH, a.vid, at)  # 横動画は同じ日に2本以上出さない（2026-10-29）
+            long_day_guard.check_vid(CH, a.vid, at)  # 記録が横の時
+        else:  # 長さで横と分かる時は、記録に無い動画でも確かめる。横動画は同じ日に2本以上出さない（2026-10-29）
+            long_day_guard.check(CH, at, skip_vid=a.vid)
         utc = at.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         print("変えた後：公開予定", at.isoformat())
         if not a.go:

@@ -49,8 +49,9 @@ def record(ch, vid, old, new, root=None):
 
 def plan(ch, rows, scheduled, now):
     """rows：booked の全部。scheduled：YouTube で今も予約中の {video_id: 公開予定}。返り値 (移す [(行, 新しい日時)], 残る問題 [文])"""
+    longs = {r[2] for r in rows if r[1]}  # 横の行が1つでもある動画は動かさない
     movable = sorted((r for r in rows if r[2] in scheduled and abs(r[0] - scheduled[r[2]]) < datetime.timedelta(minutes=2)
-                      and not r[1] and r[0] > now + LOCK_BEFORE), key=lambda r: (r[0], r[2]))
+                      and not r[1] and r[2] not in longs and r[0] > now + LOCK_BEFORE), key=lambda r: (r[0], r[2]))
     placed = [r for r in rows if r not in movable]  # 記録にだけある時刻の行も、場所をふさぐ側に残る
     moves, left, later = [], [], []
     for r in movable:  # 先に、動かさずに残せる予約を全部決める（移し先が、残せる予約の場所を取らないように）
@@ -74,8 +75,9 @@ def plan(ch, rows, scheduled, now):
             continue
         moves.append((r, to))
         placed.append((to, False, vid, work))
-    for (a, al, av, aw), (b, bl, bv, bw) in ds.violations(placed, now):
-        left.append(f"{ch}: {a:%m/%d %H:%M} {'横' if al else '縦'} {av} ／ {b:%m/%d %H:%M} {'横' if bl else '縦'} {bv}（{'横との3時間' if (al or bl) else 'ショートどうし'}。動かしていません）")
+    for x, y in ds.violations(placed, now):
+        (a, al, av, aw), (b, bl, bv, bw) = x, y
+        left.append(f"{ch}: {a:%m/%d %H:%M} {'横' if al else '縦'} {av} ／ {b:%m/%d %H:%M} {'横' if bl else '縦'} {bv}（{ds.reason(x, y)}。動かしていません）")
     return moves, left
 
 

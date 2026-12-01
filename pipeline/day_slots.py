@@ -7,6 +7,7 @@
 #   extra_on / extra_off：在庫が多い日だけ足す枠（nihongi・okinu の 3本目）
 # ・SHORT_GAP：同じチャンネルのショート（予告も）どうしは6時間以上あける（2026-11-28 本人「同じチャンネルでショートは6時間以上あけてね」）
 # ・MIN_GAP：横とショート、横と横は3時間以上あける（上の決まりの前からある線。変えていない）
+# ・横は同じチャンネルで同じ日（日本時間）に1本まで（2026-12-02）。near・gap_ok・check は long=True の時に見る
 #   枠は6時間ちょうどにせず10分前後の余裕を持たせる（YouTube の公開は予約より数十秒遅れることがあり、公開済みは実際の時刻で数える）
 # ・数える記録：history/<ch>/ の *uploaded*.json と teasers.json の publish_at / published_at（消えた・差し替えた物は数えない）
 #   に加えて、YouTube の実際の公開・予約（live_rows）。クラウドと PC は互いの記録が見えないので、記録だけだと同じ枠に2本入る（2026-11-28 に確認）
@@ -224,6 +225,8 @@ def booked(ch):
             if at:  # 記録と長さのどちらかがショートなら、ショートとして数える（きつい方）。長さがまだ出ない時は記録
                 lg = kind.get(vid, is_long) if is_long is None else (is_long and kind.get(vid, True))
                 rows.append((at, bool(lg), vid, name.get(vid) or title))
+                if is_long is None and vid not in kind:  # 長さも記録も無い（もう片方の機械が上げた直後など）：横かもしれないので両方で数える
+                    rows.append((at, True, vid, name.get(vid) or title))
         out = rows
     mine = _MINE.get(ch)
     if mine:
@@ -284,17 +287,55 @@ def at_of(day, hm):
     return datetime.datetime(day.year, day.month, day.day, hh, mm, tzinfo=JST)
 
 
+def _extra(extra):
+    """まだ記録に書いていない予約を [(日時, 横か)] にそろえる。日時だけの時はショート"""
+    out = []
+    for x in extra:
+        when, lg = x if isinstance(x, (tuple, list)) else (x, False)
+        out.append((_ts(when) if isinstance(when, str) else when.astimezone(JST), lg))
+    return out
+
+
+# 横は同じチャンネルで同じ日（日本時間）に1本まで（2026-12-02 本人「横動画も同じチャンネルで同じ日に1動画だけ」）
+def same_day_longs(ch, at, skip_vid=None, extra=(), rows=None):
+    """at と同じ日の横（公開済み・予約中・extra の分）[(日時, 名前, video_id)]。同じ video_id は1本と数える。skip_vid は動かす動画"""
+    day = at.astimezone(JST).date()
+    rows = booked(ch) if rows is None else rows
+    found = [(t, w, v) for t, lg, v, w in rows if lg] + [(t, "（この実行で入れた予約）", None) for t, lg in _extra(extra) if lg]
+    out, seen = [], set()
+    for t, w, v in found:
+        if t.astimezone(JST).date() != day or (v and (v == skip_vid or v in seen)):
+            continue
+        seen.add(v)
+        out.append((t, w, v))
+    return out
+
+
+def long_dates(ch, rows=None):
+    """横が公開済みか予約中の日（日本時間の date）。横の予約日を選ぶ時は、この日を飛ばす"""
+    return {t.astimezone(JST).date() for t, lg, _, _ in (booked(ch) if rows is None else rows) if lg}
+
+
+def check_long_day(ch, at, skip_vid=None, extra=(), rows=None):
+    """横の予約の前に呼ぶ。同じ日に横があれば止める"""
+    hits = same_day_longs(ch, at, skip_vid, extra, rows)
+    if hits:
+        t, w, v = hits[0]
+        sys.exit(f"【止めました】{at.astimezone(JST):%m/%d} には横動画がもう入っています（{w}・{v or '予約中'}・{t:%m/%d %H:%M}）。"
+                 "横動画は同じチャンネルで同じ日に1本までです（day_slots.py：同日横動画重複）")
+
+
 def near(ch, at, skip_vid=None, extra=(), rows=None, long=False):
-    """at に置くと近すぎる公開・予約（[(日時, 名前)]）。long は at に置く物が横か。
+    """at に置くと近すぎる公開・予約（[(日時, 名前)]）。long は at に置く物が横か。横の時は、同じ日の横も入れる（先頭）。
     extra はまだ記録に書いていない予約。(日時, 横か) で渡す。日時だけの時はショートと見なす（きつい方）"""
     at = at.astimezone(JST)
     rows = booked(ch) if rows is None else rows
+    extra = _extra(extra)
     hits = [(t, w) for t, lg, v, w in rows if (not skip_vid or v != skip_vid) and abs(t - at) < need_gap(long, lg)]
-    for x in extra:
-        when, lg = x if isinstance(x, (tuple, list)) else (x, False)
-        when = _ts(when) if isinstance(when, str) else when.astimezone(JST)
-        if abs(when - at) < need_gap(long, lg):
-            hits.append((when, "（この実行で入れた予約）"))
+    hits += [(t, "（この実行で入れた予約）") for t, lg in extra if abs(t - at) < need_gap(long, lg)]
+    if long:
+        same = [(t, w) for t, w, _ in same_day_longs(ch, at, skip_vid, extra, rows)]
+        hits = same + [h for h in hits if h not in same]
     return hits
 
 
@@ -303,8 +344,11 @@ def gap_ok(ch, at, skip_vid=None, extra=(), rows=None, long=False):
 
 
 def check(ch, at, skip_vid=None, extra=(), long=False):
-    """予約の前に呼ぶ。近すぎれば止める"""
-    hits = near(ch, at, skip_vid, extra, long=long)
+    """予約の前に呼ぶ。近すぎれば止める（横は同じ日に横があっても止める）"""
+    rows = booked(ch)
+    if long:
+        check_long_day(ch, at, skip_vid, extra, rows)
+    hits = near(ch, at, skip_vid, extra, rows, long)
     if hits:
         t, w = hits[0]
         sys.exit(f"【止めました】{at.astimezone(JST):%m/%d %H:%M} は、同じチャンネルの {w}（{t:%m/%d %H:%M}）と近すぎます"
@@ -326,8 +370,15 @@ def next_short(ch, used=(), after=None, extra=False, skip_vid=None, days=60):
     return None
 
 
+def reason(a, b):
+    """violations の組が決まりのどれに当たるか"""
+    if a[1] and b[1] and a[0].astimezone(JST).date() == b[0].astimezone(JST).date():
+        return "同日横動画重複"
+    return "横との3時間" if (a[1] or b[1]) else "ショートどうし"
+
+
 def violations(rows, since):
-    """近すぎる組 [(前, 後)]。後ろが since より後の物だけ。隣どうしでない組も見る"""
+    """近すぎる組と、同じ日の横の組 [(前, 後)]。後ろが since より後の物だけ。隣どうしでない組も見る"""
     rows = sorted(rows, key=lambda r: (r[0], str(r[2])))
     out = []
     for i, a in enumerate(rows):
@@ -337,6 +388,11 @@ def violations(rows, since):
             if a[2] and a[2] == b[2]:
                 continue  # 同じ動画の記録の時刻と YouTube の時刻
             if b[0] > since and b[0] - a[0] < need_gap(a[1], b[1]):
+                out.append((a, b))
+    longs = [r for r in rows if r[1]]  # 同じ日の横は、何時間あいていても重複（上の SHORT_GAP の打ち切りとは別に見る）
+    for i, a in enumerate(longs):
+        for b in longs[i + 1:]:
+            if b[0] > since and reason(a, b) == "同日横動画重複" and not (a[2] and a[2] == b[2]) and (a, b) not in out:
                 out.append((a, b))
     return out
 
@@ -349,7 +405,9 @@ if __name__ == "__main__":
         for x in plan_problems(PLAN[ch]):
             bad += 1
             print(f"{ch}: 枠の決まり：{x}")
-        for (a, al, _, aw), (b, bl, _, bw) in violations(booked(ch), now):
+        for x, y in violations(booked(ch), now):
             bad += 1
-            print(f"{ch}: {a:%m/%d %H:%M} {'横' if al else '縦'} {aw} ／ {b:%m/%d %H:%M} {'横' if bl else '縦'} {bw}（{int((b - a).total_seconds() // 60)}分）")
-    print(f"近すぎる組（ショートどうしは6時間・横との間は3時間）：{bad}")
+            (a, al, av, aw), (b, bl, bv, bw) = x, y
+            print(f"{ch}: {a:%m/%d %H:%M} {'横' if al else '縦'} {aw}（{av}） ／ {b:%m/%d %H:%M} {'横' if bl else '縦'} {bw}（{bv}）"
+                  f"（{int((b - a).total_seconds() // 60)}分・{reason(x, y)}）")
+    print(f"近すぎる組（ショートどうしは6時間・横との間は3時間・横は同じ日に1本）：{bad}")

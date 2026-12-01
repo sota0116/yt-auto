@@ -74,6 +74,8 @@ def main():
     print(f"動画 {sec / 60:.1f}分・{os.path.getsize(video) / 1e6:.0f}MB｜長い動画の許可：{long_ok}")
     if sec > 15 * 60 and long_ok != "allowed":
         sys.exit("【止まりました】15分を超える動画は、チャンネルの電話番号の確認が済むまで上げられません（https://www.youtube.com/verify）")
+    if a.publish_at and sec > 180:  # 横は同じ日に1本まで（2026-12-02）
+        day_slots.check_long_day(CH, day_slots._ts(a.publish_at))
     if a.publish_at and sec <= 180:  # ショートは、ほかのショートと6時間・横と3時間あける（2026-11-28）
         day_slots.check(CH, day_slots._ts(a.publish_at))
     if a.dry:

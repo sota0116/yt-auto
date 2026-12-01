@@ -13,6 +13,7 @@
 import argparse, datetime, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from upload_job import ROOT, API, api
+import day_slots
 
 JST = datetime.timezone(datetime.timedelta(hours=9))
 CH = "spi"
@@ -26,7 +27,7 @@ def taken():
         w = e.get("publish_at") or e.get("published_at")
         if w and not e.get("missing") and not e.get("retired"):
             out.add(datetime.datetime.fromisoformat(w.replace("Z", "+00:00")).astimezone(JST).date())
-    return out
+    return out | day_slots.long_dates(CH)  # 横は同じ日に1本まで（2026-12-02）。YouTube の公開・予約がある日も飛ばす
 
 
 def next_slot():
