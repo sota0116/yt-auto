@@ -504,5 +504,49 @@
   "publish_at": "2026-12-09T13:10:00+09:00",
   "uploaded_at": "2026-12-01T10:00:00+09:00",
   "missing": false
+ },
+ {
+  "work": "S043_2か月前の更新",
+  "video_id": "84ZAAuowOAk",
+  "title": "世界中を止めたウイルスの穴は、2か月前にふさがれていた #実話 #ハッカー",
+  "video": "完成.mp4",
+  "format": "short",
+  "privacy": "private",
+  "publish_at": "2026-12-09T19:20:00+09:00",
+  "uploaded_at": "2026-12-01T22:59:46+09:00",
+  "missing": false
+ },
+ {
+  "work": "S044_沈む香木",
+  "video_id": "pOO1WGYfhb8",
+  "title": "水に沈む木が、1キロ1,000万円を超えることもある理由 #雑学 #沈香",
+  "video": "完成.mp4",
+  "format": "short",
+  "privacy": "private",
+  "publish_at": "2026-12-10T07:00:00+09:00",
+  "uploaded_at": "2026-12-01T23:01:31+09:00",
+  "missing": false
+ },
+ {
+  "work": "S_clip_L022_ワナクライ_01",
+  "video_id": "gEX9XpNhBLk",
+  "title": "2017年5月12日、金曜日｜指名手配ボード #shorts",
+  "video": "short.mp4",
+  "format": "short",
+  "privacy": "private",
+  "publish_at": "2026-12-10T13:10:00+09:00",
+  "uploaded_at": "2026-12-01T23:04:55+09:00",
+  "missing": false
+ },
+ {
+  "work": "S_clip_L022_ワナクライ_02",
+  "video_id": "B_gDDJH-rD0",
+  "title": "古すぎたのではない｜指名手配ボード #shorts",
+  "video": "short.mp4",
+  "format": "short",
+  "privacy": "private",
+  "publish_at": "2026-12-11T07:00:00+09:00",
+  "uploaded_at": "2026-12-01T23:06:38+09:00",
+  "missing": false
  }
 ]
