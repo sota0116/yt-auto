@@ -460,5 +460,49 @@
   "publish_at": "2026-12-07T07:00:00+09:00",
   "uploaded_at": "2026-12-01T02:51:09+09:00",
   "missing": false
+ },
+ {
+  "work": "S041_バスの乗り換え券",
+  "video_id": "36QYsF3pC80",
+  "title": "12歳の少年が、バスにただで乗り続けた方法 #実話 #ハッカー",
+  "video": "完成.mp4",
+  "format": "short",
+  "privacy": "private",
+  "publish_at": "2026-12-08T07:00:00+09:00",
+  "uploaded_at": "2026-12-01T09:52:57+09:00",
+  "missing": false
+ },
+ {
+  "work": "S042_とげの出口",
+  "video_id": "NUR5SKVrG0I",
+  "title": "刺さったとげを、体が外へ押し出す仕組み #雑学 #体",
+  "video": "完成.mp4",
+  "format": "short",
+  "privacy": "private",
+  "publish_at": "2026-12-08T13:10:00+09:00",
+  "uploaded_at": "2026-12-01T09:54:16+09:00",
+  "missing": false
+ },
+ {
+  "work": "S_clip_L021_逃げたハッカー_01",
+  "video_id": "U1vE_TqGVXE",
+  "title": "1994年のクリスマス｜指名手配ボード #shorts",
+  "video": "short.mp4",
+  "format": "short",
+  "privacy": "private",
+  "publish_at": "2026-12-09T07:00:00+09:00",
+  "uploaded_at": "2026-12-01T09:58:10+09:00",
+  "missing": false
+ },
+ {
+  "work": "S_clip_L021_逃げたハッカー_02",
+  "video_id": "SqKQhpnPsvc",
+  "title": "1つの会社から｜指名手配ボード #shorts",
+  "video": "short.mp4",
+  "format": "short",
+  "privacy": "private",
+  "publish_at": "2026-12-09T13:10:00+09:00",
+  "uploaded_at": "2026-12-01T10:00:00+09:00",
+  "missing": false
  }
 ]
