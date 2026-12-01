@@ -1,0 +1,222 @@
+{
+ "title": "【60代】「ついてない」が口ぐせの人、今すぐ言い直して",
+ "fiction": true,
+ "world_rules": [
+  "語りはおきぬ1人。名乗らず、セリフだけのカットは無い",
+  "すみえは答えの場面（C09・C10・C12・C13）だけに出て、名乗らない。物語の場面は入れない",
+  "言い伝えは facts.json で確かめた言霊と「ついてる」への言い換えだけ"
+ ],
+ "competitor_note": "題材・つかみの型（言うだけで変わる言葉・言霊）｜NKPE7qtdNvk（競合メモ「伸びている題材」・ネタの候補2）。題とつかみの型はショートの型 v2 の型2（玄関前に「これ」絶対置かないで）",
+ "cuts": [
+  {
+   "id": "C01",
+   "narration": "お金が逃げる「ついてない」、これを言っていませんか。",
+   "subs": [
+    "お金が逃げる\n「ついてない」、",
+    "これを言って\nいませんか。"
+   ],
+   "image_en": "Vertical 1080x1920 close-up on a wet grey pavement on a rainy evening: a torn plain brown paper grocery bag has tipped over and several oranges are rolling away through shallow puddles, raindrops splashing. The bag and oranges fill more than half of the frame. No people, no text.",
+   "hook": "嫌な日の\n口ぐせNG",
+   "highlight": [
+    "ついてない"
+   ],
+   "motion": true,
+   "anim": "kling",
+   "image": "Vertical 1080x1920 close-up on a wet grey pavement on a rainy evening: a torn plain brown paper grocery bag has tipped over and several oranges are rolling away through shallow puddles, raindrops splashing. The bag and oranges fill more than half of the frame. No people, no text."
+  },
+  {
+   "id": "C02",
+   "narration": "ツキを遠ざける言葉と言われています。",
+   "subs": [
+    "ツキを遠ざける\n言葉と",
+    "言われています。"
+   ],
+   "image_en": "Vertical 1080x1920 close-up of an older Japanese woman's hands, seen from chest height only, clutching a thin worn coin purse against her olive-green knit cardigan at a dim entryway on a rainy evening, a faint puff of breath in the cold air like a sigh. The hands and coin purse fill more than half of the frame. No face visible, no text.",
+   "motion": true,
+   "anim": "kling",
+   "image": "Vertical 1080x1920 close-up of an older Japanese woman's hands, seen from chest height only, clutching a thin worn coin purse against her olive-green knit cardigan at a dim entryway on a rainy evening, a faint puff of breath in the cold air like a sigh. The hands and coin purse fill more than half of the frame. No face visible, no text."
+  },
+  {
+   "id": "C03",
+   "narration": "こつこつ節約しても、小銭入れはいつも軽いまま。",
+   "subs": [
+    "こつこつ\n節約しても、",
+    "小銭入れは\nいつも軽いまま。"
+   ],
+   "tts_text": "こつこつ節約しても、こぜにいれはいつも軽いまま。",
+   "same_as": "C02",
+   "shots": [
+    "C02@close"
+   ]
+  },
+  {
+   "id": "C04",
+   "narration": "開けるたび、ため息まじりに「ついてない」。",
+   "subs": [
+    "開けるたび、",
+    "ため息まじりに\n「ついてない」。"
+   ],
+   "image_en": "Vertical 1080x1920 close-up of an older Japanese woman's hands, olive-green knit cardigan sleeves visible, opening a small worn coin purse over a wooden kitchen table; only two coins inside. The open coin purse fills more than half of the frame. Soft evening light, no face visible, no text.",
+   "highlight": [
+    "ついてない"
+   ],
+   "image": "Vertical 1080x1920 close-up of an older Japanese woman's hands, olive-green knit cardigan sleeves visible, opening a small worn coin purse over a wooden kitchen table; only two coins inside. The open coin purse fills more than half of the frame. Soft evening light, no face visible, no text."
+  },
+  {
+   "id": "C05",
+   "narration": "日本には昔から、言霊という考えがあります。",
+   "subs": [
+    "日本には昔から、",
+    "言霊という\n考えがあります。"
+   ],
+   "tts_text": "日本には昔から、ことだまという考えがあります。",
+   "image_en": "Vertical 1080x1920 close-up of an old rolled Japanese paper scroll tied with a faded indigo cord, resting on a low dark wooden desk beside a small inkstone, in a quiet tatami room with soft window light. The scroll is rolled shut so no writing is visible. The scroll fills more than half of the frame. No people.",
+   "real": "Man'yōshū manuscript",
+   "real_src": {
+    "題": "File:Ranshi-bon (Tokyo National Museum).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Ranshi-bon_%28Tokyo_National_Museum%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Ranshi-bon_(Tokyo_National_Museum).jpg",
+    "検索語": "Man'yōshū manuscript",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "C06",
+   "narration": "声に出した言葉が、そのとおりになるという考えです。",
+   "subs": [
+    "声に出した\n言葉が、",
+    "そのとおりに\nなるという",
+    "考えです。"
+   ],
+   "same_as": "C05",
+   "shots": [
+    "C05@close"
+   ]
+  },
+  {
+   "id": "C07",
+   "narration": "「ついてない」と言うほど、ツキが離れるそうです。",
+   "subs": [
+    "「ついてない」と\n言うほど、",
+    "ツキが離れる\nそうです。"
+   ],
+   "image_en": "Vertical 1080x1920 low-angle close-up of a few plain gold-colored coins rolling across a tatami floor toward a half-open sliding paper door, the coins large in the foreground, dusk light from outside. No people, no text, no detailed coin designs.",
+   "image": "Vertical 1080x1920 low-angle close-up of a few plain gold-colored coins rolling across a tatami floor toward a half-open sliding paper door, the coins large in the foreground, dusk light from outside. No people, no text, no detailed coin designs."
+  },
+  {
+   "id": "C08",
+   "narration": "では、嫌な日に口にするのも、だめなのかしら。",
+   "subs": [
+    "では、嫌な日に\n口にするのも、",
+    "だめなのかしら。"
+   ],
+   "image_en": "Vertical 1080x1920 close-up of an older Japanese woman's hands resting on her lap over dark brown trousers, fingers nervously turning a thin coin purse, beside a rain-streaked window on a grey afternoon. The hands fill more than half of the frame. No face visible, no text.",
+   "image": "Vertical 1080x1920 close-up of an older Japanese woman's hands resting on her lap over dark brown trousers, fingers nervously turning a thin coin purse, beside a rain-streaked window on a grey afternoon. The hands fill more than half of the frame. No face visible, no text."
+  },
+  {
+   "id": "C09",
+   "narration": "思わずこぼれた日も、大丈夫です。",
+   "subs": [
+    "思わずこぼれた\n日も、",
+    "大丈夫です。"
+   ],
+   "image_en": "Vertical 1080x1920 medium close-up of Sumie, a 65-year-old Japanese woman, standing in her small present-day kitchen holding a thin coin purse to her chest, looking up with a startled, wide-eyed realization as if she just noticed something important, her mouth slightly open. Warm evening light, her face and hands fill most of the frame. No text.",
+   "chars": [
+    "sumie"
+   ],
+   "highlight": [
+    "大丈夫"
+   ],
+   "peak": true,
+   "strong": true,
+   "motion": true,
+   "anim": "kling",
+   "image": "Vertical 1080x1920 medium close-up of Sumie, a 65-year-old Japanese woman, standing in her small present-day kitchen holding a thin coin purse to her chest, looking up with a startled, wide-eyed realization as if she just noticed something important, her mouth slightly open. Warm evening light, her face and hands fill most of the frame. No text."
+  },
+  {
+   "id": "C10",
+   "narration": "すぐ後ろに「でも、ついてる」とつなげるの。",
+   "subs": [
+    "すぐ後ろに\n「でも、",
+    "ついてる」と\nつなげるの。"
+   ],
+   "same_as": "C09",
+   "shots": [
+    "C09@face"
+   ],
+   "chars": [
+    "sumie"
+   ],
+   "highlight": [
+    "ついてる"
+   ]
+  },
+  {
+   "id": "C11",
+   "narration": "小銭を落としても「拾えてよかった、ついてる」。",
+   "subs": [
+    "小銭を\n落としても",
+    "「拾えてよかった、\nついてる」。"
+   ],
+   "tts_text": "こぜにを落としても「拾えてよかった、ついてる」。",
+   "image_en": "Vertical 1080x1920 close-up of an older Japanese woman's hand picking up a single plain coin from a light wooden floor, the sleeve of an olive-green knit cardigan visible, warm soft light. The hand and coin fill more than half of the frame. No face visible, no text, no detailed coin design.",
+   "image": "Vertical 1080x1920 close-up of an older Japanese woman's hand picking up a single plain coin from a light wooden floor, the sleeve of an olive-green knit cardigan visible, warm soft light. The hand and coin fill more than half of the frame. No face visible, no text, no detailed coin design."
+  },
+  {
+   "id": "C12",
+   "narration": "変わらない日があっても、気にしないでね。",
+   "subs": [
+    "変わらない\n日があっても、",
+    "気にしないでね。"
+   ],
+   "same_as": "C09",
+   "shots": [
+    "C09@full"
+   ],
+   "chars": [
+    "sumie"
+   ]
+  },
+  {
+   "id": "C13",
+   "narration": "あなたの口から、「ついてない」が出ていませんか。",
+   "subs": [
+    "あなたの口から、",
+    "「ついてない」が\n出ていませんか。"
+   ],
+   "same_as": "C09",
+   "shots": [
+    "C09@close"
+   ],
+   "chars": [
+    "sumie"
+   ],
+   "highlight": [
+    "ついてない"
+   ]
+  }
+ ],
+ "format": "short",
+ "channel": "okinu",
+ "style": "やわらかい手描きアニメ映画の画風、温かく落ち着いた色。人物は設定画でそろえる",
+ "avoid": "文字、ロゴ、実在の紙幣や硬貨の細かい絵柄、実在の人物の肖像、店名",
+ "characters_dir": "../../characters",
+ "bgm": "../../assets/bgm/okinu_bgm_01_seed1.m4a",
+ "tempo": 1.3,
+ "voice": {
+  "engine": "voicevox",
+  "speaker": 9
+ },
+ "voices": {},
+ "desc": "あなたの口から、「ついてない」が出ていませんか。コメントで教えてくださいね。\n\n※映像とナレーションはAIを使って作っています。\n※お話は創作です。\nVOICEVOX:波音リツ\n\n#shorts #金運 #「ついてない」の口ぐ",
+ "tags": [
+  "金運",
+  "財布",
+  "「ついてない」の口ぐ",
+  "60代"
+ ],
+ "short_type": 2,
+ "comment": "あなたの口から、「ついてない」が出ていませんか。"
+}
