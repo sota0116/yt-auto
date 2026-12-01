@@ -1272,6 +1272,15 @@
    ],
    "取った日": "2026-11-27",
    "再生（公開ページ）": 1044
+  },
+  "d7": {
+   "views": 1090,
+   "averageViewPercentage": 106.78,
+   "averageViewDuration": 46,
+   "subscribersGained": 3,
+   "直す所": [],
+   "取った日": "2026-12-02",
+   "再生（公開ページ）": 1097
   }
  },
  "S132_神棚の下に置くとお金が逃": {
@@ -1383,7 +1392,19 @@
  },
  "S141_盛り塩をこう置くとお金が": {
   "type": null,
-  "video_id": "QAZmTWhYqp8"
+  "video_id": "QAZmTWhYqp8",
+  "h72": {
+   "views": 785,
+   "averageViewPercentage": 78.71,
+   "averageViewDuration": 36,
+   "subscribersGained": 2,
+   "直す所": [
+    "最初の30秒で30%以上が離脱 → つかみの型を変える（ネタ帳の次の3本で別の型のつかみ）",
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る"
+   ],
+   "取った日": "2026-12-02",
+   "再生（公開ページ）": 1009
+  }
  },
  "S135_神棚の前でやるとお金が逃": {
   "type": null,
@@ -1408,5 +1429,9 @@
  "S143_鍵の束に付けておくとお金": {
   "type": null,
   "video_id": "mN8aH4TyXgA"
+ },
+ "S153_飾ったままにするとお金が": {
+  "type": null,
+  "video_id": "_272zkiggyY"
  }
 }
