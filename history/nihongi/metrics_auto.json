@@ -1275,6 +1275,15 @@
    "直す所": [],
    "取った日": "2026-11-28",
    "再生（公開ページ）": 6
+  },
+  "d7": {
+   "views": 6,
+   "averageViewPercentage": 71.81,
+   "averageViewDuration": 30,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-02",
+   "再生（公開ページ）": 8
   }
  },
  "S139_r025": {
@@ -1290,6 +1299,17 @@
    ],
    "取った日": "2026-11-28",
    "再生（公開ページ）": 4976
+  },
+  "d7": {
+   "views": 3684,
+   "averageViewPercentage": 81.61,
+   "averageViewDuration": 38,
+   "subscribersGained": 2,
+   "直す所": [
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る"
+   ],
+   "取った日": "2026-12-02",
+   "再生（公開ページ）": 5138
   }
  },
  "L107_long_s110": {
@@ -1399,11 +1419,29 @@
  },
  "S144_r032": {
   "type": null,
-  "video_id": "s9uDszHMHbM"
+  "video_id": "s9uDszHMHbM",
+  "h72": {
+   "views": 608,
+   "averageViewPercentage": 101.46,
+   "averageViewDuration": 50,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-02",
+   "再生（公開ページ）": 2131
+  }
  },
  "S146_r030": {
   "type": null,
-  "video_id": "2BbtCilG7Qw"
+  "video_id": "2BbtCilG7Qw",
+  "h72": {
+   "views": 489,
+   "averageViewPercentage": 97.16,
+   "averageViewDuration": 52,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-02",
+   "再生（公開ページ）": 1729
+  }
  },
  "L110_n022": {
   "type": null,
@@ -1424,5 +1462,13 @@
  "L111_w005": {
   "type": null,
   "video_id": "bXkYfkZqfUo"
+ },
+ "S151_r034": {
+  "type": null,
+  "video_id": "lDGpiuFeVng"
+ },
+ "S152_r036": {
+  "type": null,
+  "video_id": "nrJPDVuveBg"
  }
 }
