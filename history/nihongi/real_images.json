@@ -1369,5 +1369,17 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-02",
+  "回": "S167_n029",
+  "カット": "n11",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Japanese_Lantern_Clock.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Japanese_Lantern_Clock.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Japanese_Lantern_Clock.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Japanese_Lantern_Clock.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
  }
 ]
