@@ -1381,5 +1381,17 @@
   "源": "url",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-03",
+  "回": "S168_n005",
+  "カット": "n02",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Mizuno_Tadakuni.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Mizuno_Tadakuni.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Mizuno_Tadakuni.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Mizuno_Tadakuni.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
  }
 ]
