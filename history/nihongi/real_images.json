@@ -1441,5 +1441,17 @@
   "源": "url",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-04",
+  "回": "S170_r013",
+  "カット": "n07",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Osaka_Castle_Keep_tower_of_%E3%80%8CA_figure_of_camp_screen_of_the_Osaka_summer%E3%80%8D.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Osaka_Castle_Keep_tower_of_%E3%80%8CA_figure_of_camp_screen_of_the_Osaka_summer%E3%80%8D.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Osaka_Castle_Keep_tower_of_%E3%80%8CA_figure_of_camp_screen_of_the_Osaka_summer%E3%80%8D.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Osaka_Castle_Keep_tower_of_%E3%80%8CA_figure_of_camp_screen_of_the_Osaka_summer%E3%80%8D.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
  }
 ]
