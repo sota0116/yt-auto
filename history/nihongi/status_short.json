@@ -1,12 +1,1 @@
-{
- "work": "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/S170_r013",
- "done": [
-  "pick",
-  "write"
- ],
- "started": "2026-12-04T05:03:39+09:00",
- "tries": 1,
- "code": "85791a693925",
- "stage": "gate_script",
- "gate_fails": 1
-}
+{}
