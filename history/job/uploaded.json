@@ -815,7 +815,7 @@
   "seconds": 516,
   "title_now": "【職人の謎】大工、働く人全体より年上で長く働くのに、稼ぎが平均に届かない理由",
   "synthetic_on": null,
-  "views_now": 601,
+  "views_now": 602,
   "published": true,
   "published_at": "2026-11-21T19:00:33+09:00",
   "comment_id": "Ugz0eVSrP2vdYHCFg6R4AaABAg",
@@ -867,7 +867,7 @@
   "privacy_now": "public",
   "publish_at": null,
   "seconds": 509,
-  "title_now": "もし歯科衛生士になったら、年収は約396万円。美容師と1時間の値段で比べた結果",
+  "title_now": "あなたの時給は歯科衛生士より上？ 歯石を取る仕事の1時間を、自分の給料と比べたら",
   "synthetic_on": null,
   "views_now": 37,
   "published": true,
@@ -905,7 +905,7 @@
   "seconds": 513,
   "title_now": "【悲報】大型トラック運転手、年収は大工より上なのに時給にすると負けた理由",
   "synthetic_on": null,
-  "views_now": 342,
+  "views_now": 343,
   "published": true,
   "published_at": "2026-11-27T19:00:33+09:00"
  },
@@ -957,7 +957,7 @@
   "seconds": 507,
   "title_now": "【激務の謎】医師、働く時間は働く人の平均とほぼ同じなのに、激務と言われる理由",
   "synthetic_on": null,
-  "views_now": 39,
+  "views_now": 46,
   "published": true,
   "published_at": "2026-12-01T19:00:31+09:00"
  },
@@ -978,12 +978,14 @@
    "大学教授より、あなたの給料は早く上がる？ 60代でも下がらない仕事と比べたら"
   ],
   "comment": "大学教授を含む、主な職業の年収と労働時間の一覧表を、LINEで無料で受け取れます。\nhttps://utage-system.com/line/open/m1FcpYY2zwWA?mtid=obkoW3UnzT4f",
-  "privacy_now": "private",
-  "publish_at": "2026-12-03T10:00:00Z",
+  "privacy_now": "public",
+  "publish_at": null,
   "seconds": 528,
   "title_now": "【給料の代償】大学教授、年収は平均のほぼ倍なのに、20代がほとんどいない理由",
   "synthetic_on": null,
-  "views_now": 0
+  "views_now": 0,
+  "published": true,
+  "published_at": "2026-12-03T19:00:24+09:00"
  },
  {
   "work": "030_c_j015",

@@ -1350,6 +1350,17 @@
    ],
    "取った日": "2026-11-29",
    "再生（公開ページ）": 1034
+  },
+  "d7": {
+   "views": 1038,
+   "averageViewPercentage": 81.88,
+   "averageViewDuration": 36,
+   "subscribersGained": 3,
+   "直す所": [
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る"
+   ],
+   "取った日": "2026-12-03",
+   "再生（公開ページ）": 1039
   }
  },
  "S138_神棚の無い家でお祀りする": {
@@ -1498,7 +1509,16 @@
  },
  "S154_台所に取っておくとお金が": {
   "type": null,
-  "video_id": "riA6KdDT6Zw"
+  "video_id": "riA6KdDT6Zw",
+  "h72": {
+   "views": 277,
+   "averageViewPercentage": 162.01,
+   "averageViewDuration": 72,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-03",
+   "再生（公開ページ）": 336
+  }
  },
  "S143_鍵の束に付けておくとお金": {
   "type": null,
@@ -1519,5 +1539,13 @@
  "S155_玄関で使い続けるとお金が": {
   "type": null,
   "video_id": "8RIiPMLhMUo"
+ },
+ "S145_神棚の造花の榊": {
+  "type": null,
+  "video_id": "iS2Q_CB0dkM"
+ },
+ "S157_トイレに置いたままにする": {
+  "type": null,
+  "video_id": "4weSn6hWB0s"
  }
 }

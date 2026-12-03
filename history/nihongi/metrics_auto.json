@@ -1481,11 +1481,33 @@
  },
  "S147_n024": {
   "type": null,
-  "video_id": "3vLb0X_GNzc"
+  "video_id": "3vLb0X_GNzc",
+  "h72": {
+   "views": 743,
+   "averageViewPercentage": 114.31,
+   "averageViewDuration": 56,
+   "subscribersGained": 0,
+   "直す所": [
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る"
+   ],
+   "取った日": "2026-12-03",
+   "再生（公開ページ）": 2317
+  }
  },
  "S148_n004": {
   "type": null,
-  "video_id": "b6-35CvPPos"
+  "video_id": "b6-35CvPPos",
+  "h72": {
+   "views": 109,
+   "averageViewPercentage": 114.13,
+   "averageViewDuration": 50,
+   "subscribersGained": 0,
+   "直す所": [
+    "11%あたりで急に落ちる（9%）→ その章を後ろに回し、クイズか山場を手前に置く"
+   ],
+   "取った日": "2026-12-03",
+   "再生（公開ページ）": 110
+  }
  },
  "S149_r038": {
   "type": null,
@@ -1510,5 +1532,13 @@
  "S155_r045": {
   "type": null,
   "video_id": "UMT4mbPT3hg"
+ },
+ "S154_r047": {
+  "type": null,
+  "video_id": "zt7m1hTFsPg"
+ },
+ "L112_long_s145": {
+  "type": null,
+  "video_id": "OfnRAI4YMkE"
  }
 }
