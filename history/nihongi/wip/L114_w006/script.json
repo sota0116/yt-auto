@@ -1,0 +1,1125 @@
+{
+ "format": "long",
+ "title": "もしも大坂の陣で豊臣家が生き残っていたら｜秀吉の金の天守が今も大阪に立っていた【もしも歴史】",
+ "promise": "大坂夏の陣で家康が討たれていたら、豊臣家と大坂城はどうなったのか。そして本当の大坂城が約6メートルの土の下に埋められ、今の大阪城の石垣がすべて徳川の物だということが、1本で分かる",
+ "desc": "もしも1615年の大坂夏の陣で、真田の突撃が徳川家康に届いていたら。豊臣家が生き残った日本を、夏の陣の翌日から今の大阪までたどりました。\n本当の大阪城の石垣と堀は、すべて徳川が作り直した物。秀吉の城は、約6メートルの土の下に埋められています。\n\nあなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※大坂夏の陣で豊臣方が家康を討ったことから先は作り話です（秀忠との和睦・秀頼が開く豊国の祭り・豊臣の兵が島原へ出る場面・秀吉の天守が今も立つ大阪・2つの未来など）。それより前は史実をもとにしています。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "もしも歴史",
+  "歴史IF",
+  "日本史",
+  "戦国時代",
+  "大坂の陣",
+  "大坂夏の陣",
+  "豊臣秀頼",
+  "真田幸村",
+  "徳川家康",
+  "大阪城"
+ ],
+ "thumb": {
+  "top": "家康が討たれたら",
+  "big": "秀吉の城は埋まらず",
+  "hl_top": "討たれたら",
+  "hl_big": "埋まらず",
+  "bg": "H11"
+ },
+ "futures": {
+  "良い": "大坂城は一度も燃えず、秀吉の黒と金の天守が、今も大阪の空に立っている。",
+  "悪い": "1651年、浪人たちの企てに大坂城が加わり、日本は3度目の大坂の陣で東と西に割れた。"
+ },
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯や夕日の暖かい色。表情は大げさに。横長の画面で1枚の絵に1つの場面（コマ割り・枠を付けない）。人物は真ん中より少し右。有名なアニメ・漫画・ゲームの絵柄に似せない。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "bgm": null,
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "characters_dir": "../../characters",
+ "distort": "分かれ道",
+ "era": "戦国",
+ "fiction": true,
+ "world_rules": [
+  "変えたのは、1615年（慶長20年）5月7日、大坂夏の陣の天王寺口で、豊臣方（真田信繁の隊）が徳川家康を討ったことの1点だけ",
+  "家康が討たれるより前は史実どおり（関ヶ原・家康と秀忠の将軍就任・方広寺の鐘・冬の陣と和睦・堀の埋め立て・5月6日の道明寺の戦い・真田の本陣への突撃まで）",
+  "家康が討たれたことから先は作り話。ただし、家康の死と関わりなく起きた出来事（1637〜1638年の島原の乱・1651年の浪人の企て）は、この世界でも起きる",
+  "この世界の人物（秀頼・千姫・秀忠・家光）は、本当の歴史（豊臣家の滅亡・大坂城の埋め立て・1931年の天守）を知らない。それを知っているのは語り手だけ。人物のセリフで、それに触れない",
+  "この世界では、大坂城の堀は冬の陣のあとに埋められたまま。豊臣家は大坂城に残る大名として続く（作り話）"
+ ],
+ "world_terms": [
+  "この世界",
+  "実際の歴史",
+  "本当",
+  "知ら",
+  "はず",
+  "埋め"
+ ],
+ "voices": {
+  "hideyori": 11,
+  "sanada": 21,
+  "hidetada": 53,
+  "iemitsu": 12
+ },
+ "characters": {
+  "hideyori": {
+   "name": "豊臣秀頼",
+   "desc_en": "Toyotomi Hideyori, a very tall, broad-shouldered Japanese lord in his early twenties: full round pale face, gentle large eyes, clean-shaven, chonmage topknot, white kimono under a deep purple formal robe with a small gold paulownia crest."
+  },
+  "senhime": {
+   "name": "千姫（秀頼の妻・秀忠の娘）",
+   "desc_en": "Senhime, a young Japanese noblewoman about eighteen: delicate oval face, calm determined eyes, long straight black hair tied low at the back, red and white layered kosode under a gold-embroidered white uchikake."
+  },
+  "hidetada": {
+   "name": "徳川秀忠（2代将軍）",
+   "desc_en": "Tokugawa Hidetada, the Japanese shogun in his late thirties: square serious face, thin moustache, chonmage topknot, black lacquered armor over a dark green kimono, a small plain hollyhock crest on the chest."
+  },
+  "sanada": {
+   "name": "真田信繁（幸村）",
+   "desc_en": "Sanada Nobushige (Yukimura), a lean Japanese warrior in his late forties: weathered narrow face, sharp determined eyes, short grey-streaked beard, full suit of bright crimson lacquered armor and a crimson helmet with tall gold antler-shaped ornaments."
+  },
+  "oieyasu": {
+   "name": "徳川家康（70代）",
+   "desc_en": "Tokugawa Ieyasu in his seventies: heavy round face with deep wrinkles and sagging cheeks, thin grey topknot, calm tired eyes, dark brown armor under a plain grey surcoat."
+  },
+  "iemitsu": {
+   "name": "徳川家光（3代将軍）",
+   "desc_en": "Tokugawa Iemitsu, the Japanese shogun in his early thirties: long narrow face, sharp suspicious eyes, thin moustache, chonmage topknot, formal black kamishimo over a white kimono with a small plain hollyhock crest."
+  }
+ },
+ "competitor_note": "TTP：題材（史実の1点を逆にする『もしも』）・章の並び（史実→分かれ道→直後→数年後→数十年後→今→2つの未来）・つかみの型（結果の言い切り）・題の型（もしも＜検索語＞｜目に浮かぶ結果）｜competitors.json の qfeiltXVZOw（もし家康が関ヶ原で負けてたら 24万回）・競合メモ sT_kfnHNDa8・XGNIQLq9M8M（史実・分岐点・短期・中期・長期・結末の章）・見本 L002。見せ方で足した物：茶臼山から大坂城を見る同じ構図を6回（A01・C01・G09・G17・I03・I06）出し、かがり火と天守の色の違いだけで、城の運命の変化を絵で追う",
+ "facts": [
+  "大坂の陣：1614年（慶長19）の冬の陣と翌年（元和1）の夏の陣。冬の陣は方広寺の鐘銘事件を口実に家康が大坂城を攻め、外濠を埋めることを条件に和睦。しかし内濠まで埋められたので、翌1615年4月再び挙兵し夏の陣。5月に秀頼と淀君は自殺し大坂城も陥落。出どころ：コトバンク「大坂の陣」「大坂夏の陣」（日本大百科全書・デジタル大辞泉。本文で確認）",
+  "和睦の日付は辞典で分かれる（山川日本史小辞典 12月20日、他に18・19日・22日）。台本は『12月』だけ。和睦後の堀の埋め立てで『本丸だけの裸城』は serai.jp の解説（検索の抜粋）。どこまでが約束だったかは説が分かれるので、台本は『堀は埋められ』とだけ言う",
+  "豊臣秀頼：文禄2年（1593）8月3日生まれ。関ヶ原の後、65万石余（日本人名大辞典。他の辞典は摂津・河内・和泉の60余万石）の一大名に。1605年右大臣。秀忠の娘千姫と結婚。慶長20年5月8日大坂城内で母とともに自害。出どころ：コトバンク「豊臣秀頼」（本文で確認）。1615年5月で満21歳（計算）",
+  "徳川家康：1603年将軍、1605年秀忠に将軍職を譲り大御所。大坂夏の陣に出陣。1616年4月17日駿府城で没、75歳（日本人名大辞典）。出どころ：コトバンク「徳川家康」（本文で確認）。1615年は満72歳（計算）なので台本は『70歳をこえていた』",
+  "真田信繁（幸村）：1567〜1615.5.7。夏の陣で茶臼山に陣し、家康の本陣へ突撃して家康を危機に陥れたが、松平忠直の軍勢と激戦の末戦死（世界大百科事典・日本大百科全書）。20年5月7日討ち死に、49歳（日本人名大辞典）。出どころ：コトバンク「真田幸村」（本文で確認）。本陣に迫った話は台本で『伝わる』。馬印が倒れた話は公的な本文で確かめられず、台本の本当の歴史の側では言わない（旗が倒れるのは作り話の場面だけ）",
+  "後藤基次（又兵衛）：5月6日、松平忠明・伊達政宗らの軍に敗れ、片山道明寺で戦死（世界大百科事典。コトバンク「大坂夏の陣」の頁で本文確認）",
+  "方広寺の鐘：鋳造は1614年に終わったが開眼供養は急に取りやめ。家康の名の字が銘に入り、侮辱と受け取った（国土交通省 観光庁 多言語解説 R1-01722 本文で確認）。『国家安康』の4字と『家康の名を2つに分けた』は京阪の案内・tabi-mag（検索の抜粋）。台本は『怒ったといわれる』",
+  "大坂城の落城：『5月8日、城が燃える中、豊臣家の若い当主は自害』（観光庁 多言語解説 R4-00134 本文で確認）。秀頼・淀殿の自刃の地の碑は大阪城公園内（tabi-mag。検索の抜粋）",
+  "千姫：落城の時、豊臣方は千姫を通じて淀殿と秀頼の助命を図ったが、うまくいかなかった（serai.jp・president.jp が『徳川実紀』を引く。検索の抜粋）。台本は『命乞いの使い』を作り話の側で使い、実際は『願いは届かず』とだけ言う",
+  "大阪城 豊臣石垣館のパンフレット（大阪城天守閣 osakacastle.net の PDF。本文で確認）：元和6年（1620）徳川幕府が大坂城再築を開始。いまの大阪城の石垣や堀はすべて幕府による再築時のもので、豊臣期の石垣を地上で見ることはできない。中ノ段レベルで約6mの盛り土で豊臣石垣を埋め殺し（下ノ段は10m以上）。昭和59年（1984）詰ノ丸の豊臣石垣発見。令和7年（2025）豊臣石垣館オープン。石垣の表面に大坂夏の陣の猛火をうけた痕跡。『大坂夏の陣図屏風』は重要文化財・大阪城天守閣蔵",
+  "天守：今の天守閣は豊臣時代・徳川時代に続く3代目で、昭和6年（1931）市民の寄付金で復興（大阪城天守閣 osakacastle.net 本文で確認）。徳川の天守は寛文5年（1665）の落雷で焼失（大阪市の資料・tabi-mag。検索の抜粋）",
+  "豊国社：秀吉の死の数か月後の1599年に朝廷が豊国の名を贈った。家康は大坂との戦が始まると社への支えを断ち神号を取り上げ、1770年代には建物の跡も無かった。1880年に明治政府が今の地に再興（観光庁 多言語解説 R1-01727 本文で確認）。1604年8月の秀吉七回忌の臨時祭礼を描いたのが豊国祭礼図屏風（コロンビア大 JAANUS・NACT の解説。検索の抜粋）",
+  "武家諸法度：1615年（元和元年）秀忠の名で出された（明治大学の資料・事典の抜粋）。一国一城令も同じ1615年（日付は資料で分かれるので台本は『同じ年』）。中身の条文は台本で言わない",
+  "島原の乱：1637〜1638年。約3万7千人の百姓と浪人が城にこもり、食べ物と火薬が尽きたところを幕府の兵が攻め落とした（観光庁 多言語解説 R4-00131 本文で確認）。城の名『原城』・総大将 松平信綱・幕府軍 約12万5千は長崎市・事典の抜粋。台本は『九州の大名たちを集めた幕府の大軍』とだけ言う。家光が3代将軍で秀忠の子なのは事典の一般の記述",
+  "慶安の変：1651年（慶安4）、軍学者の由井正雪が浪人を使い、江戸・駿府・大坂・京都で同時に蜂起する計画。事前に発覚（小学館 HugKum の解説・英語版事典。検索の抜粋）。悪い未来で『大坂城が加わった』は作り話",
+  "千成瓢箪の馬印は秀吉の馬印として広く知られる（一般の記述）。台本では作り話の場面の絵の小道具だけに使い、本当の歴史として言わない",
+  "本物の画像（Commons の API で幅を確かめた）：B08 Hokoji-Bell-M1767.jpg 1000px／C03 The_Siege_of_Osaka_Castle_1615_cropped.jpg 2966px／C05 Tokugawa_Ieyasu2.JPG 1841px／D11 Portrait_of_Senhime.jpg 2000px／D15 Toyotomi_Hideyori_2.jpg 2550px／D16 Stele_in_place_of_Yododono_and_Toyotomi_Hideyori's_suicide.JPG 3264px／F03 豊国祭礼図屏風（部分）.jpg 2048px／G03 Holy_cross_of_Hara_Castle.jpg 1944px／H02 Osaka_Castle_-_Japan.jpg 4592px／H10 Osaka Castle Keep tower of 大坂夏の陣図屏風 3101px。Sanada_Yukimura.jpg は 658px で外した",
+  "使わない：S117（夏の陣の兵に『家康に迫る度』が見える・島津の称賛）と同じ主役。L106（関ヶ原で西軍が勝つ）の『東京が中心にならない』の結果。夏の陣の兵の数（資料で大きく割れる）。秀頼の背丈の逸話（公的な出どころを読めていない）"
+ ],
+ "cuts": [
+  {
+   "id": "A01",
+   "narration": "もしも豊臣家が生き残っていたら、秀吉の大坂城は、土に埋められなかった。",
+   "tts_text": "もしもとよとみけが生き残っていたら、秀吉のおおさかじょうは、土に埋められなかった。",
+   "image_en": "Dawn in pale blue-green light, seen from the low wooded Chausuyama hill looking north: across flat fields and a small town, the great Osaka Castle stands on high grey stone walls, its tall keep with black walls and gold ornaments catching soft light falling from above. No people.",
+   "image": "Dawn in pale blue-green light, seen from the low wooded Chausuyama hill",
+   "chars": [],
+   "label": "秀吉の城が残る",
+   "strong": true,
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "A02",
+   "narration": "1615年の夏、大坂城は燃え、豊臣家は滅んだ。",
+   "tts_text": "1615年の夏、おおさかじょうは燃え、とよとみけは滅んだ。",
+   "image_en": "Blue-green dusk haze: a huge Japanese castle keep in the distance wrapped in heavy smoke and a faint orange glow, dark silhouettes of banners on the plain in front, seen from far away. No blood, no bodies.",
+   "image": "Blue-green dusk haze: a huge Japanese castle keep in the distance wrap",
+   "chars": [],
+   "label": "1615年 豊臣家が滅ぶ",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "A03",
+   "narration": "5年後、徳川はこの城を土で埋め、上に新しい城を建てた。",
+   "image_en": "Cool morning light from above: hundreds of Edo-period laborers carrying baskets of earth and piling a thick mound over old rough stone walls, the old walls half buried, new straight stone walls rising beside them.",
+   "image": "Cool morning light from above: hundreds of Edo-period laborers carryin",
+   "chars": [],
+   "label": "豊臣の城は土の下"
+  },
+  {
+   "id": "A04",
+   "narration": "変えるのは1つだけ。夏の陣で、豊臣方が家康を討った。",
+   "image_en": "Blue-green misty morning on a wide battlefield plain: a line of crimson-armored cavalry charging toward a large camp enclosed by plain white curtains, the camp's tall plain standard leaning and falling. Place the main person slightly right of center.",
+   "image": "Blue-green misty morning on a wide battlefield plain: a line of crimso",
+   "chars": [],
+   "label": "豊臣方が家康を討った",
+   "strong": true
+  },
+  {
+   "id": "A05",
+   "narration": "家康が討たれるまでは本当の歴史。そこから先が作り話です。",
+   "same_as": "A01",
+   "chars": []
+  },
+  {
+   "id": "A06",
+   "narration": "では、生き残った秀頼は、豊臣家を守れるのか。",
+   "tts_text": "では、生き残った秀頼は、とよとみけを守れるのか。",
+   "image_en": "Toyotomi Hideyori standing on a high castle balcony in pale blue-green morning light, looking out over the plain with a worried face. Place the main person slightly right of center.",
+   "image": "Toyotomi Hideyori standing on a high castle balcony in pale blue-green",
+   "chars": [
+    "hideyori"
+   ],
+   "label": "秀頼は豊臣家を守れるのか"
+  },
+  {
+   "id": "B01",
+   "chapter": "鐘と埋められた堀",
+   "narration": "1600年、関ヶ原の戦いのあと、徳川家康が天下を握った。",
+   "image_en": "A misty autumn battlefield after the battle, rows of plain banners of the victorious army on a hill, a stern old warlord on horseback seen from behind. Faded old-memory colors.",
+   "image": "A misty autumn battlefield after the battle, rows of plain banners of",
+   "chars": [],
+   "label": "1600年 関ヶ原"
+  },
+  {
+   "id": "B02",
+   "narration": "秀吉の息子、豊臣秀頼は、まだ子どもで、大坂城に残された。",
+   "image_en": "A small boy lord about seven in a rich purple kimono sitting alone in a vast golden hall of a castle, ladies-in-waiting kneeling far behind. Faded old-memory colors. Place the main person slightly right of center.",
+   "image": "A small boy lord about seven in a rich purple kimono sitting alone in a",
+   "chars": []
+  },
+  {
+   "id": "B03",
+   "narration": "豊臣家の領地は、60万石あまり。1つの大名になった。",
+   "tts_text": "とよとみけの領地は、60まんごくあまり。1つの大名になった。",
+   "image_en": "Wide view of rice fields and villages around a big river delta with a great castle in the distance, farmers working, early summer. Faded old-memory colors.",
+   "image": "Wide view of rice fields and villages around a big river delta with a g",
+   "chars": [],
+   "label": "60万石あまり"
+  },
+  {
+   "id": "B04",
+   "narration": "家康は将軍になり、2年後、その座を息子の秀忠に譲った。",
+   "image_en": "Tokugawa Hidetada kneeling formally in a grand castle hall receiving the shogun's position, retainers bowing in rows. Place the main person slightly right of center. Faded old-memory colors.",
+   "image": "Tokugawa Hidetada kneeling formally in a grand castle hall receiving th",
+   "chars": [
+    "hidetada"
+   ],
+   "label": "2代将軍 秀忠"
+  },
+  {
+   "id": "B05",
+   "narration": "それでも秀頼は、右大臣の位を持つ、特別な家の主だった。",
+   "image_en": "Toyotomi Hideyori seated on a raised dais in a golden-walled audience hall, retainers bowing low, calm and dignified. Place the main person slightly right of center.",
+   "image": "Toyotomi Hideyori seated on a raised dais in a golden-walled audience h",
+   "chars": [
+    "hideyori"
+   ],
+   "label": "右大臣"
+  },
+  {
+   "id": "B06",
+   "narration": "秀頼の妻は、秀忠の娘の千姫。2つの家は、親戚でもあった。",
+   "tts_text": "秀頼の妻は、秀忠の娘のせんひめ。2つの家は、親戚でもあった。",
+   "image_en": "Toyotomi Hideyori and Senhime sitting side by side in a quiet castle room with painted gold screens, warm lantern light. Place the main person slightly right of center.",
+   "image": "Toyotomi Hideyori and Senhime sitting side by side in a quiet castle ro",
+   "chars": [
+    "hideyori",
+    "senhime"
+   ]
+  },
+  {
+   "id": "B07",
+   "narration": "1614年。秀頼が京都の方広寺に納めた大きな鐘に、文字が刻まれた。",
+   "tts_text": "1614年。秀頼が京都のほうこうじに納めた大きな鐘に、文字が刻まれた。",
+   "image_en": "A huge bronze temple bell hanging in a wooden belfry at a Kyoto temple, monks and craftsmen looking up at it, the surface covered with tiny unreadable engraved marks.",
+   "image": "A huge bronze temple bell hanging in a wooden belfry at a Kyoto temple",
+   "chars": [],
+   "label": "1614年 方広寺"
+  },
+  {
+   "id": "B08",
+   "narration": "国家安康。家康の名を2つに分けた、と徳川方は怒ったといわれる。",
+   "tts_text": "こっかあんこう。いえやすの名を2つに分けた、と徳川方は怒ったといわれる。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/7/74/Hokoji-Bell-M1767.jpg",
+   "image_en": "A huge old bronze temple bell in a dim wooden belfry, close view of its surface.",
+   "label": "国家安康",
+   "strong": true,
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/7/74/Hokoji-Bell-M1767.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Hokoji-Bell-M1767.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/7/74/Hokoji-Bell-M1767.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/7/74/Hokoji-Bell-M1767.jpg",
+    "源": "url",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "B09",
+   "narration": "その年の冬、徳川の大軍が大坂城を囲んだ。大坂冬の陣だ。",
+   "tts_text": "その年の冬、徳川の大軍がおおさかじょうを囲んだ。おおさかふゆのじんだ。",
+   "image_en": "Winter. A vast army camp with countless plain banners and tents surrounding a great castle on stone walls, snow on the ground, smoke from cannons.",
+   "image": "Winter. A vast army camp with countless plain banners and tents surroun",
+   "chars": [],
+   "label": "大坂冬の陣"
+  },
+  {
+   "id": "B10",
+   "narration": "城は落ちなかった。12月、2つの家は和睦を結んだ。",
+   "image_en": "Samurai envoys of two sides bowing to each other across a low table in a plain wooden hall, a blank folded paper between them, cold winter light.",
+   "image": "Samurai envoys of two sides bowing to each other across a low table in",
+   "chars": [],
+   "label": "和睦"
+  },
+  {
+   "id": "B11",
+   "narration": "だが和睦のあと、城の堀は埋められ、大坂城は本丸だけの裸の城になった。",
+   "tts_text": "だが和睦のあと、城の堀は埋められ、おおさかじょうは本丸だけの裸の城になった。",
+   "image_en": "Thousands of laborers dumping earth and broken walls into a wide castle moat until it is flat, the tall castle keep left standing alone and exposed behind.",
+   "image": "Thousands of laborers dumping earth and broken walls into a wide castle",
+   "chars": [],
+   "label": "裸の城",
+   "strong": true
+  },
+  {
+   "id": "B12",
+   "narration": "ここで問題です。今の大阪城の石垣は、豊臣と徳川、どちらが積んだ物でしょう。",
+   "image_en": "A towering wall of huge fitted granite stones of a Japanese castle beside a water-filled moat, seen from below, a few small tourists at the bottom for scale, blue sky.",
+   "image": "A towering wall of huge fitted granite stones of a Japanese castle besi",
+   "chars": [],
+   "label": "問題",
+   "tease": true
+  },
+  {
+   "id": "B13",
+   "narration": "翌1615年の4月、豊臣方はふたたび兵を挙げた。大坂夏の陣だ。",
+   "tts_text": "翌1615年の4月、豊臣方はふたたび兵を挙げた。おおさかなつのじんだ。",
+   "image_en": "Spring. Crowds of armored warriors and masterless samurai streaming through the gates of a great castle, plain banners raised, fresh green trees.",
+   "image": "Spring. Crowds of armored warriors and masterless samurai streaming th",
+   "chars": [],
+   "label": "大坂夏の陣"
+  },
+  {
+   "id": "B14",
+   "narration": "5月6日、道明寺の戦いで、豊臣方の後藤又兵衛が討ち死にした。",
+   "tts_text": "5月6日、どうみょうじの戦いで、豊臣方のごとうまたべえが討ち死にした。",
+   "image_en": "A fierce battle in morning fog among low hills and a river, a veteran samurai general in dark armor fighting surrounded by enemy spearmen, dust and gun smoke. No blood.",
+   "image": "A fierce battle in morning fog among low hills and a river, a veteran s",
+   "chars": [],
+   "label": "5月6日 道明寺",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "B15",
+   "narration": "残る大きな戦いは、あと1つ。次の日の、天王寺の野原だった。",
+   "image_en": "Evening over a wide flat plain south of a great castle, small temple pagoda in the distance, campfires of two armies beginning to glow on both sides.",
+   "image": "Evening over a wide flat plain south of a great castle, small temple pa",
+   "chars": []
+  },
+  {
+   "id": "C01",
+   "chapter": "5月7日の茶臼山",
+   "narration": "1615年5月7日の朝。真田信繁は、天王寺の茶臼山に陣を置いた。",
+   "tts_text": "1615年5月7日の朝。さなだのぶしげは、てんのうじのちゃうすやまに陣を置いた。",
+   "image_en": "Morning, seen from the low wooded Chausuyama hill looking north: Sanada Nobushige standing at the top among his crimson-armored soldiers, and far beyond the plain the great Osaka Castle on high stone walls with its black and gold keep. Place the main person slightly right of center.",
+   "image": "Morning, seen from the low wooded Chausuyama hill looking north: Sanada",
+   "chars": [
+    "sanada"
+   ],
+   "label": "1615年5月7日"
+  },
+  {
+   "id": "C02",
+   "narration": "のちに、幸村という名で広く知られる武将だ。",
+   "image_en": "Close-up of Sanada Nobushige under his helmet, eyes narrowed toward the enemy, wind moving the crimson cords of his armor. Place the main person slightly right of center.",
+   "image": "Close-up of Sanada Nobushige under his helmet, eyes narrowed toward the",
+   "chars": [
+    "sanada"
+   ],
+   "label": "真田幸村"
+  },
+  {
+   "id": "C03",
+   "narration": "この日の戦いは、大坂夏の陣図屏風に、びっしりと描かれている。",
+   "tts_text": "この日の戦いは、おおさかなつのじんずびょうぶに、びっしりと描かれている。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/8/81/The_Siege_of_Osaka_Castle_1615_cropped.jpg",
+   "image_en": "An old Japanese folding screen painting crowded with tiny warriors, horses and banners on gold clouds.",
+   "label": "大坂夏の陣図屏風",
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/8/81/The_Siege_of_Osaka_Castle_1615_cropped.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/The_Siege_of_Osaka_Castle_1615_cropped.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/8/81/The_Siege_of_Osaka_Castle_1615_cropped.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/8/81/The_Siege_of_Osaka_Castle_1615_cropped.jpg",
+    "源": "url",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "C04",
+   "narration": "真田の見つめる先、天王寺口の後ろに、家康の本陣があった。",
+   "tts_text": "さなだの見つめる先、てんのうじぐちの後ろに、家康の本陣があった。",
+   "image_en": "Tokugawa Ieyasu seated on a camp stool inside a camp enclosed by plain white curtains, generals kneeling around him, a tall plain standard behind. Place the main person slightly right of center.",
+   "image": "Tokugawa Ieyasu seated on a camp stool inside a camp enclosed by plain",
+   "chars": [
+    "oieyasu"
+   ],
+   "label": "家康の本陣"
+  },
+  {
+   "id": "C05",
+   "narration": "このとき家康は、70歳をこえていた。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/1/11/Tokugawa_Ieyasu2.JPG",
+   "image_en": "An old hanging-scroll portrait of an elderly Japanese warlord seated in formal robes.",
+   "image": "An old hanging-scroll portrait of an elderly Japanese warlord seated in",
+   "label": "70歳すぎ",
+   "chars": []
+  },
+  {
+   "id": "C06",
+   "narration": "狙うは、家康の首ただ1つ。",
+   "same_as": "C02",
+   "voice": "sanada",
+   "chars": []
+  },
+  {
+   "id": "C07",
+   "narration": "真田の隊は丘を駆け下り、家康の本陣へまっすぐ突っ込んだ。",
+   "tts_text": "さなだの隊は丘を駆け下り、家康の本陣へまっすぐ突っ込んだ。",
+   "image_en": "Sanada Nobushige on a galloping horse leading a wave of crimson-armored cavalry down a hill across the plain, spears forward, dust flying. Place the main person slightly right of center.",
+   "image": "Sanada Nobushige on a galloping horse leading a wave of crimson-armored",
+   "chars": [
+    "sanada"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "C08",
+   "narration": "本陣は大きく崩れ、家康を危うくさせたと伝わる。",
+   "image_en": "Panic inside a camp of plain white curtains: guards running, curtains torn, horses rearing, crimson riders breaking through in the background.",
+   "image": "Panic inside a camp of plain white curtains: guards running, curtains t",
+   "chars": []
+  },
+  {
+   "id": "C09",
+   "narration": "ここが、分かれ道だ。",
+   "image_en": "Extreme close-up of the gleaming tip of a spear thrust forward through drifting gun smoke, sunlight flashing on the blade.",
+   "image": "Extreme close-up of the gleaming tip of a spear thrust forward through",
+   "chars": [],
+   "label": "分かれ道",
+   "strong": true
+  },
+  {
+   "id": "C10",
+   "narration": "この世界では、真田の槍が、家康に届いた。",
+   "tts_text": "この世界では、さなだの槍が、家康に届いた。",
+   "image_en": "Sanada Nobushige, on horseback, reaching the shocked Tokugawa Ieyasu who rises from his camp stool, the white curtains blowing, dramatic moment. No blood. Place the main person slightly right of center.",
+   "image": "Sanada Nobushige, on horseback, reaching the shocked Tokugawa Ieyasu w",
+   "chars": [
+    "sanada",
+    "oieyasu"
+   ],
+   "label": "家康、討たれる",
+   "strong": true,
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "C11",
+   "narration": "徳川の本陣の大きな旗が、土の上に倒れた。",
+   "image_en": "A tall plain golden standard of a war camp falling onto the dusty ground in slow motion, soldiers frozen in shock around it.",
+   "image": "A tall plain golden standard of a war camp falling onto the dusty groun",
+   "chars": []
+  },
+  {
+   "id": "C12",
+   "narration": "家康は、この野原で命を落とした。",
+   "image_en": "An empty camp stool lying on its side in the dust inside torn white curtains, a fallen war fan beside it, quiet after the storm. No people.",
+   "image": "An empty camp stool lying on its side in the dust inside torn white cur",
+   "chars": []
+  },
+  {
+   "id": "C13",
+   "narration": "実際の歴史では、真田は押し返されて討たれ、その日、大坂城は燃えた。",
+   "tts_text": "実際の歴史では、さなだは押し返されて討たれ、その日、おおさかじょうは燃えた。",
+   "image_en": "A great castle keep burning against the evening sky, seen from far across the plain, smoke rising high. Faded old-memory colors. No people.",
+   "image": "A great castle keep burning against the evening sky, seen from far acro",
+   "chars": []
+  },
+  {
+   "id": "D01",
+   "chapter": "燃えなかった大坂城",
+   "narration": "家康が討たれた、という知らせは、すぐに戦場を走った。",
+   "image_en": "A messenger on a galloping horse racing between groups of armored soldiers across a battlefield, soldiers turning their heads in shock.",
+   "image": "A messenger on a galloping horse racing between groups of armored sold",
+   "chars": []
+  },
+  {
+   "id": "D02",
+   "narration": "徳川の兵たちは足を止めた。総大将を失った軍が、乱れ始める。",
+   "image_en": "Lines of armored soldiers with plain banners stopping and breaking apart on the plain, some retreating, officers shouting in confusion.",
+   "image": "Lines of armored soldiers with plain banners stopping and breaking apar",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "D03",
+   "narration": "もう1つの戦場、岡山口には、将軍の秀忠がいた。",
+   "tts_text": "もう1つの戦場、おかやまぐちには、将軍の秀忠がいた。",
+   "image_en": "Tokugawa Hidetada on horseback among his generals on a plain, receiving a kneeling messenger, his face turning pale. Place the main person slightly right of center.",
+   "image": "Tokugawa Hidetada on horseback among his generals on a plain, receiving",
+   "chars": [
+    "hidetada"
+   ]
+  },
+  {
+   "id": "D04",
+   "narration": "父上が、討たれただと。",
+   "same_as": "D03",
+   "voice": "hidetada",
+   "chars": []
+  },
+  {
+   "id": "D05",
+   "narration": "秀忠は、兵を京の方へ下げた。",
+   "image_en": "A long column of armored soldiers with plain banners marching away north along a road at sunset, the castle small behind them.",
+   "image": "A long column of armored soldiers with plain banners marching away nort",
+   "chars": []
+  },
+  {
+   "id": "D06",
+   "narration": "大坂城では、秀頼が天守からその様子を見ていた。",
+   "tts_text": "おおさかじょうでは、秀頼が天守からその様子を見ていた。",
+   "image_en": "Toyotomi Hideyori in the top room of a castle keep looking out of the window at enemy columns leaving the plain, sunset light on his face. Place the main person slightly right of center.",
+   "image": "Toyotomi Hideyori in the top room of a castle keep looking out of the w",
+   "chars": [
+    "hideyori"
+   ]
+  },
+  {
+   "id": "D07",
+   "narration": "このとき秀頼は21歳。母は、淀殿だ。",
+   "tts_text": "このとき秀頼は21歳。母は、よどどのだ。",
+   "image_en": "Toyotomi Hideyori beside a proud middle-aged noble lady in rich layered robes with long black hair, both standing in a golden hall. Place the main person slightly right of center.",
+   "image": "Toyotomi Hideyori beside a proud middle-aged noble lady in rich layered",
+   "chars": [
+    "hideyori"
+   ],
+   "label": "秀頼 21歳"
+  },
+  {
+   "id": "D08",
+   "narration": "城には、秀頼の妻、千姫もいた。千姫は、秀忠の娘だ。",
+   "tts_text": "城には、秀頼の妻、せんひめもいた。せんひめは、秀忠の娘だ。",
+   "image_en": "Senhime sitting by a window in a castle room, looking toward the far plain with worried eyes, evening light. Place the main person slightly right of center.",
+   "image": "Senhime sitting by a window in a castle room, looking toward the far pl",
+   "chars": [
+    "senhime"
+   ]
+  },
+  {
+   "id": "D09",
+   "narration": "5月8日。千姫は城を出て、父・秀忠のもとへ向かった。",
+   "tts_text": "5月8日。せんひめは城を出て、父、秀忠のもとへ向かった。",
+   "image_en": "Senhime in a small palanquin carried out of a castle gate at dawn, escorted by a few samurai, the castle walls behind. Place the main person slightly right of center.",
+   "image": "Senhime in a small palanquin carried out of a castle gate at dawn, esco",
+   "chars": [
+    "senhime"
+   ],
+   "label": "5月8日"
+  },
+  {
+   "id": "D10",
+   "narration": "夫と、その母の命を守るための使いだった。",
+   "image_en": "Senhime kneeling and bowing deeply before Tokugawa Hidetada inside a war camp of plain curtains, generals watching silently. Place the main person slightly right of center.",
+   "image": "Senhime kneeling and bowing deeply before Tokugawa Hidetada inside a wa",
+   "chars": [
+    "senhime",
+    "hidetada"
+   ]
+  },
+  {
+   "id": "D11",
+   "narration": "千姫は、父と夫の、ちょうど間に立っていた。",
+   "tts_text": "せんひめは、父と夫の、ちょうど間に立っていた。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Portrait_of_Senhime.jpg",
+   "image_en": "An old Japanese portrait painting of a noblewoman in layered robes.",
+   "image": "An old Japanese portrait painting of a noblewoman in layered robes.",
+   "label": "千姫",
+   "chars": []
+  },
+  {
+   "id": "D12",
+   "narration": "家康のいない今、戦を続けるかどうかは、秀忠1人が決める。",
+   "image_en": "Close-up of Tokugawa Hidetada in his camp at night, lit by a single lantern, deep in thought, a war fan in his hand. Place the main person slightly right of center.",
+   "image": "Close-up of Tokugawa Hidetada in his camp at night, lit by a single la",
+   "chars": [
+    "hidetada"
+   ]
+  },
+  {
+   "id": "D13",
+   "narration": "秀忠は、娘の願いを聞き入れた。",
+   "image_en": "Tokugawa Hidetada gently helping Senhime to rise from her bow in the camp, a softened face. Place the main person slightly right of center.",
+   "image": "Tokugawa Hidetada gently helping Senhime to rise from her bow in the ca",
+   "chars": [
+    "hidetada",
+    "senhime"
+   ]
+  },
+  {
+   "id": "D14",
+   "narration": "城は残す。秀頼も淀殿も、生きてよい。ただし、集めた浪人は城から出す。",
+   "tts_text": "城は残す。秀頼もよどどのも、生きてよい。ただし、集めた浪人は城から出す。",
+   "image_en": "Groups of ragged masterless samurai walking out of a castle gate with their bundles and spears, guards watching from the walls, cloudy morning.",
+   "image": "Groups of ragged masterless samurai walking out of a castle gate with t",
+   "chars": [],
+   "label": "和睦の約束"
+  },
+  {
+   "id": "D15",
+   "narration": "大坂城は燃えず、豊臣秀頼は生き残った。",
+   "tts_text": "おおさかじょうは燃えず、とよとみひでよりは生き残った。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Toyotomi_Hideyori_2.jpg",
+   "image_en": "An old Japanese hanging-scroll portrait of a young lord in formal court robes.",
+   "image": "An old Japanese hanging-scroll portrait of a young lord in formal court",
+   "label": "秀頼が生き残る",
+   "strong": true,
+   "chars": []
+  },
+  {
+   "id": "D16",
+   "narration": "実際の歴史では、千姫の願いは届かず、秀頼と淀殿は城の中で命を絶った。",
+   "tts_text": "実際の歴史では、せんひめの願いは届かず、秀頼とよどどのは城の中で命を絶った。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/5/51/Stele_in_place_of_Yododono_and_Toyotomi_Hideyori%E2%80%99s_suicide.JPG",
+   "image_en": "A quiet stone memorial among trees in a castle park, fallen leaves on the ground. No people.",
+   "image": "A quiet stone memorial among trees in a castle park, fallen leaves on t",
+   "label": "自刃の地の碑",
+   "chars": []
+  },
+  {
+   "id": "E01",
+   "chapter": "父のいない将軍",
+   "narration": "1615年の夏。秀忠は、大名たちを集めて新しい決まりを示した。",
+   "image_en": "Tokugawa Hidetada seated at the head of a long castle hall while many lords in formal kamishimo bow in rows, an official holding a blank scroll. Place the main person slightly right of center.",
+   "image": "Tokugawa Hidetada seated at the head of a long castle hall while many l",
+   "chars": [
+    "hidetada"
+   ],
+   "label": "1615年 夏"
+  },
+  {
+   "id": "E02",
+   "narration": "武家諸法度。大名たちが守るべき決まりだ。",
+   "tts_text": "ぶけしょはっと。大名たちが守るべき決まりだ。",
+   "image_en": "Close view of an official unrolling a long blank scroll in front of rows of bowing lords, lantern light. No writing visible.",
+   "image": "Close view of an official unrolling a long blank scroll in front of row",
+   "chars": [],
+   "label": "武家諸法度"
+  },
+  {
+   "id": "E03",
+   "narration": "同じ年、大名の城は1つの国に1つだけ、という決まりも出された。",
+   "image_en": "Workers pulling down the walls and towers of a small hilltop castle, stones rolling down the slope, a single larger castle visible far away.",
+   "image": "Workers pulling down the walls and towers of a small hilltop castle, st",
+   "chars": [],
+   "label": "1つの国に1つの城"
+  },
+  {
+   "id": "E04",
+   "narration": "この世界では、豊臣家の1つの城が、大坂城だった。",
+   "tts_text": "この世界では、とよとみけの1つの城が、おおさかじょうだった。",
+   "image_en": "The great Osaka Castle with its black and gold keep standing on high stone walls in clear daylight, the flat filled-in ground where the moats used to be, townsfolk walking past.",
+   "image": "The great Osaka Castle with its black and gold keep standing on high st",
+   "chars": []
+  },
+  {
+   "id": "E05",
+   "narration": "ただし、埋められた堀は、埋められたまま。",
+   "image_en": "Close view of a flat stretch of packed earth and grass where a castle moat used to be, the base of the stone wall half buried, children playing on it.",
+   "image": "Close view of a flat stretch of packed earth and grass where a castle m",
+   "chars": []
+  },
+  {
+   "id": "E06",
+   "narration": "掘り直せば、また戦になる。秀頼は、堀に手を付けなかった。",
+   "image_en": "Toyotomi Hideyori standing on the stone wall looking down at the filled-in moat, arms folded, calm resolve. Place the main person slightly right of center.",
+   "image": "Toyotomi Hideyori standing on the stone wall looking down at the fille",
+   "chars": [
+    "hideyori"
+   ]
+  },
+  {
+   "id": "E07",
+   "narration": "堀は要らぬ。この城は、戦のための城ではない。",
+   "same_as": "E06",
+   "voice": "hideyori",
+   "chars": []
+  },
+  {
+   "id": "E08",
+   "narration": "城の下の町には、商人の店が並び、川には荷を積んだ船が行き交った。",
+   "image_en": "A busy merchant town along a river below a great castle, boats loaded with rice bales and barrels, shops with plain curtains, crowds of people, warm afternoon.",
+   "image": "A busy merchant town along a river below a great castle, boats loaded w",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "E09",
+   "narration": "家康のいない江戸と、秀頼のいる大坂。日本に、2つの大きな城が並んだ。",
+   "tts_text": "家康のいない江戸と、秀頼のいるおおさか。日本に、2つの大きな城が並んだ。",
+   "image_en": "Two great Japanese castles shown side by side across a wide landscape at sunset, one white keep in the east and one black and gold keep in the west, mountains between them.",
+   "image": "Two great Japanese castles shown side by side across a wide landscape a",
+   "chars": [],
+   "label": "江戸と大坂"
+  },
+  {
+   "id": "E10",
+   "narration": "ここまで見てくださって、ありがとうございます。このチャンネルでは、毎回1つだけ歴史を変えてみています。気に入った方は、チャンネル登録で応援してください。",
+   "tts_text": "ここまで見てくださって、ありがとうございます。このチャンネルでは、毎回1つだけ歴史を変えてみています。気に入ったかたは、チャンネル登録で応援してください。",
+   "same_as": "A01",
+   "chars": []
+  },
+  {
+   "id": "E11",
+   "narration": "実際の歴史では、1620年、徳川は大坂城を土で埋め、上に新しい城を建て始めた。",
+   "tts_text": "実際の歴史では、1620年、徳川はおおさかじょうを土で埋め、上に新しい城を建て始めた。",
+   "image_en": "Early Edo-period construction site: lords' workers hauling enormous granite blocks on wooden sledges with ropes beside a huge mound of fresh earth, new straight stone walls rising, the old castle gone. Faded old-memory colors.",
+   "image": "Early Edo-period construction site: lords' workers hauling enormous gra",
+   "chars": [],
+   "label": "1620年"
+  },
+  {
+   "id": "F01",
+   "chapter": "豊国の祭り",
+   "narration": "京都の東山には、秀吉をまつる豊国社があった。",
+   "tts_text": "京都の東山には、秀吉をまつるとよくにしゃがあった。",
+   "image_en": "A grand shrine complex with vermilion buildings on a green hillside in eastern Kyoto, long stone steps, visitors climbing.",
+   "image": "A grand shrine complex with vermilion buildings on a green hillside in e",
+   "chars": [],
+   "label": "豊国社"
+  },
+  {
+   "id": "F02",
+   "narration": "秀吉が亡くなった翌年、1599年に、朝廷が豊国の名を贈った社だ。",
+   "tts_text": "秀吉が亡くなった翌年、1599年に、朝廷がとよくにの名を贈った社だ。",
+   "image_en": "Court nobles in tall black hats and white robes carrying a sacred offering box up the steps of a vermilion shrine. Faded old-memory colors.",
+   "image": "Court nobles in tall black hats and white robes carrying a sacred offer",
+   "chars": [],
+   "label": "1599年"
+  },
+  {
+   "id": "F03",
+   "narration": "1604年の夏には、秀吉の七回忌の大きな祭りが開かれた。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/4/4c/%E8%B1%8A%E5%9B%BD%E7%A5%AD%E7%A4%BC%E5%9B%B3%E5%B1%8F%E9%A2%A8%EF%BC%88%E9%83%A8%E5%88%86%EF%BC%89.jpg",
+   "image_en": "An old Japanese folding screen painting of a crowded festival with dancers in rings on gold clouds.",
+   "image": "An old Japanese folding screen painting of a crowded festival with danc",
+   "label": "1604年 豊国祭",
+   "chars": []
+  },
+  {
+   "id": "F04",
+   "narration": "京の町の人たちが、輪になって踊る様子が、屏風に描かれている。",
+   "same_as": "F03",
+   "chars": []
+  },
+  {
+   "id": "F05",
+   "narration": "この世界では、豊臣家は生きている。秀頼は、父の祭りを続けた。",
+   "tts_text": "この世界では、とよとみけは生きている。秀頼は、父の祭りを続けた。",
+   "image_en": "Toyotomi Hideyori in festive formal robes standing on the steps of a vermilion shrine, looking down at the gathering crowd with a gentle smile. Place the main person slightly right of center.",
+   "image": "Toyotomi Hideyori in festive formal robes standing on the steps of a ve",
+   "chars": [
+    "hideyori"
+   ]
+  },
+  {
+   "id": "F06",
+   "narration": "夏が来るたび、京の町に、豊国の祭りの太鼓が鳴った。",
+   "tts_text": "夏が来るたび、京の町に、とよくにの祭りの太鼓が鳴った。",
+   "image_en": "A huge ring of Kyoto townspeople in colorful summer kimono dancing with fans in front of a vermilion shrine, drummers beating large drums, lanterns, joyful.",
+   "image": "A huge ring of Kyoto townspeople in colorful summer kimono dancing with",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "F07",
+   "narration": "踊りの輪の中には、大坂から上ってきた商人たちもいた。",
+   "tts_text": "踊りの輪の中には、おおさかから上ってきた商人たちもいた。",
+   "image_en": "Prosperous merchants in fine striped kimono laughing and dancing among the festival crowd, boats on a river visible behind.",
+   "image": "Prosperous merchants in fine striped kimono laughing and dancing among",
+   "chars": []
+  },
+  {
+   "id": "F08",
+   "narration": "秀頼は、祭りの行列を、静かに見送った。",
+   "image_en": "Toyotomi Hideyori, older now in his thirties, watching a festival procession pass from a shaded viewing stand, lanterns glowing at dusk. Place the main person slightly right of center.",
+   "image": "Toyotomi Hideyori, older now in his thirties, watching a festival proce",
+   "chars": [
+    "hideyori"
+   ]
+  },
+  {
+   "id": "F09",
+   "narration": "実際の歴史では、家康が豊国の名を取り上げ、社はやがて跡形も無くなった。",
+   "tts_text": "実際の歴史では、家康がとよくにの名を取り上げ、社はやがて跡形も無くなった。",
+   "image_en": "An empty overgrown hillside with scattered old foundation stones among weeds and pine trees, where a shrine used to stand, grey sky. Faded old-memory colors. No people.",
+   "image": "An empty overgrown hillside with scattered old foundation stones among",
+   "chars": []
+  },
+  {
+   "id": "G01",
+   "chapter": "島原と瓢箪の旗",
+   "narration": "1637年。九州の島原と天草で、大きな一揆が起きた。",
+   "tts_text": "1637年。九州のしまばらとあまくさで、大きな一揆が起きた。",
+   "image_en": "Crowds of poor farmers and ragged masterless samurai with spears and old guns rising up in a coastal village in Kyushu, smoke in the sky.",
+   "image": "Crowds of poor farmers and ragged masterless samurai with spears and o",
+   "chars": [],
+   "label": "1637年 島原の乱"
+  },
+  {
+   "id": "G02",
+   "narration": "人々は、海に面した古い城に立てこもった。",
+   "image_en": "An old ruined castle on a cliff facing the sea, crowded with people behind makeshift wooden palisades, waves below.",
+   "image": "An old ruined castle on a cliff facing the sea, crowded with people beh",
+   "chars": []
+  },
+  {
+   "id": "G03",
+   "narration": "原城の跡は、今も島原の海のそばに残っている。",
+   "tts_text": "はらじょうの跡は、今もしまばらの海のそばに残っている。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/d/df/Holy_cross_of_Hara_Castle.jpg",
+   "image_en": "Grassy castle ruins on a hill by the sea, an old stone monument.",
+   "image": "Grassy castle ruins on a hill by the sea, an old stone monument.",
+   "label": "原城跡",
+   "chars": []
+  },
+  {
+   "id": "G04",
+   "narration": "こもったのは、およそ3万7千人の百姓と浪人だったとされる。",
+   "image_en": "Thousands of people crowded inside earthen walls of a seaside castle, farmers and masterless samurai side by side, determined faces, night fires.",
+   "image": "Thousands of people crowded inside earthen walls of a seaside castle,",
+   "chars": [],
+   "label": "3万7千人"
+  },
+  {
+   "id": "G05",
+   "narration": "浪人。そう聞いて、江戸の幕府がまず目を向けたのは、大坂だった。",
+   "tts_text": "浪人。そう聞いて、江戸の幕府がまず目を向けたのは、おおさかだった。",
+   "image_en": "Edo shogunate officials in black kamishimo leaning over a large hand-drawn map of Japan with no writing, one pointing at the western region, tense lantern light.",
+   "image": "Edo shogunate officials in black kamishimo leaning over a large hand-dr",
+   "chars": []
+  },
+  {
+   "id": "G06",
+   "narration": "このころの将軍は、3代の家光。秀忠の息子だ。",
+   "image_en": "Tokugawa Iemitsu seated in a dim castle hall, eyes narrowed with suspicion, officials bowing before him. Place the main person slightly right of center.",
+   "image": "Tokugawa Iemitsu seated in a dim castle hall, eyes narrowed with suspic",
+   "chars": [
+    "iemitsu"
+   ],
+   "label": "3代将軍 家光"
+  },
+  {
+   "id": "G07",
+   "narration": "大坂が、浪人に手を貸しておらぬか。",
+   "tts_text": "おおさかが、浪人に手を貸しておらぬか。",
+   "same_as": "G06",
+   "voice": "iemitsu",
+   "chars": []
+  },
+  {
+   "id": "G08",
+   "narration": "幕府の兵が、大坂の町の外に、ぐるりと陣を張った。",
+   "tts_text": "幕府の兵が、おおさかの町の外に、ぐるりと陣を張った。",
+   "image_en": "Lines of shogunate soldiers setting up camps with plain curtains and banners on the fields outside a merchant town, townspeople watching fearfully from the edge.",
+   "image": "Lines of shogunate soldiers setting up camps with plain curtains and ba",
+   "chars": []
+  },
+  {
+   "id": "G09",
+   "narration": "夜。茶臼山から見る大坂城は、幕府のかがり火に、ぐるりと囲まれていた。",
+   "tts_text": "夜。ちゃうすやまから見るおおさかじょうは、幕府のかがり火に、ぐるりと囲まれていた。",
+   "image_en": "Night, seen from the low wooded Chausuyama hill looking north: across the flat fields the great Osaka Castle on high stone walls, its black and gold keep dark with no lights, completely encircled by hundreds of red enemy bonfires on the plain. No people in the foreground.",
+   "image": "Night, seen from the low wooded Chausuyama hill looking north: across t",
+   "chars": [],
+   "label": "3度目の大坂の陣か",
+   "strong": true
+  },
+  {
+   "id": "G10",
+   "narration": "あの日から22年。また、あの丘に敵の陣が立った。",
+   "image_en": "Shogunate soldiers setting up a camp of plain curtains on top of the wooded Chausuyama hill at night, bonfires, the dark castle far away.",
+   "image": "Shogunate soldiers setting up a camp of plain curtains on top of the wo",
+   "chars": []
+  },
+  {
+   "id": "G11",
+   "narration": "秀頼は、40代になっていた。そして、1つの答えを出した。",
+   "image_en": "Toyotomi Hideyori, now in his forties with a short beard, standing alone in the dark top room of the castle keep, looking at the ring of enemy fires below, firm face. Place the main person slightly right of center.",
+   "image": "Toyotomi Hideyori, now in his forties with a short beard, standing alon",
+   "chars": [
+    "hideyori"
+   ]
+  },
+  {
+   "id": "G12",
+   "narration": "豊臣の兵も、島原へ出す。",
+   "tts_text": "とよとみの兵も、しまばらへ出す。",
+   "same_as": "G11",
+   "voice": "hideyori",
+   "chars": []
+  },
+  {
+   "id": "G13",
+   "narration": "大坂城の門が開いた。出てきたのは、幕府と戦う兵ではなかった。",
+   "tts_text": "おおさかじょうの門が開いた。出てきたのは、幕府と戦う兵ではなかった。",
+   "image_en": "The great gate of Osaka Castle swinging open at dawn, shogunate soldiers outside gripping their spears in alarm.",
+   "image": "The great gate of Osaka Castle swinging open at dawn, shogunate soldier",
+   "chars": []
+  },
+  {
+   "id": "G14",
+   "narration": "島原へ向かう、豊臣の兵の長い列だった。",
+   "tts_text": "しまばらへ向かう、とよとみの兵の長い列だった。",
+   "image_en": "A long column of Toyotomi soldiers marching out of the castle gate toward the west road, carrying a tall standard shaped like a cluster of golden gourds, morning sun.",
+   "image": "A long column of Toyotomi soldiers marching out of the castle gate towa",
+   "chars": []
+  },
+  {
+   "id": "G15",
+   "narration": "原城の前、徳川の旗の隣に、豊臣の金の瓢箪の馬印が立った。",
+   "tts_text": "はらじょうの前、徳川の旗の隣に、とよとみの金のひょうたんのうまじるしが立った。",
+   "image_en": "Before a seaside castle on a cliff, two armies stand side by side in one line: shogunate soldiers under tall plain banners and Toyotomi soldiers under a tall standard of clustered golden gourds, both standards rising together against the morning sky.",
+   "image": "Before a seaside castle on a cliff, two armies stand side by side in on",
+   "chars": [],
+   "label": "徳川と豊臣が並ぶ",
+   "strong": true,
+   "peak": true,
+   "anim": "kling",
+   "highlight": [
+    "金の瓢箪"
+   ],
+   "motion": true
+  },
+  {
+   "id": "G16",
+   "narration": "1638年、食べ物と火薬が尽きた城に、幕府の兵が攻め込んだ。",
+   "image_en": "Soldiers climbing earthen walls of a seaside castle under grey skies, smoke drifting, the defenders' fires gone out. No blood.",
+   "image": "Soldiers climbing earthen walls of a seaside castle under grey skies, s",
+   "chars": [],
+   "label": "1638年"
+  },
+  {
+   "id": "G17",
+   "narration": "その春のうちに、大坂城を囲んでいたかがり火は、すべて消えた。",
+   "tts_text": "その春のうちに、おおさかじょうを囲んでいたかがり火は、すべて消えた。",
+   "image_en": "Spring morning, seen from the low wooded Chausuyama hill looking north: across the flat fields the great Osaka Castle on high stone walls, its black and gold keep shining in the sun, the plain around it empty and green with no camps and no fires, cherry trees in bloom. No people in the foreground.",
+   "image": "Spring morning, seen from the low wooded Chausuyama hill looking north:",
+   "chars": []
+  },
+  {
+   "id": "G18",
+   "narration": "実際の歴史では、乱を収めたのは、九州の大名たちを集めた幕府の大軍だった。",
+   "image_en": "A huge army of many Kyushu lords with plain banners surrounding a seaside castle on a cliff, ships offshore. Faded old-memory colors.",
+   "image": "A huge army of many Kyushu lords with plain banners surrounding a seasi",
+   "chars": []
+  },
+  {
+   "id": "H01",
+   "chapter": "土の下の城",
+   "narration": "さっきの問題。今の大阪城の石垣は、豊臣と徳川、どちらが積んだのか。",
+   "image_en": "A huge single granite stone set in a castle wall, many times taller than the visitors standing in front of it looking up in awe, daylight.",
+   "image": "A huge single granite stone set in a castle wall, many times taller th",
+   "chars": []
+  },
+  {
+   "id": "H02",
+   "narration": "正解は、徳川。今の大阪城の石垣も堀も、すべて徳川が作り直した物だ。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Osaka_Castle_-_Japan.jpg",
+   "image_en": "Osaka Castle today: the white and green keep on high stone walls above a wide moat, blue sky.",
+   "image": "Osaka Castle today: the white and green keep on high stone walls above",
+   "label": "正解は徳川",
+   "strong": true,
+   "payoff": true,
+   "chars": []
+  },
+  {
+   "id": "H03",
+   "narration": "徳川は、豊臣の城の上に、6メートルほどの土を盛った。",
+   "image_en": "A cross-section view cut into the ground: old rough Toyotomi stone walls deep below, a thick layer of brown earth about six meters high piled over them, and new neat stone walls built on top. Simple and clear, no writing.",
+   "image": "A cross-section view cut into the ground: old rough Toyotomi stone wall",
+   "chars": [],
+   "label": "約6m"
+  },
+  {
+   "id": "H04",
+   "narration": "豊臣の石垣は、土の下に埋められたまま、忘れられていった。",
+   "image_en": "Dark underground earth with the edge of rough old stones peeking out, roots of trees above, faint light. No people.",
+   "image": "Dark underground earth with the edge of rough old stones peeking out,",
+   "chars": []
+  },
+  {
+   "id": "H05",
+   "narration": "見つかったのは1984年。発掘で、地面の下から豊臣の石垣が出てきた。",
+   "image_en": "Modern archaeologists in work clothes and helmets kneeling in a deep excavation pit, carefully brushing dirt off a wall of rough old stones, bright work lights. Place the main person slightly right of center.",
+   "image": "Modern archaeologists in work clothes and helmets kneeling in a deep ex",
+   "chars": [],
+   "label": "1984年"
+  },
+  {
+   "id": "H06",
+   "narration": "2025年には、地下の石垣を見られる豊臣石垣館が開いた。",
+   "image_en": "A dim modern underground exhibition hall where visitors stand on a walkway looking at a lit wall of rough old stones, quiet and impressive.",
+   "image": "A dim modern underground exhibition hall where visitors stand on a walk",
+   "chars": [],
+   "label": "2025年 豊臣石垣館"
+  },
+  {
+   "id": "H07",
+   "narration": "石の表面には、夏の陣の火を受けた跡が残るという。",
+   "image_en": "Extreme close-up of a rough old granite stone with dark scorched and cracked patches on its surface, lit by a spotlight.",
+   "image": "Extreme close-up of a rough old granite stone with dark scorched and cr",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "H08",
+   "narration": "天守も作り直されている。徳川が建てた天守は、1665年に雷で焼けた。",
+   "image_en": "A white castle keep struck by a bolt of lightning on a stormy night, flames starting at the roof. Faded old-memory colors. No people.",
+   "image": "A white castle keep struck by a bolt of lightning on a stormy night, fl",
+   "chars": [],
+   "label": "1665年 落雷"
+  },
+  {
+   "id": "H09",
+   "narration": "今の天守は3代目。1931年に、大阪の人々の寄付で建てられた。",
+   "image_en": "Early 20th-century Japanese workers and townspeople gathered around a castle keep under construction with wooden scaffolding, sepia tones.",
+   "image": "Early 20th-century Japanese workers and townspeople gathered around a c",
+   "chars": [],
+   "label": "1931年 3代目"
+  },
+  {
+   "id": "H10",
+   "narration": "屏風に描かれた豊臣の天守は、黒い壁に、金の飾りが光っている。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Osaka_Castle_Keep_tower_of_%E3%80%8CA_figure_of_camp_screen_of_the_Osaka_summer%E3%80%8D.jpg",
+   "image_en": "Detail of an old folding screen painting showing a dark castle keep with gold decorations among gold clouds.",
+   "image": "Detail of an old folding screen painting showing a dark castle keep wit",
+   "label": "豊臣の天守",
+   "chars": []
+  },
+  {
+   "id": "H11",
+   "narration": "この世界の大阪では、秀吉の黒と金の天守が、そのまま町を見下ろしている。",
+   "tts_text": "この世界のおおさかでは、秀吉の黒と金の天守が、そのまま町を見下ろしている。",
+   "image_en": "Present-day Osaka city of tall buildings, and in the middle on high grey stone walls the original Toyotomi castle keep with black walls and shining gold ornaments, tourists on the grounds, bright blue sky.",
+   "image": "Present-day Osaka city of tall buildings, and in the middle on high gre",
+   "chars": [],
+   "label": "秀吉の天守が今も",
+   "strong": true,
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "H12",
+   "narration": "石垣も地面の上にある。見に行くのに、地下へ下りる必要は無い。",
+   "image_en": "Modern tourists walking along the foot of rough old natural-stone castle walls in the sunlight, touching the big stones and taking pictures, phone screens turned away from the viewer.",
+   "image": "Modern tourists walking along the foot of rough old natural-stone castl",
+   "chars": []
+  },
+  {
+   "id": "H13",
+   "narration": "茶臼山には、家康が倒れた場所を示す、小さな石が立っている。",
+   "tts_text": "ちゃうすやまには、家康が倒れた場所を示す、小さな石が立っている。",
+   "image_en": "A small weathered stone marker with no writing among trees on top of a low wooded hill in a modern city park, a few visitors nearby.",
+   "image": "A small weathered stone marker with no writing among trees on top of a",
+   "chars": []
+  },
+  {
+   "id": "H14",
+   "narration": "実際の大阪では、豊臣の石垣は、今も6メートルの土の下で眠っている。",
+   "tts_text": "実際のおおさかでは、とよとみの石垣は、今も6メートルの土の下で眠っている。",
+   "image_en": "Present-day Osaka Castle park with the white and green keep on neat stone walls, visitors strolling on the grass, and beneath the ground a faint glimpse of rough old stones buried in the dark earth. Faded old-memory colors.",
+   "image": "Present-day Osaka Castle park with the white and green keep on neat sto",
+   "chars": []
+  },
+  {
+   "id": "I01",
+   "chapter": "2つの日本",
+   "narration": "変えたのは、1615年5月7日、家康が討たれたことだけ。",
+   "image_en": "Sunset over the quiet Tennoji plain seen from the wooded Chausuyama hill, wind moving the grass, a single crimson helmet ornament lying in the grass in the foreground. No people.",
+   "image": "Sunset over the quiet Tennoji plain seen from the wooded Chausuyama hil",
+   "chars": []
+  },
+  {
+   "id": "I02",
+   "narration": "大坂城が土に埋められなかった日本は、ここで2つに分かれる。",
+   "tts_text": "おおさかじょうが土に埋められなかった日本は、ここで2つに分かれる。",
+   "image_en": "A single road on a plain splitting into two paths at sunset, one leading toward a bright town, the other toward dark clouds, a castle on the horizon.",
+   "image": "A single road on a plain splitting into two paths at sunset, one leadin",
+   "chars": []
+  },
+  {
+   "id": "I03",
+   "narration": "良い未来。大坂城は一度も燃えず、秀吉の天守は、今も大阪の空に立っている。",
+   "tts_text": "良い未来。おおさかじょうは一度も燃えず、秀吉の天守は、今もおおさかの空に立っている。",
+   "image_en": "Bright day, seen from the low wooded Chausuyama hill looking north: across the city the great Osaka Castle on high stone walls with its black and gold keep shining, peaceful streets and green parks around it, white clouds. No people in the foreground.",
+   "image": "Bright day, seen from the low wooded Chausuyama hill looking north: acr",
+   "chars": [],
+   "label": "良い未来",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "I04",
+   "narration": "豊臣と徳川は、2つの城のまま、戦をしなかった。",
+   "same_as": "E09",
+   "chars": []
+  },
+  {
+   "id": "I05",
+   "narration": "悪い未来。1651年、浪人たちの企てに、大坂城が加わった。",
+   "tts_text": "悪い未来。1651年、浪人たちの企てに、おおさかじょうが加わった。",
+   "image_en": "A secret night meeting of masterless samurai around a lantern in a dark room, a map of Japan with no writing spread on the floor, tense faces.",
+   "image": "A secret night meeting of masterless samurai around a lantern in a dark",
+   "chars": [],
+   "label": "悪い未来"
+  },
+  {
+   "id": "I06",
+   "narration": "日本は、3度目の大坂の陣で、ふたたび東と西に割れた。",
+   "tts_text": "日本は、3度目のおおさかのじんで、ふたたび東と西に割れた。",
+   "image_en": "Night, seen from the low wooded Chausuyama hill looking north: across the flat fields the great Osaka Castle on high stone walls with its black and gold keep, surrounded again by hundreds of red enemy bonfires, smoke rising. No people in the foreground.",
+   "image": "Night, seen from the low wooded Chausuyama hill looking north: across t",
+   "chars": [],
+   "label": "3度目の大坂の陣"
+  },
+  {
+   "id": "I07",
+   "narration": "あなたは、どっちの日本になったと思いますか。",
+   "image_en": "Toyotomi Hideyori and Senhime standing together on the castle wall at sunset, looking out over the city, calm faces. Place the main person slightly right of center.",
+   "image": "Toyotomi Hideyori and Senhime standing together on the castle wall at s",
+   "chars": [
+    "hideyori",
+    "senhime"
+   ],
+   "label": "どっちの日本？"
+  },
+  {
+   "id": "I08",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えてください。",
+   "same_as": "I03",
+   "chars": []
+  },
+  {
+   "id": "I09",
+   "narration": "それでは、また次の世界線で。",
+   "same_as": "A01",
+   "chars": []
+  }
+ ],
+ "tempo": 1.15,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}

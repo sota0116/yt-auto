@@ -1393,5 +1393,53 @@
   "源": "url",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-04",
+  "回": "S169_r065",
+  "カット": "n10",
+  "題": "File:Gokoku-ji main hall (1) 2026-06-06.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Gokoku-ji_main_hall_%281%29_2026-06-06.jpg/1920px-Gokoku-ji_main_hall_%281%29_2026-06-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Gokoku-ji_main_hall_(1)_2026-06-06.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Gokoku-ji_main_hall_(1)_2026-06-06.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-04",
+  "回": "S169_r065",
+  "カット": "n13",
+  "題": "File:Keishōin.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Keish%C5%8Din.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Keish%C5%8Din.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Keishōin.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-04",
+  "回": "L114_w006",
+  "カット": "B08",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/7/74/Hokoji-Bell-M1767.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Hokoji-Bell-M1767.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/7/74/Hokoji-Bell-M1767.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/7/74/Hokoji-Bell-M1767.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-04",
+  "回": "L114_w006",
+  "カット": "C03",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/8/81/The_Siege_of_Osaka_Castle_1615_cropped.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/The_Siege_of_Osaka_Castle_1615_cropped.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/8/81/The_Siege_of_Osaka_Castle_1615_cropped.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/8/81/The_Siege_of_Osaka_Castle_1615_cropped.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
  }
 ]
