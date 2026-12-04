@@ -1563,7 +1563,16 @@
  },
  "S153_飾ったままにするとお金が": {
   "type": null,
-  "video_id": "_272zkiggyY"
+  "video_id": "_272zkiggyY",
+  "h72": {
+   "views": 221,
+   "averageViewPercentage": 92.96,
+   "averageViewDuration": 39,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-05",
+   "再生（公開ページ）": 418
+  }
  },
  "S137_神棚にこう供えるとお金が": {
   "type": null,
@@ -1588,5 +1597,9 @@
  "S146_神社でお賽銭をこう入れる": {
   "type": null,
   "video_id": "-9jbI9W_M8Y"
+ },
+ "S156_部屋に置いたままにすると": {
+  "type": null,
+  "video_id": "cuJHmYM9Csk"
  }
 }
