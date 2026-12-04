@@ -1453,5 +1453,17 @@
   "源": "url",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-05",
+  "回": "S171_r067",
+  "カット": "n11",
+  "題": "File:Komaki Nagakute Kassen Zu Byoubu, Toyota.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Komaki_Nagakute_Kassen_Zu_Byoubu%2C_Toyota.jpg/1920px-Komaki_Nagakute_Kassen_Zu_Byoubu%2C_Toyota.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Komaki_Nagakute_Kassen_Zu_Byoubu,_Toyota.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Komaki_Nagakute_Kassen_Zu_Byoubu,_Toyota.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
  }
 ]

@@ -1,0 +1,338 @@
+{
+ "format": "short",
+ "title": "もしも徳川家康の家臣の頭に「元の主君」が見えたら。井伊直政の赤い隊だけ「武田」の札で、敵が逃げ出す #もしも #日本史 #戦国時代",
+ "promise": "1582年に武田家が滅びたあと、家康が武田の家臣を井伊直政につけ、山県昌景の赤を受けついだ『井伊の赤備え』が生まれたとされる流れが分かる。",
+ "desc": "あなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※人の頭の上に元の主君の札が見えること、敵が札を見て逃げ出すこと、三河の家臣が武田の札をにらむ場面と家康のセリフは作り話です。1582年の武田家の滅亡のあと、徳川家康が武田の旧臣（約120人といわれる）を井伊直政につけ、直政が山県昌景の赤備えを受けつぐ形で『井伊の赤備え』を組んだとされること、1572年の三方ヶ原の戦いで山県昌景が家康を苦しめたこと、1575年の長篠の戦いで昌景が討死したこと、1584年の小牧・長久手の戦いで直政が第一線で戦ったことは、史実をもとにしています。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "日本史",
+  "戦国時代",
+  "井伊直政",
+  "赤備え",
+  "徳川家康",
+  "武田",
+  "雑学"
+ ],
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯と夕日の暖かい色。縦長で1枚の絵に1つの場面（コマ割り・上下2分割にしない・枠を付けない）。大事な物は画面の縦30〜65%・真ん中。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "banner": [
+  "アナザー日本紀",
+  "直政の隊だけ武田"
+ ],
+ "fiction": true,
+ "world_rules": [
+  "足すルールは1つだけ：徳川家とそのまわりで、人の頭の上に『元の主君』の札が浮かんで見える（その人が最初に仕えた家中。三河の松平家中は『三河』、武田家中は『武田』、井伊家の直政は『井伊』）",
+  "札は本人以外の誰にでも見える（家康・三河の家臣・武田の旧臣・敵の兵）。自分の頭の上の札は、自分では見えない。札の字は一生変わらない（主君が変わっても、赤い鎧を着ても変わらない）",
+  "絵では札に字を描かない。三河の札は色を塗らない白木、武田の札は黒い漆、直政の札は深い緑の漆。字は字幕で出す",
+  "札が出すのは元の家中の名だけで、人数・年・戦の結果は出ない。約120人・年・三方ヶ原・長篠・小牧長久手のことは語り手だけが言う",
+  "直政は自分の札を見られないので、札の話はしない（セリフも無い）。家康のセリフ（n07）は札に触れず、鎧の色だけを言う",
+  "n10・n12 で三河の家臣がにらむ・背を向けるのは、武田の旧臣の頭の上の札を見たから（作り話）。n13 で敵が逃げるのは、赤い隊の頭の上に並ぶ武田の札を見たから（作り話）"
+ ],
+ "world_terms": [
+  "札",
+  "元の主君",
+  "武田",
+  "三河",
+  "井伊"
+ ],
+ "voices": {
+  "ieyasu": 100
+ },
+ "characters": {
+  "naomasa": {
+   "name": "井伊直政（20代前半）",
+   "desc_en": "Ii Naomasa, a young Japanese samurai commander about twenty-two: lean handsome sharp-featured face, fierce bright eyes, clean-shaven, chonmage topknot, vermilion-red lacquered armor; when he wears his helmet it is red with two tall golden horn-like crests sweeping up on both sides."
+  },
+  "mikawa": {
+   "name": "三河の古い家臣（50代）",
+   "desc_en": "An old Mikawa retainer of the Tokugawa in his fifties: weathered square face, thick grey eyebrows, short grey beard, chonmage topknot, dark indigo-blue lacquered armor."
+  }
+ },
+ "competitor_note": "TTP：題材と骨格｜題材＝徳川の世で『元は敵方の家臣なのに重く用いられた』家・人（競合メモ「伸びている題材」VrOgdCSLK5w 1日20,419・6.9倍、rR2p5yhP8Zg 1日7,676・22.7倍。neta.json の指定、ネタの候補4）。章の並び＝敵方の家が滅びる→徳川に入る→周りの目→戦で認められる（VrOgdCSLK5w の1家ずつの歩みを30秒に縮めた）。つかみの型＝0秒で結論を先に出す（VrOgdCSLK5w・coWDBfcXKhI の冒頭の拍）。題の型＝「もしも＜誰でも知る人＞の家臣の頭に＜何＞が見えたら。＜目に浮かぶ結果＞」（うちの見える化 S001 の型）。競合に無い見せ方：順位や家の名を字で並べず、元の主君の札の色（白木の三河・黒漆の武田）だけで、赤い隊が元は敵方の集まりだと絵で見せ、山場の絵は本物の『小牧長久手合戦図屏風』の赤い一団と同じ丘・松・川の形で頼む",
+ "facts": [
+  "天正10年（1582年）、武田氏の滅亡のあと、徳川家康は井伊直政に武田の旧臣をつけ、直政は山県昌景の赤備えを受けつぐ形で『井伊の赤備え』を組んだとされる。出どころ：サライ https://serai.jp/hobby/1127539 （本文『武田氏滅亡後に山県昌景の遺臣を預かったことに由来』で確認）、プレジデントオンライン https://president.jp/articles/-/75500 （本文『旧武田家臣を多く附けられ、同家中の「山県（昌景）の赤備え」を継承して、全軍朱の甲冑をまとった「井伊の赤備え」をつくった』で確認）、コトバンク「井伊直政」（世界大百科事典『その構成は武田旧臣を中軸とし…兵器は赤色で統一される赤備であった』で確認） https://kotobank.jp/word/井伊直政-31738 。台本は『つけられたといわれる』『受けついだとされる』の形で言う",
+  "1582年から井伊直政が『赤備え』と呼ばれる赤い甲冑の部隊を率いたこと、彦根城博物館に井伊家の朱漆の甲冑が25領あること、藩主の兜は金色の天衝脇立で飾られたこと。出どころ：観光庁 多言語解説文データベース『井伊家伝来／井伊家の甲冑』PDF https://www.mlit.go.jp/tagengo-db/common/001554572.pdf （PDF の本文で確認）",
+  "直政につけられた武田の旧臣は約120人といわれる。出どころ：Wikipedia「井伊直政」（本文『武田氏の旧臣達約120人と家康の旗本の一部が配属された』で確認）。ほかの出どころでは人数を確かめられなかったので、台本は『約120人といわれる』",
+  "井伊直政は1561年生まれ（コトバンク・世界大百科事典『1561-1602』）。天正3年（1575年）2月、浜松で鷹狩りをしていた家康に見出され、小姓になった（プレジデントオンライン本文で確認）。天正10年（1582年）に22歳で元服した（Wikipedia 本文で確認）。父の直親は今川氏真に仕えていた（コトバンク・ブリタニカ）。新参の直政は三河譜代の家臣から嫉妬・反発されたといわれる（Wikipedia 本文で確認）",
+  "山県昌景は武田信玄・勝頼に仕えた譜代家老衆で、赤備えの部隊を率いた。元亀3年（1572年）の三方ヶ原の戦いで家康を大いに苦しめ、天正3年（1575年）の長篠の戦いで討死した。出どころ：サライ https://serai.jp/hobby/1122624 （本文で確認）",
+  "天正12年（1584年）、直政は小牧・長久手の戦いに従い、第一線で活躍した（コトバンク・世界大百科事典『小牧・長久手の戦などではつねに第一線で活躍した』、ブリタニカで確認）。赤い鎧で戦う姿は『井伊の赤鬼』と恐れられたと伝わる（サライ https://serai.jp/hobby/1127539 、Wikipedia「井伊直政」の本文で確認）。台本は『と伝わる』",
+  "n11 の本物の画像：Wikimedia Commons『Komaki Nagakute Kassen Zu Byoubu, Toyota.jpg』（小牧長久手合戦図屏風・六曲・紙本着色・18世紀・作者不詳・豊田市郷土資料館保管。パブリックドメイン・3274×1426px） https://commons.wikimedia.org/wiki/File:Komaki_Nagakute_Kassen_Zu_Byoubu,_Toyota.jpg 。2026-12-05 に 1280px の縮小版を開いて目で見た：淡い金の地に、丸く盛り上がった緑の丘がいくつも並び、右寄りの丘の上に赤い四角い旗の下で赤い鎧の一団が固まり、手前に松の木、右下に濃い色の川が曲がって流れる。前後の作り話の絵（n12・n13）にこの丘・松・川の形と赤い一団を書いた",
+  "人の頭の上に元の主君の札が見えること、札の色（三河の白木・武田の黒漆・直政の緑の漆）、三河の家臣が札を見てにらむ・背を向けること、敵が札を見て逃げ出すこと、家康のセリフは作り話"
+ ],
+ "cuts": [
+  {
+   "id": "n01",
+   "hook": "元の主君\nが見える",
+   "narration": "家康の家臣に元の主君が出たら、赤い隊を見た敵が逃げる。その隊の札だけ、全員武田。",
+   "tts_text": "いえやすの、かしんに、もとの、しゅくんが、でたら、あかい、たいを、みた、てきが、にげる。その、たいの、ふだだけ、ぜんいん、たけだ。",
+   "highlight": [
+    "敵が逃げる",
+    "全員武田"
+   ],
+   "image_en": "On a wide spring field, a long row of Tokugawa samurai stands facing the camera; on the left, men in dark indigo-blue armor each with a small blank tag of plain pale unpainted wood floating above the head; on the right, a whole unit in vermilion-red lacquered armor, every one with a small blank tag of glossy black lacquer floating above the head, and the blue-armored men turn their eyes to the black tags in surprise; heads and tags in the middle of the frame with wide empty space above, nothing written on any tag.",
+   "shots": [
+    "n01",
+    "n01@face",
+    "n01@right"
+   ],
+   "chars": [],
+   "anim": "kling",
+   "image": "On a wide spring field, a long row of Tokugawa samurai stands facing the camera; on the left, men in dark indigo-blue armor each with a small blank tag of plain pale unpainted wood floating above the head; on the right, a whole unit in vermilion-red lacquered armor, every one with a small blank tag of glossy black lacquer floating above the head, and the blue-armored men turn their eyes to the black tags in surprise; heads and tags in the middle of the frame with wide empty space above, nothing written on any tag.",
+   "motion": true
+  },
+  {
+   "id": "n02",
+   "narration": "1582年、武田家が滅びる。",
+   "tts_text": "せんごひゃくはちじゅうにねん、たけだけが、ほろびる。",
+   "highlight": [
+    "武田家"
+   ],
+   "image_en": "An abandoned mountain camp in Kai province in early spring under a grey sky, broken plain banners lying in the mud, an empty camp curtain flapping in the wind, snowy mountains behind; no people, nothing written on any banner.",
+   "shots": [
+    "n02",
+    "n02@close"
+   ],
+   "chars": [],
+   "image": "An abandoned mountain camp in Kai province in early spring under a grey sky, broken plain banners lying in the mud, an empty camp curtain flapping in the wind, snowy mountains behind; no people, nothing written on any banner."
+  },
+  {
+   "id": "n03",
+   "narration": "家康は、残った武田の家臣を受け入れる。",
+   "tts_text": "いえやすは、のこった、たけだの、かしんを、うけいれる。",
+   "highlight": [
+    "受け入れる"
+   ],
+   "image_en": "In a camp enclosed by plain cloth curtains, Tokugawa Ieyasu sits on a stool with a calm face while rows of tired former Takeda samurai in worn dark armor kneel before him with heads bowed, each with a small blank black-lacquer tag floating above the head; behind Ieyasu stand his retainers in dark indigo-blue armor under plain pale wooden tags; heads and tags in the middle of the frame, nothing written on any tag or curtain.",
+   "shots": [
+    "n03",
+    "n03@face"
+   ],
+   "chars": [
+    "ieyasu"
+   ],
+   "image": "In a camp enclosed by plain cloth curtains, Tokugawa Ieyasu sits on a stool with a calm face while rows of tired former Takeda samurai in worn dark armor kneel before him with heads bowed, each with a small blank black-lacquer tag floating above the head; behind Ieyasu stand his retainers in dark indigo-blue armor under plain pale wooden tags; heads and tags in the middle of the frame, nothing written on any tag or curtain."
+  },
+  {
+   "id": "n04",
+   "narration": "その頭の上に、ずらりと武田の札。",
+   "tts_text": "その、あたまのうえに、ずらりと、たけだの、ふだ。",
+   "highlight": [
+    "武田の札"
+   ],
+   "image_en": "Close view along a long row of kneeling former Takeda samurai in worn dark armor seen from the side, dozens of small blank black-lacquer tags floating above their heads in one straight line that runs into the distance; tags in the middle of the frame with wide space above, nothing written on any tag.",
+   "shots": [
+    "n04",
+    "n04@left",
+    "n04@face"
+   ],
+   "chars": [],
+   "image": "Close view along a long row of kneeling former Takeda samurai in worn dark armor seen from the side, dozens of small blank black-lacquer tags floating above their heads in one straight line that runs into the distance; tags in the middle of the frame with wide space above, nothing written on any tag."
+  },
+  {
+   "id": "n05",
+   "narration": "約120人が、井伊直政につけられたといわれる。",
+   "tts_text": "やく、ひゃくにじゅうにんが、いいなおまさに、つけられたと、いわれる。",
+   "highlight": [
+    "井伊直政"
+   ],
+   "image_en": "Young Ii Naomasa without his helmet stands in front of the kneeling former Takeda samurai and looks over them with a sharp, determined face; a small blank tag of deep green lacquer floats above his own head, and many black-lacquer tags float above theirs; heads and tags in the middle of the frame, nothing written on any tag.",
+   "shots": [
+    "n05",
+    "n05@face"
+   ],
+   "chars": [
+    "naomasa"
+   ],
+   "image": "Young Ii Naomasa without his helmet stands in front of the kneeling former Takeda samurai and looks over them with a sharp, determined face; a small blank tag of deep green lacquer floats above his own head, and many black-lacquer tags float above theirs; heads and tags in the middle of the frame, nothing written on any tag."
+  },
+  {
+   "id": "n06",
+   "narration": "直政は22歳。札は井伊で、三河の出ではない。",
+   "tts_text": "なおまさは、にじゅうにさい。ふだは、いいで、みかわの、でではない。",
+   "highlight": [
+    "22歳",
+    "井伊"
+   ],
+   "image_en": "Young Ii Naomasa without his helmet walks past a line of Tokugawa retainers in dark indigo-blue armor under plain pale wooden tags; they look up at the deep green lacquer tag above his head with cold, suspicious faces while he looks straight ahead; heads and tags in the middle of the frame, nothing written on any tag.",
+   "shots": [
+    "n06",
+    "n06@close"
+   ],
+   "chars": [
+    "naomasa"
+   ],
+   "image": "Young Ii Naomasa without his helmet walks past a line of Tokugawa retainers in dark indigo-blue armor under plain pale wooden tags; they look up at the deep green lacquer tag above his head with cold, suspicious faces while he looks straight ahead; heads and tags in the middle of the frame, nothing written on any tag."
+  },
+  {
+   "id": "n07",
+   "narration": "直政、その者らに赤を着せよ。",
+   "tts_text": "なおまさ、そのものらに、あかを、きせよ。",
+   "voice": "ieyasu",
+   "highlight": [
+    "赤を着せよ"
+   ],
+   "image_en": "Tokugawa Ieyasu, seated in a dim hall lit by a paper lantern, points firmly with a closed folding fan toward a stack of vermilion-red lacquered armor pieces set on the floor in front of him, his face calm and serious; nothing written anywhere.",
+   "shots": [
+    "n07",
+    "n07@face"
+   ],
+   "chars": [
+    "ieyasu"
+   ],
+   "image": "Tokugawa Ieyasu, seated in a dim hall lit by a paper lantern, points firmly with a closed folding fan toward a stack of vermilion-red lacquered armor pieces set on the floor in front of him, his face calm and serious; nothing written anywhere."
+  },
+  {
+   "id": "n08",
+   "narration": "赤は山県昌景の隊の色。1575年、長篠で討死した。",
+   "tts_text": "あかは、やまがたまさかげの、たいの、いろ。せんごひゃくななじゅうごねん、ながしのでうちじにした。",
+   "highlight": [
+    "山県昌景"
+   ],
+   "image_en": "A faded old-memory scene of a Takeda cavalry unit in vermilion-red armor charging across a misty field with long spears, a stern veteran general in red armor at the front; muted sepia and red colors; no tags, nothing written on any banner.",
+   "shots": [
+    "n08",
+    "n08@close"
+   ],
+   "chars": [],
+   "image": "A faded old-memory scene of a Takeda cavalry unit in vermilion-red armor charging across a misty field with long spears, a stern veteran general in red armor at the front; muted sepia and red colors; no tags, nothing written on any banner."
+  },
+  {
+   "id": "n09",
+   "narration": "赤い鎧の下に、武田の札が並ぶ。",
+   "tts_text": "あかい、よろいの、したに、たけだの、ふだが、ならぶ。",
+   "highlight": [
+    "赤い鎧"
+   ],
+   "image_en": "The same former Takeda samurai now stand in tight ranks in brand-new vermilion-red lacquered armor, spears upright, with Ii Naomasa in front in red armor and his red helmet with two tall golden horn-like crests; above every red helmet floats a small blank black-lacquer tag, and above Naomasa the deep green one; heads and tags in the middle of the frame with wide space above, nothing written on any tag or banner.",
+   "shots": [
+    "n09",
+    "n09@face",
+    "n09@right"
+   ],
+   "chars": [
+    "naomasa"
+   ],
+   "image": "The same former Takeda samurai now stand in tight ranks in brand-new vermilion-red lacquered armor, spears upright, with Ii Naomasa in front in red armor and his red helmet with two tall golden horn-like crests; above every red helmet floats a small blank black-lacquer tag, and above Naomasa the deep green one; heads and tags in the middle of the frame with wide space above, nothing written on any tag or banner."
+  },
+  {
+   "id": "n10",
+   "narration": "三河の札は、にらむ。1572年の三方ヶ原で、家康を苦しめた武田だ。",
+   "tts_text": "みかわの、ふだは、にらむ。せんごひゃくななじゅうにねんの、みかたがはらで、いえやすを、くるしめた、たけだだ。",
+   "highlight": [
+    "三方ヶ原"
+   ],
+   "image_en": "The old Mikawa retainer in dark indigo-blue armor stands with arms crossed among other blue-armored retainers, all under plain pale wooden tags, glaring with clenched teeth across the field at the ranks of red-armored men under black-lacquer tags; heads and tags in the middle of the frame, nothing written on any tag.",
+   "shots": [
+    "n10",
+    "n10@face"
+   ],
+   "chars": [
+    "mikawa"
+   ],
+   "image": "The old Mikawa retainer in dark indigo-blue armor stands with arms crossed among other blue-armored retainers, all under plain pale wooden tags, glaring with clenched teeth across the field at the ranks of red-armored men under black-lacquer tags; heads and tags in the middle of the frame, nothing written on any tag."
+  },
+  {
+   "id": "n11",
+   "narration": "1584年、小牧・長久手。相手は秀吉だ。",
+   "tts_text": "せんごひゃくはちじゅうよねん、こまき、ながくて。あいては、ひでよしだ。",
+   "highlight": [
+    "小牧・長久手"
+   ],
+   "real": "https://commons.wikimedia.org/wiki/File:Komaki_Nagakute_Kassen_Zu_Byoubu,_Toyota.jpg",
+   "image_en": "An old Japanese six-panel folding screen painting of a great battle on a pale gold ground: rounded green hills, pine trees, many small mounted warriors with banners, a group in red armor gathered on a hill on the right, a dark river curving at the lower right.",
+   "shots": [
+    "n11",
+    "n11@right",
+    "n11@left"
+   ],
+   "chars": [],
+   "real_src": {
+    "題": "File:Komaki Nagakute Kassen Zu Byoubu, Toyota.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Komaki_Nagakute_Kassen_Zu_Byoubu%2C_Toyota.jpg/1920px-Komaki_Nagakute_Kassen_Zu_Byoubu%2C_Toyota.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Komaki_Nagakute_Kassen_Zu_Byoubu,_Toyota.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Komaki_Nagakute_Kassen_Zu_Byoubu,_Toyota.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "n12",
+   "narration": "先頭は武田の札ばかり。三河の札は背を向ける。",
+   "tts_text": "せんとうは、たけだの、ふだばかり。みかわの、ふだは、せをむける。",
+   "highlight": [
+    "背を向ける"
+   ],
+   "image_en": "Grey morning before the battle on a pale golden field with rounded green hills, pine trees and a dark river curving in the distance: the red-armored unit under black-lacquer tags stands alone at the very front, while behind them the old Mikawa retainer and other blue-armored men under plain pale wooden tags turn their backs and look away; the sky is dark with clouds; heads and tags in the middle of the frame, nothing written on any tag or banner.",
+   "shots": [
+    "n12",
+    "n12@close"
+   ],
+   "chars": [
+    "mikawa"
+   ],
+   "image": "Grey morning before the battle on a pale golden field with rounded green hills, pine trees and a dark river curving in the distance: the red-armored unit under black-lacquer tags stands alone at the very front, while behind them the old Mikawa retainer and other blue-armored men under plain pale wooden tags turn their backs and look away; the sky is dark with clouds; heads and tags in the middle of the frame, nothing written on any tag or banner."
+  },
+  {
+   "id": "n13",
+   "narration": "札を見た敵が逃げ出す。武田が帰ってきた、と。",
+   "tts_text": "ふだをみた、てきが、にげだす。たけだが、かえってきた、と。",
+   "highlight": [
+    "逃げ出す",
+    "武田が帰ってきた"
+   ],
+   "image_en": "Bright sun over the same pale golden field with rounded green hills, pine trees and the dark curving river: on top of a rounded green hill, the red-armored unit under a plain red square flag charges down with long spears, Ii Naomasa in front in his red helmet with two tall golden horn-like crests, a line of black-lacquer tags glowing above their heads; below, enemy soldiers in plain brown armor look up at the black tags with terrified faces and run away; behind on the hill, the old Mikawa retainer in blue armor stares with wide eyes; heads and tags in the middle of the frame, nothing written on any tag or flag.",
+   "shots": [
+    "n13",
+    "n13@face",
+    "n13@left"
+   ],
+   "chars": [
+    "naomasa",
+    "mikawa"
+   ],
+   "anim": "kling",
+   "peak": true,
+   "image": "Bright sun over the same pale golden field with rounded green hills, pine trees and the dark curving river: on top of a rounded green hill, the red-armored unit under a plain red square flag charges down with long spears, Ii Naomasa in front in his red helmet with two tall golden horn-like crests, a line of black-lacquer tags glowing above their heads; below, enemy soldiers in plain brown armor look up at the black tags with terrified faces and run away; behind on the hill, the old Mikawa retainer in blue armor stares with wide eyes; heads and tags in the middle of the frame, nothing written on any tag or flag.",
+   "motion": true
+  },
+  {
+   "id": "n14",
+   "narration": "実際も、井伊の赤鬼と恐れられたと伝わる。",
+   "tts_text": "じっさいも、いいの、あかおにと、おそれられたと、つたわる。",
+   "highlight": [
+    "井伊の赤鬼"
+   ],
+   "image_en": "At sunset after the battle, Ii Naomasa in vermilion-red armor and his red helmet with two tall golden horn-like crests stands on the rounded green hill beside a plain red square flag, his red-armored men around him, the dark river curving below in orange light; no tags, nothing written on any flag.",
+   "shots": [
+    "n14",
+    "n14@close"
+   ],
+   "chars": [
+    "naomasa"
+   ],
+   "image": "At sunset after the battle, Ii Naomasa in vermilion-red armor and his red helmet with two tall golden horn-like crests stands on the rounded green hill beside a plain red square flag, his red-armored men around him, the dark river curving below in orange light; no tags, nothing written on any flag."
+  },
+  {
+   "id": "n15",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えて。",
+   "image_en": "Evening in a quiet camp, the old Mikawa retainer in blue armor and a red-armored former Takeda samurai sit side by side by a small fire sharing a cup of sake, a plain pale wooden tag and a black-lacquer tag floating above their heads in the firelight; nothing written on any tag.",
+   "shots": [
+    "n15"
+   ],
+   "chars": [
+    "mikawa"
+   ],
+   "image": "Evening in a quiet camp, the old Mikawa retainer in blue armor and a red-armored former Takeda samurai sit side by side by a small fire sharing a cup of sake, a plain pale wooden tag and a black-lacquer tag floating above their heads in the firelight; nothing written on any tag."
+  }
+ ],
+ "bgm": null,
+ "characters_dir": "../../characters",
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "tempo": 1.35,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}
