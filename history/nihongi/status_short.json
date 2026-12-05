@@ -1,18 +1,1 @@
-{
- "work": "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/S171_r067",
- "done": [
-  "pick",
-  "write",
-  "gate_script",
-  "voice",
-  "images",
-  "motion",
-  "gate_images",
-  "build"
- ],
- "started": "2026-12-05T02:23:50+09:00",
- "tries": 3,
- "code": "85791a693925",
- "stage": "gate_video",
- "updated": "2026-12-05T03:07:11+09:00"
-}
+{}

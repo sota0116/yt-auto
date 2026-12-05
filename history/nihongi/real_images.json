@@ -1465,5 +1465,17 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-05",
+  "回": "S172_r004",
+  "カット": "n13",
+  "題": "File:Tokugawa Ieyasu.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Tokugawa_Ieyasu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Tokugawa_Ieyasu.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Tokugawa_Ieyasu.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
  }
 ]
