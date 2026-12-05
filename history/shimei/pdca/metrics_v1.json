@@ -2263,5 +2263,222 @@
    "2026-11-30",
    "2026-12-01"
   ]
+ },
+ {
+  "at": "2026-12-05T17:19:49+09:00",
+  "source": "api",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "feYnrhewdOA",
+  "title": "【実話】盗んだヘリで屋上から現金5億円…警察のヘリを止めたのは\"爆弾\"と書いた袋1つだった",
+  "format": "long",
+  "publish_at": "2026-12-02T20:00:22+09:00",
+  "hours": 69.3,
+  "ana_window": [
+   "2026-12-02",
+   "2026-12-03"
+  ],
+  "views": 19,
+  "likes": 1,
+  "comments": 0,
+  "duration_sec": 427,
+  "ana_views": 18,
+  "engaged_views": 14,
+  "avg_view_pct": 39.51,
+  "avg_view_sec": 168,
+  "subs_gained": 0,
+  "keep_30s": 0.571
+ },
+ {
+  "at": "2026-12-05T17:19:49+09:00",
+  "source": "api",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "O-Kpvkv97oE",
+  "title": "警察のヘリは、偽の爆弾の袋1つで飛べなくなった #実話 #強盗",
+  "format": "short",
+  "publish_at": "2026-12-02T12:00:00+09:00",
+  "hours": 77.3,
+  "ana_window": [
+   "2026-12-02",
+   "2026-12-03"
+  ],
+  "views": 1013,
+  "likes": 11,
+  "comments": 0,
+  "duration_sec": 41,
+  "ana_views": 24,
+  "engaged_views": 14,
+  "avg_view_pct": 73.49,
+  "avg_view_sec": 30,
+  "subs_gained": 0
+ },
+ {
+  "at": "2026-12-05T17:19:49+09:00",
+  "source": "api",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "HW6EnUv63kY",
+  "title": "漂流した男は、海の水から飲み水を作った #実話 #サバイバル",
+  "format": "short",
+  "publish_at": "2026-11-28T12:00:29+09:00",
+  "hours": 173.3,
+  "ana_window": [
+   "2026-11-28",
+   "2026-12-04"
+  ],
+  "views": 1075,
+  "likes": 17,
+  "comments": 0,
+  "duration_sec": 42,
+  "ana_views": 47,
+  "engaged_views": 20,
+  "avg_view_pct": 360.52,
+  "avg_view_sec": 151,
+  "subs_gained": 0
+ },
+ {
+  "at": "2026-12-05T17:19:49+09:00",
+  "source": "api",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "rqqhmi1uFmk",
+  "title": "亡くなった時刻は、体温の下がり方で分かる #雑学 #法医学",
+  "format": "short",
+  "publish_at": "2026-11-27T19:00:39+09:00",
+  "hours": 190.3,
+  "ana_window": [
+   "2026-11-27",
+   "2026-12-03"
+  ],
+  "views": 1098,
+  "likes": 15,
+  "comments": 0,
+  "duration_sec": 45,
+  "ana_views": 1098,
+  "engaged_views": 446,
+  "avg_view_pct": 142.23,
+  "avg_view_sec": 64,
+  "subs_gained": 1
+ },
+ {
+  "at": "2026-12-05T17:19:53+09:00",
+  "source": "reporting",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "cMctcztk8qQ",
+  "title": "手術の糸が、抜かなくても消える理由 #雑学 #医療",
+  "format": "short",
+  "impressions": 71,
+  "ctr_pct": 1.41,
+  "reach_days": [
+   "2026-12-02",
+   "2026-12-03"
+  ]
+ },
+ {
+  "at": "2026-12-05T17:19:53+09:00",
+  "source": "reporting",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "feYnrhewdOA",
+  "title": "【実話】盗んだヘリで屋上から現金5億円…警察のヘリを止めたのは\"爆弾\"と書いた袋1つだった",
+  "format": "long",
+  "impressions": 1198,
+  "ctr_pct": 1.0,
+  "reach_days": [
+   "2026-12-02",
+   "2026-12-03"
+  ]
+ },
+ {
+  "at": "2026-12-05T17:19:53+09:00",
+  "source": "reporting",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "O-Kpvkv97oE",
+  "title": "警察のヘリは、偽の爆弾の袋1つで飛べなくなった #実話 #強盗",
+  "format": "short",
+  "impressions": 29,
+  "ctr_pct": 6.9,
+  "reach_days": [
+   "2026-12-01",
+   "2026-12-02"
+  ]
+ },
+ {
+  "at": "2026-12-05T17:19:53+09:00",
+  "source": "reporting",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "PeKfw1npfyY",
+  "title": "昔の鎧の丸い凹みは、わざと銃で撃った跡だった #歴史 #鎧",
+  "format": "short",
+  "impressions": 23,
+  "ctr_pct": 4.35,
+  "reach_days": [
+   "2026-12-01",
+   "2026-12-02"
+  ]
+ },
+ {
+  "at": "2026-12-05T17:19:53+09:00",
+  "source": "reporting",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "HW6EnUv63kY",
+  "title": "漂流した男は、海の水から飲み水を作った #実話 #サバイバル",
+  "format": "short",
+  "impressions": 48,
+  "ctr_pct": 8.33,
+  "reach_days": [
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-29",
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03"
+  ]
+ },
+ {
+  "at": "2026-12-05T17:19:53+09:00",
+  "source": "reporting",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "rqqhmi1uFmk",
+  "title": "亡くなった時刻は、体温の下がり方で分かる #雑学 #法医学",
+  "format": "short",
+  "impressions": 52,
+  "ctr_pct": 5.77,
+  "reach_days": [
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-29",
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03"
+  ]
+ },
+ {
+  "at": "2026-12-05T17:19:53+09:00",
+  "source": "reporting",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "WhiYFFcHzsA",
+  "title": "【実話】もとは偽札を追う係だった…大統領を3人失ったアメリカが、たった1.7秒のために作った「守り」の結末",
+  "format": "long",
+  "impressions": 2767,
+  "ctr_pct": 6.65,
+  "reach_days": [
+   "2026-11-26",
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-29",
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02"
+  ]
  }
 ]
