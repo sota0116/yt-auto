@@ -1489,5 +1489,17 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-06",
+  "回": "S174_r020",
+  "カット": "n03",
+  "題": "File:MET DP149371.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/MET_DP149371.jpg/1920px-MET_DP149371.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:MET_DP149371.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:MET_DP149371.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
  }
 ]
