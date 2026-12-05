@@ -1,10 +1,8 @@
 {
  "ch": "nihongi",
- "started": "2026-12-05T08:55:05+09:00",
- "made": [
-  "S172_r004"
- ],
- "stopped": null,
+ "started": "2026-12-06T02:28:37+09:00",
+ "made": [],
+ "stopped": "台本ゲートで5回不合格（書き直し4回でも直らない）。その回は止め、在庫で公開をつなぐ（short）",
  "在庫": {
   "short": 11,
   "long": 2
@@ -13,9 +11,6 @@
   "short": 1,
   "long": 0
  },
- "飛ばした回": [
-  "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/S171_r067"
- ],
- "ended": "2026-12-05T09:27:09+09:00",
+ "ended": "2026-12-06T02:40:52+09:00",
  "今月の制作費_円": 0.0
 }

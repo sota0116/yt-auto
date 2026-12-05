@@ -1477,5 +1477,17 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-06",
+  "回": "S173_r011",
+  "カット": "n02",
+  "題": "File:Honmaru and Ninomaru Palaces, Edo Castle, in the last years of the Tokugawa Shogunate, model scale 1 over 200 - Edo-Tokyo Museum - Sumida, Tokyo, Japan - DSC06586.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Honmaru_and_Ninomaru_Palaces%2C_Edo_Castle%2C_in_the_last_years_of_the_Tokugawa_Shogunate%2C_model_scale_1_over_200_-_Edo-Tokyo_Museum_-_Sumida%2C_Tokyo%2C_Japan_-_DSC06586.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Honmaru_and_Ninomaru_Palaces,_Edo_Castle,_in_the_last_years_of_the_Tokugawa_Shogunate,_model_scale_1_over_200_-_Edo-Tokyo_Museum_-_Sumida,_Tokyo,_Japan_-_DSC06586.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Honmaru_and_Ninomaru_Palaces,_Edo_Castle,_in_the_last_years_of_the_Tokugawa_Shogunate,_model_scale_1_over_200_-_Edo-Tokyo_Museum_-_Sumida,_Tokyo,_Japan_-_DSC06586.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
  }
 ]
