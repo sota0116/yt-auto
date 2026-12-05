@@ -298,5 +298,17 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-06",
+  "回": "S170_裁縫箱に取っておくとお金",
+  "カット": "C14",
+  "題": "Top Ways to Train Your Cat",
+  "url": "https://www.thesprucepets.com/thmb/0vKXtwRwIQxOAxQ0I27Fr6f72Pk=/2121x0/filters:no_upscale():strip_icc()/GingerTabbyShorthair-e3b45511a76a4b25a6fb421e60f04025.jpg",
+  "説明ページ": "https://www.thesprucepets.com/top-ways-to-train-your-cat-5525834",
+  "検索語": "Hari-kuyo needle memorial tofu",
+  "源": "bing_web",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
  }
 ]
