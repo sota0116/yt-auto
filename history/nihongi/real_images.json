@@ -1597,5 +1597,17 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-07",
+  "回": "S177_r048",
+  "カット": "n02",
+  "題": "File:「神名川横浜新開港圖」-“The Newly Opened Port of Yokohama in Kanagawa Prefecture” MET DP147960.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%E3%80%8C%E7%A5%9E%E5%90%8D%E5%B7%9D%E6%A8%AA%E6%B5%9C%E6%96%B0%E9%96%8B%E6%B8%AF%E5%9C%96%E3%80%8D-%E2%80%9CThe_Newly_Opened_Port_of_Yokohama_in_Kanagawa_Prefecture%E2%80%9D_MET_DP147960.jpg/1920px-%E3%80%8C%E7%A5%9E%E5%90%8D%E5%B7%9D%E6%A8%AA%E6%B5%9C%E6%96%B0%E9%96%8B%E6%B8%AF%E5%9C%96%E3%80%8D-%E2%80%9CThe_Newly_Opened_Port_of_Yokohama_in_Kanagawa_Prefecture%E2%80%9D_MET_DP147960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:%E3%80%8C%E7%A5%9E%E5%90%8D%E5%B7%9D%E6%A8%AA%E6%B5%9C%E6%96%B0%E9%96%8B%E6%B8%AF%E5%9C%96%E3%80%8D-%E2%80%9CThe_Newly_Opened_Port_of_Yokohama_in_Kanagawa_Prefecture%E2%80%9D_MET_DP147960.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:%E3%80%8C%E7%A5%9E%E5%90%8D%E5%B7%9D%E6%A8%AA%E6%B5%9C%E6%96%B0%E9%96%8B%E6%B8%AF%E5%9C%96%E3%80%8D-%E2%80%9CThe_Newly_Opened_Port_of_Yokohama_in_Kanagawa_Prefecture%E2%80%9D_MET_DP147960.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
  }
 ]
