@@ -1510,6 +1510,17 @@
    ],
    "取った日": "2026-12-02",
    "再生（公開ページ）": 1263
+  },
+  "d7": {
+   "views": 585,
+   "averageViewPercentage": 89.47,
+   "averageViewDuration": 37,
+   "subscribersGained": 0,
+   "直す所": [
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る"
+   ],
+   "取った日": "2026-12-06",
+   "再生（公開ページ）": 1287
   }
  },
  "S142_毎日持ち歩くとお金が逃げ": {
@@ -1527,6 +1538,15 @@
    ],
    "取った日": "2026-12-02",
    "再生（公開ページ）": 1901
+  },
+  "d7": {
+   "views": 834,
+   "averageViewPercentage": 99.43,
+   "averageViewDuration": 44,
+   "subscribersGained": 3,
+   "直す所": [],
+   "取った日": "2026-12-06",
+   "再生（公開ページ）": 1917
   }
  },
  "S152_台所で使い続けるとお金が": {
@@ -1540,6 +1560,15 @@
    "直す所": [],
    "取った日": "2026-12-03",
    "再生（公開ページ）": 1013
+  },
+  "d7": {
+   "views": 1013,
+   "averageViewPercentage": 101.61,
+   "averageViewDuration": 44,
+   "subscribersGained": 2,
+   "直す所": [],
+   "取った日": "2026-12-06",
+   "再生（公開ページ）": 1014
   }
  },
  "S136_近所の氏神様より先に有名": {
@@ -1645,11 +1674,29 @@
  },
  "S145_神棚の造花の榊": {
   "type": null,
-  "video_id": "iS2Q_CB0dkM"
+  "video_id": "iS2Q_CB0dkM",
+  "h72": {
+   "views": 220,
+   "averageViewPercentage": 116.8,
+   "averageViewDuration": 46,
+   "subscribersGained": 1,
+   "直す所": [],
+   "取った日": "2026-12-06",
+   "再生（公開ページ）": 402
+  }
  },
  "S157_トイレに置いたままにする": {
   "type": null,
-  "video_id": "4weSn6hWB0s"
+  "video_id": "4weSn6hWB0s",
+  "h72": {
+   "views": 637,
+   "averageViewPercentage": 92.44,
+   "averageViewDuration": 39,
+   "subscribersGained": 2,
+   "直す所": [],
+   "取った日": "2026-12-06",
+   "再生（公開ページ）": 1031
+  }
  },
  "S146_神社でお賽銭をこう入れる": {
   "type": null,
@@ -1666,5 +1713,17 @@
  "S158_お風呂で使い続けるとお金": {
   "type": null,
   "video_id": "6kDqQzuYiQ8"
+ },
+ "S148_ひびの入った仏壇のおりん": {
+  "type": null,
+  "video_id": "edB-b_YRnys"
+ },
+ "S149_家の中でほこりをためると": {
+  "type": null,
+  "video_id": "04NhtBGLorA"
+ },
+ "S159_鏡台で使い続けるとお金が": {
+  "type": null,
+  "video_id": "h8dX6QPRZF4"
  }
 }
