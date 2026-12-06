@@ -1,0 +1,1167 @@
+{
+ "format": "long",
+ "distort": "時代ワープ",
+ "era": "その他",
+ "title": "もしも平安貴族の宴会に今の板前が座ったら｜ごちそうの味付けは食べる人の仕事だった【もしも歴史】",
+ "promise": "平安貴族の大きな宴会（大饗）で、どんな料理が何皿並び、食べる人が小皿の塩・酢・醤でどう味を付けたのか、そして刺身に醤油を付ける食べ方がいつ生まれたのかが分かる",
+ "desc": "もしも今の和食の板前が、1116年の正月、藤原忠通の大饗（平安貴族の大きな宴会）に座ったら。20皿のごちそうは台所で味を付けずに出され、食べる人が手元の小皿の塩・酢・醤（尊者の席には酒も）で、自分で味を付けたといわれます。\n鯉の膾、塩を付けずに干した鮭、ウニ、ホヤ、ヤドカリ、揚げ菓子。板前の手は、どこで止まったのか。そして、刺身に醤油を付ける食べ方は、いつ生まれたのか。\n\nあなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※板前が大饗の席に座る話、板前と台所の料理人のやりとり、板前と公卿が小皿を混ぜて合わせだれを作る場面、最後の2つの未来は作り話です。大饗の献立・席・小皿の調味料、醤・味噌・煎り酒・醤油の移り変わりは、国立歴史民俗博物館の小倉慈司氏の講演録（千葉市 2017年）、『類聚雑要抄』（国立国会図書館デジタルコレクション）、学習院女子大学の宇都宮由佳氏らの論考（キッコーマン国際食文化研究センター『FOOD CULTURE』33号）などをもとにしています。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "もしも歴史",
+  "歴史IF",
+  "日本史",
+  "平安時代",
+  "平安貴族",
+  "大饗",
+  "藤原忠通",
+  "和食の歴史",
+  "醤油の歴史",
+  "タイムスリップ"
+ ],
+ "thumb": {
+  "top": "平安の宴に今の板前が座ると",
+  "big": "20皿の塩は自分で振る",
+  "hl_top": "今の板前",
+  "hl_big": "20皿",
+  "bg": "I06"
+ },
+ "futures": {
+  "良い": "翌年の大饗で、公卿の膳に、醤と酢を合わせた小皿がもう1つ並んだ。",
+  "悪い": "合わせだれは醤のある高い席だけで広まり、大饗の残り物を食べる人の皿には届かなかった。"
+ },
+ "competitor_note": "TTP：題材＝語り部 麿「平安貴族の『飲み会』」（38万回。neta.json の note。強い題の札は借りない）／章の並び＝coWDBfcXKhI（1つの時間を順に追い、どの章にも史実を1つ）を、膳の皿の順に追う形で借りた／題の型＝aCoKYjYi8_o・PQ9lLq_dDJg の『｜の後ろで結末を言い切る』／競合メモの試すこと3（サムネの下の段の赤い1語を数にする＝20皿）をこの回で試す。見せ方の違い：絵巻・国立国会図書館の献立の図を、作り話の膳と同じ並びで見せる",
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯や夕日の暖かい色。表情は大げさに。横長の画面で1枚の絵に1つの場面（コマ割り・枠を付けない）。人物は真ん中より少し右。有名なアニメ・漫画・ゲームの絵柄に似せない。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "bgm": null,
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "characters_dir": "../../characters",
+ "characters": {
+  "itamae": {
+   "name": "今の和食の板前（30代）",
+   "desc_en": "A modern Japanese washoku chef in his thirties: short cropped black hair, clean-shaven, sharp focused eyes, a plain white chef's jacket with no logos, letters or marks, and a white cotton headband tied around his forehead."
+  },
+  "kugyo": {
+   "name": "隣の年寄りの公卿（60代・作り話）",
+   "desc_en": "An elderly Heian-period court noble in his sixties: thin white moustache and a small white goatee, gentle narrow eyes, a tall black lacquered kanmuri court cap, and a dark purple-black formal sokutai court robe."
+  },
+  "kashiwade": {
+   "name": "大饗の台所の料理人（40代・作り話）",
+   "desc_en": "A Heian-period kitchen servant in his forties: stocky build, square face, short stubble, a small soft black eboshi cap, and a plain off-white work robe with the sleeves tied back by a cord."
+  }
+ },
+ "fiction": true,
+ "world_rules": [
+  "足すルールは1つだけ：今の和食の板前が1人、永久4年（1116）正月の藤原忠通の大饗で、公卿の席のいちばん端に座る（作り話）",
+  "板前は、自分が平安の大饗に来たことを分かっている。持っているのは今の料理の知識だけ。平安の人は、板前が未来から来たことを知らない",
+  "板前の世界線で変わるのは、板前が公卿の小皿の醤と酢と塩を混ぜて鯉を食べ、隣の公卿たちが真似をすることの1つだけ。献立・器・席・小皿の数・年・人は本当の歴史",
+  "台所の料理人（作り話の人物）は、味は食べる人が付けるという大饗のやり方に従い、板前の頼みを断る",
+  "最後の2つの未来（良い未来・悪い未来）は、板前の世界線の作り話"
+ ],
+ "world_terms": [
+  "板前",
+  "混ぜ",
+  "合わせだれ",
+  "世界線",
+  "今の"
+ ],
+ "voices": {
+  "itamae": 11,
+  "kugyo": 53,
+  "kashiwade": 52
+ },
+ "facts": [
+  "大饗と1116年の大饗：大饗は主に大臣、あるいは皇后・皇太后・皇太子が主催する大規模な宴会で、正月に行うものと大臣に任じられた時のお披露目のものがあった。永久4年（1116年）に内大臣藤原忠通が自分の家の東三条殿で行った正月の大饗が『類聚雑要抄』に描かれ、江戸時代に立体図に描き直したものを『類聚雑要抄指図巻』と呼ぶ。『類聚雑要抄』は12世紀中ごろの成立と考えられる。席は右が尊者（特別な客）、真ん中が公卿（大臣・大納言・中納言など、だいたい三位以上）、左が弁・少納言、手前右が家主（忠通）の座。出どころ：小倉慈司（国立歴史民俗博物館）講演録「常胤が献じたご馳走」千葉氏フォーラム議事録 2017年6月4日（千葉市 www.city.chiba.jp/sogoseisaku/sogoseisaku/identitysuishin/documents/2ogurashi.pdf。PDF の本文で確認）",
+  "1116年の公卿の膳：唐菓子3（餲餬・桂心・黏臍）、木菓子3（梨子・棗・柑子）、干物3（焼蛸・蒸蚫・楚割）、生物3（雉・鯉・鯛）、貝物3（石蔭・栄螺子・貝蚫）、窪坏物5（海月・老海鼠・イ・小羸・蟹蜷）の20皿と、調味料3種（醤・塩・酢）、飯、箸と匙。図は向かい合った2人分で、真ん中の6皿は1皿で2人分。尊者の膳はそれぞれに1品ずつ加わり（饆饠・猿猴桃・干鳥・鱒・白貝）、窪坏物に3品（もむきつつみ・石華・霊羸子）が加わる＝28皿。尊者の調味料には酒が加わる（飲む酒ではなく調味料の酒と思われる）。ほかに酒・汁物・焼物が別に出たと考えられる。品数は、小倉氏のレジュメの品目（www.city.chiba.jp/chiba-shi/kanren/kakokoza/documents/koza00_2.pdf、PDF の本文で確認）を数えた",
+  "元の史料のページ画像で確かめた所（改善ログ 2026-12-07 の『次』）：国立国会図書館『類聚雑要抄』[1]（請求記号 ぬ二-5、dl.ndl.go.jp/pid/2589665）のコマ23に『尊者半飼前』の膳の図があり、いちばん下の段に塩・酢・酒・醤の4つの小さな丸、図の左に飯と箸・匙が描かれている。コマ24に『四種 酢塩 酒醤』『箸臺 匙 箸』の書き込みがある。同じ図の品は菓子八種・干物八種・生物八種・窪坏物四坏で、合わせて28（1116年の尊者の28皿と同じ数）。同じコマ23に一献〜六献と酒の献の順が書かれている。くずし字のため、一文を一字ずつ読み切ってはいない（読めた語だけを使った）",
+  "味付け：大饗料理は、切り方と盛り合わせの美しさを重んじ、素材の味そのままで出され、四種器の塩・酢・酒・醤で各自が味付けをした。出どころ：宇都宮由佳ほか「『原典現代語訳日本料理秘伝集成』からみる江戸期における醤油の利用」FOOD CULTURE No.33 p.11 注1（キッコーマン国際食文化研究センター www.kikkoman.com/jp/kiifc/publication/foodculture/pdf/no33_j_011_015.pdf、PDF の本文で確認）。小倉氏も『古代の料理は…食べる人が各自で調味料をつけて食べるのが一般的』と述べる。鎌倉時代の『厨事類記』に『四種器 酢・酒・塩・醤』とある（キッコーマン国際食文化研究センター「しょうゆ発達小史」www.kikkoman.com/jp/kiifc/tenji/tenji15/soysauce02.html）。台本では『〜といわれる』で言う",
+  "料理の中身（『厨事類記』13世紀末ごろ、小倉氏の講演録による）：生物は『膾』と注記され、細く切った今の刺身に近いが、盛り重ねる所が今と違う。焼蛸は蛸を石で焼いて干して削る、蒸蚫は蚫を蒸して干して削る、楚割は鮭を塩をつけずに干して削ったもの、干鳥は雉を塩をつけないで干して削ったもの。石蔭はウニ、白貝はホッキ貝の古い呼び名といわれる。窪坏物は底の深い器の物で、老海鼠はホヤ、イはユムシ（ミミズのような生き物）、小羸はキサゴという小さな巻き貝、蟹蜷はヤドカリ。海月は酒と塩で洗って四角く切り、鰹を酒に浸した物を加え、酢やはじかみも入れる（はじかみは生姜のことか、と小倉氏）",
+  "甘い物（小倉氏の講演録）：唐菓子は中国から伝わった揚げ菓子。餲餬はサソリや昆虫の幼虫の形といわれるがはっきりしない、桂心は冠のような形でシナモンの粉をまぶした揚げ菓子だといわれる、黏臍はへその形の揚げドーナツのようなもの。春日大社など幾つかの神社の神饌として今もつくられているよう。木菓子の柑子は在来のミカン。尊者の猿猴桃はコクワ、マタタビ科でキウイに似た味。甘葛を煮詰めた味煎という甘味料があり、清少納言は『枕草子』に、かき氷に甘葛をかけて食べることを書いた",
+  "醤とその後（宇都宮ほか FOOD CULTURE No.33 p.11〜15、PDF の本文で確認）：奈良時代、大膳職に醤や未醤をつくる主醤という部署があった。平安時代には醤の種類が増え、液体の物もつくられたと考えられている。平安末期から鎌倉時代には醤づくりが衰え、固形で持ち運びに便利な味噌が使われ、なめ味噌や味噌汁で食べられた。室町時代に煎り酒（梅干しとかつおの削り節を日本酒で漉した液）が現れる。寛永20年（1643）の『料理物語』は料理260のうち醤油を使うのは12品（4.6％）、刺身28品の調味料は煎り酒11・しょうが酢9・酢3、魚介の和え物・なますは酢と塩が主。調べた江戸の料理本（『原典現代語訳日本料理秘伝集成』の49冊のうち44冊）で、刺身に醤油が最初に使われるのは1785年『鯛百珍料理秘密箱』の佐渡芋汁鯛（醤油・酒・だしの汁にとろろを溶き、鯛の切り身を漬けてすぐ上げる）。醤は麹を用いた発酵調味料で、今の味噌や醤油の原型（小倉氏）。1785−1116＝669年（計算）",
+  "延喜式のアワビと今昔物語集（小倉氏の講演録）：『延喜式』では蚫が安房国と上総国から貢納され、恐らくは長く削って干したのし蚫の形で運ばれたと考えられる。『今昔物語集』巻26第17「利仁将軍若き時、京より敦賀に五位を将て行くこと」で、五位の男が大饗の後に残り物を食べながら芋粥を飽きるまで食べてみたいとつぶやく。芥川龍之介『芋粥』のもとになった話。芋粥は山芋を味煎で煮た物。この話は利仁の若いころ（10世紀初めごろ）という設定で、1116年の大饗の話ではない（台本でも1116年には置かない）",
+  "本物の画像（台本を書く前に Commons の API で幅と許可を確かめ、9枚とも画像を開いて目で見た）：年中行事絵巻 大饗（Nenju-gyoji-emaki taikyo.jpg 2918px・PD。縁に束帯の貴族が2列に並び、屏風の前に座る）、東三条殿の模型（Miniature Model of HigashiSanjoDono.jpg 800px・PD。池と朱の橋と寝殿）、藤原忠通（藤原忠通（『天子摂関御影』、紙本着色）.png 1611px・PD。黒い束帯、高い冠、ふくよかな顔）、サザエ（Turbo sazae 01.jpg 5388px・CC BY 4.0）、ホヤ（Halocynthia roretzi-Sea pineapples at Tsukiji Market-01.jpg 1600px・CC BY-SA 2.0。赤いとげのある塊）、春日大社の灯籠（Nara Kasuga-taisha Main Sanctuary Lanterns 1.jpg 5172px・CC BY 4.0）、サルナシ（Actinidia arguta fruit - hardy kiwi - Kiwibeere 01.jpg 1569px・CC BY 3.0。断面がキウイのような緑）、芥川龍之介（Akutagawa portrait Akutagawa Sakuhinshu 6.jpg 1276px・PD）、類聚雑要抄の尊者の膳の図（国立国会図書館 IIIF コマ23・保護期間満了）。外した物：清浄歓喜団の写真（箱に商品名の字とロゴ）、塩引き鮭の写真（塩を付けた鮭で、塩を付けない楚割と食い違う）、各類唐菓子模型（台湾の羊羹と饅頭で別の物）",
+  "使わない：大饗の主人の席の調味料が塩と酢だけ・弁少納言12皿・主人8皿（二次の記事だけで、元の史料で確かめられなかった）、身分の低い者は塩と酢の『二種物』（キッコーマンの展示の1ページだけで、ほかの出どころで確かめられなかった）、1116年の大饗の尊者の名前、大饗の日付"
+ ],
+ "cuts": [
+  {
+   "id": "A01",
+   "narration": "今の板前が平安貴族の宴会に座ったら、20皿のごちそうを前に、まず塩を探した。1116年正月、京の東三条殿。",
+   "tts_text": "今の板前が平安貴族の宴会に座ったら、20皿のごちそうを前に、まず塩を探した。1116年正月、京のひがしさんじょうどの。",
+   "image_en": "the modern chef, seated at the end of a long row of Heian court nobles in a vast wooden hall, frowning and searching with his fingers among about twenty tiny round dishes on a low vermilion lacquered table; pale blue-green morning light falls from above through hanging bamboo blinds. Place the main person slightly right of center.",
+   "image": "the modern chef, seated at the end of a long row of Heian court nobles",
+   "chars": [
+    "itamae"
+   ],
+   "label": "20皿",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "A02",
+   "narration": "内大臣藤原忠通の大饗。大がかりな宴会だ。",
+   "tts_text": "ないだいじん、ふじわらのただみちの、だいきょう。大がかりな宴会だ。",
+   "image_en": "A grand Heian-period aristocratic mansion with sweeping cypress-bark roofs and a garden pond with vermilion bridges, ox carts of nobles arriving through the gate in pale blue-green morning mist, light falling from above.",
+   "image": "A grand Heian-period aristocratic mansion with sweeping cypress-bark r",
+   "chars": [],
+   "label": "大饗",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "A03",
+   "narration": "その席に、白い上着の男が1人。",
+   "image_en": "the modern chef, sitting stiffly on a round straw cushion among Heian nobles in tall black caps who stare at his white jacket, pale blue-green light from above. Place the main person slightly right of center.",
+   "image": "the modern chef, sitting stiffly on a round straw cushion among Heian ",
+   "chars": [
+    "itamae"
+   ]
+  },
+  {
+   "id": "A04",
+   "narration": "足すルールは1つだけ。今の板前が1人、この大饗の席に座る。",
+   "tts_text": "足すルールは1つだけ。今の板前が1人、このだいきょうの席に座る。",
+   "same_as": "A03",
+   "chars": []
+  },
+  {
+   "id": "A05",
+   "narration": "板前のほかは本当の歴史です。",
+   "image_en": "Close view of a low vermilion lacquered table covered with rows of small round earthenware dishes heaped high with food, chopsticks and a spoon beside a large bowl of rice, pale blue-green light from above. No people.",
+   "image": "Close view of a low vermilion lacquered table covered with rows of sma",
+   "chars": []
+  },
+  {
+   "id": "A06",
+   "narration": "では、板前は20皿をおいしく食べられるのか。",
+   "same_as": "A05",
+   "label": "20皿をおいしく食べられるのか",
+   "chars": []
+  },
+  {
+   "id": "B01",
+   "narration": "板前が目を開けると、広い板の間に、ずらりと膳が並んでいた。",
+   "chapter": "東三条殿の正月",
+   "image_en": "the modern chef, blinking in surprise as he wakes on a round straw cushion in a huge Heian hall where rows of food tables stretch along the veranda, pale blue-green light falling from above. Place the main person slightly right of center.",
+   "image": "the modern chef, blinking in surprise as he wakes on a round straw cus",
+   "chars": [
+    "itamae"
+   ]
+  },
+  {
+   "id": "B02",
+   "narration": "大饗の席を描いた絵巻の写しが、今も残っている。",
+   "tts_text": "だいきょうの席を描いた絵巻の写しが、今も残っている。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/7/74/Nenju-gyoji-emaki_taikyo.jpg",
+   "image_en": "An old picture scroll scene: Heian nobles in black court robes seated in two long rows on the veranda of a palace hall before folding screens, servants walking in the courtyard below.",
+   "label": "年中行事絵巻",
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/7/74/Nenju-gyoji-emaki_taikyo.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Nenju-gyoji-emaki_taikyo.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/7/74/Nenju-gyoji-emaki_taikyo.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/7/74/Nenju-gyoji-emaki_taikyo.jpg",
+    "源": "url",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "B03",
+   "narration": "ここ東三条殿は、忠通の家。藤原氏の大きな屋敷だ。",
+   "tts_text": "ここ、ひがしさんじょうどのは、ただみちの家。藤原氏の大きな屋敷だ。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/d/db/Miniature_Model_of_HigashiSanjoDono.jpg",
+   "image_en": "A miniature model of a Heian-period mansion with long roofed corridors, a large garden pond and vermilion bridges, seen from above.",
+   "label": "東三条殿",
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/d/db/Miniature_Model_of_HigashiSanjoDono.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Miniature_Model_of_HigashiSanjoDono.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/d/db/Miniature_Model_of_HigashiSanjoDono.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/d/db/Miniature_Model_of_HigashiSanjoDono.jpg",
+    "源": "url",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "B04",
+   "narration": "席は身分で決まる。右に、特別な客の尊者。真ん中に、公卿たち。左に、弁や少納言。",
+   "tts_text": "席は身分で決まる。右に、特別な客のそんじゃ。真ん中に、くぎょうたち。左に、べんや、しょうなごん。",
+   "image_en": "A wide view of a Heian palace hall: one honored guest seated alone on the right on a thick mat, a long row of court nobles in black robes seated in the middle, each before a vermilion food table, pale blue-green light from above.",
+   "image": "A wide view of a Heian palace hall: one honored guest seated alone on ",
+   "chars": [],
+   "label": "尊者と公卿"
+  },
+  {
+   "id": "B05",
+   "narration": "公卿は、大臣や大納言など、だいたい三位より上の人たちだ。",
+   "tts_text": "くぎょうは、大臣や大納言など、だいたいさんみより上の人たちだ。",
+   "image_en": "the elderly court noble, seated with dignity in the row of nobles, smoothing his white moustache, other nobles beside him, pale blue-green light from above. Place the main person slightly right of center.",
+   "image": "the elderly court noble, seated with dignity in the row of nobles, smo",
+   "chars": [
+    "kugyo"
+   ]
+  },
+  {
+   "id": "B06",
+   "narration": "家の主の忠通は、手前の右の席に座った。",
+   "tts_text": "家の主のただみちは、手前の右の席に座った。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E8%97%A4%E5%8E%9F%E5%BF%A0%E9%80%9A%EF%BC%88%E3%80%8E%E5%A4%A9%E5%AD%90%E6%91%82%E9%96%A2%E5%BE%A1%E5%BD%B1%E3%80%8F%E3%80%81%E7%B4%99%E6%9C%AC%E7%9D%80%E8%89%B2%EF%BC%89.png",
+   "image_en": "An old portrait painting of a Heian regent in a black formal court robe and a tall black cap, seated, round calm face.",
+   "label": "藤原忠通",
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E8%97%A4%E5%8E%9F%E5%BF%A0%E9%80%9A%EF%BC%88%E3%80%8E%E5%A4%A9%E5%AD%90%E6%91%82%E9%96%A2%E5%BE%A1%E5%BD%B1%E3%80%8F%E3%80%81%E7%B4%99%E6%9C%AC%E7%9D%80%E8%89%B2%EF%BC%89.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E8%97%A4%E5%8E%9F%E5%BF%A0%E9%80%9A%EF%BC%88%E3%80%8E%E5%A4%A9%E5%AD%90%E6%91%82%E9%96%A2%E5%BE%A1%E5%BD%B1%E3%80%8F%E3%80%81%E7%B4%99%E6%9C%AC%E7%9D%80%E8%89%B2%EF%BC%89.png",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E8%97%A4%E5%8E%9F%E5%BF%A0%E9%80%9A%EF%BC%88%E3%80%8E%E5%A4%A9%E5%AD%90%E6%91%82%E9%96%A2%E5%BE%A1%E5%BD%B1%E3%80%8F%E3%80%81%E7%B4%99%E6%9C%AC%E7%9D%80%E8%89%B2%EF%BC%89.png",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E8%97%A4%E5%8E%9F%E5%BF%A0%E9%80%9A%EF%BC%88%E3%80%8E%E5%A4%A9%E5%AD%90%E6%91%82%E9%96%A2%E5%BE%A1%E5%BD%B1%E3%80%8F%E3%80%81%E7%B4%99%E6%9C%AC%E7%9D%80%E8%89%B2%EF%BC%89.png",
+    "源": "url",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "B07",
+   "narration": "板前は、公卿の列のいちばん端にいた。",
+   "tts_text": "板前は、くぎょうの列のいちばん端にいた。",
+   "image_en": "the modern chef, sitting at the far end of the row of court nobles, the elderly court noble beside him glancing sideways at his white jacket. Place the main person slightly right of center.",
+   "image": "the modern chef, sitting at the far end of the row of court nobles, th",
+   "chars": [
+    "itamae",
+    "kugyo"
+   ]
+  },
+  {
+   "id": "B08",
+   "narration": "目の前の膳に、小さな皿がびっしり並ぶ。数えると、20皿。",
+   "image_en": "Top-down close view of a vermilion lacquered table packed with twenty small round dishes in neat rows: fried pastries, fruits, dried shavings, thin raw fish slices heaped high, shellfish, and deep bowls, a big bowl of rice at the front. No people.",
+   "image": "Top-down close view of a vermilion lacquered table packed with twenty ",
+   "chars": [],
+   "label": "20皿",
+   "strong": true,
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "B09",
+   "narration": "揚げ菓子、果物、干物、刺身、貝が3皿ずつ。深い器が5つ。",
+   "image_en": "the modern chef, counting the small dishes on his vermilion table with his fingertip, lips moving, the elderly court noble watching him with amusement. Place the main person slightly right of center.",
+   "image": "the modern chef, counting the small dishes on his vermilion table with",
+   "chars": [
+    "itamae",
+    "kugyo"
+   ],
+   "label": "3皿ずつ＋深い器5つ"
+  },
+  {
+   "id": "B10",
+   "narration": "20皿も！平安の貴族は、ぜいたくだなあ。",
+   "image_en": "the modern chef, eyes wide and grinning with delight, leaning over the crowded vermilion table of tiny dishes. Place the main person slightly right of center.",
+   "image": "the modern chef, eyes wide and grinning with delight, leaning over the",
+   "chars": [
+    "itamae"
+   ],
+   "voice": "itamae"
+  },
+  {
+   "id": "B11",
+   "narration": "真ん中の6皿は、向かいの人と2人で1皿を分ける。",
+   "image_en": "Two Heian court nobles in black robes seated face to face across a long vermilion table, sharing the same small dishes placed between them, both reaching with chopsticks.",
+   "image": "Two Heian court nobles in black robes seated face to face across a lon",
+   "chars": [],
+   "label": "2人で1皿"
+  },
+  {
+   "id": "B12",
+   "narration": "そして膳の端に、小さな皿が3つ。箸と匙も置いてある。",
+   "tts_text": "そして膳の端に、小さな皿が3つ。はしと、さじも置いてある。",
+   "image_en": "Close-up of the corner of a vermilion lacquered table: three tiny round dishes holding white salt, clear vinegar and a dark brown fermented paste, with a pair of chopsticks and a slender metal spoon laid beside them. No people.",
+   "image": "Close-up of the corner of a vermilion lacquered table: three tiny roun",
+   "chars": [],
+   "label": "小皿が3つ"
+  },
+  {
+   "id": "C01",
+   "narration": "最初に箸をのばしたのは、鯉の切り身だ。",
+   "tts_text": "最初にはしをのばしたのは、こいの切り身だ。",
+   "chapter": "鯉の膾",
+   "image_en": "the modern chef, lifting a thin slice of raw white carp with chopsticks from a high heaped dish, looking at it with a professional eye, warm lamplight. Place the main person slightly right of center.",
+   "image": "the modern chef, lifting a thin slice of raw white carp with chopstick",
+   "chars": [
+    "itamae"
+   ]
+  },
+  {
+   "id": "C02",
+   "narration": "生物と呼ばれる皿。雉と鯉と鯛を細く切り、高く盛り重ねてある。",
+   "tts_text": "なまものと呼ばれる皿。きじと、こいと、たいを細く切り、高く盛り重ねてある。",
+   "image_en": "Three small round dishes on a vermilion table, each with thin slices of raw fish and pheasant stacked into tall neat mounds, warm lamplight. No people.",
+   "image": "Three small round dishes on a vermilion table, each with thin slices o",
+   "chars": [],
+   "label": "生物"
+  },
+  {
+   "id": "C03",
+   "narration": "細く切った生の身は、膾と呼ばれた。今の刺身に近い。ただ、今と違って、高く盛り重ねる。",
+   "tts_text": "細く切った生の身は、なますと呼ばれた。今の刺身に近い。ただ、今と違って、高く盛り重ねる。",
+   "image_en": "Two dishes side by side at the same size on a dark wooden counter: on the left a small Heian earthenware dish with thin raw carp slices stacked into a tall mound, on the right a modern flat plate of sashimi slices laid flat in a row. No people.",
+   "image": "Two dishes side by side at the same size on a dark wooden counter: on ",
+   "chars": [],
+   "label": "膾＝刺身に近い"
+  },
+  {
+   "id": "C04",
+   "narration": "板前は、ひと口食べて、箸を止めた。",
+   "tts_text": "板前は、ひと口食べて、はしを止めた。",
+   "image_en": "Close-up of the modern chef, freezing mid-chew with chopsticks in the air, eyebrows knitted in confusion, warm lamplight. Place the main person slightly right of center.",
+   "image": "Close-up of the modern chef, freezing mid-chew with chopsticks in the ",
+   "chars": [
+    "itamae"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "C05",
+   "narration": "……味が、しない。",
+   "same_as": "C04",
+   "voice": "itamae",
+   "chars": []
+  },
+  {
+   "id": "C06",
+   "narration": "大饗の料理は、台所で味を付けずに出したといわれる。大事にしたのは、切り方と盛り付けの美しさだった。",
+   "tts_text": "だいきょうの料理は、台所で味を付けずに出したといわれる。大事にしたのは、切り方と盛り付けの美しさだった。",
+   "image_en": "A Heian kitchen with wooden counters where servants in plain robes arrange plain raw fish slices into tall mounds on small dishes, with no seasoning jars anywhere, steam and lamplight.",
+   "image": "A Heian kitchen with wooden counters where servants in plain robes arr",
+   "chars": [],
+   "label": "台所では味を付けない",
+   "strong": true
+  },
+  {
+   "id": "C07",
+   "narration": "味を付けるのは、食べる人。膳の端の小皿を使う。",
+   "same_as": "B12",
+   "chars": []
+  },
+  {
+   "id": "C08",
+   "narration": "公卿の小皿の中身は、醤と塩と酢。",
+   "tts_text": "くぎょうの小皿の中身は、ひしおと、しおと、す。",
+   "image_en": "Extreme close-up of three tiny round earthenware dishes in a row: a dark brown fermented paste, white coarse salt, and clear vinegar, warm lamplight on lacquer. No people.",
+   "image": "Extreme close-up of three tiny round earthenware dishes in a row: a da",
+   "chars": [],
+   "label": "醤・塩・酢"
+  },
+  {
+   "id": "C09",
+   "narration": "醤は、麹を使った発酵の調味料。今の味噌や醤油のもとになった物だ。奈良時代の都には、醤を作る役所まであった。",
+   "tts_text": "ひしおは、こうじを使った発酵の調味料。今の味噌や醤油のもとになった物だ。奈良時代の都には、ひしおを作る役所まであった。",
+   "image_en": "A large old earthenware jar of dark fermented paste with a wooden ladle in a dim Heian storeroom, light falling across it. No people.",
+   "image": "A large old earthenware jar of dark fermented paste with a wooden ladl",
+   "chars": [],
+   "label": "醤＝味噌と醤油のもと"
+  },
+  {
+   "id": "C10",
+   "narration": "隣の年寄りの公卿が、鯉を醤に少しつけて、口に運んだ。",
+   "tts_text": "隣の年寄りのくぎょうが、こいをひしおに少しつけて、口に運んだ。",
+   "image_en": "the elderly court noble, calmly dipping a slice of raw carp into a tiny dish of dark paste with chopsticks, eyes half closed in pleasure, the modern chef watching closely beside him. Place the main person slightly right of center.",
+   "image": "the elderly court noble, calmly dipping a slice of raw carp into a tin",
+   "chars": [
+    "kugyo",
+    "itamae"
+   ]
+  },
+  {
+   "id": "C11",
+   "narration": "ここで問題です。江戸の料理の本で、刺身に醤油を付ける料理が出てくるのは、何年ごろでしょう。",
+   "image_en": "A plate of thinly sliced raw fish beside a small empty dipping dish on a dark wooden tray, warm light, quiet still life. No people.",
+   "image": "A plate of thinly sliced raw fish beside a small empty dipping dish on",
+   "chars": [],
+   "label": "問題",
+   "tease": true
+  },
+  {
+   "id": "C12",
+   "narration": "板前も醤をつけてみた。今の醤油とは、まるで違う。",
+   "tts_text": "板前もひしおをつけてみた。今の醤油とは、まるで違う。",
+   "image_en": "the modern chef, tasting a slice of carp dipped in dark paste, tilting his head with a puzzled grimace, the tiny dish in his hand. Place the main person slightly right of center.",
+   "image": "the modern chef, tasting a slice of carp dipped in dark paste, tilting",
+   "chars": [
+    "itamae"
+   ]
+  },
+  {
+   "id": "D01",
+   "narration": "次は干物の皿。焼いたタコ、蒸したアワビ、そして楚割。",
+   "tts_text": "次は干物の皿。焼いたタコ、蒸したアワビ、そして、そわやり。",
+   "chapter": "削った鮭",
+   "image_en": "Three small dishes on a vermilion table piled with thin dry shavings: reddish octopus shavings, pale abalone shavings and pink salmon shavings, warm lamplight. No people.",
+   "image": "Three small dishes on a vermilion table piled with thin dry shavings: ",
+   "chars": [],
+   "label": "干物"
+  },
+  {
+   "id": "D02",
+   "narration": "鎌倉時代の料理の書、厨事類記には、どれも干してから削る物とある。",
+   "tts_text": "鎌倉時代の料理の書、ちゅうじるいきには、どれも干してから削る物とある。",
+   "image_en": "A Heian kitchen servant shaving thin strips from a hard dried fish with a small knife over a wooden board, shavings curling, lamplight. Faded old-memory colors.",
+   "image": "A Heian kitchen servant shaving thin strips from a hard dried fish wit",
+   "chars": [],
+   "label": "厨事類記"
+  },
+  {
+   "id": "D03",
+   "narration": "楚割は、鮭を、塩を付けずに干して削った物。延喜式には、鯛や鰹やイカの楚割も出てくる。",
+   "tts_text": "そわやりは、鮭を、塩を付けずに干して削った物。えんぎしきには、たいや、かつおや、イカの、そわやりも出てくる。",
+   "image_en": "Whole salmon hanging to dry from a wooden beam under the eaves of an old storehouse, no salt crust, cold clear light. No people. Faded old-memory colors.",
+   "image": "Whole salmon hanging to dry from a wooden beam under the eaves of an o",
+   "chars": [],
+   "label": "塩なし",
+   "strong": true
+  },
+  {
+   "id": "D04",
+   "narration": "板前は、かんでも、かんでも、かみ切れない。",
+   "image_en": "the modern chef, chewing hard on a tough dry salmon shaving with his jaw straining, veins on his temple, the elderly court noble chewing calmly beside him. Place the main person slightly right of center.",
+   "image": "the modern chef, chewing hard on a tough dry salmon shaving with his j",
+   "chars": [
+    "itamae",
+    "kugyo"
+   ]
+  },
+  {
+   "id": "D05",
+   "narration": "塩鮭じゃないのか。塩はどこだ。",
+   "same_as": "D04",
+   "voice": "itamae",
+   "chars": []
+  },
+  {
+   "id": "D06",
+   "narration": "板前の手が、20皿の間をさまよい、小皿の塩を探す。",
+   "image_en": "Close-up of the modern chef's hand in a white sleeve sweeping across a crowded vermilion table of twenty small dishes, fingers reaching for a tiny dish of white salt at the edge. Place the main person slightly right of center.",
+   "image": "Close-up of the modern chef's hand in a white sleeve sweeping across a",
+   "chars": [
+    "itamae"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "D07",
+   "narration": "尊者の膳には、干した雉も付いた。これも塩を付けずに干したという。",
+   "tts_text": "そんじゃの膳には、干したきじも付いた。これも塩を付けずに干したという。",
+   "image_en": "A small dish of thin dry pheasant shavings on the honored guest's table, a dried pheasant hanging in a storehouse behind. Faded old-memory colors. No people.",
+   "image": "A small dish of thin dry pheasant shavings on the honored guest's tabl",
+   "chars": [],
+   "label": "干鳥"
+  },
+  {
+   "id": "D08",
+   "narration": "今の干物は、塩をしてから干す。ここでは、塩は食べる人の手の中にある。",
+   "image_en": "Close-up of the modern chef's fingers pinching coarse white salt from a tiny earthenware dish above a pile of dry salmon shavings. Place the main person slightly right of center.",
+   "image": "Close-up of the modern chef's fingers pinching coarse white salt from ",
+   "chars": [
+    "itamae"
+   ],
+   "label": "塩は食べる人の手に"
+  },
+  {
+   "id": "D09",
+   "narration": "板前は、削った鮭に塩を振り、もう一度かんだ。今度は、鮭の味がした。",
+   "image_en": "the modern chef, chewing a salted salmon shaving with his eyes closed and a relieved smile, a pinch of salt still on his fingertips. Place the main person slightly right of center.",
+   "image": "the modern chef, chewing a salted salmon shaving with his eyes closed ",
+   "chars": [
+    "itamae"
+   ]
+  },
+  {
+   "id": "E01",
+   "narration": "次の皿を見て、板前の顔が明るくなった。貝の皿だ。",
+   "chapter": "ウニとサザエ",
+   "image_en": "the modern chef, face lighting up as he looks at three small dishes of shellfish on the vermilion table: sea urchin, turban shell and abalone. Place the main person slightly right of center.",
+   "image": "the modern chef, face lighting up as he looks at three small dishes of",
+   "chars": [
+    "itamae"
+   ],
+   "label": "貝物"
+  },
+  {
+   "id": "E02",
+   "narration": "1つ目は、かせと呼ばれた皿。ウニのことだ。",
+   "image_en": "A small earthenware dish heaped with bright orange sea urchin roe on a vermilion table, warm lamplight. No people.",
+   "image": "A small earthenware dish heaped with bright orange sea urchin roe on a",
+   "chars": [],
+   "label": "石蔭＝ウニ"
+  },
+  {
+   "id": "E03",
+   "narration": "それに、サザエ。今も、つぼ焼きでおなじみの貝だ。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Turbo_sazae_01.jpg",
+   "image_en": "Several horned turban shells with spiky shells laid on a wooden board.",
+   "image": "Several horned turban shells with spiky shells laid on a wooden board.",
+   "label": "栄螺子＝サザエ",
+   "chars": []
+  },
+  {
+   "id": "E04",
+   "narration": "もう1つは、アワビの皿。尊者には、ホッキ貝も付いたといわれる。",
+   "tts_text": "もう1つは、アワビの皿。そんじゃには、ホッキ貝も付いたといわれる。",
+   "image_en": "Two small dishes on a lacquered table: sliced abalone and a large surf clam, warm lamplight. No people.",
+   "image": "Two small dishes on a lacquered table: sliced abalone and a large surf",
+   "chars": []
+  },
+  {
+   "id": "E05",
+   "narration": "ウニは、そのままでも甘い。板前は、思わずうなずいた。",
+   "image_en": "the modern chef, tasting sea urchin roe from a small spoon, nodding with eyes closed in delight, warm lamplight. Place the main person slightly right of center.",
+   "image": "the modern chef, tasting sea urchin roe from a small spoon, nodding wi",
+   "chars": [
+    "itamae"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "E06",
+   "narration": "これは、今と同じ味だ。",
+   "same_as": "E05",
+   "voice": "itamae",
+   "chars": []
+  },
+  {
+   "id": "E07",
+   "narration": "平安の法典、延喜式では、アワビは安房や上総の国から都へ納められた。",
+   "tts_text": "平安の法典、えんぎしきでは、アワビは、あわや、かずさの国から都へ納められた。",
+   "image_en": "Heian-period porters carrying bundles of long dried abalone strips along a coastal road toward the capital, mountains behind. Faded old-memory colors.",
+   "image": "Heian-period porters carrying bundles of long dried abalone strips alo",
+   "chars": [],
+   "label": "延喜式"
+  },
+  {
+   "id": "E08",
+   "narration": "長く削って干した、のしアワビの形で運んだと考えられている。",
+   "image_en": "Long thin ribbons of dried abalone hanging on a bamboo rack in the sun by the sea. No people. Faded old-memory colors.",
+   "image": "Long thin ribbons of dried abalone hanging on a bamboo rack in the sun",
+   "chars": [],
+   "label": "のしアワビ"
+  },
+  {
+   "id": "E09",
+   "narration": "板前のウニの皿が、きれいに空になった。",
+   "image_en": "the modern chef, setting down an empty small dish with a satisfied grin, the elderly court noble raising his eyebrows at him. Place the main person slightly right of center.",
+   "image": "the modern chef, setting down an empty small dish with a satisfied gri",
+   "chars": [
+    "itamae",
+    "kugyo"
+   ]
+  },
+  {
+   "id": "F01",
+   "narration": "残るは、底の深い器。窪坏物と呼ばれた5つだ。",
+   "tts_text": "残るは、底の深い器。くぼつきものと呼ばれた5つだ。",
+   "chapter": "深い器の中身",
+   "image_en": "Five small deep earthenware bowls in a row on a vermilion table, their contents hidden in shadow, warm lamplight. No people.",
+   "image": "Five small deep earthenware bowls in a row on a vermilion table, their",
+   "chars": [],
+   "label": "窪坏物"
+  },
+  {
+   "id": "F02",
+   "narration": "1つ目は、クラゲ。",
+   "image_en": "A small deep bowl of translucent square-cut jellyfish pieces glistening, warm lamplight. No people.",
+   "image": "A small deep bowl of translucent square-cut jellyfish pieces glistenin",
+   "chars": []
+  },
+  {
+   "id": "F03",
+   "narration": "2つ目は、ホヤ。今も珍味として知られる。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Halocynthia_roretzi-Sea_pineapples_at_Tsukiji_Market-01.jpg",
+   "image_en": "A pile of reddish knobby sea pineapples (sea squirts) at a fish market.",
+   "label": "老海鼠＝ホヤ",
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Halocynthia_roretzi-Sea_pineapples_at_Tsukiji_Market-01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Halocynthia_roretzi-Sea_pineapples_at_Tsukiji_Market-01.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Halocynthia_roretzi-Sea_pineapples_at_Tsukiji_Market-01.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Halocynthia_roretzi-Sea_pineapples_at_Tsukiji_Market-01.jpg",
+    "源": "url",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "F04",
+   "narration": "3つ目は、イ。ユムシという、ミミズのような海の生き物だ。韓国では今もよく食べるという。",
+   "image_en": "A small deep bowl holding pale pink sliced pieces of a sea worm-like creature, neatly cut, warm lamplight. No people.",
+   "image": "A small deep bowl holding pale pink sliced pieces of a sea worm-like c",
+   "chars": [],
+   "label": "イ＝ユムシ"
+  },
+  {
+   "id": "F05",
+   "narration": "4つ目は、小さな巻き貝のキサゴ。5つ目は、ヤドカリ。",
+   "image_en": "Two small deep bowls: one with tiny striped spiral sea snails, one with small hermit crabs in their shells, warm lamplight. No people.",
+   "image": "Two small deep bowls: one with tiny striped spiral sea snails, one wit",
+   "chars": [],
+   "label": "キサゴ・ヤドカリ"
+  },
+  {
+   "id": "F06",
+   "narration": "ヤドカリ！？これも食べるのか。",
+   "image_en": "the modern chef, recoiling with wide eyes and an open mouth as he lifts a small hermit crab with chopsticks, the elderly court noble chuckling beside him. Place the main person slightly right of center.",
+   "image": "the modern chef, recoiling with wide eyes and an open mouth as he lift",
+   "chars": [
+    "itamae",
+    "kugyo"
+   ],
+   "voice": "itamae",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "F07",
+   "narration": "ところが、クラゲの器だけは、ひと口で味がした。",
+   "image_en": "the modern chef, sipping from a small deep bowl of jellyfish, eyes snapping open in surprise. Place the main person slightly right of center.",
+   "image": "the modern chef, sipping from a small deep bowl of jellyfish, eyes snap",
+   "chars": [
+    "itamae"
+   ]
+  },
+  {
+   "id": "F08",
+   "narration": "厨事類記には、クラゲは酒と塩で洗い、酢やはじかみも入れるとある。",
+   "tts_text": "ちゅうじるいきには、クラゲは酒と塩で洗い、酢や、はじかみも入れるとある。",
+   "image_en": "A Heian kitchen servant rinsing square pieces of jellyfish in a bowl with rice wine and salt, a small dish of vinegar and sliced ginger beside him, lamplight. Faded old-memory colors.",
+   "image": "A Heian kitchen servant rinsing square pieces of jellyfish in a bowl w",
+   "chars": [],
+   "label": "酒・塩・酢・はじかみ"
+  },
+  {
+   "id": "F09",
+   "narration": "はじかみは、生姜のことかといわれる。",
+   "image_en": "Fresh ginger roots and thin ginger slices on a wooden board, warm light. No people.",
+   "image": "Fresh ginger roots and thin ginger slices on a wooden board, warm ligh",
+   "chars": []
+  },
+  {
+   "id": "F10",
+   "narration": "板前は、クラゲの器を両手で持ち、最後の1滴まで飲みほした。",
+   "image_en": "the modern chef, holding a small deep bowl with both hands and tilting it to drink the last drop, the elderly court noble staring at him in amazement. Place the main person slightly right of center.",
+   "image": "the modern chef, holding a small deep bowl with both hands and tilting",
+   "chars": [
+    "itamae",
+    "kugyo"
+   ]
+  },
+  {
+   "id": "G01",
+   "narration": "膳のいちばん奥には、甘い皿が並んでいた。",
+   "chapter": "甘い皿",
+   "image_en": "The back row of a vermilion food table: small dishes of golden fried pastries and fruits such as pears, jujubes and small oranges, warm lamplight. No people.",
+   "image": "The back row of a vermilion food table: small dishes of golden fried p",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "G02",
+   "narration": "唐菓子。中国から伝わった、揚げ菓子だ。",
+   "tts_text": "からがし。中国から伝わった、揚げ菓子だ。",
+   "image_en": "A Heian kitchen servant frying shaped dough in a large iron pot of oil, golden pastries cooling on a tray, warm firelight.",
+   "image": "A Heian kitchen servant frying shaped dough in a large iron pot of oil",
+   "chars": [],
+   "label": "唐菓子"
+  },
+  {
+   "id": "G03",
+   "narration": "サソリや虫の幼虫の形といわれる、かっこ。冠の形にシナモンの粉をまぶした、けいしん。",
+   "image_en": "Close-up of two fried pastries on a small dish: one curled like a scorpion's tail, one shaped like a little crown dusted with brown cinnamon powder, warm lamplight. No people.",
+   "image": "Close-up of two fried pastries on a small dish: one curled like a scor",
+   "chars": [],
+   "label": "かっこ・けいしん"
+  },
+  {
+   "id": "G04",
+   "narration": "へその形をした、ドーナツのような、でんせい。",
+   "image_en": "Close-up of small round fried pastries with a dimple in the center like a navel, golden brown on a small earthenware dish. No people.",
+   "image": "Close-up of small round fried pastries with a dimple in the center lik",
+   "chars": [],
+   "label": "でんせい"
+  },
+  {
+   "id": "G05",
+   "narration": "揚げドーナツ！平安にもあったのか。",
+   "image_en": "the modern chef, holding up a navel-shaped fried pastry between two fingers, laughing in surprise. Place the main person slightly right of center.",
+   "image": "the modern chef, holding up a navel-shaped fried pastry between two fi",
+   "chars": [
+    "itamae"
+   ],
+   "voice": "itamae"
+  },
+  {
+   "id": "G06",
+   "narration": "こうした揚げ菓子は、今も春日大社などで、神様のお供えとして作られているという。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Nara_Kasuga-taisha_Main_Sanctuary_Lanterns_1.jpg",
+   "image_en": "Rows of hanging bronze lanterns along the vermilion corridors of a Shinto shrine.",
+   "image": "Rows of hanging bronze lanterns along the vermilion corridors of a Shi",
+   "label": "春日大社",
+   "chars": []
+  },
+  {
+   "id": "G07",
+   "narration": "果物の皿は、梨と棗と、昔からのミカンの柑子。",
+   "tts_text": "果物の皿は、なしと、なつめと、昔からのミカンの、こうじ。",
+   "image_en": "Three small dishes of fruit on a vermilion table: pale pears, dark red jujubes and small bright mandarin oranges, warm lamplight. No people.",
+   "image": "Three small dishes of fruit on a vermilion table: pale pears, dark red",
+   "chars": [],
+   "label": "木菓子"
+  },
+  {
+   "id": "G08",
+   "narration": "尊者には、もう1皿。サルナシ、コクワとも呼ばれる、キウイに似た実だ。",
+   "tts_text": "そんじゃには、もう1皿。サルナシ、コクワとも呼ばれる、キウイに似た実だ。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Actinidia_arguta_fruit_-_hardy_kiwi_-_Kiwibeere_01.jpg",
+   "image_en": "A small green hardy kiwi fruit cut in half showing green flesh and dark seeds.",
+   "image": "A small green hardy kiwi fruit cut in half showing green flesh and dar",
+   "label": "猿猴桃＝コクワ",
+   "chars": []
+  },
+  {
+   "id": "G09",
+   "narration": "甘い物には、甘葛を煮詰めた、味煎という甘味料もあった。",
+   "tts_text": "甘い物には、あまづらを煮詰めた、みせんという甘味料もあった。",
+   "image_en": "A Heian kitchen servant slowly stirring thick golden syrup in a small clay pot over embers, steam rising, warm firelight.",
+   "image": "A Heian kitchen servant slowly stirring thick golden syrup in a small ",
+   "chars": [],
+   "label": "甘葛"
+  },
+  {
+   "id": "G10",
+   "narration": "清少納言は枕草子に、かき氷に甘葛をかけて食べる話を書いている。",
+   "tts_text": "せいしょうなごんは、まくらのそうしに、かき氷に、あまづらをかけて食べる話を書いている。",
+   "image_en": "A Heian court lady in layered robes holding a small metal bowl of shaved ice drizzled with golden syrup, a silver spoon in hand, summer light. Faded old-memory colors.",
+   "image": "A Heian court lady in layered robes holding a small metal bowl of shav",
+   "chars": [],
+   "label": "枕草子"
+  },
+  {
+   "id": "G11",
+   "narration": "板前は、揚げ菓子をかじり、少しだけ笑った。",
+   "image_en": "the modern chef, biting into a crown-shaped fried pastry with a small relaxed smile, the elderly court noble nodding beside him. Place the main person slightly right of center.",
+   "image": "the modern chef, biting into a crown-shaped fried pastry with a small ",
+   "chars": [
+    "itamae",
+    "kugyo"
+   ]
+  },
+  {
+   "id": "G12",
+   "narration": "ここまで見てくださって、ありがとうございます。このチャンネルでは、毎回1つだけ歴史を変えてみています。続きが気になる方は、チャンネル登録で応援してください。",
+   "tts_text": "ここまで見てくださって、ありがとうございます。このチャンネルでは、毎回1つだけ歴史を変えてみています。続きが気になるかたは、チャンネル登録で応援してください。",
+   "same_as": "A03",
+   "label": "チャンネル登録",
+   "chars": []
+  },
+  {
+   "id": "H01",
+   "narration": "膳を食べ終えた板前は、こっそり台所へ向かった。",
+   "chapter": "台所のやり方",
+   "image_en": "the modern chef, sneaking down a dim roofed corridor of a Heian mansion toward a smoky kitchen building, lamplight ahead. Place the main person slightly right of center.",
+   "image": "the modern chef, sneaking down a dim roofed corridor of a Heian mansio",
+   "chars": [
+    "itamae"
+   ]
+  },
+  {
+   "id": "H02",
+   "narration": "台所では、料理人たちが、次の皿を高く盛っていた。",
+   "image_en": "the Heian kitchen servant, carefully stacking thin raw fish slices into a tall mound on a small dish, other servants working behind him among steam and firelight. Place the main person slightly right of center.",
+   "image": "the Heian kitchen servant, carefully stacking thin raw fish slices int",
+   "chars": [
+    "kashiwade"
+   ]
+  },
+  {
+   "id": "H03",
+   "narration": "鯉に、塩と酢で下味を付けさせてくれ。",
+   "tts_text": "こいに、塩と酢で、下味を付けさせてくれ。",
+   "image_en": "the modern chef, bowing his head and pleading with both hands together in front of the Heian kitchen servant, who folds his arms. Place the main person slightly right of center.",
+   "image": "the modern chef, bowing his head and pleading with both hands together",
+   "chars": [
+    "itamae",
+    "kashiwade"
+   ],
+   "voice": "itamae"
+  },
+  {
+   "id": "H04",
+   "narration": "味は、召し上がる方が、ご自分でお付けになるものだ。",
+   "same_as": "H03",
+   "voice": "kashiwade",
+   "chars": []
+  },
+  {
+   "id": "H05",
+   "narration": "台所では味を付けない。それが、大饗の料理のやり方だったといわれる。",
+   "tts_text": "台所では味を付けない。それが、だいきょうの料理のやり方だったといわれる。",
+   "same_as": "C06",
+   "chars": []
+  },
+  {
+   "id": "H06",
+   "narration": "今の板前の腕は、味付けの腕だ。ここでは、その腕の出番が無い。",
+   "image_en": "the modern chef, standing alone in the corner of the smoky Heian kitchen, staring down at his empty hands, shoulders slumped, cold shadow over him. Place the main person slightly right of center.",
+   "image": "the modern chef, standing alone in the corner of the smoky Heian kitch",
+   "chars": [
+    "itamae"
+   ],
+   "label": "腕の出番が無い",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "H07",
+   "narration": "席に戻ると、尊者の膳の小皿は4つ。自分の膳は3つ。",
+   "tts_text": "席に戻ると、そんじゃの膳の小皿は4つ。自分の膳は3つ。",
+   "image_en": "Side-by-side close view of two corners of food tables: the honored guest's table with four tiny seasoning dishes and the chef's table with three, warm lamplight. No people.",
+   "image": "Side-by-side close view of two corners of food tables: the honored gue",
+   "chars": [],
+   "label": "4つと3つ"
+  },
+  {
+   "id": "H08",
+   "narration": "類聚雑要抄の尊者の膳の図にも、塩・酢・酒・醤の4つの丸がある。",
+   "tts_text": "るいじゅうざつようしょうの、そんじゃの膳の図にも、しお、す、さけ、ひしおの、4つの丸がある。",
+   "real": "https://dl.ndl.go.jp/api/iiif/2589665/R0000023/full/full/0/default.jpg",
+   "image_en": "An old Japanese handwritten scroll page showing a diagram of a banquet tray drawn as rows of small labeled circles with a large circle for rice.",
+   "label": "類聚雑要抄",
+   "chars": [],
+   "real_src": {
+    "題": "https://dl.ndl.go.jp/api/iiif/2589665/R0000023/full/full/0/default.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2589665/R0000023/full/full/0/default.jpg",
+    "説明ページ": "https://dl.ndl.go.jp/api/iiif/2589665/R0000023/full/full/0/default.jpg",
+    "検索語": "https://dl.ndl.go.jp/api/iiif/2589665/R0000023/full/full/0/default.jpg",
+    "源": "url",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "H09",
+   "narration": "公卿の席は、酒の無い3つ。小皿の数でも、席の重さが分かる。",
+   "tts_text": "くぎょうの席は、さけの無い3つ。小皿の数でも、席の重さが分かる。",
+   "image_en": "the modern chef, looking across the hall at the honored guest's table with four tiny dishes, then down at his own three, a lonely shadow on his face, lamps burning low. Place the main person slightly right of center.",
+   "image": "the modern chef, looking across the hall at the honored guest's table ",
+   "chars": [
+    "itamae"
+   ]
+  },
+  {
+   "id": "H10",
+   "narration": "今昔物語集には、大饗のあと、残り物を食べる五位の男の話がある。",
+   "tts_text": "こんじゃくものがたりしゅうには、だいきょうのあと、残り物を食べる、ごいの男の話がある。",
+   "image_en": "A thin middle-aged Heian minor official in a faded robe sitting on the edge of a veranda at dusk, eating leftovers from a dish with other servants. Faded old-memory colors.",
+   "image": "A thin middle-aged Heian minor official in a faded robe sitting on the",
+   "chars": [],
+   "label": "今昔物語集"
+  },
+  {
+   "id": "H11",
+   "narration": "男は芋粥をすすり、いつか飽きるまで食べてみたいとつぶやいた。",
+   "tts_text": "男は、いもがゆをすすり、いつか飽きるまで食べてみたいとつぶやいた。",
+   "image_en": "Close-up of the thin Heian minor official holding a small bowl of yam porridge with both hands, gazing into it wistfully at dusk. Faded old-memory colors.",
+   "image": "Close-up of the thin Heian minor official holding a small bowl of yam ",
+   "chars": [],
+   "label": "芋粥"
+  },
+  {
+   "id": "H12",
+   "narration": "芥川龍之介の小説、芋粥のもとになった話だ。",
+   "tts_text": "芥川龍之介の小説、いもがゆの、もとになった話だ。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/2/23/Akutagawa_portrait_Akutagawa_Sakuhinshu_6.jpg",
+   "image_en": "An old black-and-white portrait photograph of a Japanese writer in a dark kimono.",
+   "label": "芥川龍之介",
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/2/23/Akutagawa_portrait_Akutagawa_Sakuhinshu_6.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Akutagawa_portrait_Akutagawa_Sakuhinshu_6.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/2/23/Akutagawa_portrait_Akutagawa_Sakuhinshu_6.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/2/23/Akutagawa_portrait_Akutagawa_Sakuhinshu_6.jpg",
+    "源": "url",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "H13",
+   "narration": "板前は、3つの小皿を前に、黙りこんだ。",
+   "image_en": "the modern chef, sitting alone at the far end of the nobles' row late in the banquet, staring silently at three tiny seasoning dishes, lamps burning low around him. Place the main person slightly right of center.",
+   "image": "the modern chef, sitting alone at the far end of the nobles' row late ",
+   "chars": [
+    "itamae"
+   ]
+  },
+  {
+   "id": "I01",
+   "narration": "宴は、酒を一献、二献と重ねて、まだ続いていた。",
+   "tts_text": "宴は、酒を、いっこん、にこんと重ねて、まだ続いていた。",
+   "chapter": "小皿の上の台所",
+   "image_en": "Heian court nobles in black robes raising shallow sake cups as servants pour from long-handled vessels, a row of lamps glowing along the hall at night.",
+   "image": "Heian court nobles in black robes raising shallow sake cups as servant",
+   "chars": [],
+   "label": "一献、二献"
+  },
+  {
+   "id": "I02",
+   "narration": "新しい鯉の皿が来た。板前は、醤を少し、酢の小皿に落とした。",
+   "tts_text": "新しい、こいの皿が来た。板前は、ひしおを少し、酢の小皿に落とした。",
+   "image_en": "Close-up of the modern chef's fingers tilting a tiny dish so a drop of dark fermented paste falls into a tiny dish of clear vinegar, a fresh mound of carp slices behind. Place the main person slightly right of center.",
+   "image": "Close-up of the modern chef's fingers tilting a tiny dish so a drop of",
+   "chars": [
+    "itamae"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "I03",
+   "narration": "箸の先で混ぜる。塩を、ひとつまみ。",
+   "tts_text": "はしの先で混ぜる。塩を、ひとつまみ。",
+   "image_en": "Close-up of chopstick tips stirring a tiny dish where dark paste swirls into vinegar, fingers dropping a pinch of white salt into it. Place the main person slightly right of center.",
+   "image": "Close-up of chopstick tips stirring a tiny dish where dark paste swirl",
+   "chars": [
+    "itamae"
+   ]
+  },
+  {
+   "id": "I04",
+   "narration": "台所で付けられないなら、ここで付ければいい。",
+   "image_en": "the modern chef, smiling with a sharp determined look, holding up the tiny dish of mixed sauce in the lamplight. Place the main person slightly right of center.",
+   "image": "the modern chef, smiling with a sharp determined look, holding up the ",
+   "chars": [
+    "itamae"
+   ],
+   "voice": "itamae"
+  },
+  {
+   "id": "I05",
+   "narration": "鯉の切り身を、混ぜた小皿にくぐらせて、口へ運ぶ。",
+   "tts_text": "こいの切り身を、混ぜた小皿にくぐらせて、口へ運ぶ。",
+   "image_en": "the modern chef, dipping a thin slice of raw carp into the tiny dish of mixed sauce and lifting it to his mouth, eyes closing in satisfaction. Place the main person slightly right of center.",
+   "image": "the modern chef, dipping a thin slice of raw carp into the tiny dish of",
+   "chars": [
+    "itamae"
+   ]
+  },
+  {
+   "id": "I06",
+   "narration": "隣の公卿が、目を丸くした。そして、自分の小皿を混ぜ始めた。",
+   "tts_text": "隣のくぎょうが、目を丸くした。そして、自分の小皿を混ぜ始めた。",
+   "image_en": "the elderly court noble, eyes wide with wonder, eagerly stirring his own tiny dishes of dark paste and vinegar together with chopsticks, the modern chef beside him grinning, a row of other nobles leaning in to look, warm lamplight. Place the main person slightly right of center.",
+   "image": "the elderly court noble, eyes wide with wonder, eagerly stirring his o",
+   "chars": [
+    "kugyo",
+    "itamae"
+   ],
+   "label": "公卿が小皿を混ぜた",
+   "strong": true,
+   "highlight": [
+    "混ぜ始めた"
+   ],
+   "anim": "kling",
+   "peak": true,
+   "motion": true
+  },
+  {
+   "id": "I07",
+   "narration": "ほう。醤と酢を、合わせるのか。",
+   "tts_text": "ほう。ひしおと、すを、合わせるのか。",
+   "image_en": "Close-up of the elderly court noble tasting carp dipped in the mixed sauce, eyebrows lifting in delight, warm lamplight. Place the main person slightly right of center.",
+   "image": "Close-up of the elderly court noble tasting carp dipped in the mixed s",
+   "chars": [
+    "kugyo"
+   ],
+   "voice": "kugyo"
+  },
+  {
+   "id": "I08",
+   "narration": "公卿の列で、次々に小皿が混ぜられていく。",
+   "tts_text": "くぎょうの列で、次々に小皿が混ぜられていく。",
+   "image_en": "A long row of Heian court nobles in black robes and tall caps, each stirring tiny dishes on their vermilion tables with chopsticks and smiling, the modern chef at the far end, lamps glowing along the hall.",
+   "image": "A long row of Heian court nobles in black robes and tall caps, each sti",
+   "chars": [
+    "itamae"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "I09",
+   "narration": "家の主の忠通も、手前の席から、こちらを見ていた。",
+   "tts_text": "家の主のただみちも、手前の席から、こちらを見ていた。",
+   "image_en": "Fujiwara no Tadamichi at about twenty, a young Heian minister with a round gentle face, a faint thin moustache, a tall black lacquered court cap and a black formal court robe, seated at the host's place and watching the row of nobles with curiosity, lamplight. Place the main person slightly right of center.",
+   "image": "Fujiwara no Tadamichi at about twenty, a young Heian minister with a r",
+   "chars": []
+  },
+  {
+   "id": "I10",
+   "narration": "板前の世界線では、公卿の膳の上で、醤と酢の合わせだれが生まれた。",
+   "tts_text": "板前の世界線では、くぎょうの膳の上で、ひしおと、すの、合わせだれが生まれた。",
+   "image_en": "the modern chef and the elderly court noble raising slices of carp dipped in mixed sauce together and laughing, the whole row of nobles behind them doing the same, golden lamplight. Place the main person slightly right of center.",
+   "image": "the modern chef and the elderly court noble raising slices of carp dip",
+   "chars": [
+    "itamae",
+    "kugyo"
+   ],
+   "label": "合わせだれ"
+  },
+  {
+   "id": "J01",
+   "narration": "では、本当の日本の味は、ここからどう変わったのか。",
+   "chapter": "醤油の刺身まで",
+   "image_en": "A quiet old Japanese storehouse with rows of large wooden fermentation barrels in dim light, centuries of dust in the air. No people. Faded old-memory colors.",
+   "image": "A quiet old Japanese storehouse with rows of large wooden fermentation",
+   "chars": []
+  },
+  {
+   "id": "J02",
+   "narration": "平安の終わりから鎌倉時代にかけて、醤づくりは衰えていったという。",
+   "tts_text": "平安の終わりから鎌倉時代にかけて、ひしおづくりは衰えていったという。",
+   "image_en": "An abandoned storeroom with dusty empty earthenware jars of fermented paste, cobwebs, a single beam of light. No people. Faded old-memory colors.",
+   "image": "An abandoned storeroom with dusty empty earthenware jars of fermented ",
+   "chars": [],
+   "label": "醤が衰える"
+  },
+  {
+   "id": "J03",
+   "narration": "代わりに広まったのが、固くて持ち運べる味噌。なめ味噌や味噌汁で食べられた。",
+   "image_en": "A Kamakura-period samurai sitting by a campfire, scooping firm miso from a small wooden container into a bowl of hot soup. Faded old-memory colors.",
+   "image": "A Kamakura-period samurai sitting by a campfire, scooping firm miso fr",
+   "chars": [],
+   "label": "味噌"
+  },
+  {
+   "id": "J04",
+   "narration": "室町時代には、梅干しとかつお節と酒で作る、煎り酒が現れる。",
+   "tts_text": "室町時代には、梅干しと、かつお節と、酒で作る、いりざけが現れる。",
+   "image_en": "A Muromachi-period cook straining an amber liquid made from rice wine, pickled plums and dried bonito flakes through a cloth into a pot. Faded old-memory colors.",
+   "image": "A Muromachi-period cook straining an amber liquid made from rice wine,",
+   "chars": [],
+   "label": "煎り酒"
+  },
+  {
+   "id": "J05",
+   "narration": "江戸の初めの1643年、料理物語という本が出る。材料と調味料を具体的に書いた、最初の料理の本とされる。その260の料理のうち、醤油を使うのは12品だけ。",
+   "tts_text": "江戸の初めの1643年、りょうりものがたりという本が出る。材料と調味料を具体的に書いた、最初の料理の本とされる。その260の料理のうち、醤油を使うのは、12品だけ。",
+   "image_en": "An Edo-period cook in a busy kitchen, many dishes on the counter but only one small cup of dark soy sauce among many bowls of vinegar and miso. Faded old-memory colors.",
+   "image": "An Edo-period cook in a busy kitchen, many dishes on the counter but o",
+   "chars": [],
+   "label": "260品中12品",
+   "strong": true
+  },
+  {
+   "id": "J06",
+   "narration": "刺身は、煎り酒や、しょうが酢で食べていた。",
+   "tts_text": "刺身は、いりざけや、しょうが酢で食べていた。",
+   "image_en": "Edo-period sashimi on a plate beside two small dipping dishes, one with amber liquid and one with vinegar and grated ginger, warm light. No people. Faded old-memory colors.",
+   "image": "Edo-period sashimi on a plate beside two small dipping dishes, one wit",
+   "chars": []
+  },
+  {
+   "id": "J07",
+   "narration": "問題の答え。江戸の料理の本を40冊あまり調べた研究では、1785年の本が最初だった。",
+   "image_en": "An Edo-period cook dipping a slice of sea bream into a bowl of soy sauce broth and lifting it out at once, warm lamplight. Faded old-memory colors.",
+   "image": "An Edo-period cook dipping a slice of sea bream into a bowl of soy sau",
+   "chars": [],
+   "label": "1785年",
+   "strong": true,
+   "payoff": true
+  },
+  {
+   "id": "J08",
+   "narration": "鯛の身を、醤油と酒とだしの汁にくぐらせる料理だ。",
+   "tts_text": "たいの身を、醤油と、酒と、だしの汁に、くぐらせる料理だ。",
+   "image_en": "Close-up of a slice of sea bream lifted with chopsticks out of a small bowl of dark soy broth, a drop falling, with grated yam beside it on an Edo-period dish. No people. Faded old-memory colors.",
+   "image": "Close-up of a slice of sea bream lifted with chopsticks out of a small",
+   "chars": []
+  },
+  {
+   "id": "J09",
+   "narration": "鯉を醤と酢にくぐらせた板前の小皿は、およそ670年先の食べ方だった。",
+   "tts_text": "こいを、ひしおと、すに、くぐらせた板前の小皿は、およそ670年先の食べ方だった。",
+   "image_en": "the modern chef, sitting at the Heian banquet table holding up his tiny dish of mixed sauce, lamplight on his face, looking thoughtfully at it. Place the main person slightly right of center.",
+   "image": "the modern chef, sitting at the Heian banquet table holding up his tin",
+   "chars": [
+    "itamae"
+   ],
+   "label": "およそ670年先"
+  },
+  {
+   "id": "J10",
+   "narration": "板前の世界線は、この先、どちらへ進んだのか。",
+   "image_en": "The Heian mansion hall at dawn after the banquet, empty tables and tiny dishes left in rows, soft golden light. No people.",
+   "image": "The Heian mansion hall at dawn after the banquet, empty tables and tin",
+   "chars": []
+  },
+  {
+   "id": "J11",
+   "narration": "良い未来。翌年の大饗で、公卿の膳に、合わせだれの小皿がもう1つ並んだ。",
+   "tts_text": "良い未来。翌年のだいきょうで、くぎょうの膳に、合わせだれの小皿が、もう1つ並んだ。",
+   "image_en": "Close-up of a vermilion lacquered banquet table at a new year's feast where a fourth tiny dish of dark mixed sauce sits beside the salt, vinegar and fermented paste, nobles' hands reaching for it, bright warm light.",
+   "image": "Close-up of a vermilion lacquered banquet table at a new year's feast ",
+   "chars": [],
+   "label": "良い未来"
+  },
+  {
+   "id": "J12",
+   "narration": "悪い未来。合わせだれは、醤のある高い席だけで広まった。",
+   "tts_text": "悪い未来。合わせだれは、ひしおのある高い席だけで広まった。",
+   "image_en": "Dusk on the veranda of a Heian mansion: nobles inside dip food in mixed sauce while servants outside eat plain leftovers from bare dishes, a cold shadow between them.",
+   "image": "Dusk on the veranda of a Heian mansion: nobles inside dip food in mixe",
+   "chars": [],
+   "label": "悪い未来"
+  },
+  {
+   "id": "J13",
+   "narration": "大饗の残り物を食べる人の皿には、届かなかった。",
+   "tts_text": "だいきょうの残り物を食べる人の皿には、届かなかった。",
+   "same_as": "J12",
+   "chars": []
+  },
+  {
+   "id": "J14",
+   "narration": "あなたは、どっちの日本になったと思いますか。",
+   "image_en": "the modern chef, standing on the veranda of the Heian mansion at sunset, looking from the bright banquet hall to the servants' dim quarters. Place the main person slightly right of center.",
+   "image": "the modern chef, standing on the veranda of the Heian mansion at sunse",
+   "chars": [
+    "itamae"
+   ]
+  },
+  {
+   "id": "J15",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えてください。",
+   "image_en": "the modern chef and the elderly court noble, sitting side by side on the veranda at sunset, sharing a tiny dish of mixed sauce and smiling. Place the main person slightly right of center.",
+   "image": "the modern chef and the elderly court noble, sitting side by side on t",
+   "chars": [
+    "itamae",
+    "kugyo"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "J16",
+   "narration": "それでは、また次の世界線で。",
+   "same_as": "J15",
+   "chars": []
+  }
+ ],
+ "tempo": 1.15,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}

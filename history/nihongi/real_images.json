@@ -1501,5 +1501,89 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-07",
+  "回": "S175_r037",
+  "カット": "n03",
+  "題": "File:Commodore Perry expedition LOC LC-USZ62-3319.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Commodore_Perry_expedition_LOC_LC-USZ62-3319.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Commodore_Perry_expedition_LOC_LC-USZ62-3319.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Commodore_Perry_expedition_LOC_LC-USZ62-3319.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-07",
+  "回": "L115_n023",
+  "カット": "B02",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/7/74/Nenju-gyoji-emaki_taikyo.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Nenju-gyoji-emaki_taikyo.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/7/74/Nenju-gyoji-emaki_taikyo.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/7/74/Nenju-gyoji-emaki_taikyo.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-07",
+  "回": "L115_n023",
+  "カット": "B03",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/d/db/Miniature_Model_of_HigashiSanjoDono.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Miniature_Model_of_HigashiSanjoDono.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/d/db/Miniature_Model_of_HigashiSanjoDono.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/d/db/Miniature_Model_of_HigashiSanjoDono.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-07",
+  "回": "L115_n023",
+  "カット": "B06",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E8%97%A4%E5%8E%9F%E5%BF%A0%E9%80%9A%EF%BC%88%E3%80%8E%E5%A4%A9%E5%AD%90%E6%91%82%E9%96%A2%E5%BE%A1%E5%BD%B1%E3%80%8F%E3%80%81%E7%B4%99%E6%9C%AC%E7%9D%80%E8%89%B2%EF%BC%89.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E8%97%A4%E5%8E%9F%E5%BF%A0%E9%80%9A%EF%BC%88%E3%80%8E%E5%A4%A9%E5%AD%90%E6%91%82%E9%96%A2%E5%BE%A1%E5%BD%B1%E3%80%8F%E3%80%81%E7%B4%99%E6%9C%AC%E7%9D%80%E8%89%B2%EF%BC%89.png",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E8%97%A4%E5%8E%9F%E5%BF%A0%E9%80%9A%EF%BC%88%E3%80%8E%E5%A4%A9%E5%AD%90%E6%91%82%E9%96%A2%E5%BE%A1%E5%BD%B1%E3%80%8F%E3%80%81%E7%B4%99%E6%9C%AC%E7%9D%80%E8%89%B2%EF%BC%89.png",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E8%97%A4%E5%8E%9F%E5%BF%A0%E9%80%9A%EF%BC%88%E3%80%8E%E5%A4%A9%E5%AD%90%E6%91%82%E9%96%A2%E5%BE%A1%E5%BD%B1%E3%80%8F%E3%80%81%E7%B4%99%E6%9C%AC%E7%9D%80%E8%89%B2%EF%BC%89.png",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-07",
+  "回": "L115_n023",
+  "カット": "F03",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Halocynthia_roretzi-Sea_pineapples_at_Tsukiji_Market-01.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Halocynthia_roretzi-Sea_pineapples_at_Tsukiji_Market-01.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Halocynthia_roretzi-Sea_pineapples_at_Tsukiji_Market-01.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Halocynthia_roretzi-Sea_pineapples_at_Tsukiji_Market-01.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-07",
+  "回": "L115_n023",
+  "カット": "H08",
+  "題": "https://dl.ndl.go.jp/api/iiif/2589665/R0000023/full/full/0/default.jpg",
+  "url": "https://dl.ndl.go.jp/api/iiif/2589665/R0000023/full/full/0/default.jpg",
+  "説明ページ": "https://dl.ndl.go.jp/api/iiif/2589665/R0000023/full/full/0/default.jpg",
+  "検索語": "https://dl.ndl.go.jp/api/iiif/2589665/R0000023/full/full/0/default.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-07",
+  "回": "L115_n023",
+  "カット": "H12",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/2/23/Akutagawa_portrait_Akutagawa_Sakuhinshu_6.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Akutagawa_portrait_Akutagawa_Sakuhinshu_6.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/2/23/Akutagawa_portrait_Akutagawa_Sakuhinshu_6.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/2/23/Akutagawa_portrait_Akutagawa_Sakuhinshu_6.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
  }
 ]
