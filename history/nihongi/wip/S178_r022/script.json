@@ -1,0 +1,370 @@
+{
+ "format": "short",
+ "title": "もしも今の立ち食いそば屋の店員が、江戸の屋台で一晩そばを売ったら。250杯目で、銭の山がやっと小判1枚 #もしも #日本史 #江戸時代",
+ "promise": "江戸のそばが1杯16文、金1両が銭4000文、1両で米がおよそ1石（約150キロ）という目安から、そばを250杯売ってやっと米1石分になることが分かる。",
+ "desc": "あなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※今の立ち食いそば屋の店員が江戸の屋台に立つこと、一晩で250杯を売ること、屋台の親父のセリフは作り話です。江戸のそばが1杯16文だったこと、金1両が銭4000文（江戸中期からの幕府の相場）だったこと、1両で米がおよそ1石（約150キロ）買えたという目安、屋台に風鈴をつるしたと伝わること、1842年から1両が6500文になったことは、史実をもとにしています（日本銀行金融研究所 貨幣博物館「江戸時代の1両は今のいくら？」ほか）。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "日本史",
+  "江戸時代",
+  "そば",
+  "屋台",
+  "小判",
+  "江戸の物価",
+  "雑学"
+ ],
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯と夕日の暖かい色。縦長で1枚の絵に1つの場面（コマ割り・上下2分割にしない・枠を付けない）。大事な物は画面の縦30〜65%・真ん中。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "banner": [
+  "アナザー日本紀",
+  "250杯で小判1枚"
+ ],
+ "fiction": true,
+ "world_rules": [
+  "足すルールは1つだけ：今の立ち食いそば屋の店員が、文化・文政のころの江戸の屋台に立ち、一晩そばを売る（時代ワープ）",
+  "店員は、今の店で覚えたゆで方と手早さを知っている。店員は、1両が何文か・1両で米がいくら買えるかを口にしない（店員はセリフを言わない）",
+  "屋台の親父は、そばが1杯16文で、銭がいくらたまったかを知っている。親父は、店員が今の人だとは知らない。親父のセリフ（n13）は、目の前で見た速さへの驚きだけ",
+  "『何杯で米が買えるか』（n01）、16文・4000文・1石・250杯の計算（n04・n07〜n09）、『実際は』（n16）は語り手の言葉",
+  "そば16文・1両4000文・1両で米1石の目安・風鈴・1842年からの6500文は語り手が言う史実。店員が屋台に立つこと、40杯・250杯を売ること、親父が一晩で1両を手にすることは作り話",
+  "現実へ戻るのは、オチのあとの n16 の『実際は』の1文だけ"
+ ],
+ "world_terms": [
+  "店員",
+  "親父",
+  "手早さ",
+  "速さ",
+  "250杯",
+  "40杯",
+  "一晩"
+ ],
+ "voices": {
+  "oyaji": 53
+ },
+ "characters": {
+  "tenin": {
+   "name": "江戸の屋台に立った今の立ち食いそば屋の店員（20代後半の男性）",
+   "desc_en": "A modern Japanese standing-soba shop clerk in his late twenties: short black hair under a plain white cook's cap, lean friendly face, plain white short cook's jacket with sleeves rolled up and a plain navy waist apron, with no marks, letters, numbers or logos anywhere."
+  },
+  "oyaji": {
+   "name": "江戸の屋台のそば屋の親父（50代の男性・作り話の人物）",
+   "desc_en": "An Edo-period street soba vendor in his fifties: thin weathered face with deep wrinkles and a grey stubble, grey chonmage topknot with shaved pate, plain faded brown kimono with the sleeves tied back by a cord, a plain white towel tied around his head."
+  }
+ },
+ "competitor_note": "TTP：題材・ネタ・章の並び・つかみの型・題の型｜題材とネタ＝江戸の夜のそば屋台と16文の値段（競合メモ『伸びている題材』の江戸の夜の暮らし。2rEi7JtNCd8 1日10,326・29.4倍の章『風鈴とそば屋台の作り／16文の値段／湯気の一杯』）と、お米の値で今と比べる見せ方（neta.json の競合 wrQIWXzc8II）。章の並び＝屋台→値段→両と文→米→夜から明け方へ時刻の順（nvPSwMjE6_0・2rEi7JtNCd8 の1人を時刻の順に追う形）。つかみの型＝0秒で答えが持ち帰りになる問い（何杯で米が買えるか。PRsbOJ2b0Hw・d2yXCtpM_vw の0秒の問い）。題の型＝『もしも＜今の立場の人＞が〜たら』の後ろで数を言い切る（PRsbOJ2b0Hw の結果の数を言い切る所）。行く人は今の立ち食いそば屋の店員にした（指摘ナレッジ S115・S116：今の武器＝ゆでて出す手早さが、江戸の屋台で一晩250杯の勝負になる）。競合に無い見せ方：谷 n11 と山 n14 を同じ屋台・同じ正面の構図で頼み、細い銭の束か、銭の山と小判1枚かの違いだけで落差が絵で分かるようにした。本物の小判の写真（n06）と同じ形（横の筋の入った金色の小判）を、作り話の n14 の絵にも書いた",
+ "facts": [
+  "江戸時代のそばの値段は1杯16文（江戸中～後期）。三貨の公定相場は、中期（1700年～）1両＝銀60匁＝銭4,000文、後期（1842年～）1両＝銀60匁＝銭6,500文。米1石（約150kg）＝1両（18世紀）の目安。そば1杯16文で後期の相場1両＝6,500文なら約406杯。出どころ：日本銀行金融研究所 貨幣博物館『江戸時代の1両は今のいくら？―昔のお金の現在価値―』 https://www.imes.boj.or.jp/cm/history/edojidaino1ryowa/ （本文で確認。国立国会図書館リサーチ・ナビ『近世以前の物価・貨幣価値を調べる』が案内する公的なFAQ）。台本 n04・n07・n08・n16 はこの範囲で言う。文化・文政（1804〜1830）は中期の相場（4000文）の中。米1石＝1両は18世紀の目安なので、n08 は『目安では』と言う。4000÷16＝250（計算）",
+  "『守貞謾稿』は、二八蕎麦は寛文四（1664）年に始まり、価十六文をいうとし、屋台（屋體見世）は『必ズ一ツ風鈴ヲ釣ル』と書く。幕府は火を使う屋台を貞享3年（1686）に禁じたが、享保の頃（1716頃）にそば屋が屋台で売る許しを得たといわれる。守貞の生きた幕末には二十四文になっていた。出どころ：nippon.com『江戸は蕎麦、京坂はうどん！：東西の麺文化の違いを克明に記した『守貞漫稿』（その2）』 https://www.nippon.com/ja/japan-topics/g00940/ （本文で確認）。台本 n03 は『と伝わる』で言う。幕末の24文は文化・文政より後なので台本では使わない",
+  "文政小判は文政2年（1819年）から発行された小判（コトバンク『文政小判』 https://kotobank.jp/word/文政小判-1381427 本文で確認）",
+  "n06 の本物の画像：Wikimedia Commons『File:Shinbunji-koban.jpg』（説明『Shinbunji(Bunsei)-koban』・パブリックドメイン・1280×1080px）。幅と許可は Commons の API で確かめ、画像を開いて目で見た（金色の縦長の丸い小判の表と裏の2枚。表は細い横の筋が全面に入り、上下に扇の形の桐の刻印、裏は無地に近い面に丸い刻印）。この形（横の筋の入った金色の縦長の丸い小判）を作り話の n14 の絵に書いた",
+  "今の立ち食いそば屋の店員が江戸の屋台に立つこと、夜更けに40杯・明け方に250杯を売ること、親父のセリフ、親父が一晩で金1両（米1石分）を手にすることは作り話"
+ ],
+ "cuts": [
+  {
+   "id": "n01",
+   "hook": "そば屋が\n江戸の屋台",
+   "narration": "今のそば屋が江戸の屋台に立つと、何杯で米が買えるか。",
+   "tts_text": "いまの、そばやが、えどの、やたいに、たつと、なんばいで、こめが、かえるか。",
+   "highlight": [
+    "何杯で米が買えるか"
+   ],
+   "image_en": "A dark Edo-period street at night: the modern standing-soba clerk stands behind a small portable wooden soba stall made of two boxes hung from a carrying pole, a paper lantern with no writing and one small bronze wind chime hanging from its little roof, lifting a bamboo strainer of steaming noodles with wide excited eyes, while the Edo soba vendor beside him stares at him in shock; the clerk's face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n01",
+    "n01@face",
+    "n01@close"
+   ],
+   "chars": [
+    "tenin",
+    "oyaji"
+   ],
+   "anim": "kling",
+   "image": "A dark Edo-period street at night: the modern standing-soba clerk stands behind a small portable wooden soba stall made of two boxes hung from a carrying pole, a paper lantern with no writing and one small bronze wind chime hanging from its little roof, lifting a bamboo strainer of steaming noodles with wide excited eyes, while the Edo soba vendor beside him stares at him in shock; the clerk's face in the middle of the frame, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n02",
+   "narration": "文化・文政のころ、江戸の夜にそばの屋台が出る。",
+   "tts_text": "ぶんか、ぶんせいのころ、えどの、よるに、そばの、やたいが、でる。",
+   "highlight": [
+    "そばの屋台"
+   ],
+   "image_en": "A narrow Edo street of dark wooden row houses at night, a small portable wooden soba stall made of two boxes hung from a carrying pole glowing under a paper lantern with no writing, steam rising, a few townsmen in plain kimono and a porter walking toward it; the glowing stall in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n02",
+    "n02@close"
+   ],
+   "chars": [],
+   "image": "A narrow Edo street of dark wooden row houses at night, a small portable wooden soba stall made of two boxes hung from a carrying pole glowing under a paper lantern with no writing, steam rising, a few townsmen in plain kimono and a porter walking toward it; the glowing stall in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n03",
+   "narration": "屋台には、風鈴をつるしたと伝わる。",
+   "tts_text": "やたいには、ふうりんを、つるしたと、つたわる。",
+   "highlight": [
+    "風鈴"
+   ],
+   "image_en": "Close view of one small bronze wind chime swaying under the little wooden roof of a portable soba stall at night, a paper lantern with no writing glowing beside it and white steam curling past; the wind chime in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n03",
+    "n03@close"
+   ],
+   "chars": [],
+   "image": "Close view of one small bronze wind chime swaying under the little wooden roof of a portable soba stall at night, a paper lantern with no writing glowing beside it and white steam curling past; the wind chime in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n04",
+   "narration": "貨幣博物館の目安で、そばは1杯16文。",
+   "tts_text": "かへいはくぶつかんの、めやすで、そばは、いっぱい、じゅうろくもん。",
+   "highlight": [
+    "16文"
+   ],
+   "image_en": "Close view of a weathered hand of the Edo soba vendor taking a few small round copper coins with square holes from a customer's palm over the wooden counter of the portable soba stall, a bowl of hot soba in plain broth steaming beside them under lantern light; the coins in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n04",
+    "n04@close"
+   ],
+   "chars": [
+    "oyaji"
+   ],
+   "image": "Close view of a weathered hand of the Edo soba vendor taking a few small round copper coins with square holes from a customer's palm over the wooden counter of the portable soba stall, a bowl of hot soba in plain broth steaming beside them under lantern light; the coins in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n05",
+   "narration": "今の立ち食いそば屋の店員が、屋台に立つ。",
+   "tts_text": "いまの、たちぐいそばやの、てんいんが、やたいに、たつ。",
+   "highlight": [
+    "立ち食いそば屋の店員"
+   ],
+   "image_en": "Night on the narrow Edo street: the modern standing-soba clerk rolls up his sleeves behind the small portable wooden soba stall with a paper lantern with no writing and one small bronze wind chime, grinning with confidence, while the Edo soba vendor squats beside him eyeing his strange white clothes with suspicion; the clerk's face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n05",
+    "n05@face"
+   ],
+   "chars": [
+    "tenin",
+    "oyaji"
+   ],
+   "image": "Night on the narrow Edo street: the modern standing-soba clerk rolls up his sleeves behind the small portable wooden soba stall with a paper lantern with no writing and one small bronze wind chime, grinning with confidence, while the Edo soba vendor squats beside him eyeing his strange white clothes with suspicion; the clerk's face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n06",
+   "narration": "金1両は、この小判1枚。",
+   "tts_text": "きん、いちりょうは、この、こばん、いちまい。",
+   "highlight": [
+    "小判1枚"
+   ],
+   "real": "https://commons.wikimedia.org/wiki/File:Shinbunji-koban.jpg",
+   "image_en": "A single gold Edo-period koban coin, a tall rounded oval covered with fine horizontal hammered lines and small stamped marks at the top and bottom, lying on a dark wooden tray and gleaming in lantern light; the coin in the middle of the frame, no readable writing.",
+   "shots": [
+    "n06",
+    "n06@close"
+   ],
+   "chars": [],
+   "real_src": {
+    "題": "File:Shinbunji-koban.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Shinbunji-koban.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Shinbunji-koban.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Shinbunji-koban.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+   }
+  },
+  {
+   "id": "n07",
+   "narration": "幕府の決めた相場で、1両は銭4000文。",
+   "tts_text": "ばくふの、きめた、そうばで、いちりょうは、ぜに、よんせんもん。",
+   "highlight": [
+    "4000文"
+   ],
+   "image_en": "Inside a dim Edo money changer's shop, many long strings of small round copper coins with square holes piled high like a small hill beside one single gold oval koban coin on a low wooden counter, an old money changer in plain grey kimono weighing them with a calm face; the coin pile and the koban in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n07",
+    "n07@close"
+   ],
+   "chars": [],
+   "image": "Inside a dim Edo money changer's shop, many long strings of small round copper coins with square holes piled high like a small hill beside one single gold oval koban coin on a low wooden counter, an old money changer in plain grey kimono weighing them with a calm face; the coin pile and the koban in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n08",
+   "narration": "目安では、1両で米1石、約150キロ。",
+   "tts_text": "めやすでは、いちりょうで、こめ、いっこく、やく、ひゃくごじゅっキロ。",
+   "highlight": [
+    "米1石"
+   ],
+   "image_en": "Inside an Edo rice shop, a small mountain of straw-wrapped rice bales stacked on the earthen floor and a wooden measuring box overflowing with white rice, the shopkeeper in a plain indigo kimono resting his hand on the bales; the rice bales in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n08",
+    "n08@close"
+   ],
+   "chars": [],
+   "image": "Inside an Edo rice shop, a small mountain of straw-wrapped rice bales stacked on the earthen floor and a wooden measuring box overflowing with white rice, the shopkeeper in a plain indigo kimono resting his hand on the bales; the rice bales in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n09",
+   "narration": "16文で割ると、米1石は、そば250杯。",
+   "tts_text": "じゅうろくもんで、わると、こめ、いっこくは、そば、にひゃくごじゅっぱい。",
+   "highlight": [
+    "そば250杯"
+   ],
+   "image_en": "Behind the small portable wooden soba stall at night, the modern standing-soba clerk freezes with his mouth wide open and eyes bulging, staring at a long row of empty soba bowls stretching far into the dark street in front of him; his face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n09",
+    "n09@face"
+   ],
+   "chars": [
+    "tenin"
+   ],
+   "image": "Behind the small portable wooden soba stall at night, the modern standing-soba clerk freezes with his mouth wide open and eyes bulging, staring at a long row of empty soba bowls stretching far into the dark street in front of him; his face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n10",
+   "narration": "夜が更けても、まだ40杯。",
+   "tts_text": "よが、ふけても、まだ、よんじゅっぱい。",
+   "highlight": [
+    "まだ40杯"
+   ],
+   "image_en": "A cold empty Edo street late at night, a cold blue moonlight and a thin drifting mist, the small portable wooden soba stall standing alone with no customers, the modern standing-soba clerk rubbing his cold hands and looking up and down the deserted street; his face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n10",
+    "n10@face"
+   ],
+   "chars": [
+    "tenin"
+   ],
+   "image": "A cold empty Edo street late at night, a cold blue moonlight and a thin drifting mist, the small portable wooden soba stall standing alone with no customers, the modern standing-soba clerk rubbing his cold hands and looking up and down the deserted street; his face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n11",
+   "narration": "親父は、細い銭の束にため息をつく。",
+   "tts_text": "おやじは、ほそい、ぜにの、たばに、ためいきを、つく。",
+   "highlight": [
+    "ため息"
+   ],
+   "image_en": "Front view of the small portable wooden soba stall in the dark at midnight, its paper lantern with no writing burning low and dim: the Edo soba vendor sits behind the counter holding up one short thin string of copper coins, shoulders slumped, letting out a white sigh in the cold wind, the modern standing-soba clerk standing beside him with a worried face; the vendor's face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n11",
+    "n11@face"
+   ],
+   "chars": [
+    "oyaji",
+    "tenin"
+   ],
+   "image": "Front view of the small portable wooden soba stall in the dark at midnight, its paper lantern with no writing burning low and dim: the Edo soba vendor sits behind the counter holding up one short thin string of copper coins, shoulders slumped, letting out a white sigh in the cold wind, the modern standing-soba clerk standing beside him with a worried face; the vendor's face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n12",
+   "narration": "店員は今の店の手早さで、ゆでては出す。",
+   "tts_text": "てんいんは、いまの、みせの、てばやさで、ゆでては、だす。",
+   "highlight": [
+    "手早さ"
+   ],
+   "image_en": "The modern standing-soba clerk works at blinding speed behind the small portable wooden soba stall, snapping a bamboo strainer of noodles out of the boiling pot and pouring hot broth in one motion, a line of townsmen in plain kimono and porters now crowding the stall with steaming bowls in hand; the clerk's face and hands in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n12",
+    "n12@close"
+   ],
+   "chars": [
+    "tenin"
+   ],
+   "anim": "kling",
+   "image": "The modern standing-soba clerk works at blinding speed behind the small portable wooden soba stall, snapping a bamboo strainer of noodles out of the boiling pot and pouring hot broth in one motion, a line of townsmen in plain kimono and porters now crowding the stall with steaming bowls in hand; the clerk's face and hands in the middle of the frame, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n13",
+   "narration": "なんだい、この速さは。",
+   "voice": "oyaji",
+   "highlight": [
+    "この速さ"
+   ],
+   "image_en": "The Edo soba vendor stands frozen beside the busy soba stall with his mouth hanging open and eyes wide in disbelief, an empty bowl slipping from his hand, steam and lantern light around him; his face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n13",
+    "n13@face"
+   ],
+   "chars": [
+    "oyaji"
+   ],
+   "image": "The Edo soba vendor stands frozen beside the busy soba stall with his mouth hanging open and eyes wide in disbelief, an empty bowl slipping from his hand, steam and lantern light around him; his face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n14",
+   "narration": "明け方、250杯目。銭の山がやっと金1両に。",
+   "tts_text": "あけがた、にひゃくごじゅっぱいめ。ぜにの、やまが、やっと、きん、いちりょうに。",
+   "highlight": [
+    "250杯目",
+    "金1両"
+   ],
+   "image_en": "The same front view of the same small portable wooden soba stall, now in warm golden dawn light with the paper lantern with no writing put out: on the counter a big heap of copper coins with square holes, and behind it the Edo soba vendor holds up one single gold koban coin, a tall rounded oval covered with fine horizontal lines, with both hands and tears of joy, the exhausted modern standing-soba clerk grinning beside him; the vendor's face and the koban in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n14",
+    "n14@face",
+    "n14@close"
+   ],
+   "chars": [
+    "oyaji",
+    "tenin"
+   ],
+   "anim": "kling",
+   "peak": true,
+   "image": "The same front view of the same small portable wooden soba stall, now in warm golden dawn light with the paper lantern with no writing put out: on the counter a big heap of copper coins with square holes, and behind it the Edo soba vendor holds up one single gold koban coin, a tall rounded oval covered with fine horizontal lines, with both hands and tears of joy, the exhausted modern standing-soba clerk grinning beside him; the vendor's face and the koban in the middle of the frame, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n15",
+   "narration": "親父は一晩で、米1石分を手にした。",
+   "tts_text": "おやじは、ひとばんで、こめ、いっこくぶんを、てにした。",
+   "highlight": [
+    "一晩"
+   ],
+   "image_en": "Morning in front of an Edo rice shop: the Edo soba vendor proudly pats a tall stack of straw-wrapped rice bales loaded on a wooden handcart, laughing with his head thrown back, the modern standing-soba clerk pushing the cart from behind; the vendor's face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n15",
+    "n15@face"
+   ],
+   "chars": [
+    "oyaji",
+    "tenin"
+   ],
+   "image": "Morning in front of an Edo rice shop: the Edo soba vendor proudly pats a tall stack of straw-wrapped rice bales loaded on a wooden handcart, laughing with his head thrown back, the modern standing-soba clerk pushing the cart from behind; the vendor's face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n16",
+   "narration": "実際は1842年から1両は6500文。そば約406杯分だ。",
+   "tts_text": "じっさいは、せんはっぴゃくよんじゅうにねんから、いちりょうは、ろくせんごひゃくもん。そば、やく、よんひゃくろっぱいぶんだ。",
+   "highlight": [
+    "約406杯"
+   ],
+   "image_en": "A dim Edo money changer's shop: an even larger mountain of strings of copper coins with square holes piled beside one single gold koban coin on the low wooden counter, the old money changer in plain grey kimono shaking his head; the coin mountain in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n16",
+    "n16@close"
+   ],
+   "chars": [],
+   "image": "A dim Edo money changer's shop: an even larger mountain of strings of copper coins with square holes piled beside one single gold koban coin on the low wooden counter, the old money changer in plain grey kimono shaking his head; the coin mountain in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n17",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えて。",
+   "image_en": "Dawn on the narrow Edo street: the modern standing-soba clerk and the Edo soba vendor sit side by side on the ground beside the small portable wooden soba stall, each slurping a bowl of hot soba, the one small bronze wind chime swaying above them; nothing written anywhere.",
+   "shots": [
+    "n17"
+   ],
+   "chars": [
+    "tenin",
+    "oyaji"
+   ],
+   "image": "Dawn on the narrow Edo street: the modern standing-soba clerk and the Edo soba vendor sit side by side on the ground beside the small portable wooden soba stall, each slurping a bowl of hot soba, the one small bronze wind chime swaying above them; nothing written anywhere."
+  }
+ ],
+ "bgm": null,
+ "characters_dir": "../../characters",
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "tempo": 1.35,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}

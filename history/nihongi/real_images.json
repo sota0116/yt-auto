@@ -1609,5 +1609,17 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-07",
+  "回": "S178_r022",
+  "カット": "n06",
+  "題": "File:Shinbunji-koban.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Shinbunji-koban.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Shinbunji-koban.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Shinbunji-koban.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
  }
 ]
