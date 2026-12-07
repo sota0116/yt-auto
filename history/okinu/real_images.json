@@ -310,5 +310,17 @@
   "源": "bing_web",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-07",
+  "回": "S175_床の間に置いたままにする",
+  "カット": "C13",
+  "題": "File:Tokyo, okimono dans le Musée National.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Tokyo%2C_okimono_dans_le_Mus%C3%A9e_National.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Tokyo,_okimono_dans_le_Mus%C3%A9e_National.jpg",
+  "検索語": "tokonoma alcove",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
  }
 ]
