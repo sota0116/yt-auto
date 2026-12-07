@@ -1633,5 +1633,17 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-08",
+  "回": "S180_r071",
+  "カット": "n13",
+  "題": "File:Tokugawa Minbu-tayu and other members of Japanese mission to France (taken in Marseille, 1867).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Tokugawa_Minbu-tayu_and_other_members_of_Japanese_mission_to_France_%28taken_in_Marseille%2C_1867%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Tokugawa_Minbu-tayu_and_other_members_of_Japanese_mission_to_France_(taken_in_Marseille,_1867).jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Tokugawa_Minbu-tayu_and_other_members_of_Japanese_mission_to_France_(taken_in_Marseille,_1867).jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
  }
 ]
