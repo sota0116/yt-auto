@@ -1575,6 +1575,18 @@
    ],
    "取った日": "2026-12-03",
    "再生（公開ページ）": 2317
+  },
+  "d7": {
+   "views": 1007,
+   "averageViewPercentage": 106.21000000000001,
+   "averageViewDuration": 52,
+   "subscribersGained": 0,
+   "直す所": [
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る",
+    "11%あたりで急に落ちる（8%）→ その章を後ろに回し、クイズか山場を手前に置く"
+   ],
+   "取った日": "2026-12-07",
+   "再生（公開ページ）": 2331
   }
  },
  "S148_n004": {
@@ -1589,6 +1601,17 @@
     "11%あたりで急に落ちる（9%）→ その章を後ろに回し、クイズか山場を手前に置く"
    ],
    "取った日": "2026-12-03",
+   "再生（公開ページ）": 110
+  },
+  "d7": {
+   "views": 110,
+   "averageViewPercentage": 112.52,
+   "averageViewDuration": 49,
+   "subscribersGained": 0,
+   "直す所": [
+    "11%あたりで急に落ちる（9%）→ その章を後ろに回し、クイズか山場を手前に置く"
+   ],
+   "取った日": "2026-12-07",
    "再生（公開ページ）": 110
   }
  },
@@ -1722,15 +1745,49 @@
  },
  "S156_r049": {
   "type": null,
-  "video_id": "7n8D_BddFrk"
+  "video_id": "7n8D_BddFrk",
+  "h72": {
+   "views": 223,
+   "averageViewPercentage": 106.42,
+   "averageViewDuration": 56,
+   "subscribersGained": 0,
+   "直す所": [
+    "11%あたりで急に落ちる（8%）→ その章を後ろに回し、クイズか山場を手前に置く"
+   ],
+   "取った日": "2026-12-07",
+   "再生（公開ページ）": 1182
+  }
  },
  "S157_r053": {
   "type": null,
-  "video_id": "3NsQxc03K10"
+  "video_id": "3NsQxc03K10",
+  "h72": {
+   "views": 701,
+   "averageViewPercentage": 60.56,
+   "averageViewDuration": 29,
+   "subscribersGained": 0,
+   "直す所": [
+    "最初の30秒で30%以上が離脱 → つかみの型を変える（ネタ帳の次の3本で別の型のつかみ）",
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る"
+   ],
+   "取った日": "2026-12-07",
+   "再生（公開ページ）": 1271
+  }
  },
  "S158_r051": {
   "type": null,
-  "video_id": "AK7eUq9GVWE"
+  "video_id": "AK7eUq9GVWE",
+  "h72": {
+   "views": 1213,
+   "averageViewPercentage": 106.85,
+   "averageViewDuration": 57,
+   "subscribersGained": 0,
+   "直す所": [
+    "11%あたりで急に落ちる（13%）→ その章を後ろに回し、クイズか山場を手前に置く"
+   ],
+   "取った日": "2026-12-07",
+   "再生（公開ページ）": 1279
+  }
  },
  "S159_r058": {
   "type": null,
@@ -1751,5 +1808,17 @@
  "L113_w003": {
   "type": null,
   "video_id": "wVLs5vsys9M"
+ },
+ "S160_n013": {
+  "type": null,
+  "video_id": "j6LN-Dau3Jc"
+ },
+ "S166_r064": {
+  "type": null,
+  "video_id": "vHq841uLei4"
+ },
+ "S167_n029": {
+  "type": null,
+  "video_id": "lo3wzNUK88I"
  }
 }
