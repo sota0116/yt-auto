@@ -1657,6 +1657,17 @@
    ],
    "取った日": "2026-12-05",
    "再生（公開ページ）": 658
+  },
+  "d7": {
+   "views": 1092,
+   "averageViewPercentage": 39.11,
+   "averageViewDuration": 197,
+   "subscribersGained": 1,
+   "直す所": [
+    "最初の30秒で30%以上が離脱 → つかみの型を変える（ネタ帳の次の3本で別の型のつかみ）"
+   ],
+   "取った日": "2026-12-08",
+   "再生（公開ページ）": 1348
   }
  },
  "S151_r034": {
@@ -1816,7 +1827,16 @@
  },
  "S162_r060": {
   "type": null,
-  "video_id": "50z66vxVk80"
+  "video_id": "50z66vxVk80",
+  "h72": {
+   "views": 721,
+   "averageViewPercentage": 107.11,
+   "averageViewDuration": 59,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-08",
+   "再生（公開ページ）": 1982
+  }
  },
  "S163_n028": {
   "type": null,
@@ -1845,5 +1865,13 @@
  "S168_n005": {
   "type": null,
   "video_id": "pI4zDuZyz48"
+ },
+ "L114_w006": {
+  "type": null,
+  "video_id": "sByjZSLtvo4"
+ },
+ "S173_r011": {
+  "type": null,
+  "video_id": "nFwNLjlFa7I"
  }
 }
