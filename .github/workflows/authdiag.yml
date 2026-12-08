@@ -1,0 +1,34 @@
+# YouTube の鍵の見立て（手で動かす時だけ・読むだけ・お金なし）。鍵の中身は出さず、client の指紋（ハッシュの頭8文字）と、鍵が7日の期限つきかどうかだけを出す
+name: authdiag
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  diag:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: 指紋と期限の有無を出す
+        env:
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_TOKEN_JOB: ${{ secrets.YT_TOKEN_JOB }}
+          YT_TOKEN_SPI: ${{ secrets.YT_TOKEN_SPI }}
+          YT_TOKEN_PSY: ${{ secrets.YT_TOKEN_PSY }}
+          YT_TOKEN_OKINU: ${{ secrets.YT_TOKEN_OKINU }}
+          YT_TOKEN_NIHONGI: ${{ secrets.YT_TOKEN_NIHONGI }}
+          YT_TOKEN_KAKURE: ${{ secrets.YT_TOKEN_KAKURE }}
+          YT_TOKEN_SHIMEI: ${{ secrets.YT_TOKEN_SHIMEI }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os
+          h = lambda s: hashlib.sha256(s.encode()).hexdigest()[:8]
+          c = json.loads(os.environ["YT_CLIENT_SECRET"])["installed"]
+          print("client", h(c["client_id"]), "project", h(c.get("project_id", "")))
+          for k in sorted(os.environ):
+              if k.startswith("YT_TOKEN_") and os.environ[k]:
+                  t = json.loads(os.environ[k])
+                  print(k, "発行日", t.get("issued_at"), "7日の期限つき", "refresh_token_expires_in" in t or "refresh_expires_at" in t)
+          PY
