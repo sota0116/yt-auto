@@ -14,16 +14,17 @@
 import argparse, json, os, re, shutil, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from write_script import DOCS, doc, levelup, levelup_add, LEVELUP_ASK, HOOK_ASK, ARC_ASK, IMAGE_ASK, THUMB_TEXT_ASK, TTP_ASK, shiteki_ask  # noqa: E402
+from write_script import DOCS, doc, levelup, levelup_add, LEVELUP_ASK, HOOK_ASK, ARC_ASK, IMAGE_ASK, THUMB_TEXT_ASK, TTP_ASK, WEEKLY_DECISION_ASK, shiteki_ask  # noqa: E402
 from nihongi_common import (ROOT, CH, CDIR, HIST, VENDOR, jload, characters, kind_of_work, past_works, claude_env, vendor_ok,  # noqa: E402
                             SHORT_STYLE, LONG_STYLE, AVOID, AI_LINE, FIXED_END, SHOWA, SHOWA_CONDOLENCE, showa_war)
 
 GOLDEN = {"short": os.path.join(CDIR, "golden", "script_short_S010.json"), "long": os.path.join(CDIR, "golden", "script_long_L002.json")}
+WEEKLY_DECISION = os.path.join(HIST, "weekly", "週次の決定_最新.md")
 LEVELUP_HAND = os.path.join(CDIR, "改善ログ.md")  # 手で作った回の分があれば（無ければ history/nihongi/改善ログ.md だけ）
 rel = lambda p: os.path.relpath(p, ROOT).replace("\\", "/")
 
 
-def extra_docs():
+def extra_docs(kind="long"):
     out = []
     for p, what in ((os.path.join(HIST, "学び.md"), "学び（週報が書いた、うちの回の数字から。全部読む。手順書とぶつかる時は手順書が勝つ）"),
                     (os.path.join(HIST, "competitors", "競合メモ.md"), "競合メモ（毎日の競合リサーチ。題材の見せ方・ネタ・章の並び・つかみと題の型は、ここの伸びた回から借りる。"
@@ -33,6 +34,8 @@ def extra_docs():
                     (levelup(CH), "改善ログ（毎日の制作の分。いちばん下の『次に上げること』をこの回に入れる）")):
         if os.path.exists(p):
             out.append((p, what))
+    if kind == "long" and os.path.isfile(WEEKLY_DECISION):
+        out.append((WEEKLY_DECISION, "週次の決定（この横動画に入れる変更と残す型）"))
     return out
 
 
@@ -145,7 +148,8 @@ SHOWA_ASK = f"""## 昭和の回の決まり（2026-11-12 手順書 v2.7 §4『�
 def prompt(work, fix):
     neta = jload(os.path.join(work, "neta.json"), {})
     kind = neta.get("kind", kind_of_work(work))
-    ex = extra_docs()
+    ex = extra_docs(kind)
+    weekly = WEEKLY_DECISION_ASK + "\n" if any(p == WEEKLY_DECISION for p, _ in ex) else ""
     more = "".join(f"\n{i}. {rel(p)}（{what}）" for i, (p, what) in enumerate(ex, 8))
     src = ""
     if kind == "long" and neta.get("from_row"):  # 2026-11-22 ショート廃止。ショート用に作ったネタの行から作る横動画
@@ -170,7 +174,7 @@ def prompt(work, fix):
 6. {rel(os.path.join(CDIR, 'yomi.json'))}（声の読みの表。読み違いやすい語は tts_text に読みを書く）
 7. {rel(os.path.join(CDIR, 'profile.json'))}（チャンネルの設定）{more}{src}
 
-## この回（neta.json の要点）
+{weekly}## この回（neta.json の要点）
 企画：{neta.get('企画')}／ずらし方：{neta.get('distort')}／時代：{neta.get('era')}／『へえ』の主役の史実：{neta.get('fact_main')}
 メモ：{neta.get('note', '')}
 

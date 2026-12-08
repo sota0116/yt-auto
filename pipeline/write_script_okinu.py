@@ -17,12 +17,13 @@
 import argparse, glob, json, os, re, shutil, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from write_script import ROOT, SECRET_ENV, levelup, levelup_add, LEVELUP_ASK, HOOK_ASK, ARC_ASK, IMAGE_ASK, THUMB_TEXT_ASK, TTP_ASK, shiteki_ask  # noqa: E402
+from write_script import ROOT, SECRET_ENV, levelup, levelup_add, LEVELUP_ASK, HOOK_ASK, ARC_ASK, IMAGE_ASK, THUMB_TEXT_ASK, TTP_ASK, WEEKLY_DECISION_ASK, shiteki_ask  # noqa: E402
 import check_okinu_script as CK  # noqa: E402
 
 CH_DIR = os.path.join(ROOT, "channels", "okinu")
 GOLD = os.path.join(CH_DIR, "golden")
 POSES = os.path.join(CH_DIR, "assets", "poses")  # 共有ポーズ絵（手で作った 001v6／002 の絵。1920x1080 の jpg）
+WEEKLY_DECISION = os.path.join(ROOT, "history", "okinu", "weekly", "週次の決定_最新.md")
 LEVELUP_CH = os.path.join(CH_DIR, "改善ログ.md")  # 手で作った回の改善ログ（2026-10-28 まで）。自動の回は history/okinu/改善ログ.md に足す
 HAND_DIR = os.environ.get("OKINU_HAND_DIR", r"C:\Users\koneb\OneDrive\YouTube自動チャンネル\金運おきぬ\videos")
 AI_LINES = "※映像とナレーションはAIを使って作っています。\n※お話は創作です。"
@@ -68,7 +69,7 @@ def recent(ch="okinu"):
     return rows[-14:]
 
 
-def extra_docs():
+def extra_docs(kind="long"):
     out = []
     for p, what in ((os.path.join(ROOT, "history", "okinu", "学び.md"), "学び（週報が書いた物。手順書とぶつかる時は手順書が勝つ）"),
                     (os.path.join(ROOT, "history", "okinu", "competitors", "競合メモ.md"), "競合メモ（題材・ネタ・順位に入れる物・章の並び・つかみと題の型は、ここの伸びた回から借りる。『次の回で試すこと』からも合う物を取り入れる。"
@@ -76,6 +77,8 @@ def extra_docs():
                     (LEVELUP_CH, "改善ログ（手で作った回の分）"), (levelup("okinu"), "改善ログ（自動で作った回の分）")):
         if os.path.exists(p):
             out.append((p, what))
+    if kind == "long" and os.path.isfile(WEEKLY_DECISION):
+        out.append((WEEKLY_DECISION, "週次の決定（この横動画に入れる変更と残す型）"))
     return out
 
 
@@ -198,7 +201,9 @@ LONG_RULES = """## 中身の決まり（制作ルール v2.0 の要点。全文�
 def prompt(work, fix):
     neta = json.load(open(os.path.join(work, "neta.json"), encoding="utf-8"))
     kind = neta.get("kind", "short")
-    more = "".join(f"\n{i}. {rel(x)}（{what}）" for i, (x, what) in enumerate(extra_docs(), 8))
+    ex = extra_docs(kind)
+    more = "".join(f"\n{i}. {rel(x)}（{what}）" for i, (x, what) in enumerate(ex, 8))
+    weekly = WEEKLY_DECISION_ASK + "\n" if any(p == WEEKLY_DECISION for p, _ in ex) else ""
     gold = {"short": ["short_S001.json", "kiridashi_S008.json"], "cut": ["kiridashi_S008.json", "short_S001.json"], "long": ["long_006.json"]}[kind]
     form = {"short": SHORT_FORM, "cut": CUT_FORM.format(item=neta.get("item", "")), "long": LONG_FORM}[kind]
     rules = LONG_RULES if kind == 'long' else SHORT_RULES
@@ -213,7 +218,7 @@ def prompt(work, fix):
 5. {rel(os.path.join(CH_DIR, 'characters', 'characters.json'))}（絵に出る人。chars に書けるのはこの id だけ。voice は人物ごとの声）
 6. {rel(os.path.join(CH_DIR, '禁止表現.txt'))}（使わない言葉）と {rel(os.path.join(CH_DIR, 'yomi.json'))}（読みの表）{more}
 
-## この回（neta.json の要点）
+{weekly}## この回（neta.json の要点）
 種類：{kind}{('（型' + str(neta.get('型')) + '）') if kind == 'short' and neta.get('型') else ''}／{'場所' if kind == 'long' else '小物'}：{neta.get('小物')}／悩み：{neta.get('悩み')}／主人公の年：{neta.get('年')}／主人公：{neta.get('主人公')}／「やっていいか」の問い：{neta.get('ok_q')}
 {('小物の章：' + '・'.join(neta.get('items', []))) if neta.get('items') else ''}{('切り出し元：' + str(neta.get('long')) + '（' + str(neta.get('long_dir')) + '）／小物：' + str(neta.get('item'))) if kind == 'cut' else ''}
 

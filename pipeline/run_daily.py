@@ -248,6 +248,35 @@ def run(work, stage, args, ch, ok=(0,), timeout=4 * 3600, env=None):
     return r
 
 
+def record_weekly_decisions(ch, work_name, applied):
+    """採用した台本の週次決定IDを、既存の改善ログの同じ回に足す"""
+    if not isinstance(applied, dict):
+        return
+    id_pattern = rf"W[0-9]{{8}}-{re.escape(ch)}-[0-9]+"
+    markers = [f"週次の決定：{i} {status}" for i, status in applied.items()
+               if re.fullmatch(id_pattern, i) and status in ("入れた", "入れない")]
+    if not markers:
+        return
+    path = hpath(ch, "改善ログ.md")
+    if os.path.isfile(path):
+        with open(path, encoding="utf-8") as f:
+            lines = f.read().splitlines()
+    else:
+        lines = ["# 改善ログ", ""]
+    for i in range(len(lines) - 1, -1, -1):
+        fields = lines[i].split("｜")
+        if len(fields) >= 3 and fields[0].startswith("- ") and fields[1] == work_name:
+            fields = [part for part in fields if not part.startswith("週次の決定：")]
+            lines[i] = "｜".join(fields + markers)
+            break
+    else:
+        lines.append("｜".join([f"- {now():%Y-%m-%d}", work_name, *markers]))
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+    os.replace(tmp, path)
+
+
 def record(ch, work):
     s = jload(os.path.join(work, "script.json"), {})
     n = jload(os.path.join(work, "neta.json"), {})
@@ -280,6 +309,8 @@ def record(ch, work):
     h = jload(p, [])
     if not any(x["work"] == rec["work"] for x in h):
         jsave(p, h + [rec])
+    if rec["video_id"] and ch in ("nihongi", "okinu") and s.get("format") == "long":
+        record_weekly_decisions(ch, rec["work"], s.get("週次の決定"))
     # 台本ゲートの「似すぎ」が次の回から比べられるように、セリフだけを git に入る所へ残す（videos\ は git に入れない）
     os.makedirs(os.path.join(ROOT, "history", ch, "scripts"), exist_ok=True)
     hs = {"cuts": [{"id": c.get("id"), "narration": c.get("narration", "")} for c in s.get("cuts", [])]}
