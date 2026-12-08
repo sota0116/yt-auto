@@ -2770,5 +2770,196 @@
    "2026-12-04",
    "2026-12-05"
   ]
+ },
+ {
+  "at": "2026-12-08T20:12:00+09:00",
+  "source": "api",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "kpttO34XFqk",
+  "title": "ミツバチが人を刺すと死んでしまう理由 #雑学 #ハチ",
+  "format": "short",
+  "publish_at": "2026-12-05T19:00:22+09:00",
+  "hours": 73.2,
+  "ana_window": [
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "views": 2,
+  "likes": 0,
+  "comments": 0,
+  "duration_sec": 40,
+  "ana_views": 1,
+  "engaged_views": 0,
+  "avg_view_pct": 0,
+  "avg_view_sec": 0,
+  "subs_gained": 0
+ },
+ {
+  "at": "2026-12-08T20:12:00+09:00",
+  "source": "api",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "6K8gOFiwhG4",
+  "title": "アメリカのマクドナルドの懸賞｜指名手配ボード #shorts",
+  "format": "short",
+  "publish_at": "2026-12-05T07:00:03+09:00",
+  "hours": 85.2,
+  "ana_window": [
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "views": 1575,
+  "likes": 2,
+  "comments": 0,
+  "duration_sec": 42,
+  "ana_views": 230,
+  "engaged_views": 106,
+  "avg_view_pct": 54.24,
+  "avg_view_sec": 22,
+  "subs_gained": 0
+ },
+ {
+  "at": "2026-12-08T20:12:00+09:00",
+  "source": "api",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "PeKfw1npfyY",
+  "title": "昔の鎧の丸い凹みは、わざと銃で撃った跡だった #歴史 #鎧",
+  "format": "short",
+  "publish_at": "2026-12-01T19:00:39+09:00",
+  "hours": 169.2,
+  "ana_window": [
+   "2026-12-01",
+   "2026-12-07"
+  ],
+  "views": 1170,
+  "likes": 20,
+  "comments": 1,
+  "duration_sec": 40,
+  "ana_views": 1168,
+  "engaged_views": 622,
+  "avg_view_pct": 59.56,
+  "avg_view_sec": 23,
+  "subs_gained": 1
+ },
+ {
+  "at": "2026-12-08T20:12:00+09:00",
+  "source": "api",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "qqUXhscDJEA",
+  "title": "100万ドルの当たりは、空港のトイレで消えていた #実話 #マクドナルド",
+  "format": "short",
+  "publish_at": "2026-12-01T07:00:14+09:00",
+  "hours": 181.2,
+  "ana_window": [
+   "2026-12-01",
+   "2026-12-07"
+  ],
+  "views": 376,
+  "likes": 1,
+  "comments": 0,
+  "duration_sec": 41,
+  "ana_views": 299,
+  "engaged_views": 53,
+  "avg_view_pct": 45.91,
+  "avg_view_sec": 18,
+  "subs_gained": 0
+ },
+ {
+  "at": "2026-12-08T20:12:00+09:00",
+  "source": "api",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "fU5W3XDoXIA",
+  "title": "【実話】軍のヘリを撃ち落として11年逃げた麻薬王…最後に居場所を明かしたのは\"たった1台の車\"だった",
+  "format": "long",
+  "publish_at": "2026-11-30T20:00:00+09:00",
+  "hours": 192.2,
+  "ana_window": [
+   "2026-11-30",
+   "2026-12-06"
+  ],
+  "views": 43,
+  "likes": 0,
+  "comments": 0,
+  "duration_sec": 420,
+  "ana_views": 40,
+  "engaged_views": 31,
+  "avg_view_pct": 27.399999999999995,
+  "avg_view_sec": 115,
+  "subs_gained": 0,
+  "keep_30s": 0.548
+ },
+ {
+  "at": "2026-12-08T20:12:03+09:00",
+  "source": "reporting",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "apt6LX9hieU",
+  "title": "海のまん中に何週間も止まる巨大な船を、CIAはどう隠したか #実話 #CIA",
+  "format": "short",
+  "impressions": 41,
+  "ctr_pct": 4.88,
+  "reach_days": [
+   "2026-12-05",
+   "2026-12-06"
+  ]
+ },
+ {
+  "at": "2026-12-08T20:12:03+09:00",
+  "source": "reporting",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "kpttO34XFqk",
+  "title": "ミツバチが人を刺すと死んでしまう理由 #雑学 #ハチ",
+  "format": "short",
+  "impressions": 5,
+  "ctr_pct": 0.0,
+  "reach_days": [
+   "2026-12-05",
+   "2026-12-06"
+  ]
+ },
+ {
+  "at": "2026-12-08T20:12:03+09:00",
+  "source": "reporting",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "qqUXhscDJEA",
+  "title": "100万ドルの当たりは、空港のトイレで消えていた #実話 #マクドナルド",
+  "format": "short",
+  "impressions": 34,
+  "ctr_pct": 0.0,
+  "reach_days": [
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06"
+  ]
+ },
+ {
+  "at": "2026-12-08T20:12:03+09:00",
+  "source": "reporting",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "fU5W3XDoXIA",
+  "title": "【実話】軍のヘリを撃ち落として11年逃げた麻薬王…最後に居場所を明かしたのは\"たった1台の車\"だった",
+  "format": "long",
+  "impressions": 1676,
+  "ctr_pct": 1.25,
+  "reach_days": [
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06"
+  ]
  }
 ]
