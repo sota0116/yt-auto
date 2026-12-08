@@ -1,1 +1,17 @@
-{}
+{
+ "work": "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/S181_r075",
+ "done": [
+  "pick",
+  "write",
+  "gate_script",
+  "voice",
+  "images",
+  "motion",
+  "gate_images"
+ ],
+ "started": "2026-12-08T14:46:05+09:00",
+ "tries": 0,
+ "code": "ac45e4c55fdb",
+ "stage": "gate_images",
+ "updated": "2026-12-08T18:49:24+09:00"
+}

@@ -1657,5 +1657,17 @@
   "源": "wikimedia_commons",
   "判定": "gemini",
   "判定理由": "1867年マルセイユで撮影された遣欧使節団一行の写真で合致。"
+ },
+ {
+  "日": "2026-12-08",
+  "回": "S181_r075",
+  "カット": "n11",
+  "題": "File:三好長慶.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/%E4%B8%89%E5%A5%BD%E9%95%B7%E6%85%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E5%A5%BD%E9%95%B7%E6%85%B6.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:三好長慶.jpg",
+  "源": "wikimedia_commons",
+  "判定": "gemini",
+  "判定理由": "語りの通り三好長慶を描いた肖像画そのものであるため。"
  }
 ]
