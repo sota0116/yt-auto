@@ -33,7 +33,7 @@ concurrency:
 
 env:   # 2026-12-08：下の check と research の両方で使うので、ジョブの中からここへ上げた
   TZ: Asia/Tokyo
-  CHANNELS: ${{ inputs.channels || 'spi nihongi okinu' }}   # 2026-11-22 job・psy を外した（制作を止めたため。ネタ帳の補充と job の毎日の学びも止まる）   # nihongi・okinu は 2026-10-29 に competitors.json を作って足した。 spi は 2026-11-11 から翠仙の競合（channels/spi/competitors.json を替えた。千年こよみの分は competitors_千年こよみまで_2026-11-11.json）
+  CHANNELS: ${{ inputs.channels || 'spi nihongi okinu urashiten' }}   # 2026-12-08 urashiten（名作の裏視点）を末尾に足した（本人「足す」。鍵は psy の物で読む。research.py の TOKEN_OF）   # 2026-11-22 job・psy を外した（制作を止めたため。ネタ帳の補充と job の毎日の学びも止まる）   # nihongi・okinu は 2026-10-29 に competitors.json を作って足した。 spi は 2026-11-11 から翠仙の競合（channels/spi/competitors.json を替えた。千年こよみの分は competitors_千年こよみまで_2026-11-11.json）
 
 jobs:
   # 2026-12-08：定時の予備を足したので、先に「今日の分が全チャンネル済んでいるか」だけを見る。済んでいれば research を丸ごと飛ばす
@@ -57,7 +57,7 @@ jobs:
     needs: check
     if: needs.check.outputs.skip != 'true'
     runs-on: ubuntu-24.04
-    timeout-minutes: 130  # 2チャンネル分（Claude のまとめが1つ最大30分）＋学び（最大20分）＋Gemini で見る（2026-11-17。1本約1〜3分×10本）
+    timeout-minutes: 150  # 2026-12-08 urashiten を足して 130→150（3チャンネルで実測 23〜30分。上限の見積もりを1チャンネル分だけ足した）  # 2チャンネル分（Claude のまとめが1つ最大30分）＋学び（最大20分）＋Gemini で見る（2026-11-17。1本約1〜3分×10本）
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -107,7 +107,8 @@ jobs:
           for ch in $CHANNELS; do python -X utf8 pipeline/research.py "$ch" $force || bad=1; done
           exit $bad
       - name: 学ぶ（仕事ch。うちの回の数字から、次の回で試すことを1つ決める。learn_job.py）
-        if: always()
+        # 2026-12-08：止めた（仕事ch は制作を止めていて、学びを読む書き手がいない。毎日 Claude を1回使っていた）。戻す時は下の行を if: always() にする
+        if: false
         env:
           GH_TOKEN: ${{ github.token }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ env.CLAUDE_PICK == 'sub' && secrets.CLAUDE_CODE_OAUTH_TOKEN_SUB || secrets.CLAUDE_CODE_OAUTH_TOKEN }}

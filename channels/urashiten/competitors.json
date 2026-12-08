@@ -1,0 +1,31 @@
+{
+ "説明": "競合リサーチ（pipeline/research.py urashiten）が毎日見るチャンネルと検索の言葉。名作の裏視点（青空文庫の名作を登場人物の視点で読み直す）用。出どころ：OneDrive YouTube自動チャンネル/調査/YouTube伸びる変数_本質Deepリサーチ_2026-11-24/01_国内トップ実測/raw_discovery_merged.json（文学の検索で2本以上当たった4チャンネル）。1本だけ当たったチャンネルと別ジャンル（アニメ・映画）の考察チャンネルは入れていない（検索の上位に3日出れば research.py が auto に足す）。借りるのは題・サムネ・構成の型だけ。2026-12-08 に作った",
+ "own": "UCLfr5Is2XZQHwDnbGjwTQ9w",
+ "channels": [
+  {
+   "id": "UC0_ZILT6cpjT0ftW_FVlZ8Q",
+   "name": "文灯　やさしく聴く名作文学",
+   "group": "名作文学のあらすじ・解説（2026-11-24 の調査で文学の検索に4本）"
+  },
+  {
+   "id": "UCceWIOICtOPyWevqy9zRILQ",
+   "name": "賽目",
+   "group": "名作文学の解説（同 6本）"
+  },
+  {
+   "id": "UCBWMZf25I8y1TLpRrAQYZaw",
+   "name": "大人の国語便覧",
+   "group": "名作文学の解説（同 3本）"
+  },
+  {
+   "id": "UCNhnG8XsnVzalU-dpxAhxvA",
+   "name": "世界名作解説",
+   "group": "名作の解説（同 2本。海外の作品が多ければ題材は使わず型の参考）"
+  }
+ ],
+ "queries": [
+  "名作小説 あらすじ 解説",
+  "太宰治 解説",
+  "夏目漱石 解説"
+ ]
+}
