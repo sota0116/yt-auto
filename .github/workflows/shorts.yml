@@ -8,6 +8,9 @@ on:
   # 2026-11-22 本人「止めよう」：仕事ch（job）のショートの毎日の制作を止めた（schedule を外した）。戻す時は下を戻す
   #  schedule:
   #    - cron: "47 20 * * *"   # 05:47 JST
+  # 2026-12-08 本人「停止中は動かして」：小さく再開。週2回（火・金の朝）に1本ずつ。毎日2本へ戻す時は上の cron に替え、下の SCHED_N を外す
+  schedule:
+    - cron: "47 20 * * 1,4"   # 火・金 05:47 JST
   workflow_dispatch:
     inputs:
       n:
@@ -100,7 +103,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           LOVART_ACCESS_KEY: ${{ secrets.LOVART_ACCESS_KEY }}
           LOVART_SECRET_KEY: ${{ secrets.LOVART_SECRET_KEY }}
-          INPUT_N: ${{ inputs.n }}
+          INPUT_N: ${{ inputs.n || (github.event_name == 'schedule' && '1' || '') }}
           INPUT_AT: ${{ inputs.routine_at }}
         run: |
           if [ -n "$INPUT_AT" ]; then
