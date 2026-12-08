@@ -1,29 +1,18 @@
 {
- "work": "/home/runner/work/yt-auto/yt-auto/channels/okinu/videos/110_神社のお参り",
+ "work": "/home/runner/work/yt-auto/yt-auto/channels/okinu/videos/111_年末年始の迎え方",
  "done": [
   "pick",
   "write",
   "gate_script",
   "voice",
-  "images",
-  "motion",
-  "gate_images"
+  "images"
  ],
- "started": "2026-11-24T06:52:32+09:00",
+ "started": "2026-12-08T15:00:46+09:00",
  "tries": 0,
- "code": "7eb4737e6c0f",
- "stage": "build",
- "updated": "2026-11-26T11:56:07+09:00",
- "restored": {
-  "日時": "2026-11-26T10:43:43+09:00",
-  "前の済み": [
-   "pick",
-   "write",
-   "gate_script",
-   "voice",
-   "images",
-   "motion",
-   "gate_images"
-  ]
+ "code": "ac45e4c55fdb",
+ "stage": "motion",
+ "updated": "2026-12-08T16:04:39+09:00",
+ "busy": {
+  "motion": 1
  }
 }

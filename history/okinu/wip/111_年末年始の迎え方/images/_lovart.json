@@ -1,0 +1,154 @@
+{
+ "A01": {
+  "状態": "できた",
+  "thread": "657606c1-8006-49ae-8878-69e0e26ec8f9",
+  "回": 1,
+  "秒": 137,
+  "元": "images/_lovart/A01/lovart_22c1273a516d.jpeg",
+  "注意": ""
+ },
+ "B01": {
+  "状態": "できた",
+  "thread": "72e5d9bb-bedc-47ac-9ae1-4802f35e3a76",
+  "回": 1,
+  "秒": 138,
+  "元": "images/_lovart/B01/lovart_d5b50571d89b.jpeg",
+  "注意": ""
+ },
+ "B07": {
+  "状態": "できた",
+  "thread": "ccf09c89-cd68-4179-970e-a8ce96b8c1fe",
+  "回": 1,
+  "秒": 140,
+  "元": "images/_lovart/B07/lovart_5d7ea77d3c77.png",
+  "注意": ""
+ },
+ "B10": {
+  "状態": "できた",
+  "thread": "401e4245-ce4f-4dac-b66d-cb32246d8116",
+  "回": 1,
+  "秒": 142,
+  "元": "images/_lovart/B10/lovart_2e826c1f9a8f.png",
+  "注意": ""
+ },
+ "C01": {
+  "状態": "できた",
+  "thread": "0aeb2ce3-7932-4b7f-8061-4828059a36e5",
+  "回": 1,
+  "秒": 138,
+  "元": "images/_lovart/C01/lovart_d17b6ced1975.png",
+  "注意": ""
+ },
+ "C06": {
+  "状態": "できた",
+  "thread": "43df1eec-0e1d-4879-9074-c9b2c814be09",
+  "回": 1,
+  "秒": 139,
+  "元": "images/_lovart/C06/lovart_ceec082ed063.jpeg",
+  "注意": ""
+ },
+ "C09": {
+  "状態": "できた",
+  "thread": "1a0657d0-7c69-408c-8d9a-e7c4e2347bed",
+  "回": 1,
+  "秒": 140,
+  "元": "images/_lovart/C09/lovart_9d96470925ff.jpeg",
+  "注意": ""
+ },
+ "C13": {
+  "状態": "できた",
+  "thread": "93310f29-84c1-4a4c-9143-ba8083c08b9c",
+  "回": 1,
+  "秒": 556,
+  "元": "images/_lovart/C13/lovart_d14a1940c3ea.png",
+  "注意": ""
+ },
+ "D01": {
+  "状態": "できた",
+  "thread": "f17cca87-8133-4ef0-8c64-e2235bf0032c",
+  "回": 1,
+  "秒": 138,
+  "元": "images/_lovart/D01/lovart_7a266fffe1c9.png",
+  "注意": ""
+ },
+ "D07": {
+  "状態": "できた",
+  "thread": "35cda032-ab81-487b-8d31-db6443edf49a",
+  "回": 1,
+  "秒": 562,
+  "元": "images/_lovart/D07/lovart_1429818a90b0.png",
+  "注意": ""
+ },
+ "D11": {
+  "状態": "できた",
+  "thread": "db5ae905-075c-4b5b-b329-d17eb4257125",
+  "回": 1,
+  "秒": 139,
+  "元": "images/_lovart/D11/lovart_a430f0b1127a.jpeg",
+  "注意": ""
+ },
+ "E01": {
+  "状態": "できた",
+  "thread": "b954b3e7-4ca3-461f-bdef-9917faf31506",
+  "回": 1,
+  "秒": 137,
+  "元": "images/_lovart/E01/lovart_2ff71c617396.jpeg",
+  "注意": ""
+ },
+ "E03": {
+  "状態": "できた",
+  "thread": "e856d9e8-6c5d-4d14-90a7-149d246666ec",
+  "回": 1,
+  "秒": 138,
+  "元": "images/_lovart/E03/lovart_450093f4a51e.jpeg",
+  "注意": ""
+ },
+ "E09": {
+  "状態": "できた",
+  "thread": "cebeec7c-bbce-41dd-b276-0ba626eca9ba",
+  "回": 1,
+  "秒": 140,
+  "元": "images/_lovart/E09/lovart_0c9cd5667253.png",
+  "注意": ""
+ },
+ "E13": {
+  "状態": "できた",
+  "thread": "ebcb867d-5ab9-405b-a24d-a51137b43871",
+  "回": 1,
+  "秒": 142,
+  "元": "images/_lovart/E13/lovart_03c46716117d.png",
+  "注意": ""
+ },
+ "F02": {
+  "状態": "できた",
+  "thread": "2c02d4fd-dd10-4ad8-9825-d8e355fce14c",
+  "回": 1,
+  "秒": 48,
+  "元": "images/_lovart/F02/lovart_77c914777ebe.png",
+  "注意": ""
+ },
+ "F05": {
+  "状態": "できた",
+  "thread": "10ca14e6-5503-401d-ade5-674567e23225",
+  "回": 1,
+  "秒": 1681,
+  "元": "images/_lovart/F05/lovart_0cfecf693a47.png",
+  "注意": ""
+ },
+ "F18": {
+  "状態": "できた",
+  "thread": "42621139-7cce-4a35-93b5-a6f91e6acfb5",
+  "回": 1,
+  "秒": 1683,
+  "元": "images/_lovart/F18/lovart_820bb20d173a.png",
+  "注意": ""
+ },
+ "G01": {
+  "状態": "できた",
+  "thread": "6587764f-a5e5-4a5a-970c-de2241a4095b",
+  "回": 1,
+  "秒": 1700,
+  "元": "images/_lovart/G01/lovart_ae800451f15d.jpeg",
+  "注意": ""
+ }
+}

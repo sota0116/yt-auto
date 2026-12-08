@@ -322,5 +322,17 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】GEMINI_API_KEY_FREE が見つかりません（中身は人に見せない）"
+ },
+ {
+  "日": "2026-12-08",
+  "回": "111_年末年始の迎え方",
+  "カット": "G05",
+  "題": "File:年越しそば with fish, a local family tradition.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/%E5%B9%B4%E8%B6%8A%E3%81%97%E3%81%9D%E3%81%B0_with_fish%2C_a_local_family_tradition.jpg/1920px-%E5%B9%B4%E8%B6%8A%E3%81%97%E3%81%9D%E3%81%B0_with_fish%2C_a_local_family_tradition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:%E5%B9%B4%E8%B6%8A%E3%81%97%E3%81%9D%E3%81%B0_with_fish,_a_local_family_tradition.jpg",
+  "検索語": "Toshikoshi soba",
+  "源": "wikimedia_commons",
+  "判定": "gemini",
+  "判定理由": "年越しそばの実物料理がはっきりと写っているため。"
  }
 ]
