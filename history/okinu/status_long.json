@@ -1,18 +1,1 @@
-{
- "work": "/home/runner/work/yt-auto/yt-auto/channels/okinu/videos/111_年末年始の迎え方",
- "done": [
-  "pick",
-  "write",
-  "gate_script",
-  "voice",
-  "images"
- ],
- "started": "2026-12-08T15:00:46+09:00",
- "tries": 0,
- "code": "ac45e4c55fdb",
- "stage": "motion",
- "updated": "2026-12-08T16:04:39+09:00",
- "busy": {
-  "motion": 2
- }
-}
+{}
