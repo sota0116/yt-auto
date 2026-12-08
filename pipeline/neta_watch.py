@@ -6,7 +6,8 @@
 #   （nihongi は選ぶ時に claude -p で自分で足す。okinu は research.py が 01:17 に候補から足す。spi は自動の補充が無いので人が足す）
 # ・知らせ方：notify.py の issue()。件名は「【ネタが少ない】<ch>」で固定（開いた Issue があれば1行足すだけ）。本文は「ch名・横／短の残り本数・やること」だけ
 # ・何も書かない・claude を呼ばない。数えられなかったチャンネルは Issue「【止まりました】ネタ見張り」にして、ほかのチャンネルの数えは続ける
-import argparse, os, sys, traceback
+# ・2026-12-08：Issue が毎日1行ずつ増えるのを止めた。残りの本数が前に知らせた時と同じなら足さない。目安以上に戻ったら「戻りました」と書いて Issue を閉じる
+import argparse, json, os, shutil, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from notify import issue, now  # noqa: E402
@@ -41,6 +42,20 @@ def counts():
     return out
 
 
+def open_issue(title):
+    """開いている同じ件名の Issue の (番号, 本文と書き込みの全部)。無い・手元（gh か GH_TOKEN が無い）なら (None, "")"""
+    if not shutil.which("gh") or not os.environ.get("GH_TOKEN"):
+        return None, ""
+    r = subprocess.run(["gh", "issue", "list", "--state", "open", "--search", f'"{title}" in:title', "--json", "number,title"],
+                       capture_output=True, text=True, encoding="utf-8")
+    same = [x for x in json.loads(r.stdout or "[]") if x["title"] == title]
+    if not same:
+        return None, ""
+    v = subprocess.run(["gh", "issue", "view", str(same[0]["number"]), "--json", "body,comments"], capture_output=True, text=True, encoding="utf-8")
+    d = json.loads(v.stdout or "{}")
+    return same[0]["number"], "\n".join([d.get("body") or ""] + [c.get("body") or "" for c in d.get("comments", [])])
+
+
 def judge(cs):
     """(知らせる Issue の (件名, 本文) の一覧, 数えられなかったチャンネル)"""
     when = now().strftime("%m/%d %H:%M")
@@ -50,11 +65,12 @@ def judge(cs):
             err.append((ch, c["error"]))
             continue
         low = {k: n for k, n in ((k, c.get(k)) for k in LOW[ch]) if n is not None and n < LOW[ch][k]}
-        if not low:
-            continue
         have = "・".join(f"{NAME[k]}{c[k]}本" for k in LOW[ch])
+        if not low:
+            todo.append((f"【ネタが少ない】{ch}", f"{when} {ch}：残り {have}。目安以上に戻りました", "close"))
+            continue
         line = f"{when} {ch}：残り {have}（目安 {'・'.join(f'{NAME[k]}{LOW[ch][k]}本' for k in LOW[ch])} を切った：{'・'.join(NAME[k] for k in low)}）。やること：{TODO[ch]}"
-        todo.append((f"【ネタが少ない】{ch}", line))
+        todo.append((f"【ネタが少ない】{ch}", line, f"残り {have}（"))
     return todo, err
 
 
@@ -67,7 +83,16 @@ def main():
         print(f"{ch}：" + ("数えられませんでした " + c["error"] if "error" in c else " ・".join(f"{NAME[k]}{c[k]}本" for k in ("short", "long") if k in c)
                           + (f"（内訳 {c['detail']}）" if c.get("detail") else "")))
     todo, err = judge(cs)
-    for title, line in todo:
+    for title, line, key in todo:
+        num, text = (None, "") if a.dry else open_issue(title)
+        if key == "close":  # 目安以上：開いた Issue があれば閉じる（無ければ何もしない）
+            if num:
+                print("【閉じる】", title, line)
+                subprocess.run(["gh", "issue", "close", str(num), "--comment", line])
+            continue
+        if num and text.rsplit("残り ", 1)[-1].startswith(key[3:]):  # 最後に知らせた本数と同じなら足さない
+            print("【前と同じ本数なので足さない】", title, line)
+            continue
         print("【知らせる】", title, line)
         if not a.dry:
             issue(title, line)
@@ -75,7 +100,7 @@ def main():
         print("【数えられない】", ch, e)
         if not a.dry:
             issue("【止まりました】ネタ見張り：数えられませんでした", f"{now():%m/%d %H:%M} {ch}：{e}")
-    if not todo and not err:
+    if not [t for t in todo if t[2] != "close"] and not err:
         print("どのチャンネルも、残りは目安以上です")
 
 
