@@ -1,4 +1,4 @@
-# 競合リサーチ（毎日 01:17 JST。02:07 の毎日の制作の前に、その日の台本が新しい競合メモを読めるように）
+# 競合リサーチ（毎日 00:07〜06:47 JST のうち最初に来た定時の1回。02:07 の毎日の制作の前に、その日の台本が新しい競合メモを読めるように）
 # ・YouTube は読むだけ（1日 約650回分。お金なし）。まとめは Claude（鍵は渡さない。research.py が子のプロセスから消す）
 # ・書くのは history/<ch>/competitors/ だけ（集めた物・競合メモ・その日付の写し）。サムネは _research/ に置き、commit しない
 # ・心理学ch（psy。2026-10-27 から）は、ネタ帳の残りが少ない時に channels/psy/ネタ帳.json にも候補を足す（research.py の add_neta）
@@ -12,6 +12,10 @@ name: research
 on:
   schedule:
     - cron: "17 16 * * *"   # 01:17 JST
+    # 予備（2026-12-08）。GitHub の定時が2〜13時間遅れ（12/03〜12/08 の実測）、02:07 の制作が前の日の競合メモで書いていた。早く来た1回だけが調べ、
+    # 残りは下の check が「今日の分は集めてある」で何もせず終わる（YouTube の回数と Claude を二重に使わない）。日付が変わる前（〜00:00 JST）には置かない
+    - cron: "7 15 * * *"    # 00:07 JST
+    - cron: "47 17,19,21 * * *"  # 02:47・04:47・06:47 JST
   workflow_dispatch:
     inputs:
       channels:
@@ -27,13 +31,33 @@ concurrency:
   group: research
   cancel-in-progress: false
 
+env:   # 2026-12-08：下の check と research の両方で使うので、ジョブの中からここへ上げた
+  TZ: Asia/Tokyo
+  CHANNELS: ${{ inputs.channels || 'spi nihongi okinu' }}   # 2026-11-22 job・psy を外した（制作を止めたため。ネタ帳の補充と job の毎日の学びも止まる）   # nihongi・okinu は 2026-10-29 に competitors.json を作って足した。 spi は 2026-11-11 から翠仙の競合（channels/spi/competitors.json を替えた。千年こよみの分は competitors_千年こよみまで_2026-11-11.json）
+
 jobs:
+  # 2026-12-08：定時の予備を足したので、先に「今日の分が全チャンネル済んでいるか」だけを見る。済んでいれば research を丸ごと飛ばす
+  # （道具を入れる時間と、後ろの段の learn_job.py の Claude を予備のたびに使わないため）。手で動かした時は必ず調べる
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      skip: ${{ steps.c.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        name: 今日の分が済んでいるか
+        run: |
+          skip=true; d=$(date +%F)
+          [ "${{ github.event_name }}" = "workflow_dispatch" ] && skip=false
+          for ch in $CHANNELS; do [ -f "history/$ch/competitors/$d.json" ] || skip=false; done
+          echo "今日（$d）：skip=$skip"; echo "skip=$skip" >> "$GITHUB_OUTPUT"
+
   research:
+    needs: check
+    if: needs.check.outputs.skip != 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 130  # 2チャンネル分（Claude のまとめが1つ最大30分）＋学び（最大20分）＋Gemini で見る（2026-11-17。1本約1〜3分×10本）
-    env:
-      TZ: Asia/Tokyo
-      CHANNELS: ${{ inputs.channels || 'spi nihongi okinu' }}   # 2026-11-22 job・psy を外した（制作を止めたため。ネタ帳の補充と job の毎日の学びも止まる）   # nihongi・okinu は 2026-10-29 に competitors.json を作って足した。 spi は 2026-11-11 から翠仙の競合（channels/spi/competitors.json を替えた。千年こよみの分は competitors_千年こよみまで_2026-11-11.json）
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -78,7 +102,9 @@ jobs:
           CLAUDE_TOKEN_ALT: ${{ env.CLAUDE_PICK == 'sub' && secrets.CLAUDE_CODE_OAUTH_TOKEN || secrets.CLAUDE_CODE_OAUTH_TOKEN_SUB }}
         run: |
           bad=0
-          for ch in $CHANNELS; do python -X utf8 pipeline/research.py "$ch" || bad=1; done
+          # 手で動かした時は、今日の分が済んでいても調べ直す（--force）。定時は済んでいれば何もしない
+          force=""; [ "${{ github.event_name }}" = "workflow_dispatch" ] && force="--force"
+          for ch in $CHANNELS; do python -X utf8 pipeline/research.py "$ch" $force || bad=1; done
           exit $bad
       - name: 学ぶ（仕事ch。うちの回の数字から、次の回で試すことを1つ決める。learn_job.py）
         if: always()
@@ -86,7 +112,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ env.CLAUDE_PICK == 'sub' && secrets.CLAUDE_CODE_OAUTH_TOKEN_SUB || secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           CLAUDE_TOKEN_ALT: ${{ env.CLAUDE_PICK == 'sub' && secrets.CLAUDE_CODE_OAUTH_TOKEN || secrets.CLAUDE_CODE_OAUTH_TOKEN_SUB }}
-        run: python -X utf8 pipeline/learn_job.py job
+        # 2026-12-08：今日の学びが書いてあれば飛ばす（予備の定時や手で動かした時に、Claude を二重に使わない）
+        run: |
+          [ -f "history/job/学び/$(date +%F).md" ] && { echo "今日の学びは書いてあるので飛ばします"; exit 0; }
+          python -X utf8 pipeline/learn_job.py job
       - name: 仕事ch のネタ帳を足す（今日選べる行が6行を切ったら、統計の職業から。refill_job_neta.py）
         if: always()
         env:

@@ -23,6 +23,10 @@
 #   鍵が無い・1日の上限・見られない回は飛ばして、競合メモはいつもどおり書く
 # ・2026-11-18 本人「伸びてるサムネを言語化して視聴者のニーズを理解することが大事」：サムネの傾向に、形の数え上げに加えて「字の約束→期待→欲求」を書かせる
 # ・--no-claude：集めるだけ（まとめない。Gemini で見るのはやる）
+# ・2026-12-08：今日の分（<日付>.json）があれば、何もせず終わる（--force で調べ直す）。
+#   GitHub の定時が2〜13時間遅れ（12/03〜12/08 の実測。始まりが 03:10〜14:01 JST。12/03 の日付の分は、12/02 22:53 と 12/04 03:10 に動いて抜けた）、
+#   02:07 の制作が前の日のメモで書いていたので、research.yml に予備の定時を足した。予備が2回目以降に来た時に、YouTube の回数と Claude を二重に使わないため。
+#   印を <日付>.json だけにしたのは、メモを書けなかった日に予備のたびに集め直さないため（やり直しは今までどおり次の日）
 import argparse, datetime, json, os, re, shutil, statistics, subprocess, sys, urllib.parse, urllib.request
 from channel_policy import RETIRED_CHANNELS
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -356,6 +360,7 @@ def main():
     a = argparse.ArgumentParser()
     a.add_argument("ch", choices=["job", "spi", "psy", "nihongi", "okinu"])
     a.add_argument("--no-claude", action="store_true")
+    a.add_argument("--force", action="store_true", help="今日の分が済んでいても調べ直す（手で動かす時）")
     a = a.parse_args()
     if a.ch in RETIRED_CHANNELS:
         print(f"{a.ch}: 自動運用を停止しています")
@@ -363,6 +368,10 @@ def main():
     os.environ["TZ"] = "Asia/Tokyo"
     d = os.path.join(ROOT, "history", a.ch, "competitors")
     os.makedirs(d, exist_ok=True)
+    today = now().date().isoformat()
+    if not a.force and not a.no_claude and os.path.exists(os.path.join(d, today + ".json")):
+        print(f"{a.ch}：今日（{today}）の分は集めてあるので、調べ直しません（調べ直す時は --force）")
+        return
     try:
         rows, info, units = collect(a.ch, d)
     except SystemExit as e:  # ログインが切れた（yt_auth.py が止めた）
