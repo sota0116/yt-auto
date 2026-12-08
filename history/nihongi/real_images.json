@@ -1669,5 +1669,77 @@
   "源": "wikimedia_commons",
   "判定": "gemini",
   "判定理由": "語りの通り三好長慶を描いた肖像画そのものであるため。"
+ },
+ {
+  "日": "2026-12-09",
+  "回": "S182_r077",
+  "カット": "n04",
+  "題": "File:Edo 1844-1848 Map.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Edo_1844-1848_Map.jpg/1920px-Edo_1844-1848_Map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Edo_1844-1848_Map.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Edo_1844-1848_Map.jpg",
+  "源": "wikimedia_commons",
+  "判定": "gemini",
+  "判定理由": "江戸市中の武家地や町割りが分かる江戸時代の古地図で内容に合致。"
+ },
+ {
+  "日": "2026-12-09",
+  "回": "L116_w007",
+  "カット": "B03",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/3/30/H%C5%8Dj%C5%8D_Tokimune.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/H%C5%8Dj%C5%8D_Tokimune.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/3/30/H%C5%8Dj%C5%8D_Tokimune.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/3/30/H%C5%8Dj%C5%8D_Tokimune.jpg",
+  "源": "url",
+  "判定": "gemini",
+  "判定理由": "北条時宗の代表的な肖像画であり、語りに合致するため。"
+ },
+ {
+  "日": "2026-12-09",
+  "回": "L116_w007",
+  "カット": "B08",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Samurai_Takezaki_Suenaga_detail_M%C5%8Dko_Sh%C5%ABrai_Ekotoba.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Samurai_Takezaki_Suenaga_detail_M%C5%8Dko_Sh%C5%ABrai_Ekotoba.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Samurai_Takezaki_Suenaga_detail_M%C5%8Dko_Sh%C5%ABrai_Ekotoba.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Samurai_Takezaki_Suenaga_detail_M%C5%8Dko_Sh%C5%ABrai_Ekotoba.jpg",
+  "源": "url",
+  "判定": "gemini",
+  "判定理由": "『蒙古襲来絵詞』に描かれた武士の姿で語りと完全に合致するため。"
+ },
+ {
+  "日": "2026-12-09",
+  "回": "L116_w007",
+  "カット": "C07",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/7/73/Genko_Borui_at_Imazu-2.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Genko_Borui_at_Imazu-2.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/7/73/Genko_Borui_at_Imazu-2.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/7/73/Genko_Borui_at_Imazu-2.jpg",
+  "源": "url",
+  "判定": "gemini",
+  "判定理由": "今津に残る元寇防塁の石塁遺構を捉えており内容に合う。"
+ },
+ {
+  "日": "2026-12-09",
+  "回": "L116_w007",
+  "カット": "C12",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/1/1b/YuanEmperorAlbumKhubilaiPortrait.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/YuanEmperorAlbumKhubilaiPortrait.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/1/1b/YuanEmperorAlbumKhubilaiPortrait.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/1/1b/YuanEmperorAlbumKhubilaiPortrait.jpg",
+  "源": "url",
+  "判定": "gemini",
+  "判定理由": "語りの主語であるクビライの肖像画で文脈に合うため。"
+ },
+ {
+  "日": "2026-12-09",
+  "回": "L116_w007",
+  "カット": "D11",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/9/94/M%C5%8Dko_Sh%C5%ABrai_Ekotoba%2C_Scroll_2%2C_Detail_Boarding.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/M%C5%8Dko_Sh%C5%ABrai_Ekotoba%2C_Scroll_2%2C_Detail_Boarding.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/9/94/M%C5%8Dko_Sh%C5%ABrai_Ekotoba%2C_Scroll_2%2C_Detail_Boarding.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/9/94/M%C5%8Dko_Sh%C5%ABrai_Ekotoba%2C_Scroll_2%2C_Detail_Boarding.jpg",
+  "源": "url",
+  "判定": "gemini",
+  "判定理由": "季長が小舟から敵船へ乗り込む蒙古襲来絵詞の場面そのものであるため。"
  }
 ]
