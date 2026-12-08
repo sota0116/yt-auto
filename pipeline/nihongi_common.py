@@ -9,6 +9,7 @@ CDIR = os.path.join(ROOT, "channels", CH)
 HIST = os.path.join(ROOT, "history", CH)
 VDIR = os.path.join(CDIR, "videos")
 VENDOR = os.path.join(ROOT, "vendor", "youtube-video-maker", "scripts")
+SHORT_MIN_CHARS, SHORT_MAX_CHARS = 240, 300  # いちばん遅い回は約4.95字/秒（300字で約60.6秒＝声を速める救済の範囲内）。平均は6.4字/秒
 FIXED_END = "あなたなら、どこで歴史を変える？"  # 手順書 §3 の締めの一言の頭（ショートは「コメントで教えて。」、横動画は「コメントで教えてください。」）
 SHORT_STYLE = ("劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯と夕日の暖かい色。縦長で1枚の絵に1つの場面（コマ割り・上下2分割にしない・枠を付けない）。"
                "大事な物は画面の縦30〜65%・真ん中。絵の中に文字を入れない")
@@ -21,6 +22,10 @@ SHOWA = "昭和"
 SHOWA_CONDOLENCE = "戦争で亡くなられたすべての方に、哀悼の意を表します。"  # 昭和の戦争の回の概要欄に、毎回同じ文で入れる（§4 の10）
 SHOWA_STRONG = ("地獄", "全滅", "皆殺し", "惨殺")  # 昭和の回の題・帯・サムネに使わない言葉（§4 の9）
 SHOWA_WAR = ("戦争", "戦場", "空襲", "原爆", "特攻", "戦死", "開戦", "終戦", "敗戦", "海戦", "玉砕", "出征", "召集", "爆撃")
+
+
+def short_chars(script):
+    return sum(len(c.get("narration") or "") for c in script["cuts"])
 
 
 def showa_war(s, n):

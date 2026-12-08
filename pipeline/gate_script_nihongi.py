@@ -1,7 +1,7 @@
 # ④台本ゲート（アナザー日本紀・2026-10-29 新設。千年こよみ gate_script_spi.py と同じ形）
 #   python -X utf8 pipeline/gate_script_nihongi.py <作業フォルダ> [--ch nihongi]
 # ・結果は 作業フォルダ/gate_script.json。不合格の項目があれば終了コード1（write_script_nihongi.py --fix がこれを読んで直す）
-# ・形：動画スキルの check_script.py（--short／--long。NG 0件）＋手順書の数値（ショートは250〜330字・1文27字まで・hook 1行5字2行まで・帯の小さい字10字まで・
+# ・形：動画スキルの check_script.py（--short／--long。NG 0件）＋手順書の数値（ショートは手順書 §3 の字数・1文27字まで・hook 1行5字2行まで・帯の小さい字10字まで・
 #   最後の一言・動く絵2つ以上と見どころ・fiction なら world_rules・概要欄の作り話とAIの行・出どころ付きの facts。横動画は約3100字・95〜110カット前後・章ごとに動く絵）
 # ・直近の回：前のショートと同じずらし方でない／『へえ』の主役の史実が過去の回と同じでない／hook・帯の小さい字・題が過去の回と同じでない（手順書 §2・§10）
 # ・似すぎ：見本と history/nihongi/scripts/ の過去回と比べる（3文字の重なり 0.35 未満・同じ1文目なし）。横動画は元のショートとは比べない（企画が同じため）
@@ -19,7 +19,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gemini  # noqa: E402
 from gate_script import ask_json, items, S, trigram, cost, hook_result, note_only, BENEFIT_GATE, HOOK_PT  # noqa: E402
 from nihongi_common import ROOT, CH, CDIR, HIST, VENDOR, jload, kind_of_work, past_works, FIXED_END, AI_LINE, vendor_ok  # noqa: E402
-from nihongi_common import SHOWA, SHOWA_CONDOLENCE, SHOWA_STRONG, showa_war  # noqa: E402
+from nihongi_common import SHOWA, SHOWA_CONDOLENCE, SHOWA_STRONG, showa_war, SHORT_MIN_CHARS, SHORT_MAX_CHARS, short_chars  # noqa: E402
 from pick_neta_nihongi import same_fact  # noqa: E402
 
 CPS = 7.5  # ショートの読む速さ（字/秒。check_script.py と同じ）
@@ -65,7 +65,7 @@ def gate_form(work, s, n, kind):
     r = subprocess.run([sys.executable, "-X", "utf8", os.path.join(VENDOR, "check_script.py"), work, f"--{kind}"], capture_output=True, text=True, encoding="utf-8")
     ng += [l for l in r.stdout.splitlines() if l.startswith("NG")]
     note += [l[3:].strip() for l in r.stdout.splitlines() if l.startswith("注意:")]
-    chars = sum(len(c["narration"]) for c in cuts)
+    chars = short_chars(s)
     allc = s["all_cuts"]
     anim = [c["id"] for c in allc if c.get("anim")]
     end = [c["narration"] for c in cuts[-3:]]
@@ -90,8 +90,8 @@ def gate_form(work, s, n, kind):
             if any(k not in known for k in c["chars"]):
                 ng.append(f"NG: {c['id']} の chars に characters.json にも台本の characters にも無い id がある：{c['chars']}")
     if kind == "short":
-        if not 240 <= chars <= 345:
-            ng.append(f"NG: 字数 {chars} 字（250〜330字・30〜45秒。手順書 §3）")
+        if not SHORT_MIN_CHARS <= chars <= SHORT_MAX_CHARS:
+            ng.append(f"NG: 字数 {chars} 字（{SHORT_MIN_CHARS}〜{SHORT_MAX_CHARS}字。手順書 §3）")
         long_s = [x for c in cuts for x in re.split(r"(?<=[。！？])", c["narration"]) if len(x.strip()) > 30]
         if long_s:
             ng.append(f"NG: 1文が30字を超える文がある（27字まで）：{long_s[0][:34]}")

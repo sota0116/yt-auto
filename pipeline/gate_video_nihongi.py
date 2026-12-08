@@ -1,6 +1,6 @@
 # ⑨完成動画ゲート（アナザー日本紀・2026-10-29 新設）：出来上がった動画を、上げる前に機械と Claude で見る
 #   python -X utf8 pipeline/gate_video_nihongi.py <作業フォルダ> [--video short.mp4|long.mp4] [--motion-only]
-# ・形：ショートは 1080x1920・59.5秒以内（台本は30〜45秒が目安・手順書 §3）／横動画は 1920x1080・profile.json の min_sec（5分）〜15.5分。8分未満は注意だけ（2026-11-06・制作ルール v2.2）
+# ・形：ショートは 1080x1920・59.5秒以内（台本の字数は手順書 §3）／横動画は 1920x1080・profile.json の min_sec（5分）〜15.5分。8分未満は注意だけ（2026-11-06・制作ルール v2.2）
 # ・声の大きさ：−14 LUFS の ±1.5 以内（loudnorm2 で整えた後。ffmpeg の ebur128）
 # ・無音：ショートは2秒以上、横動画は3秒以上続く無音が無い（silencedetect −45dB）
 # ・動く絵：ショートは images/<id>.mp4 が2カット以上で、見どころ（peak）が動く絵（手順書 §3・動画スキル references/16）。
@@ -59,7 +59,7 @@ def main():
         if sec > 59.5:
             bad.append(f"長さ {sec:.1f}秒（ショートは59.5秒以内）")
         if sec < 25:
-            bad.append(f"長さ {sec:.1f}秒（短すぎる。台本は30〜45秒）")
+            bad.append(f"長さ {sec:.1f}秒（短すぎる。25秒以上）")
     else:
         if (w, h) != (1920, 1080):
             bad.append(f"大きさ {w}x{h}（横動画は 1920x1080）")

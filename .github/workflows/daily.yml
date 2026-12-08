@@ -140,6 +140,7 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ env.CLAUDE_PICK == 'sub' && secrets.CLAUDE_CODE_OAUTH_TOKEN_SUB || secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           CLAUDE_TOKEN_ALT: ${{ env.CLAUDE_PICK == 'sub' && secrets.CLAUDE_CODE_OAUTH_TOKEN || secrets.CLAUDE_CODE_OAUTH_TOKEN_SUB }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_FREE: ${{ secrets.GEMINI_API_KEY_FREE }}
           LOVART_ACCESS_KEY: ${{ secrets.LOVART_ACCESS_KEY }}
           LOVART_SECRET_KEY: ${{ secrets.LOVART_SECRET_KEY }}
         run: python -X utf8 pipeline/run_daily.py ${{ matrix.ch }} --slot "$SLOT" --count "${{ inputs.count || 'auto' }}"

@@ -16,7 +16,7 @@ import argparse, json, os, re, shutil, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from write_script import DOCS, doc, levelup, levelup_add, LEVELUP_ASK, HOOK_ASK, ARC_ASK, IMAGE_ASK, THUMB_TEXT_ASK, TTP_ASK, WEEKLY_DECISION_ASK, shiteki_ask  # noqa: E402
 from nihongi_common import (ROOT, CH, CDIR, HIST, VENDOR, jload, characters, kind_of_work, past_works, claude_env, vendor_ok,  # noqa: E402
-                            SHORT_STYLE, LONG_STYLE, AVOID, AI_LINE, FIXED_END, SHOWA, SHOWA_CONDOLENCE, showa_war)
+                            SHORT_STYLE, LONG_STYLE, AVOID, AI_LINE, FIXED_END, SHOWA, SHOWA_CONDOLENCE, showa_war, SHORT_MIN_CHARS, SHORT_MAX_CHARS)
 
 GOLDEN = {"short": os.path.join(CDIR, "golden", "script_short_S010.json"), "long": os.path.join(CDIR, "golden", "script_long_L002.json")}
 WEEKLY_DECISION = os.path.join(HIST, "weekly", "週次の決定_最新.md")
@@ -71,7 +71,7 @@ SHORT_FORM = f"""## script.json の形（ショート。見本は S010 の台本
   人物のセリフは、セリフだけのカットにして "voice": "<id>"（掛け合いは入れない）。
   実際の画像を1〜2カット：本当にあった物を見せるカット（古地図・屏風・浮世絵・古文書・城や寺の古写真）に "real": "<Wikimedia Commons を探す英語の語。例 Sekigahara folding screen／Edo 1844 map／Honnoji ukiyo-e>" を書く
   （WebSearch で見つけた画像の URL そのままでもよい）。image_en も書いておく（取れない時はその絵になる）。chars・anim・peak・voice・hook のカットには付けない。real_src はプログラムが書く。
-- 字数 250〜330字（声にして30〜45秒）。名乗らない・『この動画では』などのメタ文を書かない・『答えは最後に』のような中身の無い引っ張りを書かない。
+- 字数 {SHORT_MIN_CHARS}〜{SHORT_MAX_CHARS}字（完成動画は59.5秒以内。見本 S010 は310字でこの上限より長い。字数だけは見本でなくこの上限に合わせ、書いたあと必ず数える）。名乗らない・『この動画では』などのメタ文を書かない・『答えは最後に』のような中身の無い引っ張りを書かない。
   1文目（hook の次の声）：「もしも＜ずらしたルール＞たら、＜史実の誰・何＞はどうなったか。」か結果の言い切りのように、ずらしたルールと、何がひっくり返るかを1文に入れる（例「もしも江戸で白いご飯が禁止されたら、江戸わずらいはどうなったか。」）。
   ルールだけで終わる1文目（「もしも江戸で、白いご飯が禁止されたら。」）は、何が見られるかが分からないので不合格になる。オチの中身（数字・正体）は伏せてよい。
   構成：1秒目 hook → 1文目 → 場面を3つ前後（どの場面にも本当にあった出来事を1つ）→ オチ（ずらしたルールのせいで史実が少しだけひっくり返る）→ 最後のカットは一字一句 「{FIXED_END}コメントで教えて。」

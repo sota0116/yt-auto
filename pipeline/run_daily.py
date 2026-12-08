@@ -471,12 +471,15 @@ def wip_restore(ch, work, st):
     控えが無ければ None（同じネタで台本から作り直す）"""
     import shutil
     d = wip_dir(ch, work)
-    if not os.path.exists(os.path.join(d, "script.json")) or "gate_script" not in st.get("done", []):
+    length_pending = st.get("short_rewrite") and "gate_script" not in st.get("done", [])
+    if not os.path.exists(os.path.join(d, "script.json")) or ("gate_script" not in st.get("done", []) and not length_pending):
         return None
     for x in WIP:
         if os.path.exists(os.path.join(d, x)):
             os.makedirs(os.path.dirname(os.path.join(work, x)), exist_ok=True)
             shutil.copyfile(os.path.join(d, x), os.path.join(work, x))
+    if length_pending:
+        return st.copy()
     print(f"作業フォルダ {os.path.basename(work)} が消えていたので、history の控えから台本を戻しました。声から作り直し、絵と動く絵は Lovart から受け取り直します", flush=True)
     return {**st, "done": ["pick", "write", "gate_script"], "tries": 0,
             "restored": {"日時": now().isoformat(timespec="seconds"), "前の済み": st.get("done", [])}}
@@ -583,7 +586,68 @@ def swap_bad_frames(work, fixes):
     return out
 
 
+class RewriteShort(Exception):
+    """完成動画の尺超過から、同じ回の台本ゲートへ戻る。"""
+
+
+def queue_short_rewrite(ch, work, st, sp, seconds, script):
+    from nihongi_common import SHORT_MIN_CHARS, SHORT_MAX_CHARS, short_chars
+
+    chars = short_chars(script)
+    target = max(SHORT_MIN_CHARS, min(SHORT_MAX_CHARS, int(chars * 55 / seconds)))
+    st["short_rewrite"] = {
+        "target": target,
+        "reason": (f"完成動画は{seconds:.1f}秒で上限59.5秒より{seconds - 59.5:.1f}秒長い。"
+                   f"通常の声の速さで今の{chars}字から{max(0, chars - target)}字削り、最大{target}字にする。"
+                   "冒頭の問い・史実と作り話の区別・結末と締めは残し、中盤の重複や説明を縮める。"),
+    }
+    st["done"] = ["pick"]
+    for key in ("tempo_fast", "busy", "images_back", "video_lost", "video_redo",
+                "video_redo_ids", "video_redo_sent", "video_swapped", "build_gap"):
+        st.pop(key, None)
+    wip_save(ch, work)
+    jsave(sp, st)
+    print(f"■ 台本から組み直す（1回だけ）：{st['short_rewrite']['reason']}", flush=True)
+    raise RewriteShort
+
+
+def rewrite_short(ch, work, st, writer):
+    import shutil
+    from nihongi_common import SHORT_MAX_CHARS, short_chars
+
+    # 同じカット番号でも、古い声・字幕・絵・完成動画は使い回さない。
+    for name in os.listdir(work):
+        if name in ("neta.json", "script.json") or name.endswith(".log"):
+            continue
+        path = os.path.join(work, name)
+        if os.path.isdir(path):
+            shutil.rmtree(path)
+        else:
+            os.remove(path)
+    for name in ("images/_lovart.json", "images/_motion.json", "facts.json"):
+        path = os.path.join(wip_dir(ch, work), name)
+        if os.path.exists(path):
+            os.remove(path)
+    retry = st["short_rewrite"]
+    jsave(os.path.join(work, "gate_script.json"),
+          {"完成動画の尺": {"合格": False, "直す所": retry["reason"]}})
+    run(work, "write", [writer, work, "--ch", ch, "--fix"], ch, ok=(0, 1))
+    script_path = os.path.join(work, "script.json")
+    script = jload(script_path, {})
+    # 字数の線は台本ゲートと同じ上限（書き手は数字をぴったりには守れないので、target は書き手への頼みだけにして、止めるのは上限を超えた時）
+    if not script.get("cuts") or short_chars(script) > max(retry["target"], SHORT_MAX_CHARS):
+        st["short_rewrite_failed"] = True
+        raise Stop(f"尺の書き直しで台本が{SHORT_MAX_CHARS}字以内になりませんでした")
+
+
 def make_one(ch, st, upload, kind=None):
+    try:
+        return _make_one(ch, st, upload, kind)
+    except RewriteShort:
+        return _make_one(ch, jload(status_path(ch, kind), {}), upload, kind, continuing=True)
+
+
+def _make_one(ch, st, upload, kind, continuing=False):
     """1本作る。st は status.json の中身（続きから始める時は work と done が入っている）。kind＝種類（kinds のあるチャンネルだけ）"""
     sp = status_path(ch, kind)
     KIND = kind  # boost() の引数 kind（images／motion）と区別するため
@@ -597,9 +661,11 @@ def make_one(ch, st, upload, kind=None):
         st = {"work": work, "done": ["pick"], "started": now().isoformat(timespec="seconds"), "tries": 0}
         jsave(sp, st)
     work = st["work"]
-    if not os.path.isdir(work) and "upload" not in st.get("done", []) and wip_restore(ch, work, st):
-        st = wip_restore(ch, work, st)
-        jsave(sp, st)
+    if not os.path.isdir(work) and "upload" not in st.get("done", []):
+        restored = wip_restore(ch, work, st)
+        if restored:
+            st = restored
+            jsave(sp, st)
     if not os.path.isdir(work) and "upload" not in st.get("done", []):
         # 作業フォルダが消えた（引き継ぎの保存が落ちた・古い保存がキャッシュの10GBの枠から押し出された。2026-10-30 psy 005 で、絵162枚を作った後に起きた）。
         # 同じネタで台本からやり直す（redo）。ネタの id は、フォルダ名（番号_id の英数字）とネタ帳.json の id を合わせて探す
@@ -615,7 +681,8 @@ def make_one(ch, st, upload, kind=None):
         st = redo(ch, work, st)
         jsave(sp, st)
     apply_fixes(ch, work, st)
-    st["tries"] = st.get("tries", 0) + 1
+    if not continuing:
+        st["tries"] = st.get("tries", 0) + 1
     st["code"] = code_ver()
     print(f"■ {ch}{'/' + kind if kind else ''}：{os.path.basename(work)}（{st['tries']}回目・済み {st['done']}）", flush=True)
 
@@ -637,6 +704,19 @@ def make_one(ch, st, upload, kind=None):
     def write_and_gate():
         w_py, g_py = T("write", "write_script.py"), T("gate_script", "gate_script.py")
         n_fix = int(profile(ch).get("gate_rewrites") or 2)  # 書き直しの回数（profile.json。無ければ2回。心理学chは 2026-10-29 から4回）
+        if st.get("short_rewrite"):
+            if st.get("short_rewrite_failed"):
+                raise Stop("尺の書き直しで台本が指定の字数に収まりませんでした")
+            n_fix = 0  # 短くした台本も通常のゲートにかける
+            if "write" not in st["done"] or not os.path.exists(os.path.join(work, "script.json")):
+                try:
+                    rewrite_short(ch, work, st, w_py)
+                finally:
+                    wip_save(ch, work)
+                    jsave(sp, st)
+                if "write" not in st["done"]:
+                    st["done"].append("write")
+                jsave(sp, st)
         best = -1
         for i in range(1 + n_fix):  # 1回目＋書き直し
             # 続きから再開した時、done に write があっても script.json が無ければ書き直す（2026-11-04。無いまま進むと
@@ -916,6 +996,12 @@ def make_one(ch, st, upload, kind=None):
                 continue
             g0 = jload(os.path.join(work, "_gate_video.json"), {})
             sec0, bad0 = g0.get("長さ秒") or 0, g0.get("不合格") or []
+            if ch == "nihongi" and KIND == "short" and sec0 > 66 and not st.get("short_rewrite"):
+                sc2 = jload(os.path.join(work, "script.json"), {})
+                if sc2.get("format") == "short":
+                    queue_short_rewrite(ch, work, st, sp, sec0, sc2)
+            if ch == "nihongi" and KIND == "short" and sec0 > 66 and st.get("short_rewrite"):
+                raise Stop(f"gate_video で止まりました（台本を短くした後も {sec0}秒。ショートは59.5秒以内）")
             if (not st.get("tempo_fast") and 59.5 < sec0 <= 66 and bad0 and all(b.startswith("長さ") for b in bad0)
                     and jload(os.path.join(work, "script.json"), {}).get("format") == "short"):
                 # ショートが60秒の枠をわずかに超えた時は、声の速さを上げて組み直す（1回だけ。2026-11-19 nihongi S126 が60.6秒で止まり続けた）

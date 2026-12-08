@@ -65,6 +65,50 @@ def last_made(rows_made, kind):
     return max(xs) if xs else ""
 
 
+def made_rows(vdir, prod, plan):
+    """作った回・作る予定の回・作り途中の回の一覧（作った順）。同じ回は pub_plan → 作り途中 → produced の順に重ねる（produced には kind・年・小物が無いので、plan の物を消さない）"""
+    wip = {}
+    for base in (vdir,):
+        for d in sorted(os.listdir(base)) if os.path.isdir(base) else []:
+            x = jload(os.path.join(base, d, "neta.json"), None)
+            if x:
+                wip[d] = x
+    by = {}
+    for w, v in plan.items():
+        by[w] = {**v, "work": w}
+    for w, x in wip.items():
+        by[w] = {**by.get(w, {}), **x, "work": w}
+    for x in prod:
+        if isinstance(x, dict):
+            by[x.get("work")] = {**by.get(x.get("work"), {}), **{k: v for k, v in x.items() if v is not None}}
+    return sorted(by.values(), key=lambda m: (m.get("made") or "", m.get("work") or ""))
+
+
+def free_rows(kind, book=None, made=None):
+    """選べる行（ネタ帳の kind の行から、hold・使用済み・手で作った回と同じ小物を除いた物）と、除いた理由。
+    pick_neta_okinu.py の選び方と、research.py の補充・neta_watch.py の見張りが、この1つの条件を使う"""
+    cdir = os.path.join(ROOT, "channels", CH)
+    book = book if book is not None else jload(os.path.join(cdir, "ネタ帳.json"), {})
+    if made is None:
+        made = made_rows(os.path.join(cdir, "videos"), jload(hpath("produced.json"), []), jload(hpath("pub_plan.json"), {}))
+    used_ids = {m.get("neta_id") or m.get("id") for m in made}
+    used_ids |= {r["id"] for r in book.get("rows", []) if r.get("used_by")}
+    hand_items = " ".join(book.get("手で作った回", {}).values())
+    rows, skipped = [], {}
+    for r in book.get("rows", []):
+        if r.get("kind") != kind:
+            continue
+        if r.get("hold"):
+            skipped[r["id"]] = "hold"
+        elif r["id"] in used_ids:
+            skipped[r["id"]] = "使用済み"
+        elif r["小物"] in hand_items:
+            skipped[r["id"]] = "手で作った回と同じ小物"
+        else:
+            rows.append(r)
+    return rows, skipped
+
+
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("ch", choices=[CH])
@@ -79,21 +123,7 @@ def main():
     prod, plan = jload(hpath("produced.json"), []), jload(hpath("pub_plan.json"), {})
     vdir = os.path.join(cdir, "videos")
     names = names_seen(vdir)
-    wip = {}
-    for base in (vdir,):
-        for d in sorted(os.listdir(base)) if os.path.isdir(base) else []:
-            x = jload(os.path.join(base, d, "neta.json"), None)
-            if x:
-                wip[d] = x
-    by = {}  # 同じ回は pub_plan → 作り途中 → produced の順に重ねる（produced には kind・年・小物が無いので、plan の物を消さない）
-    for w, v in plan.items():
-        by[w] = {**v, "work": w}
-    for w, x in wip.items():
-        by[w] = {**by.get(w, {}), **x, "work": w}
-    for x in prod:
-        if isinstance(x, dict):
-            by[x.get("work")] = {**by.get(x.get("work"), {}), **{k: v for k, v in x.items() if v is not None}}
-    made = sorted(by.values(), key=lambda m: (m.get("made") or "", m.get("work") or ""))
+    made = made_rows(vdir, prod, plan)
 
     kind = a.kind
     if not kind:
@@ -126,23 +156,9 @@ def main():
                 "主人公": ln.get("主人公") or "sawako", "num": n, "made": today.isoformat()}
         why = f"長尺 {os.path.basename(lw)} の小物「{item}」の場面を切り出す（まだ切り出していない）"
     else:
-        used_ids = {m.get("neta_id") or m.get("id") for m in made}
-        used_ids |= {r["id"] for r in book.get("rows", []) if r.get("used_by")}
-        hand_items = " ".join(book.get("手で作った回", {}).values())
         recent = [m for m in made if m.get("kind") == kind][-4:]
         last = recent[-1] if recent else {}
-        rows, skipped = [], {}
-        for r in book.get("rows", []):
-            if r.get("kind") != kind:
-                continue
-            if r.get("hold"):
-                skipped[r["id"]] = "hold"
-            elif r["id"] in used_ids:
-                skipped[r["id"]] = "使用済み"
-            elif r["小物"] in hand_items:
-                skipped[r["id"]] = "手で作った回と同じ小物"
-            else:
-                rows.append(r)
+        rows, skipped = free_rows(kind, book, made)
         if not rows:
             # ネタ切れは「待ち」（終了コード 76。pick_neta.py と同じ。2026-11-17）
             print(f"【ネタ切れ】okinu：ネタ帳に、まだ作っていない {kind} の行がありません（ネタ帳.json に行を足す）", file=sys.stderr)

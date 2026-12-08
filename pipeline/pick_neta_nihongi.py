@@ -117,13 +117,24 @@ def next_no(prefix):
     return (max(nums) if nums else 100) + 1
 
 
+def used_ids():
+    """作業フォルダの neta.json と produced.json に入っている行の id（使っている行）"""
+    wip_ids = {jload(os.path.join(VDIR, d, "neta.json"), {}).get("id") for d in (os.listdir(VDIR) if os.path.isdir(VDIR) else [])}
+    prod_ids = {p.get("neta_id") for p in jload(os.path.join(HIST, "produced.json"), [])}
+    return wip_ids | prod_ids
+
+
+def short_unused():
+    """ショートの使っていない行：(全部の行, 使っていない行)。pick_short と、見張り count_free() が同じ条件を使う（2026-12-08）"""
+    rows = [r for r in book().get("rows", []) + refill_rows()]
+    used = used_ids()
+    return rows, [r for r in rows if r["id"] not in used]
+
+
 def pick_short(today):
     past = past_works()
     shorts = [x for x in past if x["kind"] == "short"]
-    rows = [r for r in book().get("rows", []) + refill_rows()]
-    wip_ids = {jload(os.path.join(VDIR, d, "neta.json"), {}).get("id") for d in (os.listdir(VDIR) if os.path.isdir(VDIR) else [])}
-    prod_ids = {p.get("neta_id") for p in jload(os.path.join(HIST, "produced.json"), [])}
-    unused = [r for r in rows if r["id"] not in wip_ids | prod_ids]
+    rows, unused = short_unused()
     last = shorts[-1] if shorts else {}
     # 主力のずらし方で、前のショートと違う行が切れていたら、その行を多めに補充する（2026-11-07）
     need = [m for m in MAIN if m != last.get("distort") and not any(m in (r.get("distort") or "") for r in unused)]
@@ -205,15 +216,20 @@ def refill_long(rows, past, n=6):
     return new
 
 
-def pick_long_if(past):
-    """『分かれ道』の横動画（2026-11-12 手順書 v2.7 §7。昭和は直近4本に1本まで）。使っていない行を上から順に。無ければ None"""
+def long_if_free(past):
+    """『分かれ道』の行：(全部の行, 使っていない行, 今回選べる行)。pick_long_if と、見張り count_free() が同じ条件を使う（2026-12-08）"""
     rows = long_rows_all()
-    wip_ids = {jload(os.path.join(VDIR, d, "neta.json"), {}).get("id") for d in (os.listdir(VDIR) if os.path.isdir(VDIR) else [])}
-    prod_ids = {p.get("neta_id") for p in jload(os.path.join(HIST, "produced.json"), [])}
-    unused = [r for r in rows if r["id"] not in wip_ids | prod_ids]
+    used = used_ids()
+    unused = [r for r in rows if r["id"] not in used]
     # 昭和の『分かれ道』は横動画の直近4本に1本まで（2026-11-12 手順書 v2.7 §7）：直近3本に昭和があれば、昭和の行は今回は選ばない
     showa_recent = any(x.get("era") == SHOWA for x in [x for x in past if x["kind"] == "long"][-(SHOWA_EVERY - 1):])
     ok = [r for r in unused if not (showa_recent and r.get("era") == SHOWA)]
+    return rows, unused, ok, showa_recent
+
+
+def pick_long_if(past):
+    """『分かれ道』の横動画（2026-11-12 手順書 v2.7 §7。昭和は直近4本に1本まで）。使っていない行を上から順に。無ければ None"""
+    rows, unused, ok, showa_recent = long_if_free(past)
     if len(ok) <= LONG_REFILL_AT:
         new = refill_long(rows, past)
         unused += new
@@ -229,14 +245,18 @@ def pick_long_if(past):
     return row, f"L{next_no('L')}", f"『分かれ道』の横動画（検索される『もしも』。直近2本の横動画が両方『分かれ道』でない時に選ぶ。検索語：{r.get('検索語')}）"
 
 
+def row_free(past):
+    """ショート用に作ったネタの行で、横動画にできる行：(全部の行, 使っていなくて史実が過去の回と重ならない行)。pick_long_from_row と見張り count_free() が使う"""
+    rows = book().get("rows", []) + refill_rows()
+    used = used_ids()
+    return rows, [r for r in rows if r.get("id") not in used and r.get("企画") and r.get("distort")
+                  and not any(same_fact(r.get("fact_main"), f) for f in used_facts(past))]
+
+
 def pick_long_from_row(past):
     """ショート用に作ったネタの行から横動画を作る（2026-11-22 本人「ショートは廃止でいい」。ショートを作らなくなったので、ネタ帳の rows・ネタ補充.json の
     使っていない行を横動画にも使う）。『食の時代ワープ』（本人「これはやろう」）→ 主力のずらし方 → ほかの順。『へえ』の主役の史実が過去の回と同じ行は選ばない。無ければ None"""
-    rows = book().get("rows", []) + refill_rows()
-    wip_ids = {jload(os.path.join(VDIR, d, "neta.json"), {}).get("id") for d in (os.listdir(VDIR) if os.path.isdir(VDIR) else [])}
-    prod_ids = {p.get("neta_id") for p in jload(os.path.join(HIST, "produced.json"), [])}
-    unused = [r for r in rows if r.get("id") not in wip_ids | prod_ids and r.get("企画") and r.get("distort")
-              and not any(same_fact(r.get("fact_main"), f) for f in used_facts(past))]
+    rows, unused = row_free(past)
     if not unused:
         log("横動画にできるショート用のネタの行がありません（使っていない行が無い）")
         return None
@@ -266,17 +286,20 @@ def pick_long():
     sys.exit(76)
 
 
-def pick_long_from_short():
-    book_ = book()
-    past = past_works()
-    long_done = set(book_.get("long_done_from", [])) | {x.get("from_short") for x in past if x["kind"] == "long" and x.get("from_short")}
-    up = ustore.load(CH)
+def short_cands(past):
+    """横動画の元にできる、上げたショートで、まだ横動画にしていない物：(候補, 上げた回の記録)。pick_long_from_short と見張り count_free() が使う"""
+    long_done = set(book().get("long_done_from", [])) | {x.get("from_short") for x in past if x["kind"] == "long" and x.get("from_short")}
     ent = {}
-    for e in up:
+    for e in ustore.load(CH):
         m = re.match(r"S(\d+)", e.get("work") or "")
         if m and ustore.kind_of(e) == "short" and not e.get("retired") and not e.get("missing"):
             ent["S" + m.group(1)] = e
-    cands = [x for x in past if x["kind"] == "short" and x["no"] not in long_done and x["no"] in ent]
+    return [x for x in past if x["kind"] == "short" and x["no"] not in long_done and x["no"] in ent], ent
+
+
+def pick_long_from_short():
+    past = past_works()
+    cands, ent = short_cands(past)
     if not cands:
         log("横動画の元にできるショートがまだありません（上げたショートで、まだ横動画にしていない物が無い）")
         return None
@@ -291,6 +314,19 @@ def pick_long_from_short():
            "note": "元のショートのずらしたルールをそのまま使い、ショートで言えなかった史実を章ごとに足す（制作ルール §7）"}
     why = f"まだ横動画にしていないショートのうち、再生が多い順（{s['no']}：{e.get('views_now')}回）"
     return row, no, why
+
+
+def count_free():
+    """選べる行の数（見張り neta_watch.py が呼ぶ。何も書かず、claude も呼ばない）。選ぶ関数と同じ条件を使う：
+    短＝ショートの使っていない行（pick_short の unused。ずらし方・史実の重なりでの除外は選ぶ時だけ）
+    横＝『分かれ道』の今回選べる行 ＋ 横動画の元にできる上げたショート ＋ ショート用のネタの行（横動画にできる行。短と同じ行を使うので、短と取り合う）"""
+    past = past_works()
+    short = len(short_unused()[1])
+    wakare = len(long_if_free(past)[2])
+    from_short = len(short_cands(past)[0])
+    from_row = len(row_free(past)[1])
+    return {"short": short, "long": wakare + from_short + from_row,
+            "detail": {"分かれ道": wakare, "上げたショートから": from_short, "ネタの行から": from_row}}
 
 
 def main():

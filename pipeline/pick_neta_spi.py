@@ -99,13 +99,9 @@ def window(row, earliest):
     return earliest, earliest + dt.timedelta(days=HORIZON), []  # B
 
 
-def main():
-    a = argparse.ArgumentParser()
-    a.add_argument("ch", choices=[CH])
-    a.add_argument("--dry", action="store_true")
-    a.add_argument("--today", help="試し用：今日の日付を替える（YYYY-MM-DD）")
-    a = a.parse_args()
-    today = dt.date.fromisoformat(a.today) if a.today else K.today()
+def select(today):
+    """選べる行（cands）と、選ばなかった行の理由（skipped）。main() と、見張り count_free() が同じ条件を使う（2026-12-08。中身は main() から動かしただけ）。
+    あとで main() が使う物（作った順・後回しの型・予定表など）も一緒に返す"""
     cdir = os.path.join(ROOT, "channels", CH)
     book = jload(os.path.join(cdir, "ネタ帳.json"), {})
     prod = jload(hpath("produced.json"), [])
@@ -183,6 +179,25 @@ def main():
         frame = next((f for f in frs if f != prev_fr), frs[0])
         cands.append({"row": r, "pub": free[0], "window": [max(ws, earliest).isoformat(), we.isoformat()], "focus": focus, "frame": frame,
                       "late": we, "free_n": len(free)})
+    return {"book": book, "prod": prod, "up": up, "plan": plan, "hold": hold, "vdir": vdir, "wdirs": wdirs, "recent": recent,
+            "last_type": last_type, "cands": cands, "skipped": skipped}
+
+
+def count_free(today=None):
+    """選べる行の数（見張り neta_watch.py が呼ぶ。何も書かない）。週1本（水曜）の枠に入る行だけ数える"""
+    return len(select(today or K.today())["cands"])
+
+
+def main():
+    a = argparse.ArgumentParser()
+    a.add_argument("ch", choices=[CH])
+    a.add_argument("--dry", action="store_true")
+    a.add_argument("--today", help="試し用：今日の日付を替える（YYYY-MM-DD）")
+    a = a.parse_args()
+    today = dt.date.fromisoformat(a.today) if a.today else K.today()
+    S = select(today)
+    book, prod, up, plan, hold, vdir, wdirs, recent, last_type, cands, skipped = (S[k] for k in (
+        "book", "prod", "up", "plan", "hold", "vdir", "wdirs", "recent", "last_type", "cands", "skipped"))
     if not cands:
         print(json.dumps({"選ばなかった行": skipped}, ensure_ascii=False, indent=1))
         # ネタ切れは「待ち」（終了コード 76。pick_neta.py と同じ。2026-11-17）

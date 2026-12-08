@@ -7,6 +7,7 @@
 # ・PAUSED の間も動かす（読むだけなので）
 # ・2026-11-17 から、伸びた回を1チャンネル1日2本まで Gemini（無料キー secrets.GEMINI_API_KEY_FREE）に見せ、骨格を history/<ch>/competitors/見た/ に置く（research.py の watch）。鍵が無ければ飛ばす
 # ・調べたあと、仕事ch の毎日の学び（learn_job.py。history/job/学び.md）も書く（2026-10-28 本人「毎日レベル上げてね」）
+# ・2026-12-08 から、最後に nihongi・okinu・spi のネタ帳の「選べる行」を数え（neta_watch.py）、目安を切ったチャンネルだけ Issue「【ネタが少ない】<ch>」で知らせる。okinu は長尺の候補も足す（research.py）
 name: research
 on:
   schedule:
@@ -91,6 +92,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python -X utf8 pipeline/refill_job_neta.py
+      - name: ネタ帳の残りを数えて、少なければ知らせる（nihongi・okinu・spi。neta_watch.py。2026-12-08）
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -X utf8 pipeline/neta_watch.py
       - name: 記録を commit する（ぶつかったら最新を取り込んで5回まで）
         if: always()
         run: |
