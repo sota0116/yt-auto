@@ -1741,5 +1741,17 @@
   "源": "url",
   "判定": "gemini",
   "判定理由": "季長が小舟から敵船へ乗り込む蒙古襲来絵詞の場面そのものであるため。"
+ },
+ {
+  "日": "2026-12-09",
+  "回": "S183_n008",
+  "カット": "n03",
+  "題": "File:Naito Shijuku, Yotsuya LACMA M.2007.152.55.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Naito_Shijuku%2C_Yotsuya_LACMA_M.2007.152.55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Naito_Shijuku,_Yotsuya_LACMA_M.2007.152.55.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Naito_Shijuku,_Yotsuya_LACMA_M.2007.152.55.jpg",
+  "源": "wikimedia_commons",
+  "判定": "gemini",
+  "判定理由": "内藤新宿を描いた名所江戸百景で、江戸と村の往来の文脈に合致します。"
  }
 ]
