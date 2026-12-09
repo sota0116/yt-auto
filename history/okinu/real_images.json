@@ -334,5 +334,17 @@
   "源": "wikimedia_commons",
   "判定": "gemini",
   "判定理由": "年越しそばの実物料理がはっきりと写っているため。"
+ },
+ {
+  "日": "2026-12-10",
+  "回": "S180_日が暮れてから行くとお金",
+  "カット": "C09",
+  "題": "File:Sumida gawa no tsuki LCCN2009615468.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Sumida_gawa_no_tsuki_LCCN2009615468.jpg/1920px-Sumida_gawa_no_tsuki_LCCN2009615468.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Sumida_gawa_no_tsuki_LCCN2009615468.jpg",
+  "検索語": "Hiroshige night river moon bridge ukiyo-e",
+  "源": "wikimedia_commons",
+  "判定": "gemini",
+  "判定理由": "広重が描いた夜の水辺と満月、橋の浮世絵で語りと完全に合致。"
  }
 ]
