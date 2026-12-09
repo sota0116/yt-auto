@@ -1683,6 +1683,17 @@
    ],
    "取った日": "2026-12-05",
    "再生（公開ページ）": 1581
+  },
+  "d7": {
+   "views": 307,
+   "averageViewPercentage": 130.07,
+   "averageViewDuration": 76,
+   "subscribersGained": 0,
+   "直す所": [
+    "11%あたりで急に落ちる（9%）→ その章を後ろに回し、クイズか山場を手前に置く"
+   ],
+   "取った日": "2026-12-10",
+   "再生（公開ページ）": 1583
   }
  },
  "S152_r036": {
@@ -1698,6 +1709,17 @@
    ],
    "取った日": "2026-12-05",
    "再生（公開ページ）": 1025
+  },
+  "d7": {
+   "views": 420,
+   "averageViewPercentage": 87.87,
+   "averageViewDuration": 50,
+   "subscribersGained": 1,
+   "直す所": [
+    "11%あたりで急に落ちる（9%）→ その章を後ろに回し、クイズか山場を手前に置く"
+   ],
+   "取った日": "2026-12-10",
+   "再生（公開ページ）": 1036
   }
  },
  "S153_r035": {
@@ -1713,6 +1735,17 @@
    ],
    "取った日": "2026-12-05",
    "再生（公開ページ）": 1001
+  },
+  "d7": {
+   "views": 1000,
+   "averageViewPercentage": 98.65,
+   "averageViewDuration": 47,
+   "subscribersGained": 0,
+   "直す所": [
+    "14%あたりで急に落ちる（14%）→ その章を後ろに回し、クイズか山場を手前に置く"
+   ],
+   "取った日": "2026-12-10",
+   "再生（公開ページ）": 1000
   }
  },
  "S155_r045": {
@@ -1840,15 +1873,49 @@
  },
  "S163_n028": {
   "type": null,
-  "video_id": "DUQdhDpN4Jg"
+  "video_id": "DUQdhDpN4Jg",
+  "h72": {
+   "views": 47,
+   "averageViewPercentage": 364.84,
+   "averageViewDuration": 200,
+   "subscribersGained": 0,
+   "直す所": [
+    "11%あたりで急に落ちる（11%）→ その章を後ろに回し、クイズか山場を手前に置く"
+   ],
+   "取った日": "2026-12-10",
+   "再生（公開ページ）": 1338
+  }
  },
  "S164_r062": {
   "type": null,
-  "video_id": "_4kJAJqYCTM"
+  "video_id": "_4kJAJqYCTM",
+  "h72": {
+   "views": 95,
+   "averageViewPercentage": 383.19,
+   "averageViewDuration": 210,
+   "subscribersGained": 0,
+   "直す所": [
+    "17%あたりで急に落ちる（14%）→ その章を後ろに回し、クイズか山場を手前に置く"
+   ],
+   "取った日": "2026-12-10",
+   "再生（公開ページ）": 1127
+  }
  },
  "L113_w003": {
   "type": null,
-  "video_id": "wVLs5vsys9M"
+  "video_id": "wVLs5vsys9M",
+  "h72": {
+   "views": 21,
+   "averageViewPercentage": 25.61,
+   "averageViewDuration": 117,
+   "subscribersGained": 0,
+   "直す所": [
+    "最初の30秒で30%以上が離脱 → つかみの型を変える（ネタ帳の次の3本で別の型のつかみ）",
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る"
+   ],
+   "取った日": "2026-12-10",
+   "再生（公開ページ）": 52
+  }
  },
  "S160_n013": {
   "type": null,
@@ -1873,5 +1940,17 @@
  "S173_r011": {
   "type": null,
   "video_id": "nFwNLjlFa7I"
+ },
+ "S161_r056": {
+  "type": null,
+  "video_id": "W4K2TjM3uSM"
+ },
+ "S175_r037": {
+  "type": null,
+  "video_id": "4A23y4WQtaM"
+ },
+ "S176_r061": {
+  "type": null,
+  "video_id": "njgZyjcvHKI"
  }
 }

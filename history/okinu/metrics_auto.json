@@ -1683,6 +1683,15 @@
    "直す所": [],
    "取った日": "2026-12-05",
    "再生（公開ページ）": 381
+  },
+  "d7": {
+   "views": 371,
+   "averageViewPercentage": 109.05,
+   "averageViewDuration": 47,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-10",
+   "再生（公開ページ）": 394
   }
  },
  "S144_神社の帰りにやるとお金が": {
@@ -1696,6 +1705,15 @@
    "直す所": [],
    "取った日": "2026-12-05",
    "再生（公開ページ）": 1006
+  },
+  "d7": {
+   "views": 848,
+   "averageViewPercentage": 127.36000000000001,
+   "averageViewDuration": 63,
+   "subscribersGained": 1,
+   "直す所": [],
+   "取った日": "2026-12-10",
+   "再生（公開ページ）": 1011
   }
  },
  "S155_玄関で使い続けるとお金が": {
@@ -1714,6 +1732,15 @@
    ],
    "取った日": "2026-12-05",
    "再生（公開ページ）": 223
+  },
+  "d7": {
+   "views": 225,
+   "averageViewPercentage": 114.06,
+   "averageViewDuration": 49,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-10",
+   "再生（公開ページ）": 225
   }
  },
  "S145_神棚の造花の榊": {
@@ -1805,15 +1832,50 @@
  },
  "S148_ひびの入った仏壇のおりん": {
   "type": null,
-  "video_id": "edB-b_YRnys"
+  "video_id": "edB-b_YRnys",
+  "h72": {
+   "views": 277,
+   "averageViewPercentage": 62.72,
+   "averageViewDuration": 25,
+   "subscribersGained": 1,
+   "直す所": [
+    "最初の30秒で30%以上が離脱 → つかみの型を変える（ネタ帳の次の3本で別の型のつかみ）",
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る"
+   ],
+   "取った日": "2026-12-10",
+   "再生（公開ページ）": 1335
+  }
  },
  "S149_家の中でほこりをためると": {
   "type": null,
-  "video_id": "04NhtBGLorA"
+  "video_id": "04NhtBGLorA",
+  "h72": {
+   "views": 430,
+   "averageViewPercentage": 113.91,
+   "averageViewDuration": 58,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-10",
+   "再生（公開ページ）": 1016
+  }
  },
  "S159_鏡台で使い続けるとお金が": {
   "type": null,
-  "video_id": "h8dX6QPRZF4"
+  "video_id": "h8dX6QPRZF4",
+  "h72": {
+   "views": 51,
+   "averageViewPercentage": 65.59,
+   "averageViewDuration": 28,
+   "subscribersGained": 0,
+   "直す所": [
+    "最初の30秒で30%以上が離脱 → つかみの型を変える（ネタ帳の次の3本で別の型のつかみ）",
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る",
+    "13%あたりで急に落ちる（12%）→ その章を後ろに回し、クイズか山場を手前に置く",
+    "最後の2割で多く離脱 → 締めを短くする（振り返りを1文に）"
+   ],
+   "取った日": "2026-12-10",
+   "再生（公開ページ）": 110
+  }
  },
  "S150_家に置いておくとお金が逃": {
   "type": null,
@@ -1838,5 +1900,17 @@
  "S171_引き出しで使い続けるとお": {
   "type": null,
   "video_id": "DxtMLv8lW4M"
+ },
+ "S162_口にするとお金が逃げる口": {
+  "type": null,
+  "video_id": "UeC_Xyj8OTg"
+ },
+ "S172_文房具入れに取っておくと": {
+  "type": null,
+  "video_id": "JUW-bgCH2Bo"
+ },
+ "S173_本棚に並べたままにすると": {
+  "type": null,
+  "video_id": "B3Cv9srgvEE"
  }
 }
