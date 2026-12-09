@@ -1753,5 +1753,17 @@
   "源": "wikimedia_commons",
   "判定": "gemini",
   "判定理由": "内藤新宿を描いた名所江戸百景で、江戸と村の往来の文脈に合致します。"
+ },
+ {
+  "日": "2026-12-10",
+  "回": "S184_r084",
+  "カット": "n02",
+  "題": "File:Nihonbashi akebono no zu LCCN2008660319.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Nihonbashi_akebono_no_zu_LCCN2008660319.jpg/1920px-Nihonbashi_akebono_no_zu_LCCN2008660319.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Nihonbashi_akebono_no_zu_LCCN2008660319.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Nihonbashi_akebono_no_zu_LCCN2008660319.jpg",
+  "源": "wikimedia_commons",
+  "判定": "gemini",
+  "判定理由": "江戸の日本橋を行き交う町人らを描いた浮世絵で内容に合う。"
  }
 ]
