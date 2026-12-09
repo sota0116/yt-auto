@@ -5,7 +5,7 @@
 # ・「伸びている」＝8分以上・公開30日以内で、そのチャンネルのふだんの再生（最近の回の真ん中の値）の2倍以上。
 #   ふだんの再生が分からない検索の回は、再生が登録者の数以上。並びは1日あたりの再生の多い順。前の日の記録があれば24時間の増えも出す
 # ・集めた物は history\<ch>\competitors\<日付>.json（題・数字・概要欄の頭とチャプターの行）。サムネは _research\（公開しない）に置き、Claude が見るだけ
-# ・検索の上位に3日出たチャンネルは、次の日から見るチャンネルに足す（history\<ch>\competitors\auto_channels.json）
+# ・検索の上位に3日出たチャンネル（登録者100以上）は、次の日から見るチャンネルに足す（history\<ch>\competitors\auto_channels.json）
 # ・まとめは Claude（claude -p）。鍵は渡さない（write_script.py と同じ分け方）。書くのは history\<ch>\competitors\競合メモ.md と、その日付の写し
 #   台本の書き手（write_script.py）と週報（weekly.py）がこのメモを読む。借りるのは題材・ネタ・骨格（章の並び・つかみと題の型）。文・絵・サムネ・図は写さない
 #   2026-11-12 本人「題材やネタや台本の骨格は、オリジナリティを出さず、競合や伸びているのをTTPする」：メモは伸びた回の形をそのまま出し、独自の切り口の提案を足さない
@@ -41,6 +41,7 @@ from write_script import SECRET_ENV, doc
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MIN_SEC, MAX_DAYS, HOT_X, HOT_N, THUMB_N = 480, 30, 2.0, 30, 12
+AUTO_MIN_SUBS = 100  # 2026-12-09：自動追加するチャンネルの登録者数の下限（登録者6〜59のchが43〜166再生で自動追加されるのを防ぐ）
 PSY_AREAS = ("人づきあい", "ひとりの時間", "眠りと夜", "幸せの心理")
 TOKEN_OF = {"urashiten": "psy"}  # 読む時に使う鍵（token_<名前>.json）。名作の裏視点は psy のチャンネルを引き継いだ
 URA_RULES = """名作の裏視点の決まり（手順書がリポジトリに無いので、これが正本。PC の pipeline/urashiten/README_運用設計.md から写した）
@@ -196,14 +197,14 @@ def score(rows, info, d):
 
 
 def auto_add(d, hot, info, watched):
-    """検索で見つけたチャンネルが、伸びている回の一覧に3日出たら、次から見るチャンネルに足す"""
+    """検索で見つけたチャンネル（登録者 AUTO_MIN_SUBS 以上）が、伸びている回の一覧に3日出たら、次から見るチャンネルに足す"""
     seen_p, auto_p = os.path.join(d, "seen_channels.json"), os.path.join(d, "auto_channels.json")
     seen, auto = jload(seen_p, {}), jload(auto_p, [])
     today = now().date().isoformat()
     added = []
     for r in hot:
         c = r["channel_id"]
-        if c in watched:
+        if c in watched or (r.get("subs") or 0) < AUTO_MIN_SUBS:
             continue
         days = seen.setdefault(c, [])
         if today not in days:
@@ -369,7 +370,7 @@ def prompt(ch, path, imgs, memo, seen=()):
 ## 決まり
 - 借りるのは題材・ネタ・骨格（章の並び・つかみの型・題の型）。伸びた回が実際にやっている形をそのまま出し、独自の切り口・隙間ねらいの提案を足さない（2026-11-12 本人）
 - 競合の文・言い回し・絵・サムネ・図は写さない。実在の会社の名前は題材の例に使わない
-- 数字は {rel(path)} の値だけ。割り算をした時は「計算」と書く。母数（何本中何本）を必ず添える。1本だけの傾向は「1本だけ」と書く
+- 数字と動画 id は {rel(path)} の値をそのまま写す（動画 id の11文字を省略・誤記しない）。割り算をした時は「計算」と書く。母数（何本中何本）を必ず添える。1本だけの傾向は「1本だけ」と書く
 {off}
 - 結果を約束しない。「伸びる」と言い切らず「〇本で伸びていた」と書く
 - 水平線（--- など）は使わない。「—」「→」の多用もしない
