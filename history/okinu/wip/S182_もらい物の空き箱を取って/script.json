@@ -1,0 +1,236 @@
+{
+ "title": "【60代】もらった菓子の空き箱、押し入れにためないで",
+ "fiction": true,
+ "world_rules": [
+  "語りはおきぬ1人。名乗らず、セリフだけのカットは無い",
+  "人物（すみえ・66歳）は答えの場面（C09・C10）だけに顔が出て、名乗らない。ほかのカットは手元と物だけ。物語の場面は入れない",
+  "言い伝えは facts.json で確かめた、使わない空き箱や紙の箱をためると運を逃す・空き箱は中身の無い抜け殻・運気が空虚になる・紙の箱は湿気と陰の気をためやすい・中身を入れて使う箱は残してよい・小物（ボタン・付箋・クリップ）入れに使う・使わない物は感謝して手放す、だけ"
+ ],
+ "competitor_note": "題材（足りる暮らしの回から空き箱の保管へ）｜FHTWJ3X5uxI（neta.json の competitor）。題とつかみの型はショートの型 v2 の型2（玄関前に「これ」絶対置かないで 260万）。2文目の「いつか使える」は競合メモの欲求「損や失敗を避けたい」（ygtP05Dpiuo）に向けた",
+ "cuts": [
+  {
+   "id": "C01",
+   "narration": "お金が逃げる空き箱、押し入れにこれをためていませんか。",
+   "subs": [
+    "お金が\n逃げる空き箱、",
+    "押し入れに\nこれを",
+    "ためて\nいませんか。"
+   ],
+   "tts_text": "お金がにげるあきばこ、おしいれにこれをためていませんか。",
+   "image_en": "Vertical 1080x1920 close-up of the open sliding door of a Japanese oshiire closet in a modest present-day home, a tall stack of pretty empty paper gift boxes in pastel colors and plain floral patterns piled high on the upper shelf, slightly leaning. The stacked boxes fill more than half of the frame. Soft afternoon light. No legible letters, logos or words, no people.",
+   "hook": "押し入れの\n箱は空?",
+   "highlight": [
+    "空き箱"
+   ],
+   "motion": true,
+   "anim": "kling",
+   "image": "Vertical 1080x1920 close-up of the open sliding door of a Japanese oshiire closet in a modest present-day home, a tall stack of pretty empty paper gift boxes in pastel colors and plain floral patterns piled high on the upper shelf, slightly leaning. The stacked boxes fill more than half of the frame. Soft afternoon light. No legible letters, logos or words, no people."
+  },
+  {
+   "id": "C02",
+   "narration": "頂き物のお菓子の、柄のきれいな箱です。",
+   "subs": [
+    "頂き物の\nお菓子の、",
+    "柄のきれいな\n箱です。"
+   ],
+   "tts_text": "いただきもののおかしの、がらのきれいなはこです。",
+   "image_en": "Vertical 1080x1920 extreme close-up of several empty sweets gift boxes with plain pastel lids and simple floral paper patterns, stacked neatly on a wooden shelf, one lid slightly open showing an empty inside. The boxes fill the whole frame. No legible letters, logos or words, no people.",
+   "highlight": [
+    "お菓子"
+   ],
+   "image": "Vertical 1080x1920 extreme close-up of several empty sweets gift boxes with plain pastel lids and simple floral paper patterns, stacked neatly on a wooden shelf, one lid slightly open showing an empty inside. The boxes fill the whole frame. No legible letters, logos or words, no people."
+  },
+  {
+   "id": "C03",
+   "narration": "空のまま積み重ねると、運を逃す物だそうです。",
+   "subs": [
+    "空のまま\n積み重ねると、",
+    "運を逃す物\nだそうです。"
+   ],
+   "tts_text": "からのまま、つみかさねると、うんをにがすものだそうです。",
+   "same_as": "C02",
+   "shots": [
+    "C02@close"
+   ],
+   "highlight": [
+    "運を逃す"
+   ]
+  },
+  {
+   "id": "C04",
+   "narration": "66歳、物を大事にしても、財布は薄いまま。",
+   "subs": [
+    "66歳、\n物を大事に",
+    "しても、",
+    "財布は\n薄いまま。"
+   ],
+   "tts_text": "ろくじゅうろくさい、ものをだいじにしても、さいふはうすいまま。",
+   "image_en": "Vertical 1080x1920 close-up of an older Japanese woman's hands in olive-green knit cardigan sleeves holding an open, thin, almost empty coin purse with only two small coins inside, a stack of empty pastel gift boxes blurred behind it. The hands and purse fill more than half of the frame. No face visible, no legible letters or words.",
+   "image": "Vertical 1080x1920 close-up of an older Japanese woman's hands in olive-green knit cardigan sleeves holding an open, thin, almost empty coin purse with only two small coins inside, a stack of empty pastel gift boxes blurred behind it. The hands and purse fill more than half of the frame. No face visible, no legible letters or words."
+  },
+  {
+   "id": "C05",
+   "narration": "中身を出した箱は、抜け殻だと言われています。",
+   "subs": [
+    "中身を出した\n箱は、",
+    "抜け殻だと\n言われています。"
+   ],
+   "tts_text": "なかみをだしたはこは、ぬけがらだといわれています。",
+   "image_en": "Vertical 1080x1920 top-down close-up of a single open empty paper gift box with its lid set aside, the hollow inside plain and bare with faint dust in the corners, on a dim wooden floor. The empty box fills more than half of the frame. Cool, quiet muted light. No legible letters, logos or words, no people.",
+   "highlight": [
+    "抜け殻"
+   ],
+   "image": "Vertical 1080x1920 top-down close-up of a single open empty paper gift box with its lid set aside, the hollow inside plain and bare with faint dust in the corners, on a dim wooden floor. The empty box fills more than half of the frame. Cool, quiet muted light. No legible letters, logos or words, no people."
+  },
+  {
+   "id": "C06",
+   "narration": "風水では、運まで空っぽになるとされます。",
+   "subs": [
+    "風水では、\n運まで",
+    "空っぽに\nなるとされます。"
+   ],
+   "tts_text": "ふうすいでは、うんまで、からっぽになるとされます。",
+   "same_as": "C05",
+   "shots": [
+    "C05@close"
+   ]
+  },
+  {
+   "id": "C07",
+   "narration": "紙は湿気を吸い、陰の気もこもるそうです。",
+   "subs": [
+    "紙は湿気を\n吸い、",
+    "陰の気も\nこもるそうです。"
+   ],
+   "tts_text": "かみはしっけをすい、いんのきもこもるそうです。",
+   "image_en": "Vertical 1080x1920 close-up of old paper boxes stacked in the dark back corner of a Japanese oshiire closet, their corners soft and slightly warped, faint damp stains on the lids, dim cold light. The boxes fill more than half of the frame. Muted grey-blue tones. No legible letters, logos or words, no people.",
+   "highlight": [
+    "陰の気"
+   ],
+   "image": "Vertical 1080x1920 close-up of old paper boxes stacked in the dark back corner of a Japanese oshiire closet, their corners soft and slightly warped, faint damp stains on the lids, dim cold light. The boxes fill more than half of the frame. Muted grey-blue tones. No legible letters, logos or words, no people."
+  },
+  {
+   "id": "C08",
+   "narration": "きれいな菓子箱を、小物入れにするのもだめ？",
+   "subs": [
+    "きれいな\n菓子箱を、",
+    "小物入れに\nするのもだめ？"
+   ],
+   "tts_text": "きれいなかしばこを、こものいれにするのもだめ？",
+   "image_en": "Vertical 1080x1920 close-up of an older Japanese woman's hands in olive-green knit cardigan sleeves holding a pretty empty sweets box with a pale pink floral lid, hesitating over a small pile of flattened paper boxes tied with string. The hands and box fill more than half of the frame. No face visible, no legible letters, logos or words.",
+   "image": "Vertical 1080x1920 close-up of an older Japanese woman's hands in olive-green knit cardigan sleeves holding a pretty empty sweets box with a pale pink floral lid, hesitating over a small pile of flattened paper boxes tied with string. The hands and box fill more than half of the frame. No face visible, no legible letters, logos or words."
+  },
+  {
+   "id": "C09",
+   "narration": "いいえ、小物を入れて使うなら、残して大丈夫。",
+   "subs": [
+    "いいえ、\n小物を",
+    "入れて使うなら、",
+    "残して\n大丈夫。"
+   ],
+   "tts_text": "いいえ、こものをいれてつかうなら、のこしてだいじょうぶ。",
+   "image_en": "Vertical 1080x1920 medium close-up of Sumie, a 66-year-old Japanese woman, sitting at a low wooden table in her living room and dropping colorful buttons into a pretty sweets box with a pale pink floral lid, looking at it with a startled, wide-eyed realization, mouth slightly open. Her face, hands and the box fill most of the frame. Warm light. No text.",
+   "chars": [
+    "sumie"
+   ],
+   "highlight": [
+    "入れて使う"
+   ],
+   "peak": true,
+   "strong": true,
+   "motion": true,
+   "anim": "kling",
+   "image": "Vertical 1080x1920 medium close-up of Sumie, a 66-year-old Japanese woman, sitting at a low wooden table in her living room and dropping colorful buttons into a pretty sweets box with a pale pink floral lid, looking at it with a startled, wide-eyed realization, mouth slightly open. Her face, hands and the box fill most of the frame. Warm light. No text."
+  },
+  {
+   "id": "C10",
+   "narration": "ボタンを入れたら、もう抜け殻ではないの。",
+   "subs": [
+    "ボタンを\n入れたら、",
+    "もう抜け殻では\nないの。"
+   ],
+   "tts_text": "ボタンをいれたら、もうぬけがらではないの。",
+   "same_as": "C09",
+   "shots": [
+    "C09@close"
+   ],
+   "chars": [
+    "sumie"
+   ]
+  },
+  {
+   "id": "C11",
+   "narration": "箱は1つにしぼり、付箋やクリップもまとめます。",
+   "subs": [
+    "箱は1つに\nしぼり、",
+    "付箋や\nクリップも",
+    "まとめます。"
+   ],
+   "tts_text": "はこはひとつにしぼり、ふせんやクリップもまとめます。",
+   "image_en": "Vertical 1080x1920 top-down close-up of a single pretty sweets box with a pale pink floral lid set open on a wooden table, neatly filled with colorful buttons, small metal paper clips and a small pad of blank pastel sticky notes sorted inside, an older woman's hand in an olive-green cardigan sleeve placing one more button. The filled box fills more than half of the frame. Bright warm light. No face visible, no legible letters, logos or words.",
+   "highlight": [
+    "1つ"
+   ],
+   "image": "Vertical 1080x1920 top-down close-up of a single pretty sweets box with a pale pink floral lid set open on a wooden table, neatly filled with colorful buttons, small metal paper clips and a small pad of blank pastel sticky notes sorted inside, an older woman's hand in an olive-green cardigan sleeve placing one more button. The filled box fills more than half of the frame. Bright warm light. No face visible, no legible letters, logos or words."
+  },
+  {
+   "id": "C12",
+   "narration": "ほかの箱は、お礼を言ってたたみ、手放してね。",
+   "subs": [
+    "ほかの箱は、",
+    "お礼を言って\nたたみ、",
+    "手放してね。"
+   ],
+   "tts_text": "ほかのはこは、おれいをいってたたみ、てばなしてね。",
+   "image_en": "Vertical 1080x1920 close-up of an older Japanese woman's hands in olive-green knit cardigan sleeves tying a small bundle of flattened empty paper boxes with white string on a clean wooden floor, a now tidy, airy closet shelf in soft focus behind. The hands and bundle fill more than half of the frame. Bright, fresh morning light. No face visible, no legible letters, logos or words.",
+   "image": "Vertical 1080x1920 close-up of an older Japanese woman's hands in olive-green knit cardigan sleeves tying a small bundle of flattened empty paper boxes with white string on a clean wooden floor, a now tidy, airy closet shelf in soft focus behind. The hands and bundle fill more than half of the frame. Bright, fresh morning light. No face visible, no legible letters, logos or words."
+  },
+  {
+   "id": "C13",
+   "narration": "すぐに変わらなくても、箱1つ分で十分よ。",
+   "subs": [
+    "すぐに\n変わらなくても、",
+    "箱1つ分で\n十分よ。"
+   ],
+   "tts_text": "すぐにかわらなくても、はこひとつぶんでじゅうぶんよ。",
+   "same_as": "C11",
+   "shots": [
+    "C11@close"
+   ]
+  },
+  {
+   "id": "C14",
+   "narration": "あなたの押し入れに、空の箱はありませんか。",
+   "subs": [
+    "あなたの\n押し入れに、",
+    "空の箱は\nありませんか。"
+   ],
+   "tts_text": "あなたのおしいれに、からのはこはありませんか。",
+   "same_as": "C01",
+   "shots": [
+    "C01@full"
+   ]
+  }
+ ],
+ "format": "short",
+ "channel": "okinu",
+ "style": "やわらかい手描きアニメ映画の画風、温かく落ち着いた色。人物は設定画でそろえる",
+ "avoid": "文字、ロゴ、実在の紙幣や硬貨の細かい絵柄、実在の人物の肖像、店名",
+ "characters_dir": "../../characters",
+ "bgm": "../../assets/bgm/okinu_bgm_01_seed1.m4a",
+ "tempo": 1.3,
+ "voice": {
+  "engine": "voicevox",
+  "speaker": 9
+ },
+ "voices": {},
+ "desc": "あなたの押し入れに、空の箱はありませんか。コメントで教えてくださいね。\n\n※映像とナレーションはAIを使って作っています。\n※お話は創作です。\nVOICEVOX:波音リツ\n\n#shorts #金運 #もらい物の空き箱を取",
+ "tags": [
+  "金運",
+  "財布",
+  "もらい物の空き箱を取",
+  "60代"
+ ],
+ "short_type": 2,
+ "comment": "あなたの押し入れに、空の箱はありませんか。"
+}

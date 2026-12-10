@@ -1,1 +1,17 @@
-{}
+{
+ "work": "/home/runner/work/yt-auto/yt-auto/channels/okinu/videos/S182_もらい物の空き箱を取って",
+ "done": [
+  "pick",
+  "write",
+  "gate_script",
+  "voice"
+ ],
+ "started": "2026-12-11T04:02:06+09:00",
+ "tries": 0,
+ "code": "ab3797f92b90",
+ "stage": "images",
+ "updated": "2026-12-11T04:09:31+09:00",
+ "busy": {
+  "images": 1
+ }
+}
