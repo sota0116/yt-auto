@@ -346,5 +346,17 @@
   "源": "wikimedia_commons",
   "判定": "gemini",
   "判定理由": "広重が描いた夜の水辺と満月、橋の浮世絵で語りと完全に合致。"
+ },
+ {
+  "日": "2026-12-10",
+  "回": "S181_通い続けるとお金が逃げる",
+  "カット": "C05",
+  "題": "File:Bijin to otafuku LCCN2009615096.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Bijin_to_otafuku_LCCN2009615096.jpg/1920px-Bijin_to_otafuku_LCCN2009615096.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Bijin_to_otafuku_LCCN2009615096.jpg",
+  "検索語": "Otafuku ukiyo-e",
+  "源": "wikimedia_commons",
+  "判定": "gemini",
+  "判定理由": "にこやかな笑顔のお多福が描かれ、語りの趣旨に最も合います。"
  }
 ]
