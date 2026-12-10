@@ -1,0 +1,292 @@
+{
+ "format": "short",
+ "title": "もしも秀吉の小田原攻めで、兵糧の残り日数が見えたら。秀吉の陣だけ200日のまま、北条は米を残して城を開く #もしも #日本史 #戦国時代",
+ "promise": "1590年の小田原攻めで、22万ともいわれる大軍が約9キロの総構えの小田原城を3か月あまり囲み、秀吉は200日分の米を用意させたといわれ、石垣山に城が一夜で現れたと伝わること、そして先に米に困ったのは豊臣軍だという説もあることが分かる。",
+ "desc": "あなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※城や陣の上に兵糧の残り日数が見えること、秀吉の陣の数字が200のまま減らないこと、秀吉のセリフ、北条が米を残したまま城を開く場面は作り話です。1590年に22万ともいわれる大軍が小田原城を囲んだこと、北条氏が前もって兵糧を買い集め、町ごと約9キロの総構えで囲んだ城にこもったこと、秀吉が22万人の200日分の米を用意させたといわれること、石垣山に城が一夜で現れたように見せたと伝わること、3か月あまりで北条氏が降伏したこと、先に兵糧不足に陥ったのは豊臣軍だという見方があることは、史実をもとにしています（serai.jp、PRESIDENT Online、山川 日本史小辞典 ほか）。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "日本史",
+  "戦国時代",
+  "小田原攻め",
+  "豊臣秀吉",
+  "北条氏",
+  "石垣山一夜城",
+  "雑学"
+ ],
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯と夕日の暖かい色。縦長で1枚の絵に1つの場面（コマ割り・上下2分割にしない・枠を付けない）。大事な物は画面の縦30〜65%・真ん中。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "banner": [
+  "アナザー日本紀",
+  "秀吉だけ200日"
+ ],
+ "fiction": true,
+ "world_rules": [
+  "足すルールは1つだけ：1590年の小田原攻めで、城と陣の上に『兵糧の残り日数』が光の玉になって浮かぶ（作り話）。人の頭の上ではなく、城と陣の上",
+  "数字は誰にでも見える。北条の城の兵にも、秀吉にも、豊臣の兵にも、城の数字と陣の数字の両方が見える",
+  "小田原城の数字は1日に1つずつ減る。秀吉の陣（のちの石垣山の城も）の数字は200のまま減らない。これは作り話の世界の決まりで、理由は誰も知らない",
+  "22万・約9キロの総構え・北条の買い集め・200日分の米・一夜城の言い伝え・3か月あまりは、語り手だけが言う",
+  "秀吉のセリフ（n11）は、自分の陣の上と城の上の数字を見て言う。年や兵の数は口にしない",
+  "北条が城の数字がまだ残るうちに門を開ける（n12）のは作り話。実際の降伏の理由は台本で言わない",
+  "現実へ戻るのは、オチのあとの n13 の『実際は』の1文だけ。n02・n04・n05・n08・n09 の出来事は、作り話の世界の背景として同じ語り口で言う",
+  "絵では数字も字も描かない。城の上は青白く小さくなっていく光、陣の上は大きく変わらない金の光で見せる"
+ ],
+ "world_terms": [
+  "数字",
+  "日数",
+  "200",
+  "減",
+  "米",
+  "残る"
+ ],
+ "voices": {
+  "hideyoshi": 12
+ },
+ "competitor_note": "TTP：題材・つかみの型・題の型｜題材＝戦国の大きな出来事を数で言い切る（競合メモ『伸びている題材』3：PRsbOJ2b0Hw 1日22,397・18.9倍『戦国を何度もやり直したら、どの家が天下を取るか』の、結果の数を言い切る所）を、うちの見える化＋1人だけ異常値（S001『光秀だけ99%』）で小田原攻め1つに絞った。つかみ＝0秒で結論を先に言い切る（VrOgdCSLK5w・coWDBfcXKhI）。題の型＝後ろ半分で結末と数を言い切る（rAXlroVFEgI・x5M1Wzj70eE。競合メモ『タイトルの部品』）と『AなのにB』のねじれ（VrOgdCSLK5w：米が残っているのに城を開く）。競合に無い見せ方：数字を城と陣の上の光の大きさと色だけで見せ、hook n01・谷 n07・n10・山 n12 を同じ西の山腹からの構図で頼み、城の上の光の大きさだけで減り方が絵で分かるようにした。本物の石垣山城跡の石垣の写真（n09）を開いて見た形を、作り話の一夜城の絵（n08・n10・n11）にも同じ文で書いた",
+ "facts": [
+  "1590年の小田原攻め：秀吉は天正17年（1589）に宣戦布告し、22万という大軍で小田原城を三方面から包囲した。22万人の兵士の200日分の米を準備させた。4月に完全包囲網が敷かれ、7月5日に開城した（年代や出来事には諸説あると注記）。石垣山一夜城は6月26日に出現したとされ、実際は4月6日から約80日で完成。一夜城の出現後、北条方は戦意喪失の状態になったとされる。出どころ：serai.jp https://serai.jp/hobby/1131745/2 （本文で確認）。台本の n01・n02・n05・n08・n12 の根拠。22万は『ともいわれる』、200日分は『という』、一夜城は『と伝わる』と言い切らない",
+  "北条氏直の降伏：山川 日本史小辞典『小田原攻め』は、秀吉が3月に京都を出て、4月に石垣山に一夜城を築いて持久戦となり、『7月5日，北条氏直が降伏』とする。出どころ：コトバンク https://kotobank.jp/word/小田原攻め-40019 （本文で確認）。neta.json が降伏の日付を未確認としていたので、台本では日付を言わず『3か月あまり』とだけ言う（PRESIDENT Online の『3カ月あまりで落とした』とも合う）",
+  "小田原城の総構え：全周約9キロにわたって総構と呼ばれる城壁が築かれ、築造は天正15年（1587）以降とされる。北条方は開戦前に伊勢を通して兵糧を買い集めて蓄えていた。乃至政彦氏は、一般には3カ月の兵糧攻めの印象が強いが、征伐軍は現地で兵糧を買えず『先に兵糧不足に陥ったのは豊臣軍のほうだった』と指摘する。出どころ：PRESIDENT Online https://president.jp/articles/-/74397 ・ https://president.jp/articles/-/74401 （本文で確認）。台本の n04・n13 の根拠。n13 は『という説もある』と言い切らない",
+  "長束正家は天正18年（1590）の小田原征伐で兵糧奉行として兵站の確保に尽力した（serai.jp https://serai.jp/hobby/1153071 本文で確認）。台本には入れていない（数字が出どころに無いため）",
+  "n09 の本物の画像：Wikimedia Commons『File:Ishigakiyama Castle Minamikuruwa Ishigaki.jpg』（石垣山城の南曲輪の石垣・CC BY-SA 2.5・by monado・2048×1536px） https://commons.wikimedia.org/wiki/File:Ishigakiyama_Castle_Minamikuruwa_Ishigaki.jpg 。幅と許可は Commons の API で確かめ、2026-12-10 に WebFetch で落として Read で開き、目で見た：斜めに積み上がった、角ばった不ぞろいの暗い灰色の石の壁、すき間に草と落ち葉、上は濃い緑の森、手前は芝。この形を n08・n10・n11 の image_en に同じ文で書いた",
+  "城と陣の上に兵糧の残り日数が見えること、秀吉の陣の数字が200のまま減らないこと、秀吉のセリフ、北条が城の数字が残るうちに門を開ける場面は作り話"
+ ],
+ "cuts": [
+  {
+   "id": "n01",
+   "hook": "兵糧の\n残り日数",
+   "narration": "兵糧の残り日数が見えたら、秀吉の陣だけ200日のまま。",
+   "tts_text": "ひょうろうの、のこりにっすうが、みえたら、ひでよしの、じんだけ、にひゃくにちの、まま。",
+   "highlight": [
+    "秀吉の陣だけ200日"
+   ],
+   "image_en": "Seen from a high hillside west of the castle across a wide valley at dusk: on the left, Odawara Castle, a large Sengoku-period castle of dark wooden towers and earthen walls on a low hill, with the whole town around it enclosed by a long earthen rampart and water moat; on the right, on a forested hilltop, Hideyoshi's camp of plain tents and plain banners. Above the castle floats a small dim pale blue-white ball of light; above the camp floats a large bright steady gold ball of light twice its size. Both lights in the middle of the frame with wide empty space above, nothing written anywhere.",
+   "shots": [
+    "n01",
+    "n01@close"
+   ],
+   "chars": [],
+   "anim": "kling",
+   "image": "Seen from a high hillside west of the castle across a wide valley at dusk: on the left, Odawara Castle, a large Sengoku-period castle of dark wooden towers and earthen walls on a low hill, with the whole town around it enclosed by a long earthen rampart and water moat; on the right, on a forested hilltop, Hideyoshi's camp of plain tents and plain banners. Above the castle floats a small dim pale blue-white ball of light; above the camp floats a large bright steady gold ball of light twice its size. Both lights in the middle of the frame with wide empty space above, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n02",
+   "narration": "1590年、22万ともいわれる大軍が小田原城を囲む。",
+   "tts_text": "せんごひゃくきゅうじゅうねん、にじゅうまんとも、いわれる、たいぐんが、おだわらじょうを、かこむ。",
+   "highlight": [
+    "22万"
+   ],
+   "image_en": "A vast army of Sengoku-period foot soldiers with spears and plain banners fills the plains and hills around Odawara Castle, a large castle of dark wooden towers and earthen walls on a low hill, endless lines of tents and campfires stretching to the sea; seen from above, the castle in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n02",
+    "n02@right"
+   ],
+   "chars": [],
+   "image": "A vast army of Sengoku-period foot soldiers with spears and plain banners fills the plains and hills around Odawara Castle, a large castle of dark wooden towers and earthen walls on a low hill, endless lines of tents and campfires stretching to the sea; seen from above, the castle in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n03",
+   "narration": "城にも陣にも、米の日数が浮かぶ。",
+   "tts_text": "しろにも、じんにも、こめの、にっすうが、うかぶ。",
+   "highlight": [
+    "米の日数"
+   ],
+   "image_en": "On the earthen wall of Odawara Castle at night, Hojo foot soldiers in plain armor point up in alarm at a pale blue-white ball of light that has just appeared above the castle towers, while far away across the valley a gold ball of light shines above the enemy camp; their faces and the lights in the middle of the frame, wide space above, nothing written anywhere.",
+   "shots": [
+    "n03",
+    "n03@face"
+   ],
+   "chars": [],
+   "image": "On the earthen wall of Odawara Castle at night, Hojo foot soldiers in plain armor point up in alarm at a pale blue-white ball of light that has just appeared above the castle towers, while far away across the valley a gold ball of light shines above the enemy camp; their faces and the lights in the middle of the frame, wide space above, nothing written anywhere."
+  },
+  {
+   "id": "n04",
+   "narration": "北条は米を買い集め、約9キロの総構えにこもる。",
+   "tts_text": "ほうじょうは、こめを、かいあつめ、やく、きゅうキロの、そうがまえに、こもる。",
+   "highlight": [
+    "約9キロの総構え"
+   ],
+   "image_en": "Inside Odawara Castle, Hojo soldiers and townsmen carry straw rice bales into a long wooden storehouse, piled high to the roof; beyond them a long earthen rampart and water moat curves around the whole castle town into the distance, and a medium pale blue-white ball of light floats above the castle; their faces in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n04",
+    "n04@close"
+   ],
+   "chars": [],
+   "image": "Inside Odawara Castle, Hojo soldiers and townsmen carry straw rice bales into a long wooden storehouse, piled high to the roof; beyond them a long earthen rampart and water moat curves around the whole castle town into the distance, and a medium pale blue-white ball of light floats above the castle; their faces in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n05",
+   "narration": "秀吉は、22万人の200日分の米を用意させたという。",
+   "tts_text": "ひでよしは、にじゅうまんにんの、にひゃくにちぶんの、こめを、よういさせたという。",
+   "highlight": [
+    "200日分"
+   ],
+   "image_en": "Hideyoshi stands in his hilltop camp with a broad grin and spreads his arms toward endless mountains of straw rice bales being unloaded from wooden ships at the shore below; above the camp a large bright gold ball of light shines; his face and the light in the middle of the frame, wide space above, nothing written anywhere.",
+   "shots": [
+    "n05",
+    "n05@face"
+   ],
+   "chars": [
+    "hideyoshi"
+   ],
+   "image": "Hideyoshi stands in his hilltop camp with a broad grin and spreads his arms toward endless mountains of straw rice bales being unloaded from wooden ships at the shore below; above the camp a large bright gold ball of light shines; his face and the light in the middle of the frame, wide space above, nothing written anywhere."
+  },
+  {
+   "id": "n06",
+   "narration": "城の数字は毎日減る。陣は200から動かない。",
+   "tts_text": "しろの、すうじは、まいにち、へる。じんは、にひゃくから、うごかない。",
+   "highlight": [
+    "200から動かない"
+   ],
+   "image_en": "On the earthen wall of Odawara Castle at dawn, a young Hojo foot soldier in plain armor carries one straw rice bale out of a storehouse whose stack is lower than before, looking up uneasily; above the castle the pale blue-white ball of light is a little smaller, while across the valley the gold light above the enemy camp is just as large as before; his face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n06",
+    "n06@close"
+   ],
+   "chars": [],
+   "image": "On the earthen wall of Odawara Castle at dawn, a young Hojo foot soldier in plain armor carries one straw rice bale out of a storehouse whose stack is lower than before, looking up uneasily; above the castle the pale blue-white ball of light is a little smaller, while across the valley the gold light above the enemy camp is just as large as before; his face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n07",
+   "narration": "城の兵は、光を見比べて青ざめる。",
+   "tts_text": "しろの、へいは、ひかりを、みくらべて、あおざめる。",
+   "highlight": [
+    "青ざめる"
+   ],
+   "image_en": "The same view from the high hillside west of the castle across the wide valley, now at night: on the left, Odawara Castle of dark wooden towers on a low hill inside its long earthen rampart, with a crowd of Hojo soldiers on its walls looking up with pale, frightened faces at the small, dim blue-white ball of light above the castle, now only half its earlier size; on the right, the gold ball of light above Hideyoshi's hilltop camp shines as large and bright as ever. Both lights in the middle of the frame with wide space above, nothing written anywhere.",
+   "shots": [
+    "n07",
+    "n07@face"
+   ],
+   "chars": [],
+   "image": "The same view from the high hillside west of the castle across the wide valley, now at night: on the left, Odawara Castle of dark wooden towers on a low hill inside its long earthen rampart, with a crowd of Hojo soldiers on its walls looking up with pale, frightened faces at the small, dim blue-white ball of light above the castle, now only half its earlier size; on the right, the gold ball of light above Hideyoshi's hilltop camp shines as large and bright as ever. Both lights in the middle of the frame with wide space above, nothing written anywhere."
+  },
+  {
+   "id": "n08",
+   "narration": "6月、石垣山に城が一夜で現れたと伝わる。",
+   "tts_text": "ろくがつ、いしがきやまに、しろが、いちやで、あらわれたと、つたわる。",
+   "highlight": [
+    "一夜で現れた"
+   ],
+   "image_en": "Early morning mist over a forested mountaintop near the sea: where there was only forest, a new castle stands on the summit, its base a sloping wall of rough, uncut, irregular dark grey stone slabs stacked at a slant without mortar, with grass and fallen leaves in the gaps, topped by white-walled wooden towers; a large bright gold ball of light floats above it. In the foreground, Hojo soldiers on a distant castle wall stare at it with open mouths; the new castle and the light in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n08",
+    "n08@close"
+   ],
+   "chars": [],
+   "anim": "kling",
+   "image": "Early morning mist over a forested mountaintop near the sea: where there was only forest, a new castle stands on the summit, its base a sloping wall of rough, uncut, irregular dark grey stone slabs stacked at a slant without mortar, with grass and fallen leaves in the gaps, topped by white-walled wooden towers; a large bright gold ball of light floats above it. In the foreground, Hojo soldiers on a distant castle wall stare at it with open mouths; the new castle and the light in the middle of the frame, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n09",
+   "narration": "山の上を、石垣が囲んでいた。",
+   "tts_text": "やまの、うえを、いしがきが、かこんでいた。",
+   "highlight": [
+    "石垣"
+   ],
+   "real": "https://commons.wikimedia.org/wiki/File:Ishigakiyama_Castle_Minamikuruwa_Ishigaki.jpg",
+   "image_en": "A sloping old castle wall of rough, uncut, irregular dark grey stone slabs stacked at a slant without mortar, grass and fallen leaves in the gaps, dark green forest above and a lawn in front; the wall in the middle of the frame, no people, nothing written anywhere.",
+   "shots": [
+    "n09",
+    "n09@close"
+   ],
+   "chars": [],
+   "real_src": {
+    "題": "File:Ishigakiyama Castle Minamikuruwa Ishigaki.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Ishigakiyama_Castle_Minamikuruwa_Ishigaki.jpg/1920px-Ishigakiyama_Castle_Minamikuruwa_Ishigaki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Ishigakiyama_Castle_Minamikuruwa_Ishigaki.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Ishigakiyama_Castle_Minamikuruwa_Ishigaki.jpg",
+    "源": "wikimedia_commons",
+    "判定": "gemini",
+    "判定理由": "石垣山城の石垣が写っており語りと合致するため。"
+   }
+  },
+  {
+   "id": "n10",
+   "narration": "城の数字は、とうとう2桁。",
+   "tts_text": "しろの、すうじは、とうとう、ふたけた。",
+   "highlight": [
+    "2桁"
+   ],
+   "image_en": "The same view from the high hillside west of the castle across the wide valley, at a grey rainy dusk: on the left, Odawara Castle of dark wooden towers inside its long earthen rampart, the ball of light above it now a tiny faint blue-white spark, the soldiers on its walls slumped and silent; on the right, the new mountaintop castle on its sloping wall of rough, uncut, irregular dark grey stone slabs stacked at a slant, under a large bright steady gold ball of light. Both lights in the middle of the frame with wide space above, nothing written anywhere.",
+   "shots": [
+    "n10",
+    "n10@face"
+   ],
+   "chars": [],
+   "image": "The same view from the high hillside west of the castle across the wide valley, at a grey rainy dusk: on the left, Odawara Castle of dark wooden towers inside its long earthen rampart, the ball of light above it now a tiny faint blue-white spark, the soldiers on its walls slumped and silent; on the right, the new mountaintop castle on its sloping wall of rough, uncut, irregular dark grey stone slabs stacked at a slant, under a large bright steady gold ball of light. Both lights in the middle of the frame with wide space above, nothing written anywhere."
+  },
+  {
+   "id": "n11",
+   "narration": "城の数字が尽きるのを、ここで待つだけよ。",
+   "voice": "hideyoshi",
+   "tts_text": "しろの、すうじが、つきるのを、ここで、まつだけよ。",
+   "highlight": [
+    "待つだけよ"
+   ],
+   "image_en": "Hideyoshi sits on a camp stool at the edge of the new mountaintop castle, on top of a sloping wall of rough, uncut, irregular dark grey stone slabs stacked at a slant, grinning broadly and pointing a closed folding fan across the valley at the tiny faint light above the distant castle; a large gold glow from above lights his face; his face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n11",
+    "n11@face"
+   ],
+   "chars": [
+    "hideyoshi"
+   ],
+   "image": "Hideyoshi sits on a camp stool at the edge of the new mountaintop castle, on top of a sloping wall of rough, uncut, irregular dark grey stone slabs stacked at a slant, grinning broadly and pointing a closed folding fan across the valley at the tiny faint light above the distant castle; a large gold glow from above lights his face; his face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n12",
+   "narration": "囲まれて3か月あまり。北条は米を残して門を開けた。",
+   "tts_text": "かこまれて、さんかげつあまり。ほうじょうは、こめを、のこして、もんを、あけた。",
+   "highlight": [
+    "米を残して"
+   ],
+   "image_en": "The same view from the high hillside west of the castle across the wide valley, on a hot summer morning: on the left, the great wooden gate of Odawara Castle stands wide open and lines of Hojo soldiers walk out with their heads bowed, while behind them the castle storehouse doors are open with straw rice bales still stacked inside; above the castle the small blue-white ball of light still glows, shrinking a little more; on the right, the gold ball of light above Hideyoshi's mountaintop castle shines as large as ever. The open gate and both lights in the middle of the frame with wide space above, nothing written anywhere.",
+   "shots": [
+    "n12",
+    "n12@close",
+    "n12@face"
+   ],
+   "chars": [],
+   "anim": "kling",
+   "peak": true,
+   "image": "The same view from the high hillside west of the castle across the wide valley, on a hot summer morning: on the left, the great wooden gate of Odawara Castle stands wide open and lines of Hojo soldiers walk out with their heads bowed, while behind them the castle storehouse doors are open with straw rice bales still stacked inside; above the castle the small blue-white ball of light still glows, shrinking a little more; on the right, the gold ball of light above Hideyoshi's mountaintop castle shines as large as ever. The open gate and both lights in the middle of the frame with wide space above, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n13",
+   "narration": "実際は、先に米に困ったのは豊臣軍だという説もある。",
+   "tts_text": "じっさいは、さきに、こめに、こまったのは、とよとみぐんだという、せつもある。",
+   "highlight": [
+    "豊臣軍"
+   ],
+   "image_en": "Inside Hideyoshi's hilltop camp, Toyotomi foot soldiers sit around an almost empty iron pot, scraping the last grains of rice with worried faces, a few empty straw rice bags lying beside them; their faces in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n13",
+    "n13@close"
+   ],
+   "chars": [],
+   "image": "Inside Hideyoshi's hilltop camp, Toyotomi foot soldiers sit around an almost empty iron pot, scraping the last grains of rice with worried faces, a few empty straw rice bags lying beside them; their faces in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n14",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えて。",
+   "image_en": "The same view from the high hillside west of the castle across the wide valley at sunset: Odawara Castle of dark wooden towers inside its long earthen rampart on the left, the quiet mountaintop castle on its sloping wall of rough dark grey stones on the right, and above the castle the small blue-white ball of light fading out one step at a time; nothing written anywhere.",
+   "shots": [
+    "n14"
+   ],
+   "chars": [],
+   "image": "The same view from the high hillside west of the castle across the wide valley at sunset: Odawara Castle of dark wooden towers inside its long earthen rampart on the left, the quiet mountaintop castle on its sloping wall of rough dark grey stones on the right, and above the castle the small blue-white ball of light fading out one step at a time; nothing written anywhere."
+  }
+ ],
+ "bgm": null,
+ "characters_dir": "../../characters",
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "tempo": 1.35,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}

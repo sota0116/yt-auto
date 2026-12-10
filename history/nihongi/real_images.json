@@ -1765,5 +1765,29 @@
   "源": "wikimedia_commons",
   "判定": "gemini",
   "判定理由": "江戸の日本橋を行き交う町人らを描いた浮世絵で内容に合う。"
+ },
+ {
+  "日": "2026-12-10",
+  "回": "S185_r079",
+  "カット": "n13",
+  "題": "File:Honda Masanobu02.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Honda_Masanobu02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Honda_Masanobu02.JPG",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Honda_Masanobu02.JPG",
+  "源": "wikimedia_commons",
+  "判定": "gemini",
+  "判定理由": "本多正信の肖像画であり、語りの内容に合致するため。"
+ },
+ {
+  "日": "2026-12-10",
+  "回": "S186_r081",
+  "カット": "n09",
+  "題": "File:Ishigakiyama Castle Minamikuruwa Ishigaki.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Ishigakiyama_Castle_Minamikuruwa_Ishigaki.jpg/1920px-Ishigakiyama_Castle_Minamikuruwa_Ishigaki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Ishigakiyama_Castle_Minamikuruwa_Ishigaki.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Ishigakiyama_Castle_Minamikuruwa_Ishigaki.jpg",
+  "源": "wikimedia_commons",
+  "判定": "gemini",
+  "判定理由": "石垣山城の石垣が写っており語りと合致するため。"
  }
 ]
