@@ -1,0 +1,72 @@
+{
+ "ch": "shimei",
+ "work": "S053_落ちる電源",
+ "portrait": true,
+ "made": "2026-12-11 05:17",
+ "style_en": "Vertical 9:16 miniature diorama 3D CG render in an empty white space. Soft shadows, slightly high angle. Mostly white and gray, only key objects red. The phone is always an older smartphone model with a plain silver aluminum body, rounded corners and one round home button below the screen, no logo, no apple shape, no text. The battery is always a flat bright red battery pack about the size of a playing card, no text. Keep the top 35% of the frame empty with no objects and no heads; place the main subject between 35% and 68% of the height, centered. No extra props, no year plaque, no caption plate.",
+ "avoid_en": "logos, apple-shaped logos, bitten fruit shapes, brand marks, readable text, letters, numbers, flags, blood, fire, explosions, faces resembling real people",
+ "rules": {},
+ "characters": {},
+ "cuts": [
+  {
+   "id": "a01",
+   "image": "画面が真っ黒なスマホの模型の横に、3割ほど赤く残った電池の形の模型",
+   "image_en": "in the middle of the frame an older smartphone model with a plain silver body and one round home button, its screen completely black, standing next to a large white battery-shaped model whose inside is filled about one third with red; No people, no figurines, no hands, no text, no numbers",
+   "en": "in the middle of the frame an older smartphone model with a plain silver body and one round home button, its screen completely black, standing next to a large white battery-shaped model whose inside is filled about one third with red; No people, no figurines, no hands, no text, no numbers"
+  },
+  {
+   "id": "a03",
+   "image": "赤い電池の模型から、細い管で少しだけ光が流れる",
+   "image_en": "in the middle of the frame a flat bright red battery pack lying on a white table connected to a thin clear tube from which only a weak trickle of glowing white light flows out; No people, no figurines, no hands, no text",
+   "en": "in the middle of the frame a flat bright red battery pack lying on a white table connected to a thin clear tube from which only a weak trickle of glowing white light flows out; No people, no figurines, no hands, no text"
+  },
+  {
+   "id": "a04",
+   "image": "スマホの断面の模型、小さな部品の上に赤い稲妻の形",
+   "image_en": "in the middle of the frame a cutaway model of an older silver smartphone with no logo, a small gray chip inside with a sharp red lightning-bolt-shaped spike rising above it; No people, no figurines, no hands, no text",
+   "en": "in the middle of the frame a cutaway model of an older silver smartphone with no logo, a small gray chip inside with a sharp red lightning-bolt-shaped spike rising above it; No people, no figurines, no hands, no text"
+  },
+  {
+   "id": "a05",
+   "image": "表面にひびの入った、くすんだ赤い電池の模型",
+   "image_en": "in the middle of the frame a flat battery pack that has faded to a dull gray-red color with fine gray cracks on its surface, lying on a white table under a cold light; No people, no figurines, no hands, no text",
+   "en": "in the middle of the frame a flat battery pack that has faded to a dull gray-red color with fine gray cracks on its surface, lying on a white table under a cold light; No people, no figurines, no hands, no text"
+  },
+  {
+   "id": "a06",
+   "image": "白い板に、赤い線が急に下へ落ちる形",
+   "image_en": "in the middle of the frame a white upright board model with one thick red line that runs flat and then drops sharply downward, no numbers, no letters, no axis labels; No people, no figurines, no hands, no text",
+   "en": "in the middle of the frame a white upright board model with one thick red line that runs flat and then drops sharply downward, no numbers, no letters, no axis labels; No people, no figurines, no hands, no text"
+  },
+  {
+   "id": "a07",
+   "image": "スマホの断面の模型、折れた赤い稲妻が落ち、画面が黒くなる",
+   "image_en": "in the middle of the frame a cutaway model of an older silver smartphone with no logo, a broken red lightning-bolt shape falling down above a small gray chip, the phone's screen turning completely black; No people, no figurines, no hands, no text",
+   "en": "in the middle of the frame a cutaway model of an older silver smartphone with no logo, a broken red lightning-bolt shape falling down above a small gray chip, the phone's screen turning completely black; No people, no figurines, no hands, no text"
+  },
+  {
+   "id": "a08",
+   "image": "雪の結晶の模型と、少しだけ赤く残った電池の形の模型",
+   "image_en": "in the middle of the frame a few large white snowflake models floating above a large white battery-shaped model whose inside is filled only a little with red, on a white table; No people, no figurines, no hands, no text, no numbers",
+   "en": "in the middle of the frame a few large white snowflake models floating above a large white battery-shaped model whose inside is filled only a little with red, on a white table; No people, no figurines, no hands, no text, no numbers"
+  },
+  {
+   "id": "a09",
+   "image": "白い円グラフの模型、8割が赤",
+   "image_en": "in the middle of the frame a white pie chart model standing on a white table, about 80 percent of it bright red and the rest white, no labels; No people, no figurines, no hands, no text, no numbers",
+   "en": "in the middle of the frame a white pie chart model standing on a white table, about 80 percent of it bright red and the rest white, no labels; No people, no figurines, no hands, no text, no numbers"
+  },
+  {
+   "id": "a10",
+   "image": "赤い電池の模型が3つ並び、右へ行くほど色がくすむ",
+   "image_en": "in the middle of the frame three flat battery pack models standing in a row on a white table, the left one bright red, the middle one dull red, the right one faded gray-red with fine cracks; No people, no figurines, no hands, no text",
+   "en": "in the middle of the frame three flat battery pack models standing in a row on a white table, the left one bright red, the middle one dull red, the right one faded gray-red with fine cracks; No people, no figurines, no hands, no text"
+  },
+  {
+   "id": "a11",
+   "image": "雪の上の真っ黒な画面のスマホと赤い？",
+   "image_en": "in the middle of the frame an older silver smartphone with no logo and a completely black screen lying on a small patch of white snow, a big red question mark shaped model standing next to it; No people, no figurines, no hands, no text other than the question mark shape",
+   "en": "in the middle of the frame an older silver smartphone with no logo and a completely black screen lying on a small patch of white snow, a big red question mark shaped model standing next to it; No people, no figurines, no hands, no text other than the question mark shape"
+  }
+ ]
+}

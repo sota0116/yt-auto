@@ -1,0 +1,433 @@
+{
+ "ch": "shimei",
+ "work": "L027_遅くなるiPhone",
+ "portrait": false,
+ "made": "2026-12-11 05:17",
+ "style_en": "Miniature diorama 3D CG render placed in an empty white space. Figures are smooth faceless figurines (no eyes, nose or mouth details), told apart by clothing, hairstyle and props. Soft shadows, slightly high camera angle looking down. Mostly white and gray, only the key objects in red. Show only the objects and people named in the scene; no extra props from other eras, no year plaque, no caption plate.",
+ "avoid_en": "logos, apple-shaped logos, bitten fruit shapes, brand marks, readable text, letters, numbers, flags, faces resembling real people, blood, year plaques, caption plates, sign plates on buildings",
+ "rules": {},
+ "characters": {
+  "user": {
+   "desc_en": "the user, a man in his 20s as a miniature 3D figurine with a smooth featureless face (no eyes, nose or mouth details), short black hair, plain navy hoodie without any print, light gray jeans, white sneakers, no logos"
+  },
+  "founder": {
+   "desc_en": "the benchmark man, a man in his 40s as a miniature 3D figurine with a smooth featureless face (no eyes, nose or mouth details), short brown hair, round black glasses, plain gray crew-neck sweater, dark trousers, no logos"
+  }
+ },
+ "cuts": [
+  {
+   "id": "A01",
+   "image": "古いスマホの模型の背中が開き、赤い電池が新しい物に替わる",
+   "image_en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, lying face down on a white table with its back cover opened, an old dull gray battery lifted out on the left and a flat bright red battery pack about the size of a playing card, no text, no logo being placed inside. No people, no figurines, no logos, no text.",
+   "en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, lying face down on a white table with its back cover opened, an old dull gray battery lifted out on the left and a flat bright red battery pack about the size of a playing card, no text, no logo being placed inside. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "A02",
+   "image": "白い空間に浮かぶ、掲示板の形の白い板と、赤いピンで留めた紙1枚",
+   "image_en": "A plain white bulletin board model standing in the empty white space with one small blank white paper note pinned to it by a red pin, soft light. No people, no figurines, no readable text, no logos.",
+   "en": "A plain white bulletin board model standing in the empty white space with one small blank white paper note pinned to it by a red pin, soft light. No people, no figurines, no readable text, no logos."
+  },
+  {
+   "id": "A03",
+   "image": "スマホの模型の画面に灰色のくるくる回る印、横に小さなかたつむり",
+   "image_en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright, its dark screen showing only a plain gray circular loading spinner, a tiny gray snail figurine crawling beside it on the white table. No people, no figurines, no logos, no text.",
+   "en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright, its dark screen showing only a plain gray circular loading spinner, a tiny gray snail figurine crawling beside it on the white table. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "A04",
+   "image": "スマホの模型の上から、灰色の重しがのしかかっている",
+   "image_en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright, a heavy plain gray weight block pressing down on its top edge, the dark screen dim. No people, no figurines, no logos, no text.",
+   "en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright, a heavy plain gray weight block pressing down on its top edge, the dark screen dim. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "A05",
+   "image": "スマホの模型の前に、閉じた白い封筒",
+   "image_en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright with a dark screen, a closed plain white envelope lying face down in front of it on the white table. No people, no figurines, no logos, no text.",
+   "en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright with a dark screen, a closed plain white envelope lying face down in front of it on the white table. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "A06",
+   "image": "白い台の上に積み上がった灰色の書類の山",
+   "image_en": "A tall stack of plain gray bound legal documents tied with red string on a white table, a small wooden judge's gavel beside it. No people, no figurines, no readable text, no logos.",
+   "en": "A tall stack of plain gray bound legal documents tied with red string on a white table, a small wooden judge's gavel beside it. No people, no figurines, no readable text, no logos."
+  },
+  {
+   "id": "A07",
+   "image": "書類の山の前に、閉じた白い扉の模型",
+   "image_en": "A closed plain white door model standing in the empty white space in front of a stack of plain gray documents, soft cold light. No people, no figurines, no readable text, no logos.",
+   "en": "A closed plain white door model standing in the empty white space in front of a stack of plain gray documents, soft cold light. No people, no figurines, no readable text, no logos."
+  },
+  {
+   "id": "A08",
+   "image": "コルクボード。スマホ・赤い電池・書類の写真が赤い糸で結ばれる",
+   "image_en": "A cork board diorama; pinned photos of an older silver smartphone with no logo, a flat red battery pack and a stack of gray documents, connected by red threads, a red question-mark-shaped pin in the middle. No people, no figurines, no readable text, no numbers, no logos.",
+   "en": "A cork board diorama; pinned photos of an older silver smartphone with no logo, a flat red battery pack and a stack of gray documents, connected by red threads, a red question-mark-shaped pin in the middle. No people, no figurines, no readable text, no numbers, no logos."
+  },
+  {
+   "id": "A09",
+   "image": "白い台の上に、ひもで綴じた灰色の書類の束と古い新聞の束",
+   "image_en": "A stack of plain gray bound documents tied with string next to a folded stack of plain gray newspapers with no readable text, on a white table in the empty white space. No people, no figurines, no readable text, no logos.",
+   "en": "A stack of plain gray bound documents tied with string next to a folded stack of plain gray newspapers with no readable text, on a white table in the empty white space. No people, no figurines, no readable text, no logos."
+  },
+  {
+   "id": "B01",
+   "image": "白い空間の小さな街角の模型、秋の木",
+   "image_en": "Set in autumn 2016, no year plaque, no caption plate. A small modern city street corner diorama with a few autumn trees with orange leaves, soft daylight. No people, no figurines, no signs, no text, no logos.",
+   "en": "Set in autumn 2016, no year plaque, no caption plate. A small modern city street corner diorama with a few autumn trees with orange leaves, soft daylight. No people, no figurines, no signs, no text, no logos."
+  },
+  {
+   "id": "B02",
+   "image": "スマホを手に首をかしげる若い男",
+   "image_en": "The user stands in the empty white space looking down at an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text in his hand, head tilted in confusion. Only one person, a man. No logos, no text.",
+   "chars": [
+    "user"
+   ],
+   "en": "The user stands in the empty white space looking down at an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text in his hand, head tilted in confusion. Only one person, a man. No logos, no text."
+  },
+  {
+   "id": "B03",
+   "image": "スマホの模型の画面が真っ黒、横に3割ほど残った電池の形の模型",
+   "image_en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright with a completely black dead screen, next to a large white battery-shaped model whose inside is filled about one third with red. No people, no figurines, no logos, no text.",
+   "en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright with a completely black dead screen, next to a large white battery-shaped model whose inside is filled about one third with red. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "B05",
+   "image": "白い台の上で、古い灰色の電池と赤い新しい電池が並ぶ",
+   "image_en": "On a white table an old dull gray battery pack on the left and a flat bright red battery pack about the size of a playing card, no text, no logo on the right, a small curved red arrow pointing from the gray one to the red one. No people, no figurines, no logos, no text.",
+   "en": "On a white table an old dull gray battery pack on the left and a flat bright red battery pack about the size of a playing card, no text, no logo on the right, a small curved red arrow pointing from the gray one to the red one. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "B06",
+   "image": "工場の小さな作業台の模型の上に、灰色の電池がいくつか",
+   "image_en": "A small factory assembly line diorama with a short gray conveyor belt carrying a few flat gray battery packs, soft light. No people, no figurines, no logos, no text, no numbers.",
+   "en": "A small factory assembly line diorama with a short gray conveyor belt carrying a few flat gray battery packs, soft light. No people, no figurines, no logos, no text, no numbers."
+  },
+  {
+   "id": "B07",
+   "image": "白い空間に、真っ黒な画面のスマホの模型がいくつも並ぶ",
+   "image_en": "Many older smartphone models with plain silver bodies, round home buttons and completely black dead screens standing in long neat rows on a white floor, no logos. No people, no figurines, no text.",
+   "en": "Many older smartphone models with plain silver bodies, round home buttons and completely black dead screens standing in long neat rows on a white floor, no logos. No people, no figurines, no text."
+  },
+  {
+   "id": "B08",
+   "image": "スマホの模型の前に赤い？",
+   "image_en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright with a black screen, a big red question mark shaped model standing next to it. No people, no figurines, no logos, no text other than the question mark shape.",
+   "en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright with a black screen, a big red question mark shaped model standing next to it. No people, no figurines, no logos, no text other than the question mark shape."
+  },
+  {
+   "id": "B09",
+   "image": "赤い電池の模型の表面に細かいひびが入っていく",
+   "image_en": "a flat bright red battery pack about the size of a playing card, no text, no logo, lying on a white table, its surface slightly dull with a few fine gray cracks, a small gray dust trail beside it. No people, no figurines, no logos, no text.",
+   "en": "a flat bright red battery pack about the size of a playing card, no text, no logo, lying on a white table, its surface slightly dull with a few fine gray cracks, a small gray dust trail beside it. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "B10",
+   "image": "細い管から少しずつしか水が出ない電池の模型",
+   "image_en": "A cutaway model of a flat red battery pack connected to a thin clear tube from which only a weak trickle of glowing white light flows out, on a white table. No people, no figurines, no logos, no text.",
+   "en": "A cutaway model of a flat red battery pack connected to a thin clear tube from which only a weak trickle of glowing white light flows out, on a white table. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "B11",
+   "image": "スマホの断面の模型、小さな部品の上に赤い稲妻の形",
+   "image_en": "A cutaway model of an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, showing a small gray chip inside with a sharp red lightning-bolt-shaped spike rising above it. No people, no figurines, no logos, no text.",
+   "en": "A cutaway model of an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, showing a small gray chip inside with a sharp red lightning-bolt-shaped spike rising above it. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "B12",
+   "image": "スマホの断面の模型、赤い稲妻が折れ、画面が消える",
+   "image_en": "A cutaway model of an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, a broken red lightning-bolt shape falling down above a small gray chip, the screen of the phone turning black. No people, no figurines, no logos, no text.",
+   "en": "A cutaway model of an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, a broken red lightning-bolt shape falling down above a small gray chip, the screen of the phone turning black. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "B13",
+   "image": "雪の結晶の模型と、少しだけ赤く残った電池の形の模型",
+   "image_en": "A few large white snowflake models floating above a large white battery-shaped model whose inside is filled only a little with red, on a white table. No people, no figurines, no logos, no text, no numbers.",
+   "en": "A few large white snowflake models floating above a large white battery-shaped model whose inside is filled only a little with red, on a white table. No people, no figurines, no logos, no text, no numbers."
+  },
+  {
+   "id": "B14",
+   "image": "白い円グラフの模型、8割が赤",
+   "image_en": "A white pie chart model standing in the empty white space, about 80 percent of it bright red and the rest white, no labels. No people, no figurines, no text, no numbers.",
+   "en": "A white pie chart model standing in the empty white space, about 80 percent of it bright red and the rest white, no labels. No people, no figurines, no text, no numbers."
+  },
+  {
+   "id": "B15",
+   "image": "赤い電池の模型が3つ並び、右へ行くほど色がくすむ",
+   "image_en": "Three flat battery pack models standing in a row on a white table, the left one bright red, the middle one dull red, the right one faded gray-red with fine cracks. No people, no figurines, no logos, no text.",
+   "en": "Three flat battery pack models standing in a row on a white table, the left one bright red, the middle one dull red, the right one faded gray-red with fine cracks. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "C01",
+   "image": "スマホの模型の画面に、下向きの矢印と丸い進み具合の輪",
+   "image_en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright, its screen showing only a simple white downward arrow inside a thin gray progress ring, no letters, no numbers. No people, no figurines, no logos, no text.",
+   "en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright, its screen showing only a simple white downward arrow inside a thin gray progress ring, no letters, no numbers. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "C02",
+   "image": "真っ黒な画面のスマホの列が、ほとんど明るい画面に戻っている",
+   "image_en": "A long row of older smartphone models with plain silver bodies and round home buttons, almost all with softly glowing plain white screens and only a few with black screens, on a white floor, no logos. No people, no figurines, no text.",
+   "en": "A long row of older smartphone models with plain silver bodies and round home buttons, almost all with softly glowing plain white screens and only a few with black screens, on a white floor, no logos. No people, no figurines, no text."
+  },
+  {
+   "id": "C03",
+   "image": "白い板の上の、とがった赤い山の線が、なだらかな丘の線に変わる",
+   "image_en": "A white board model standing in the empty white space showing a sharp tall red spike line on the left and a low gentle rounded red hill line on the right, a small gray arrow between them, no numbers, no letters. No people, no figurines, no logos, no text.",
+   "en": "A white board model standing in the empty white space showing a sharp tall red spike line on the left and a low gentle rounded red hill line on the right, a small gray arrow between them, no numbers, no letters. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "C04",
+   "image": "スマホの模型の画面に灰色のくるくる、横に砂時計",
+   "image_en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright, its dark screen showing only a plain gray circular loading spinner, a tall red hourglass model standing next to it with sand flowing. No people, no figurines, no logos, no text.",
+   "en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright, its dark screen showing only a plain gray circular loading spinner, a tall red hourglass model standing next to it with sand flowing. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "C05",
+   "image": "白い紙が1枚、余白だけで何も書かれていない",
+   "image_en": "A single plain white sheet of paper lying on a white table under a spotlight, completely blank, a small red pen lying beside it. No people, no figurines, no text, no logos.",
+   "en": "A single plain white sheet of paper lying on a white table under a spotlight, completely blank, a small red pen lying beside it. No people, no figurines, no text, no logos."
+  },
+  {
+   "id": "C08",
+   "image": "遅いスマホを見つめ、肩を落とす若い男",
+   "image_en": "The user sits on a white bench staring at an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text in his hand whose screen shows a plain gray loading spinner, shoulders slumped. Only one person, a man. No logos, no text.",
+   "chars": [
+    "user"
+   ],
+   "en": "The user sits on a white bench staring at an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text in his hand whose screen shows a plain gray loading spinner, shoulders slumped. Only one person, a man. No logos, no text."
+  },
+  {
+   "id": "D01",
+   "image": "パソコンに向かって文字を打つ若い男",
+   "image_en": "The user sits at a small plain desk typing on a plain gray laptop with no logo on the lid and a blank glowing screen, an older silver smartphone with no logo lying beside the laptop. Only one person, a man. No logos, no readable text.",
+   "chars": [
+    "user"
+   ],
+   "en": "The user sits at a small plain desk typing on a plain gray laptop with no logo on the lid and a blank glowing screen, an older silver smartphone with no logo lying beside the laptop. Only one person, a man. No logos, no readable text."
+  },
+  {
+   "id": "D02",
+   "image": "スマホを掲げる若い男、足元に古い灰色の電池",
+   "image_en": "The user stands in the empty white space holding up an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text with a bright plain white screen, an old dull gray battery pack lying on the floor at his feet. Only one person, a man. No logos, no text.",
+   "chars": [
+    "user"
+   ],
+   "en": "The user stands in the empty white space holding up an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text with a bright plain white screen, an old dull gray battery pack lying on the floor at his feet. Only one person, a man. No logos, no text."
+  },
+  {
+   "id": "D03",
+   "image": "白い台に灰色の棒と赤い高い棒が並ぶ",
+   "image_en": "Two bar models standing side by side on a white table, a short gray bar on the left and a much taller bright red bar on the right, no numbers, no letters. No people, no figurines, no logos, no text.",
+   "en": "Two bar models standing side by side on a white table, a short gray bar on the left and a much taller bright red bar on the right, no numbers, no letters. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "D04",
+   "image": "メガネの男がパソコンの画面をのぞきこむ",
+   "image_en": "The benchmark man sits at a plain desk leaning toward a plain gray laptop with no logo on the lid and a blank glowing screen, hand on his chin. Only one person, a man. No logos, no readable text.",
+   "chars": [
+    "founder"
+   ],
+   "en": "The benchmark man sits at a plain desk leaning toward a plain gray laptop with no logo on the lid and a blank glowing screen, hand on his chin. Only one person, a man. No logos, no readable text."
+  },
+  {
+   "id": "D05",
+   "image": "メガネの男のまわりに、小さなスマホの模型がたくさん浮かぶ",
+   "image_en": "The benchmark man stands in the empty white space surrounded by dozens of tiny older silver smartphone models with no logos floating in the air around him, thin gray lines linking them to him. Only one person, a man. No logos, no text.",
+   "chars": [
+    "founder"
+   ],
+   "en": "The benchmark man stands in the empty white space surrounded by dozens of tiny older silver smartphone models with no logos floating in the air around him, thin gray lines linking them to him. Only one person, a man. No logos, no text."
+  },
+  {
+   "id": "D06",
+   "image": "白い板のグラフ、灰色の棒が1つのなだらかな山",
+   "image_en": "a white upright board model showing a smooth bar histogram made of small gray blocks, no numbers, no letters, no axis labels, the gray blocks forming one single smooth hill in the middle, standing in the empty white space on a white floor, front view, the board filling most of the frame. No people, no figurines, no logos, no text.",
+   "en": "a white upright board model showing a smooth bar histogram made of small gray blocks, no numbers, no letters, no axis labels, the gray blocks forming one single smooth hill in the middle, standing in the empty white space on a white floor, front view, the board filling most of the frame. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "D09",
+   "image": "記者の机の上に、白い紙が1枚置かれる",
+   "image_en": "A plain white sheet of paper with no readable text lying on a small plain wooden desk next to a closed notebook and a plain pen, a cold spotlight on the paper. No people, no figurines, no logos, no text.",
+   "en": "A plain white sheet of paper with no readable text lying on a small plain wooden desk next to a closed notebook and a plain pen, a cold spotlight on the paper. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "E01",
+   "image": "白い空間に、遅いスマホを掲げる小さな人の群れ",
+   "image_en": "A crowd of many small faceless figurines in plain casual clothes standing in the empty white space, many of them raising older silver smartphones with no logos above their heads. No logos, no text, no signs. No other people besides these small figurines.",
+   "en": "A crowd of many small faceless figurines in plain casual clothes standing in the empty white space, many of them raising older silver smartphones with no logos above their heads. No logos, no text, no signs. No other people besides these small figurines."
+  },
+  {
+   "id": "E02",
+   "image": "白い法廷の模型、原告の席に小さな人々",
+   "image_en": "A small modern courtroom diorama with plain wooden benches and no flags, a few small faceless figurines in casual clothes seated at the plaintiff table. No logos, no text, no seals. No other people besides these small figurines.",
+   "en": "A small modern courtroom diorama with plain wooden benches and no flags, a few small faceless figurines in casual clothes seated at the plaintiff table. No logos, no text, no seals. No other people besides these small figurines."
+  },
+  {
+   "id": "E03",
+   "image": "古い灰色のスマホの横に、新しい白い箱に入ったスマホ",
+   "image_en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text with a dim screen lying on a white table, next to a brand-new plain white product box with its lid open showing a new phone inside, no logos. No people, no figurines, no logos, no text.",
+   "en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text with a dim screen lying on a white table, next to a brand-new plain white product box with its lid open showing a new phone inside, no logos. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "E05",
+   "image": "白い手紙の紙が1枚、台の上で光を受ける",
+   "image_en": "A single plain white letter sheet with no readable text lying on a white table under a warm spotlight, a small red ribbon beside it. No people, no figurines, no text, no logos.",
+   "en": "A single plain white letter sheet with no readable text lying on a white table under a warm spotlight, a small red ribbon beside it. No people, no figurines, no text, no logos."
+  },
+  {
+   "id": "E06",
+   "image": "白い手紙の紙の上に、赤い線が1本引かれている",
+   "image_en": "A single plain white letter sheet with no readable text standing upright on a small white easel, one bold red underline stroke across its middle, soft spotlight. No people, no figurines, no logos, no text.",
+   "en": "A single plain white letter sheet with no readable text standing upright on a small white easel, one bold red underline stroke across its middle, soft spotlight. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "E07",
+   "image": "赤い電池の横に、大きい札と小さい札の模型",
+   "image_en": "a flat bright red battery pack about the size of a playing card, no text, no logo on a white table, next to two plain white tag models, a large one and a small one, a small red arrow from the large tag to the small tag, no numbers. No people, no figurines, no logos, no text.",
+   "en": "a flat bright red battery pack about the size of a playing card, no text, no logo on a white table, next to two plain white tag models, a large one and a small one, a small red arrow from the large tag to the small tag, no numbers. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "E09",
+   "image": "スマホの模型の画面に、赤い電池の形のアイコン",
+   "image_en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright, its screen showing only a simple red battery-shaped icon and a few plain gray bars, no letters, no numbers. No people, no figurines, no logos, no text.",
+   "en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright, its screen showing only a simple red battery-shaped icon and a few plain gray bars, no letters, no numbers. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "E10",
+   "image": "スマホの画面のスイッチの模型が、赤からオフへ",
+   "image_en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright, its screen showing one simple big toggle switch shape being switched, no letters, no numbers. No people, no figurines, no logos, no text.",
+   "en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright, its screen showing one simple big toggle switch shape being switched, no letters, no numbers. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "E11",
+   "image": "長い列に並ぶ小さな人々、それぞれ古いスマホを持つ",
+   "image_en": "A long queue of many small faceless figurines in plain casual clothes standing in a line on a white floor, each holding an older silver smartphone with no logo, leading toward a plain white service counter with no signs. No logos, no text, no signs. No other people besides these small figurines.",
+   "en": "A long queue of many small faceless figurines in plain casual clothes standing in a line on a white floor, each holding an older silver smartphone with no logo, leading toward a plain white service counter with no signs. No logos, no text, no signs. No other people besides these small figurines."
+  },
+  {
+   "id": "E12",
+   "image": "赤い電池が山のように積み上がる",
+   "image_en": "A huge mountain of flat bright red battery packs with no text piled high on a white floor, a single small gray battery pack beside it for scale. No people, no figurines, no logos, no text.",
+   "en": "A huge mountain of flat bright red battery packs with no text piled high on a white floor, a single small gray battery pack beside it for scale. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "E13",
+   "image": "白い棒グラフの模型、右の棒が下がる",
+   "image_en": "A white bar chart model standing in the empty white space with four white bars, the last bar on the right shorter and colored red with a small red downward arrow, no numbers, no letters. No people, no figurines, no logos, no text.",
+   "en": "A white bar chart model standing in the empty white space with four white bars, the last bar on the right shorter and colored red with a small red downward arrow, no numbers, no letters. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "E15",
+   "image": "白い空間の赤い電池に小さな光",
+   "image_en": "a flat bright red battery pack about the size of a playing card, no text, no logo, standing on its edge on a white table, a small white light glowing on its top. No people, no figurines, no logos, no text.",
+   "en": "a flat bright red battery pack about the size of a playing card, no text, no logo, standing on its edge on a white table, a small white light glowing on its top. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "F01",
+   "image": "白い空間に、大きな天秤の模型",
+   "image_en": "A large white balance scale model standing alone in the empty white space under a cold spotlight. No people, no figurines, no logos, no text.",
+   "en": "A large white balance scale model standing alone in the empty white space under a cold spotlight. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "F04",
+   "image": "白い台に、別の形の古いスマホの模型と灰色の小槌",
+   "image_en": "A different older smartphone model with a plain dark gray plastic body and no logo, lying on a white table next to a small wooden judge's gavel. No people, no figurines, no logos, no text.",
+   "en": "A different older smartphone model with a plain dark gray plastic body and no logo, lying on a white table next to a small wooden judge's gavel. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "F05",
+   "image": "パリの川沿いの大きな役所の建物の模型",
+   "image_en": "A miniature large modern government building diorama bridging over a riverside road in Paris, soft daylight. No people, no figurines, no text, no signs, no flags, no sign plate on the building, blank facade.",
+   "en": "A miniature large modern government building diorama bridging over a riverside road in Paris, soft daylight. No people, no figurines, no text, no signs, no flags, no sign plate on the building, blank facade."
+  },
+  {
+   "id": "F06",
+   "image": "灰色の重しがのったスマホの模型に、灰色の×",
+   "image_en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright with a plain gray weight block on top, a thin gray X-shaped model leaning in front of it. No people, no figurines, no logos, no text.",
+   "en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright with a plain gray weight block on top, a thin gray X-shaped model leaning in front of it. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "F07",
+   "image": "閉じた白い封筒の上に赤い大きな丸",
+   "image_en": "A closed plain white envelope lying face down on a white table, a big glowing red circle shape around it. No people, no figurines, no logos, no text.",
+   "en": "A closed plain white envelope lying face down on a white table, a big glowing red circle shape around it. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "F08",
+   "image": "白い台の上の書類の束に、赤い丸い印",
+   "image_en": "A stack of plain gray documents with no readable text on a white table, a big round red seal-shaped stamp mark on the top page. No people, no figurines, no logos, no flags, no readable text.",
+   "en": "A stack of plain gray documents with no readable text on a white table, a big round red seal-shaped stamp mark on the top page. No people, no figurines, no logos, no flags, no readable text."
+  },
+  {
+   "id": "F10",
+   "image": "白い台の上に、灰色の書類と小さな銀のコインの山",
+   "image_en": "A stack of plain gray documents tied with red string on a white table, next to a tall pile of small plain silver coins with no markings. No people, no figurines, no readable text, no logos, no numbers.",
+   "en": "A stack of plain gray documents tied with red string on a white table, next to a tall pile of small plain silver coins with no markings. No people, no figurines, no readable text, no logos, no numbers."
+  },
+  {
+   "id": "F13",
+   "image": "スマホの模型の画面に、はっきり光る赤い電池のアイコン",
+   "image_en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright under a bright spotlight, its screen showing only a large clear red battery-shaped icon, no letters, no numbers. No people, no figurines, no logos, no text.",
+   "en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text, standing upright under a bright spotlight, its screen showing only a large clear red battery-shaped icon, no letters, no numbers. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "F13a",
+   "image": "小さな法廷の模型、原告の席に7体の小さな人",
+   "image_en": "A small modern courtroom diorama with plain wooden benches and no flags, exactly seven small faceless figurines in plain casual clothes seated in a row at the plaintiff side. No logos, no text, no seals. No other people besides these small figurines.",
+   "en": "A small modern courtroom diorama with plain wooden benches and no flags, exactly seven small faceless figurines in plain casual clothes seated in a row at the plaintiff side. No logos, no text, no seals. No other people besides these small figurines."
+  },
+  {
+   "id": "F14",
+   "image": "天秤の左に灰色の重し、右に閉じた白い封筒。封筒の側が沈む",
+   "image_en": "A white balance scale model in the empty white space, a small plain gray weight block on the left pan and a closed plain white envelope on the right pan, the envelope side clearly lower. No people, no figurines, no logos, no text.",
+   "en": "A white balance scale model in the empty white space, a small plain gray weight block on the left pan and a closed plain white envelope on the right pan, the envelope side clearly lower. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "F14a",
+   "image": "白い台の上に、高さの違う銀のコインの山が3つ",
+   "image_en": "Three piles of small plain silver coins with no markings of different heights standing in a row on a white table, the middle pile the tallest, soft light. No people, no figurines, no logos, no text, no numbers.",
+   "en": "Three piles of small plain silver coins with no markings of different heights standing in a row on a white table, the middle pile the tallest, soft light. No people, no figurines, no logos, no text, no numbers."
+  },
+  {
+   "id": "F15",
+   "image": "白い封筒が、長い白い道の先の小さな家へ向かう",
+   "image_en": "A plain white envelope with a thin red border lying at the start of a long empty white road that winds far into the distance toward a tiny suburban house model. No people, no figurines, no logos, no text.",
+   "en": "A plain white envelope with a thin red border lying at the start of a long empty white road that winds far into the distance toward a tiny suburban house model. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "H01",
+   "image": "白い台の上の、今の形のスマホの模型",
+   "image_en": "A modern smartphone model with a plain silver frame, thin edges and a large dark screen with no home button, no logo, standing upright on a white table under soft light. No people, no figurines, no text.",
+   "en": "A modern smartphone model with a plain silver frame, thin edges and a large dark screen with no home button, no logo, standing upright on a white table under soft light. No people, no figurines, no text."
+  },
+  {
+   "id": "H02",
+   "image": "スマホの画面に、歯車の形と電池の形のアイコンが並ぶ",
+   "image_en": "A modern smartphone model with a plain silver frame and no home button standing upright, its screen showing only a simple gray gear-shaped icon and a red battery-shaped icon, no letters, no numbers. No people, no figurines, no logos, no text.",
+   "en": "A modern smartphone model with a plain silver frame and no home button standing upright, its screen showing only a simple gray gear-shaped icon and a red battery-shaped icon, no letters, no numbers. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "H03",
+   "image": "スマホの画面に、赤い横棒と灰色の横棒",
+   "image_en": "A modern smartphone model with a plain silver frame and no home button standing upright, its screen showing one long horizontal red bar and one gray bar below it, no letters, no numbers. No people, no figurines, no logos, no text.",
+   "en": "A modern smartphone model with a plain silver frame and no home button standing upright, its screen showing one long horizontal red bar and one gray bar below it, no letters, no numbers. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "H06",
+   "image": "白い台に、古いスマホと赤い電池と虫めがね",
+   "image_en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text lying on a white table next to a flat bright red battery pack about the size of a playing card, no text, no logo and a small magnifying glass model. No people, no figurines, no logos, no text.",
+   "en": "an older smartphone model with a plain silver aluminum body, rounded corners, one round home button below a dark screen, no logo, no apple shape, no text lying on a white table next to a flat bright red battery pack about the size of a playing card, no text, no logo and a small magnifying glass model. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "H07",
+   "image": "開いた白い封筒から光がもれる",
+   "image_en": "An open plain white envelope with a thin red border lying on a white table, soft white light spilling out of it, no readable text. No people, no figurines, no logos, no text.",
+   "en": "An open plain white envelope with a thin red border lying on a white table, soft white light spilling out of it, no readable text. No people, no figurines, no logos, no text."
+  },
+  {
+   "id": "H08",
+   "image": "赤い電池と赤い？が並ぶ",
+   "image_en": "a flat bright red battery pack about the size of a playing card, no text, no logo standing on its edge on a white table next to a big red question mark shaped model. No people, no figurines, no logos, no text other than the question mark shape.",
+   "en": "a flat bright red battery pack about the size of a playing card, no text, no logo standing on its edge on a white table next to a big red question mark shaped model. No people, no figurines, no logos, no text other than the question mark shape."
+  }
+ ]
+}

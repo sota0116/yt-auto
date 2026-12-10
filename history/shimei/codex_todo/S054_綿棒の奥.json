@@ -1,0 +1,72 @@
+{
+ "ch": "shimei",
+ "work": "S054_綿棒の奥",
+ "portrait": true,
+ "made": "2026-12-11 05:17",
+ "style_en": "Vertical 9:16 miniature diorama 3D CG render in an empty white space. Soft shadows, slightly high angle. Mostly white and gray, only key objects red. The ear is always a clean white plaster cutaway model of a human ear canal (a smooth curved white tunnel opening from an outer ear shape to a thin round gray eardrum disc at the far end), never real skin or flesh. Earwax is always a few small pale tan flakes. A cotton swab, when shown, always has a red stick and a white cotton tip. Keep the top 35% of the frame empty with no objects and no heads; place the main subject between 35% and 68% of the height, centered. No extra props, no year plaque, no caption plate.",
+ "avoid_en": "logos, brand names, readable text, numbers, flags, blood, real skin, real flesh, wounds, gore, faces resembling real people, insects",
+ "rules": {},
+ "characters": {},
+ "cuts": [
+  {
+   "id": "a01",
+   "image": "白い石こうの耳の断面の模型。赤い軸の綿棒の先が奥へ入り、薄茶色のかけらを奥へ押している",
+   "image_en": "in the middle of the frame a clean white plaster cutaway model of a human ear canal, a cotton swab with a red stick pushed deep inside the tunnel, its white cotton tip pressing a few small pale tan flakes toward the thin gray eardrum disc at the far end; No people, no figurines, no hands, no text",
+   "en": "in the middle of the frame a clean white plaster cutaway model of a human ear canal, a cotton swab with a red stick pushed deep inside the tunnel, its white cotton tip pressing a few small pale tan flakes toward the thin gray eardrum disc at the far end; No people, no figurines, no hands, no text"
+  },
+  {
+   "id": "a02",
+   "image": "白い台の上に、薄いはがれた皮ふのかけらと、小さなしずくが混ざって薄茶色のかけらになる",
+   "image_en": "in the middle of the frame on a white table a few tiny thin translucent white flakes and a few tiny clear amber droplets merging into small pale tan flakes, like a simple science diagram model; No people, no figurines, no hands, no text",
+   "en": "in the middle of the frame on a white table a few tiny thin translucent white flakes and a few tiny clear amber droplets merging into small pale tan flakes, like a simple science diagram model; No people, no figurines, no hands, no text"
+  },
+  {
+   "id": "a03",
+   "image": "耳の断面の模型の内側の壁に、奥から入口へ向かう小さな赤い矢印が並ぶ",
+   "image_en": "in the middle of the frame a clean white plaster cutaway model of a human ear canal, a row of small red arrows printed along the inner wall of the tunnel all pointing from the gray eardrum disc toward the outer opening; No people, no figurines, no hands, no text",
+   "en": "in the middle of the frame a clean white plaster cutaway model of a human ear canal, a row of small red arrows printed along the inner wall of the tunnel all pointing from the gray eardrum disc toward the outer opening; No people, no figurines, no hands, no text"
+  },
+  {
+   "id": "a04",
+   "image": "定規の目盛りのような細い溝の上を、小さな薄茶色のかけらがほんの少し進む",
+   "image_en": "in the middle of the frame an extreme close view of the inner white wall of a plaster ear canal model with fine evenly spaced grooves like a ruler without numbers, one small pale tan flake sitting on it with a tiny red arrow beside it pointing toward the opening; No people, no figurines, no hands, no numbers, no text",
+   "en": "in the middle of the frame an extreme close view of the inner white wall of a plaster ear canal model with fine evenly spaced grooves like a ruler without numbers, one small pale tan flake sitting on it with a tiny red arrow beside it pointing toward the opening; No people, no figurines, no hands, no numbers, no text"
+  },
+  {
+   "id": "a05",
+   "image": "薄茶色のかけらが、入口の近くまで運ばれてきている",
+   "image_en": "in the middle of the frame a clean white plaster cutaway model of a human ear canal, a few small pale tan flakes lined up near the outer opening as if carried out along the wall, the deep part near the gray eardrum disc clean; No people, no figurines, no hands, no text",
+   "en": "in the middle of the frame a clean white plaster cutaway model of a human ear canal, a few small pale tan flakes lined up near the outer opening as if carried out along the wall, the deep part near the gray eardrum disc clean; No people, no figurines, no hands, no text"
+  },
+  {
+   "id": "a06",
+   "image": "耳の断面の模型の横に、赤い軸の綿棒と赤い？の模型",
+   "image_en": "in the middle of the frame a clean white plaster cutaway model of a human ear canal on a white table, a cotton swab with a red stick lying beside it and a big red question mark shaped model standing next to them; No people, no figurines, no hands, no text other than the question mark shape",
+   "en": "in the middle of the frame a clean white plaster cutaway model of a human ear canal on a white table, a cotton swab with a red stick lying beside it and a big red question mark shaped model standing next to them; No people, no figurines, no hands, no text other than the question mark shape"
+  },
+  {
+   "id": "a07",
+   "image": "綿棒の白い先が、入口近くのかけらを奥へ押し、かけらが鼓膜の近くに固まる",
+   "image_en": "in the middle of the frame a close view inside a clean white plaster cutaway model of a human ear canal, the white cotton tip of a cotton swab with a red stick pushing a packed lump of pale tan flakes deep toward the thin gray eardrum disc, a few red arrows pointing inward; No people, no figurines, no hands, no text",
+   "en": "in the middle of the frame a close view inside a clean white plaster cutaway model of a human ear canal, the white cotton tip of a cotton swab with a red stick pushing a packed lump of pale tan flakes deep toward the thin gray eardrum disc, a few red arrows pointing inward; No people, no figurines, no hands, no text"
+  },
+  {
+   "id": "a08",
+   "image": "耳の断面の模型の奥が、固まった薄茶色のかたまりでふさがっている",
+   "image_en": "in the middle of the frame a clean white plaster cutaway model of a human ear canal, the deep part of the tunnel in front of the gray eardrum disc completely blocked by one hard packed lump of pale tan earwax; No people, no figurines, no hands, no text",
+   "en": "in the middle of the frame a clean white plaster cutaway model of a human ear canal, the deep part of the tunnel in front of the gray eardrum disc completely blocked by one hard packed lump of pale tan earwax; No people, no figurines, no hands, no text"
+  },
+  {
+   "id": "a10",
+   "image": "耳の模型の入口の辺りだけを、白い布が軽く拭いている",
+   "image_en": "in the middle of the frame the outer opening of a clean white plaster ear model being lightly wiped by a small folded soft white cloth, the inner tunnel untouched; No people, no figurines, no hands, no text",
+   "en": "in the middle of the frame the outer opening of a clean white plaster ear model being lightly wiped by a small folded soft white cloth, the inner tunnel untouched; No people, no figurines, no hands, no text"
+  },
+  {
+   "id": "a11",
+   "image": "白い台の上に、耳の模型と赤い？の模型",
+   "image_en": "in the middle of the frame a clean white plaster ear model on a white table next to a big red question mark shaped model; No people, no figurines, no hands, no text other than the question mark shape",
+   "en": "in the middle of the frame a clean white plaster ear model on a white table next to a big red question mark shaped model; No people, no figurines, no hands, no text other than the question mark shape"
+  }
+ ]
+}
