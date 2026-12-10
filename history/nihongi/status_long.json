@@ -8,10 +8,10 @@
  ],
  "started": "2026-12-10T20:18:03+09:00",
  "tries": 0,
- "code": "8dd81dd113a9",
+ "code": "ab3797f92b90",
  "stage": "images",
  "updated": "2026-12-10T20:36:49+09:00",
  "busy": {
-  "images": 1
+  "images": 2
  }
 }
