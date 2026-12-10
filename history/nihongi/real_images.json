@@ -1789,5 +1789,77 @@
   "源": "wikimedia_commons",
   "判定": "gemini",
   "判定理由": "石垣山城の石垣が写っており語りと合致するため。"
+ },
+ {
+  "日": "2026-12-10",
+  "回": "L117_w008",
+  "カット": "B04",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tokugawa_Yoshinobu_as_Shogun.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tokugawa_Yoshinobu_as_Shogun.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tokugawa_Yoshinobu_as_Shogun.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tokugawa_Yoshinobu_as_Shogun.jpg",
+  "源": "url",
+  "判定": "gemini",
+  "判定理由": "将軍装束を身にまとった徳川慶喜の写真で語りに完全に合致するため。"
+ },
+ {
+  "日": "2026-12-10",
+  "回": "L117_w008",
+  "カット": "B06",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/4/45/Members_of_French_Military_Mission_to_Japan_in_1867.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Members_of_French_Military_Mission_to_Japan_in_1867.png",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/4/45/Members_of_French_Military_Mission_to_Japan_in_1867.png",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/4/45/Members_of_French_Military_Mission_to_Japan_in_1867.png",
+  "源": "url",
+  "判定": "gemini",
+  "判定理由": "1867年に来日したフランス軍事顧問団の写真で合致します。"
+ },
+ {
+  "日": "2026-12-10",
+  "回": "L117_w008",
+  "カット": "B08",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Warship_Kaiyo_Maru_in_Dordrecht_August_1866.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Warship_Kaiyo_Maru_in_Dordrecht_August_1866.png",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Warship_Kaiyo_Maru_in_Dordrecht_August_1866.png",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Warship_Kaiyo_Maru_in_Dordrecht_August_1866.png",
+  "源": "url",
+  "判定": "gemini",
+  "判定理由": "幕府の軍艦・開陽丸の建造当時の実写写真で語りに合致。"
+ },
+ {
+  "日": "2026-12-10",
+  "回": "L117_w008",
+  "カット": "C02",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Taisei_H%C5%8Dkan.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Taisei_H%C5%8Dkan.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Taisei_H%C5%8Dkan.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Taisei_H%C5%8Dkan.jpg",
+  "源": "url",
+  "判定": "gemini",
+  "判定理由": "大政奉還を描いた有名な絵画であり、語りの内容に完全に合致する。"
+ },
+ {
+  "日": "2026-12-10",
+  "回": "L117_w008",
+  "カット": "E06",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Battle_of_Toba%E2%80%93Fushimi.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Battle_of_Toba%E2%80%93Fushimi.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Battle_of_Toba%E2%80%93Fushimi.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Battle_of_Toba%E2%80%93Fushimi.jpg",
+  "源": "url",
+  "判定": "gemini",
+  "判定理由": "鳥羽・伏見の戦いの砲撃戦を描いた当時の絵画資料のため。"
+ },
+ {
+  "日": "2026-12-10",
+  "回": "L117_w008",
+  "カット": "I04",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/9/90/Hakone_Sekisho.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Hakone_Sekisho.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/9/90/Hakone_Sekisho.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/9/90/Hakone_Sekisho.jpg",
+  "源": "url",
+  "判定": "gemini",
+  "判定理由": "芦ノ湖のほとりにある箱根関所が写っており、語りの内容に合致します。"
  }
 ]

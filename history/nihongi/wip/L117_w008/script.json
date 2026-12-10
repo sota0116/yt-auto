@@ -1,0 +1,1129 @@
+{
+ "週次の決定": {
+  "W20261130-nihongi-1": "入れた",
+  "W20261130-nihongi-2": "入れた"
+ },
+ "format": "long",
+ "title": "もしも大政奉還しなかったら｜将軍は残ったのに日本は2つに割れた【もしも歴史】",
+ "promise": "大政奉還をしなかったら日本はどうなったのか。そして本当の1867年に二条城へ40藩の重臣が集められたこと、『大政奉還』の4文字が当時の記録に無いこと、幕府が始めた横須賀のドックが完成した時には幕府がもう無かったことが、1本で分かる",
+ "desc": "もしも1867年、15代将軍・徳川慶喜が政権を朝廷に返さなかったら。二条城の大広間で政権を手放さなかった将軍のその後を、鳥羽・伏見、100万人の江戸、箱根の関所、横須賀のドックまでたどりました。\n\nあなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※慶喜が政権を返さなかったことから先は作り話です（土佐が薩長の側につく・慶喜が江戸で迎え撃つ・品川の軍艦と江戸攻めの中止・箱根の関所が東西の境になる・江戸の議政院・慶喜が見守る横須賀のドックの完成・開陽丸がドックに入る・大工の辰吉と娘のはな・2つの未来など）。それより前は史実をもとにしています（討幕の密勅には偽物とする説があります）。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "もしも歴史",
+  "歴史IF",
+  "日本史",
+  "幕末",
+  "大政奉還",
+  "徳川慶喜",
+  "二条城",
+  "鳥羽伏見の戦い",
+  "江戸開城",
+  "西郷隆盛"
+ ],
+ "thumb": {
+  "top": "もしも慶喜が政権を返さなかったら",
+  "big": "日本が東西に分裂",
+  "hl_top": "返さなかったら",
+  "hl_big": "分裂",
+  "bg": "C05"
+ },
+ "futures": {
+  "良い": "1890年、箱根の関所の門が開き、江戸と京都の議会が1つになって、東と西の人が自由に行き来した。",
+  "悪い": "1880年、箱根の関所をはさんで東と西の日本がまた戦になり、関所の門は閉じたままになった。"
+ },
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯や夕日の暖かい色。表情は大げさに。横長の画面で1枚の絵に1つの場面（コマ割り・枠を付けない）。人物は真ん中より少し右。有名なアニメ・漫画・ゲームの絵柄に似せない。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "bgm": null,
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "characters_dir": "../../characters",
+ "distort": "分かれ道",
+ "era": "幕末",
+ "fiction": true,
+ "world_rules": [
+  "変えたのは、慶応3年（1867年）10月、二条城の大広間で40藩の重臣を前にした慶喜が、政権を朝廷に返さなかったことの1点だけ",
+  "そこまでは史実どおり（1866年12月5日の将軍宣下・ロッシュの助言による改革・フランスの軍事顧問団・1867年の開陽丸の到着・1867年3月の横須賀の1号ドック起工・10月3日の山内容堂の建白・10月13日の二条城の集まり）",
+  "政権を返さなかったことから先は作り話。ただし10月13・14日に討幕の密勅が薩摩と長州に渡されたこと、両藩が兵を船で京都へ向けたことは、この世界でも起きる",
+  "辰吉・はな・辰吉の兄は作り話の人物。この世界の慶喜・西郷の言葉と行い（江戸で迎え撃つ・品川の軍艦・江戸の手前で止まる・箱根の境・議政院・ドックの完成の日）は作り話",
+  "この世界の人物は、本当の歴史（大政奉還・慶喜が朝廷に従ったこと・勝と西郷の会談・江戸が東京になったこと・幕府が無くなったこと）を知らない。知っているのは語り手だけ。人物のセリフでそれに触れない"
+ ],
+ "world_terms": [
+  "この世界",
+  "本当",
+  "はず",
+  "知",
+  "作り話",
+  "大政奉還",
+  "東京"
+ ],
+ "voices": {
+  "yoshinobu": 11,
+  "tatsukichi": 12,
+  "saigo": 53
+ },
+ "characters": {
+  "yoshinobu": {
+   "name": "徳川慶喜（15代将軍）",
+   "desc_en": "Tokugawa Yoshinobu, the last Tokugawa shogun about thirty: slim oval pale face, calm narrow eyes under straight thin eyebrows, straight nose, small firmly closed lips, clean-shaven, neat black topknot; formal black silk haori over a black kimono with a white collar and dark grey hakama, holding a closed folding fan."
+  },
+  "saigo": {
+   "name": "西郷隆盛（薩摩の武士）",
+   "desc_en": "Saigo Takamori, a Satsuma samurai about forty: very large heavy build, broad face, thick black eyebrows, big round piercing eyes, short cropped black hair with a small topknot, plain dark indigo kimono and grey hakama, a long sword at his waist."
+  },
+  "tatsukichi": {
+   "name": "辰吉（江戸の大工・作り話の人物）",
+   "desc_en": "Tatsukichi, an Edo carpenter about thirty-five: lean sun-tanned face, short stubble, topknot with a shaved pate, rolled white headband, short faded brown work happi coat over a white undershirt and tight dark-blue trousers."
+  },
+  "hana": {
+   "name": "はな（辰吉の娘・作り話の人物）",
+   "desc_en": "Hana, Tatsukichi's daughter about eight: round face, straight bangs, hair tied in two small buns, red-and-white checked cotton kimono with a yellow sash."
+  }
+ },
+ "competitor_note": "TTP：題材（史実の1点を逆にする『もしも』）・章の並び（史実→分岐点→直後→数か月後→数年後→今→2つの未来）・つかみの型（結果の言い切り）・題の型（もしも＜検索語＞｜逆説「〜のに〜」）｜competitors.json の qfeiltXVZOw（もし家康が関ヶ原で負けてたら 24万回）・競合メモ XGNIQLq9M8M（史実・分岐点・短期・中期・長期・結末の章）・見本 L002。見せ方で足した物：開いて見た本物の『大政奉還図』と同じ大広間の構図（金の襖に左の松・右の桜・緑の畳の列・奥の上段）を作り話の絵 A02・C01・C07 に、開いて見た箱根関所の写真と同じ構図（丘の上から、黒い番所と斜めの柵・杉・芦ノ湖）を A01・G01・G03・I05・J01・J03・J05 に書き、門が閉じる・開くだけで東西の日本の結末を絵で追う",
+ "facts": [
+  "大政奉還：慶応3（1867）年10月14日、15代将軍慶喜は『従来之旧習を改め、政権を朝廷に帰し奉り』とする上表を呈した。朝廷は翌15日、夜になって慶喜を御所に呼び、受け入れを伝えた。徳川家は征夷大将軍として264年にわたって国内の行政の権限を保持していた。きっかけは10月3日の土佐山内家の隠居・容堂の建白。前日（13日）、在京する10万石以上の大名家の重臣を二条城に召集し、返上の予定を公表して所見を尋ねた。集まったのは尾張・紀州・彦根・讃岐高松・姫路・庄内・加賀・阿波・筑前福岡・仙台・鳥取・肥後熊本・米沢・越前福井・備前岡山・薩摩・土佐・芸州広島・宇和島・会津・新発田など40藩50余名。『大政奉還』の4字は後年に名付けられたもので史料上には見あたらない。王政復古の大号令（12月9日）には『大政返上』とある。『奉還』は明治になってから呼ばれるようになった。挿絵は邨田丹陵『大政奉還』（聖徳記念絵画館蔵）。出どころ：京都市『大政奉還150周年記念幕末維新スタンプラリー』1ページ 青山忠正（佛教大学教授）www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000233/233933/taiseihoukanntowa.pdf（PDF の本文で確認）",
+  "討幕の密勅：慶応3年10月14日、薩摩・長州両藩にひそかに手渡された（デジタル大辞泉）。島津久光父子あては13日付、毛利敬親父子あては14日付。天皇の直筆や公卿の花押がなく偽勅説もある。同日の大政奉還で名分は失われた（日本大百科全書）。会津・桑名両藩主の討伐も命じた（山川日本史小辞典）。同日に将軍が政権を返上したが、両藩は軍隊を集め船で京都へ向かった（防府市歴史用語集）。出どころ：コトバンク『討幕の密勅』（本文で確認）。台本は『渡されたとされる』『偽物の命令だという説もある』",
+  "徳川慶喜：慶応2（1866）年12月5日将軍宣下（ブリタニカ・山川）。フランス公使レオン・ロッシュの助言をいれて幕政の改革（ブリタニカ・政治家人名事典）。フランスと結んで洋式軍制改革（日本大百科全書）。鳥羽・伏見の後、海路江戸に帰還（日本大百科全書）、朝廷に恭順（ブリタニカ・マイペディア）。1868年静岡に移住し30年間閑居（山川）、写真などの趣味（日本人名大辞典・政治家人名事典）。1913年11月22日没。出どころ：コトバンク『徳川慶喜』（本文で確認）",
+  "フランスの軍事顧問団：1866年に幕府がフランスから軍事顧問を招く取り決めを結び、20人がその年の12月に着いた。最初の顧問団の長はシャノワーヌ大尉。鳥羽・伏見の後に解散（国立国会図書館『日仏交流のあけぼの』www.ndl.go.jp/france/en/introduction/s2.html 本文で確認）。台本は年を言わず『フランスから軍の先生たちも呼ばれた』",
+  "開陽丸：オランダで1866年竣工、1867年（慶応3年）横浜へ回航。標準装備の大砲26門。当時における世界的な有力艦といわれる。鳥羽・伏見の後、慶喜を乗せて大坂から江戸に帰港。1868年11月、江差沖で荒天のため座礁沈没（日本大百科全書ほか。コトバンク『開陽丸』本文で確認）",
+  "横須賀：慶応元（1865）年11月、横須賀製鉄所が起工。小栗忠順の起案で、ロッシュに技術支援を依頼し、28歳のヴェルニーが現場を指揮。1号ドックは慶応3（1867）年3月起工、明治4（1871）年1月竣工。竣工時は徳川政権・フランス第二帝政ともに瓦解していた。石造ドックとしてわが国初の1号ドックは現存し、主に所属艦艇の修理に使われている（財務省『ファイナンス』2024年2月号 76〜79ページ 鈴木文彦『路線価でひもとく街の歴史 第48回 神奈川県横須賀市』 www.mof.go.jp/public_relations/finance/202402/202402r.pdf。PDF の本文で確認）",
+  "禁門の変（1864年）：京都で約3万戸が焼失（改訂新版 世界大百科事典）。京都市中は大火災（山川日本史小辞典）。日付は事典で7月18日・19日に分かれるので台本は『1864年の夏』。出どころ：コトバンク『禁門の変』（本文で確認）",
+  "鳥羽伏見の戦い：1868年（慶応4）1月3日に衝突（日本大百科全書・ブリタニカ）。幕府側は幕兵・会津・桑名両藩兵ら1万5000人、新政府側は薩摩・長州両藩兵ら4500人。新政府軍が幕府軍を1日で退却させた（日本大百科全書）。出どころ：コトバンク『鳥羽伏見の戦い』（本文で確認）。15000÷4500≒3.3倍（計算）",
+  "江戸開城：東征軍は3月15日を江戸城総攻撃の日と決めた。3月13・14日、薩摩藩邸で西郷と勝が会談（日本大百科全書・ブリタニカ・山川）。内戦の拡大を喜ばないイギリスの要請などで妥協が成立（日本大百科全書）。関東では一揆や打ちこわしが頻発（山川）。東征軍参謀西郷隆盛（マイペディア）。4月11日開城。出どころ：コトバンク『江戸開城』（本文で確認）",
+  "江戸の人口：総人口は100万人を超える世界有数の大都市（東京都都市整備局の資料 www.toshiseibi.metro.tokyo.lg.jp/keikaku_chousa_singikai/pdf/tokyotoshizukuri/0_00.pdf。検索の抜粋で確認）。東京都立図書館も『100万人以上が住んでいたと広く考えられている』（検索の抜粋）。台本は『100万人をこえる人が住んでいたといわれる』",
+  "奥羽越列藩同盟：1868年5月3日、仙台での会合で成立。加わった藩の数は事典で25・26・30余・31と分かれる（コトバンク『奥羽越列藩同盟』本文で確認）。台本は『30ほどの藩』。この世界で幕府の側につくのは作り話",
+  "議題草案：幕府開成所教授職の西周が、慶喜の側近平山敬忠に出した意見書と、徳川家中心の政体案（別紙）。行政権は将軍、立法権は大名と藩士で構成される議政院がもつ。天皇は象徴的な地位。慶応3年11月の作成とされ、12月の王政復古で実現しなかった（国立国会図書館『史料にみる日本の近代』www.ndl.go.jp/modern/cha1/description03.html 本文で確認）",
+  "江戸から東京へ：1868年（慶応4）7月17日、江戸を東京と改める詔書が出された（東京都公文書館の資料・サライの記事。検索の抜粋で確認）。国立公文書館のデジタル展示『江戸から東京へ』も『明治改元の直前に江戸が東京と改められた』（検索の抜粋）",
+  "箱根関所：1619年ごろから明治2年まで芦ノ湖の湖畔に置かれ、2007年に古文書をもとに復元された（観光の案内 tabi-mag.jp・ANA の旅の案内。検索の抜粋で確認。廃止の年は1868・1869で分かれるので台本では言わない）。台本は『江戸の初めからの関所』",
+  "本物の画像（Commons の API で幅を確かめた。どれも800px以上）：B04 Tokugawa Yoshinobu as Shogun.jpg 1473px（開いて見た：細い顔・切れ長の目・ひげ無し・小さな冠・黒い装束に白い襟）／B06 Members of French Military Mission to Japan in 1867.png 2216px／B08 Warship Kaiyo Maru in Dordrecht August 1866.png 2979px／C02 Taisei Hōkan.jpg 912px（開いて見た：金の襖に左の大きな松と右の白い桜、緑の畳の列、奥の上段に黒い装束の慶喜、手前に平伏する重臣の列）／E06 Battle of Toba–Fushimi.jpg 3613px／F02 Panorama of Edo.jpg 2976px／F15 8 Tokugawa Warships Sailing Off Shinagawa 1868 by Masanoshin Kosugi.png 1579px／H10 Yokosuka-dry dock-1a.JPG 3296px／I04 Hakone Sekisho.jpg 3072px（開いて見た：丘の上から見下ろす黒い木の番所と灰色の屋根、右に斜めに下る黒い柵、杉の木、奥に広い芦ノ湖と山）。外した物：1867 Osaka Yoshinobu Tokugawa.jpg（832px で足りるが、フランス式の軍服で作り話の絵の服と合わない）・Kaiyomaru.jpg 326px・Toba Fushimi Imperial banner color.jpg 320px（幅が足りない）",
+  "同じ構図の文：大広間（本物の『大政奉還図』を見て書いた）は A02・C01・C07 の3カット。箱根（本物の関所の写真を見て書いた）は A01・G01・G03・I05・J01・J03・J05 の7カット",
+  "使わない：L109（龍馬が生き残る）と同じ西南戦争・1877年の形。錦の御旗（公的な本文で日付を確かめていない）。戊辰戦争の死者数（事典で割れる）。慶喜の年齢（数え年と満年齢が混ざる）"
+ ],
+ "cuts": [
+  {
+   "id": "A01",
+   "narration": "もしも大政奉還をしなかったら、将軍は残ったのに、日本は2つに割れた。",
+   "tts_text": "もしもたいせいほうかんをしなかったら、将軍は残ったのに、日本は2つに割れた。",
+   "image_en": "Dawn in pale blue-green light falling from above, seen from the same grassy hillside above the Hakone checkpoint: low dark-wooden guardhouses with grey shingle roofs in the foreground, a black wooden palisade fence running down the slope on the right, a few tall cedar trees in the middle, and the wide calm Lake Ashi with forested mountains behind. The heavy wooden gate is shut; on the near side stand riflemen in dark Western-style uniforms, and far beyond the gate a line of samurai troops with plain blank banners waits in the mist.",
+   "image": "Dawn in pale blue-green light, the same hillside above the Hakone checkpoint",
+   "chars": [],
+   "label": "日本が2つに割れた",
+   "strong": true,
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "A02",
+   "narration": "1867年10月、将軍の徳川慶喜は、京都の二条城に40藩の重臣を集めた。",
+   "tts_text": "1867年10月、将軍の徳川よしのぶは、京都の二条城に40藩のじゅうしんを集めた。",
+   "image_en": "Cool blue-green light falling from high paper windows, inside the grand audience hall of Nijo Castle seen from the same low angle at the back of the hall: rows of green tatami with white borders, gold sliding-door walls painted with a large green pine on the left and white cherry blossoms on the right, a dark coffered ceiling, and the raised upper floor in the far middle where the shogun sits alone. Dozens of retainers in formal kamishimo kneel in rows with their backs to the viewer. Place the main person slightly right of center.",
+   "image": "Inside the grand audience hall of Nijo Castle, the same low angle from the back",
+   "chars": [
+    "yoshinobu"
+   ],
+   "label": "1867年10月 二条城",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "A03",
+   "narration": "264年続いた徳川の政権を、朝廷に返すと告げるためだ。",
+   "image_en": "Close view in cool blue-green light: rows of samurai retainers in formal kamishimo bowing deeply on green tatami, their foreheads almost touching the floor, tense silence, gold walls blurred behind.",
+   "image": "Rows of samurai retainers bowing deeply on green tatami, blue-green light",
+   "chars": [],
+   "label": "264年"
+  },
+  {
+   "id": "A04",
+   "narration": "変えるのは1つだけ。慶喜が、政権を返さなかった。",
+   "tts_text": "変えるのは1つだけ。よしのぶが、政権を返さなかった。",
+   "image_en": "yoshinobu, seated on the raised floor in cool blue-green light, gripping his closed folding fan hard on his knee, lips pressed shut, eyes fixed forward with cold resolve. Place the main person slightly right of center.",
+   "image": "yoshinobu gripping his closed fan on his knee, cold resolve",
+   "chars": [
+    "yoshinobu"
+   ],
+   "label": "変えるのは1つだけ",
+   "strong": true
+  },
+  {
+   "id": "A05",
+   "narration": "返す手前までが本当の歴史。その先が作り話です。",
+   "image_en": "Close-up of a low lacquered writing desk in soft blue-green light: a blank folded paper document, a brush resting on an ink stone, the edge of a gold sliding door behind. No people. No writing.",
+   "image": "A blank folded document and a brush on a lacquered desk, blue-green light",
+   "chars": []
+  },
+  {
+   "id": "A06",
+   "narration": "では、返さなかった将軍は、どうなるのか。",
+   "image_en": "Back view of yoshinobu standing alone on a castle veranda at dawn in pale blue-green mist, looking out over the dark rooftops of Kyoto toward the distant hills. Place the main person slightly right of center.",
+   "image": "Back view of yoshinobu on a castle veranda at dawn over Kyoto",
+   "chars": [
+    "yoshinobu"
+   ],
+   "label": "では、返さなかった将軍は、どうなるのか。"
+  },
+  {
+   "id": "B01",
+   "chapter": "最後の将軍",
+   "narration": "慶喜が15代将軍になったのは、1866年12月5日。",
+   "tts_text": "よしのぶが15代将軍になったのは、1866年12月5日。",
+   "image_en": "yoshinobu, kneeling in a castle hall at dawn as an imperial messenger in white court robes reads out a blank scroll, courtiers bowing on both sides, solemn. Place the main person slightly right of center.",
+   "image": "yoshinobu kneeling as an imperial messenger reads a blank scroll",
+   "chars": [
+    "yoshinobu"
+   ],
+   "label": "1866年 15代将軍",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "B02",
+   "narration": "新しい将軍が頼ったのは、海の向こうのフランスだった。",
+   "image_en": "yoshinobu, seated across a low table from a French diplomat with grey side-whiskers in a dark frock coat, a candle and blank papers between them, lively discussion. Place the main person slightly right of center.",
+   "image": "yoshinobu talking with a French diplomat over blank papers",
+   "chars": [
+    "yoshinobu"
+   ]
+  },
+  {
+   "id": "B03",
+   "narration": "フランス公使ロッシュの助言で、幕府の仕組みを西洋式に改めていく。",
+   "image_en": "Officials of the shogunate in formal kamishimo studying large Western-style diagrams of uniforms and rifles spread on tatami, lamplight, eager faces. No writing on the papers.",
+   "image": "Shogunate officials studying Western-style diagrams on tatami",
+   "chars": []
+  },
+  {
+   "id": "B04",
+   "narration": "将軍の装束で写った慶喜の写真が、今も残っている。",
+   "tts_text": "将軍のしょうぞくで写ったよしのぶの写真が、今も残っている。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tokugawa_Yoshinobu_as_Shogun.jpg",
+   "image_en": "An old sepia photograph-like portrait of a young Japanese lord in a black court robe with a white collar and a small black court cap, seated formally on a mat.",
+   "label": "慶喜の写真",
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tokugawa_Yoshinobu_as_Shogun.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tokugawa_Yoshinobu_as_Shogun.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tokugawa_Yoshinobu_as_Shogun.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tokugawa_Yoshinobu_as_Shogun.jpg",
+    "源": "url",
+    "判定": "gemini",
+    "判定理由": "将軍装束を身にまとった徳川慶喜の写真で語りに完全に合致するため。"
+   }
+  },
+  {
+   "id": "B05",
+   "narration": "フランスから軍の先生たちも呼ばれ、幕府の兵を西洋式に鍛えた。",
+   "image_en": "A drill field near Yokohama: French officers in blue kepis and dark coats drilling rows of Japanese soldiers in dark Western-style uniforms with rifles, sunny day, a French officer shouting.",
+   "image": "French officers drilling Japanese soldiers with rifles near Yokohama",
+   "chars": []
+  },
+  {
+   "id": "B06",
+   "narration": "幕府が招いたフランスの軍事顧問団。最初の隊長は、シャノワーヌ大尉だ。",
+   "tts_text": "幕府が招いたフランスの軍事こもんだん。最初の隊長は、シャノワーヌたいいだ。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/4/45/Members_of_French_Military_Mission_to_Japan_in_1867.png",
+   "image_en": "An old group photograph of French army officers in kepis and dark uniforms posing together in the 1860s.",
+   "label": "フランス軍事顧問団",
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/4/45/Members_of_French_Military_Mission_to_Japan_in_1867.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Members_of_French_Military_Mission_to_Japan_in_1867.png",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/4/45/Members_of_French_Military_Mission_to_Japan_in_1867.png",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/4/45/Members_of_French_Military_Mission_to_Japan_in_1867.png",
+    "源": "url",
+    "判定": "gemini",
+    "判定理由": "1867年に来日したフランス軍事顧問団の写真で合致します。"
+   }
+  },
+  {
+   "id": "B07",
+   "narration": "1867年、オランダで造られた軍艦、開陽丸が横浜に着いた。",
+   "tts_text": "1867年、オランダで造られた軍艦、かいようまるが横浜に着いた。",
+   "image_en": "A large black three-masted steam warship with a single funnel entering Yokohama bay under a bright sky, small Japanese boats around it, crowds watching from the shore.",
+   "image": "A large black three-masted steam warship entering Yokohama bay",
+   "chars": []
+  },
+  {
+   "id": "B08",
+   "narration": "大砲は26門。当時、世界でも有力な軍艦といわれた。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Warship_Kaiyo_Maru_in_Dordrecht_August_1866.png",
+   "image_en": "An old drawing of a three-masted steam warship at a Dutch harbor in 1866.",
+   "label": "大砲26門",
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Warship_Kaiyo_Maru_in_Dordrecht_August_1866.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Warship_Kaiyo_Maru_in_Dordrecht_August_1866.png",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Warship_Kaiyo_Maru_in_Dordrecht_August_1866.png",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Warship_Kaiyo_Maru_in_Dordrecht_August_1866.png",
+    "源": "url",
+    "判定": "gemini",
+    "判定理由": "幕府の軍艦・開陽丸の建造当時の実写写真で語りに合致。"
+   }
+  },
+  {
+   "id": "B09",
+   "narration": "同じ年の3月、横須賀では、石のドックの工事が始まっていた。",
+   "image_en": "A deep rectangular pit being dug at the edge of a bay at Yokosuka, hundreds of Japanese laborers carrying cut stone blocks, a young French engineer in a dark coat pointing at a plan, spring light.",
+   "image": "Laborers digging a deep stone dock pit at Yokosuka, a French engineer",
+   "chars": []
+  },
+  {
+   "id": "B11",
+   "narration": "だが京都では、薩摩と長州が、武力で幕府を倒す支度を進めていた。",
+   "image_en": "A dim back room of a Kyoto inn at night: samurai of Satsuma and Choshu in dark kimono leaning over a blank map with rifles leaning against the wall, candlelight, secretive faces.",
+   "image": "Satsuma and Choshu samurai plotting over a blank map at night",
+   "chars": []
+  },
+  {
+   "id": "B12",
+   "narration": "ここで問題です。大政奉還という4文字は、当時の記録に出てくるでしょうか。",
+   "tts_text": "ここで問題です。たいせいほうかんという4文字は、当時の記録に出てくるでしょうか。",
+   "image_en": "A pile of old Japanese handwritten documents and scrolls on a wooden shelf in an archive, warm lantern light, the papers seen from the side so no writing is visible. No people.",
+   "image": "Old documents and scrolls stacked on an archive shelf, lantern light",
+   "chars": [],
+   "label": "問題",
+   "tease": true
+  },
+  {
+   "id": "B13",
+   "narration": "10月3日、土佐の山内容堂が、慶喜に1通の建白書を出した。",
+   "tts_text": "10月3日、土佐のやまうちようどうが、よしのぶに1通のけんぱくしょを出した。",
+   "image_en": "An elderly lord of Tosa with a stern face and grey topknot handing a thick folded letter to a kneeling retainer in a lantern-lit room. No writing visible. Place the main person slightly right of center.",
+   "image": "An elderly Tosa lord handing a thick folded letter to a retainer",
+   "chars": [],
+   "label": "10月3日 土佐の建白"
+  },
+  {
+   "id": "B14",
+   "narration": "今こそ、朝廷のもとで政治を立て直す時だ、という中身だった。",
+   "image_en": "yoshinobu, reading a long unfolded letter by lamplight in a quiet room, frowning deeply, the letter seen from behind so no writing is visible. Place the main person slightly right of center.",
+   "image": "yoshinobu reading a long letter by lamplight, frowning",
+   "chars": [
+    "yoshinobu"
+   ]
+  },
+  {
+   "id": "C01",
+   "chapter": "二条城の大広間",
+   "narration": "10月13日。二条城の大広間に、40藩、50人あまりの重臣が並んだ。",
+   "tts_text": "10月13日。二条城の大広間に、40藩、50人あまりのじゅうしんが並んだ。",
+   "image_en": "Warm afternoon light, inside the grand audience hall of Nijo Castle seen from the same low angle at the back of the hall: rows of green tatami with white borders, gold sliding-door walls painted with a large green pine on the left and white cherry blossoms on the right, a dark coffered ceiling, and the raised upper floor in the far middle where the shogun sits alone in black. Fifty retainers in green, brown and black kamishimo kneel in long rows facing him. Place the main person slightly right of center.",
+   "image": "Inside the grand audience hall of Nijo Castle, the same low angle, warm light",
+   "chars": [
+    "yoshinobu"
+   ],
+   "label": "40藩 50人あまり",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "C02",
+   "narration": "この日の大広間は、のちに絵に描かれ、今に伝わっている。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Taisei_H%C5%8Dkan.jpg",
+   "image_en": "A painting of a golden audience hall with pine and cherry blossom walls, a lord seated on the upper floor and retainers bowing in rows.",
+   "label": "二条城の大広間",
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Taisei_H%C5%8Dkan.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Taisei_H%C5%8Dkan.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Taisei_H%C5%8Dkan.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Taisei_H%C5%8Dkan.jpg",
+    "源": "url",
+    "判定": "gemini",
+    "判定理由": "大政奉還を描いた有名な絵画であり、語りの内容に完全に合致する。"
+   }
+  },
+  {
+   "id": "C03",
+   "narration": "尾張、加賀、薩摩、土佐、会津。主な大名家の、ほとんどが来ていた。",
+   "image_en": "Front view of the first row of retainers in formal kamishimo kneeling on green tatami, different family crests as plain circles on their shoulders, nervous glances at each other, gold walls behind.",
+   "image": "The first row of kneeling retainers exchanging nervous glances",
+   "chars": []
+  },
+  {
+   "id": "C04",
+   "narration": "ここが、分かれ道だ。",
+   "image_en": "A quiet empty corridor of Nijo Castle with polished wooden floor and gold doors, a single beam of light falling across the floor, splitting it into bright and dark halves. No people.",
+   "image": "An empty castle corridor split by a single beam of light",
+   "chars": [],
+   "label": "分かれ道",
+   "strong": true
+  },
+  {
+   "id": "C05",
+   "narration": "この世界の慶喜は、扇を膝に置いたまま、こう言った。",
+   "tts_text": "この世界のよしのぶは、扇を膝に置いたまま、こう言った。",
+   "image_en": "Chest-up close-up of yoshinobu: his face fills about forty percent of the frame height and sits in the vertical middle, eyes wide open and blazing, jaw clenched in fierce defiance, one hand gripping a closed fan at his chest. The background is a dark blurred gold hall. Leave dark empty space above his head and below his chest; nothing covers his eyes or mouth. Place the main person slightly right of center.",
+   "image": "Chest-up close-up of yoshinobu, face large, fierce defiance, dark blurred hall",
+   "chars": [
+    "yoshinobu"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "C06",
+   "narration": "政権は返さぬ。この国は、徳川が立て直す。",
+   "same_as": "C05",
+   "voice": "yoshinobu",
+   "chars": []
+  },
+  {
+   "id": "C07",
+   "narration": "重臣たちは、誰も顔を上げられなかった。",
+   "tts_text": "じゅうしんたちは、誰も顔を上げられなかった。",
+   "image_en": "Late afternoon shadows, inside the grand audience hall of Nijo Castle seen from the same low angle at the back of the hall: rows of green tatami with white borders, gold sliding-door walls painted with a large green pine on the left and white cherry blossoms on the right, a dark coffered ceiling, and the raised upper floor in the far middle. The shogun has stood up on the upper floor; all retainers stay frozen, bowing low, nobody raising a head.",
+   "image": "The same audience hall, the shogun standing, retainers frozen bowing",
+   "chars": [
+    "yoshinobu"
+   ]
+  },
+  {
+   "id": "C08",
+   "narration": "土佐の建白は、そのまま退けられた。",
+   "tts_text": "土佐のけんぱくは、そのまま退けられた。",
+   "image_en": "Close-up on green tatami: a thick folded letter pushed back across the floor by a hand in a black sleeve toward a kneeling retainer whose fists tremble. No writing visible.",
+   "image": "A folded letter pushed back across the tatami",
+   "chars": []
+  },
+  {
+   "id": "C09",
+   "narration": "同じころ、薩摩と長州に、討幕の密勅が渡されたとされる。",
+   "tts_text": "同じころ、薩摩と長州に、とうばくのみっちょくが渡されたとされる。",
+   "image_en": "Night in Kyoto: a court noble in a dark robe secretly handing a sealed letter box to two samurai of Satsuma and Choshu in a dim garden, lantern light, tense secrecy.",
+   "image": "A court noble secretly handing a sealed letter box to two samurai at night",
+   "chars": [],
+   "label": "討幕の密勅"
+  },
+  {
+   "id": "C10",
+   "narration": "天皇の直筆が無く、偽物の命令だという説もある、ひそかな文書だ。",
+   "tts_text": "天皇のじきひつが無く、偽物の命令だという説もある、ひそかな文書だ。",
+   "image_en": "Close-up of a plain folded paper document lying in an opened black lacquer box, candlelight, the paper seen from the side so no writing is visible. No people.",
+   "image": "A plain folded document in an opened black lacquer box",
+   "chars": []
+  },
+  {
+   "id": "C11",
+   "narration": "中身は、幕府を討て。会津と桑名の藩主も討て、というものだった。",
+   "tts_text": "中身は、幕府を討て。会津と桑名のはんしゅも討て、というものだった。",
+   "image_en": "Satsuma samurai in a lamplit room raising their fists and rifles with fierce shouts, one man holding the closed lacquer letter box above his head.",
+   "image": "Satsuma samurai raising fists and rifles in a lamplit room",
+   "chars": []
+  },
+  {
+   "id": "C12",
+   "narration": "本当の歴史では、翌15日の夜、朝廷は慶喜の申し出を受け入れた。",
+   "tts_text": "本当の歴史では、翌15日の夜、朝廷はよしのぶの申し出を受け入れた。",
+   "image_en": "Night at the imperial palace gate in Kyoto: yoshinobu in formal black robe walking through the gate lit by torches, court nobles bowing calmly. Faded old-memory colors. Place the main person slightly right of center.",
+   "image": "yoshinobu walking through the palace gate at night, faded colors",
+   "chars": [
+    "yoshinobu"
+   ]
+  },
+  {
+   "id": "D01",
+   "chapter": "京に集まる兵",
+   "narration": "密勅を受けた薩摩と長州は、兵を船に乗せ、京都へ向けた。",
+   "tts_text": "みっちょくを受けた薩摩と長州は、兵を船に乗せ、京都へ向けた。",
+   "image_en": "Several Western-style steamships and sailing ships crowded with soldiers carrying rifles crossing a grey autumn sea toward the coast near Osaka, smoke trailing.",
+   "image": "Steamships crowded with soldiers crossing a grey sea",
+   "chars": []
+  },
+  {
+   "id": "D02",
+   "narration": "この世界では、その兵を止める理由が、どこにも無かった。",
+   "image_en": "Columns of soldiers in dark Western-style uniforms marching up a country road toward Kyoto in late autumn, red maple trees on the hills, banners without letters.",
+   "image": "Columns of soldiers marching toward Kyoto in late autumn",
+   "chars": []
+  },
+  {
+   "id": "D03",
+   "narration": "建白を退けられた土佐も、薩長の側についた。",
+   "tts_text": "けんぱくを退けられた土佐も、さっちょうの側についた。",
+   "image_en": "Tosa samurai in dark kimono shaking hands firmly with Satsuma samurai in a courtyard, rifles slung on their shoulders, determined faces.",
+   "image": "Tosa and Satsuma samurai shaking hands in a courtyard",
+   "chars": []
+  },
+  {
+   "id": "D04",
+   "narration": "京都の町に、鉄砲を担いだ兵があふれていく。",
+   "image_en": "A narrow Kyoto street of wooden townhouses filled with soldiers carrying rifles, frightened townspeople peeking from behind wooden lattices, early winter.",
+   "image": "Soldiers with rifles filling a narrow Kyoto street",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "D05",
+   "narration": "町の人の頭に浮かんだのは、3年前の夏の火だった。",
+   "image_en": "An old woman in a Kyoto shop doorway clutching her shawl, staring at the soldiers with fear, the reflection of an old memory of flames in her eyes.",
+   "image": "An old woman in a Kyoto doorway staring at soldiers with fear",
+   "chars": []
+  },
+  {
+   "id": "D06",
+   "narration": "1864年の禁門の変。京都の町は大火になり、約3万戸が焼けたとされる。",
+   "tts_text": "1864年のきんもんのへん。京都の町は大火になり、約3万戸が焼けたとされる。",
+   "image_en": "Night. A huge fire sweeping across the dense wooden rooftops of Kyoto seen from a hill, sparks filling the sky, a pagoda silhouetted. Faded old-memory colors. No people.",
+   "image": "A huge fire sweeping across Kyoto rooftops at night, faded colors",
+   "chars": [],
+   "label": "約3万戸"
+  },
+  {
+   "id": "D07",
+   "narration": "慶喜は、京都をまた火の海にすることを恐れた。",
+   "tts_text": "よしのぶは、京都をまた火の海にすることを恐れた。",
+   "image_en": "yoshinobu, standing on the stone wall of Nijo Castle at dusk looking down at the rooftops of Kyoto, his face troubled, wind moving his sleeves. Place the main person slightly right of center.",
+   "image": "yoshinobu on the castle wall at dusk looking at Kyoto, troubled",
+   "chars": [
+    "yoshinobu"
+   ]
+  },
+  {
+   "id": "D08",
+   "narration": "12月、慶喜は兵を連れて二条城を出て、大坂城へ移った。",
+   "tts_text": "12月、よしのぶは兵を連れて二条城を出て、おおさかじょうへ移った。",
+   "image_en": "A long procession of shogunate soldiers and samurai on horseback leaving the gate of Nijo Castle in cold winter morning light, yoshinobu riding in the middle. Place the main person slightly right of center.",
+   "image": "A long procession leaving Nijo Castle, yoshinobu on horseback",
+   "chars": [
+    "yoshinobu"
+   ]
+  },
+  {
+   "id": "D09",
+   "narration": "大坂には、幕府と会津・桑名の兵が集まった。その数、1万5000。",
+   "tts_text": "おおさかには、幕府と会津・桑名の兵が集まった。その数、いちまんごせん。",
+   "image_en": "A vast army camp below the high stone walls of Osaka Castle in winter, rows of tents and thousands of soldiers with rifles, smoke from cooking fires.",
+   "image": "A vast army camp below the stone walls of Osaka Castle",
+   "chars": [],
+   "label": "1万5000"
+  },
+  {
+   "id": "D10",
+   "narration": "本当の歴史では、12月9日、朝廷は王政復古の大号令を出した。",
+   "tts_text": "本当の歴史では、12月9日、朝廷はおうせいふっこのだいごうれいを出した。",
+   "image_en": "Court nobles and samurai gathered in a palace hall at night, a noble reading out a blank scroll, guards at the gates outside. Faded old-memory colors.",
+   "image": "Court nobles in a palace hall at night reading a blank scroll, faded colors",
+   "chars": []
+  },
+  {
+   "id": "D11",
+   "narration": "このチャンネルでは、毎回1つだけ歴史を変えています。よければ、チャンネル登録で応援してください。",
+   "same_as": "A01",
+   "chars": []
+  },
+  {
+   "id": "E01",
+   "chapter": "鳥羽・伏見",
+   "narration": "年が明けて、慶応4年、1868年の1月。",
+   "tts_text": "年が明けて、けいおう4年、1868年の1月。",
+   "image_en": "A frosty winter road south of Kyoto at dawn, long lines of shogunate soldiers in dark uniforms marching north with rifles, breath steaming.",
+   "image": "Shogunate soldiers marching north on a frosty road at dawn",
+   "chars": [],
+   "label": "1868年1月",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "E02",
+   "narration": "大坂の幕府の兵は、京都をめざして北へ進んだ。",
+   "tts_text": "おおさかの幕府の兵は、京都をめざして北へ進んだ。",
+   "image_en": "Shogunate soldiers and Aizu samurai with spears advancing along a road between rice fields toward a village, officers on horseback in front.",
+   "image": "Shogunate soldiers and samurai advancing along a road between fields",
+   "chars": []
+  },
+  {
+   "id": "E03",
+   "narration": "待っていたのは、薩摩と長州の兵、4500人ほど。幕府の3分の1にも届かない。",
+   "image_en": "Satsuma and Choshu riflemen crouching behind earth walls and straw bales at a village edge, rifles aimed down the road, calm and ready.",
+   "image": "Satsuma and Choshu riflemen behind earth walls aiming down the road",
+   "chars": [],
+   "label": "4500人"
+  },
+  {
+   "id": "E05",
+   "narration": "だが、鳥羽と伏見の道で撃ち合いが始まると、幕府の兵は押し返された。",
+   "tts_text": "だが、とばとふしみの道で撃ち合いが始まると、幕府の兵は押し返された。",
+   "image_en": "Gunfire and white smoke across a road at Toba, shogunate soldiers falling back in confusion while riflemen behind earthworks fire volleys, burning houses in the distance. No blood.",
+   "image": "Gunfire and smoke at Toba, shogunate soldiers falling back",
+   "chars": []
+  },
+  {
+   "id": "E06",
+   "narration": "鳥羽・伏見の戦いは、当時の錦絵にも描かれている。",
+   "tts_text": "とば・ふしみの戦いは、当時のにしきえにも描かれている。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Battle_of_Toba%E2%80%93Fushimi.jpg",
+   "image_en": "A colorful Japanese woodblock print of a battle with soldiers, cannons and smoke.",
+   "label": "鳥羽・伏見の戦い",
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Battle_of_Toba%E2%80%93Fushimi.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Battle_of_Toba%E2%80%93Fushimi.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Battle_of_Toba%E2%80%93Fushimi.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Battle_of_Toba%E2%80%93Fushimi.jpg",
+    "源": "url",
+    "判定": "gemini",
+    "判定理由": "鳥羽・伏見の戦いの砲撃戦を描いた当時の絵画資料のため。"
+   }
+  },
+  {
+   "id": "E07",
+   "narration": "慶喜は大坂城から海へ出た。乗ったのは、あの開陽丸だ。",
+   "tts_text": "よしのぶはおおさかじょうから海へ出た。乗ったのは、あのかいようまるだ。",
+   "image_en": "Night. A small boat rowing out from the shore of Osaka toward a large black three-masted steam warship with a single funnel, lanterns glowing on its deck.",
+   "image": "A small boat rowing at night toward a large black steam warship",
+   "chars": []
+  },
+  {
+   "id": "E08",
+   "narration": "船の上で、慶喜は、江戸の方角をにらんでいた。",
+   "tts_text": "船の上で、よしのぶは、江戸の方角をにらんでいた。",
+   "image_en": "yoshinobu, standing on the deck of the warship at night, wind tearing at his black haori, glaring east over dark waves, ship rigging behind. Place the main person slightly right of center.",
+   "image": "yoshinobu on the warship deck at night glaring east",
+   "chars": [
+    "yoshinobu"
+   ]
+  },
+  {
+   "id": "E09",
+   "narration": "江戸で迎え撃つ。政権は、まだ徳川にある。",
+   "same_as": "E08",
+   "voice": "yoshinobu",
+   "chars": []
+  },
+  {
+   "id": "E10",
+   "narration": "江戸城に戻った慶喜は、戦の支度を命じた。",
+   "tts_text": "江戸城に戻ったよしのぶは、戦の支度を命じた。",
+   "image_en": "yoshinobu, standing in a hall of Edo Castle pointing forward while kneeling generals in Western-style uniforms and samurai in armor bow to receive orders. Place the main person slightly right of center.",
+   "image": "yoshinobu in Edo Castle giving orders to kneeling generals",
+   "chars": [
+    "yoshinobu"
+   ]
+  },
+  {
+   "id": "E11",
+   "narration": "本当の歴史では、江戸に戻った慶喜は、朝廷に従う道を選んだ。",
+   "tts_text": "本当の歴史では、江戸に戻ったよしのぶは、朝廷に従う道を選んだ。",
+   "image_en": "yoshinobu, sitting alone in a bare temple room with his head bowed, plain grey robe, pale winter light. Faded old-memory colors. Place the main person slightly right of center.",
+   "image": "yoshinobu sitting alone in a bare temple room, head bowed, faded colors",
+   "chars": [
+    "yoshinobu"
+   ]
+  },
+  {
+   "id": "F01",
+   "chapter": "100万人の江戸",
+   "narration": "そのころの江戸には、100万人をこえる人が住んでいたといわれる。",
+   "image_en": "A bustling Edo street in early spring seen from above: crowds of merchants, porters and townspeople, endless wooden rooftops stretching to the castle walls far away.",
+   "image": "A bustling Edo street in early spring, endless wooden rooftops",
+   "chars": [],
+   "label": "100万人"
+  },
+  {
+   "id": "F02",
+   "narration": "幕末に撮られた江戸の町。見渡すかぎり、木の屋根が続く。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Panorama_of_Edo.jpg",
+   "image_en": "An old panoramic photograph of Edo with endless low wooden roofs.",
+   "image": "An old panoramic photograph of Edo with endless low wooden roofs",
+   "label": "幕末の江戸",
+   "chars": []
+  },
+  {
+   "id": "F03",
+   "narration": "本所の長屋に住む大工の辰吉も、その1人だった。",
+   "tts_text": "ほんじょの長屋に住む大工のたつきちも、その1人だった。",
+   "image_en": "tatsukichi, sitting on the step of a small Edo row-house planing a board, hana sitting beside him laughing, laundry hanging in the narrow alley. Place the main person slightly right of center.",
+   "image": "tatsukichi planing a board at his row-house with hana beside him",
+   "chars": [
+    "tatsukichi",
+    "hana"
+   ]
+  },
+  {
+   "id": "F04",
+   "narration": "西から大きな軍が、江戸へ向かっている。そんなうわさが町を走った。",
+   "image_en": "Townspeople crowding around a man shouting news at a street corner in Edo, worried faces, a woman covering her mouth.",
+   "image": "Townspeople crowding around a man shouting news in Edo",
+   "chars": []
+  },
+  {
+   "id": "F05",
+   "narration": "軍を率いる参謀の1人は、薩摩の西郷隆盛。",
+   "image_en": "saigo, marching at the head of a long column of soldiers along a coastal road, the sea on his right, determined heavy steps. Place the main person slightly right of center.",
+   "image": "saigo marching at the head of a column along a coastal road",
+   "chars": [
+    "saigo"
+   ]
+  },
+  {
+   "id": "F06",
+   "narration": "江戸城を攻める日は、3月15日と決まった。",
+   "image_en": "saigo, seated in a field tent with officers around a blank map, pressing his finger onto the map, lantern light. Place the main person slightly right of center.",
+   "image": "saigo pressing his finger on a blank map in a field tent",
+   "chars": [
+    "saigo"
+   ],
+   "label": "3月15日",
+   "strong": true
+  },
+  {
+   "id": "F07",
+   "narration": "関東の村々では、一揆や打ちこわしが相次いでいた。",
+   "image_en": "Angry villagers with sticks breaking the doors of a rice merchant's storehouse at dusk, rice sacks spilling, smoke rising. No blood.",
+   "image": "Angry villagers breaking into a rice storehouse at dusk",
+   "chars": []
+  },
+  {
+   "id": "F08",
+   "narration": "辰吉は、道具箱と鍋を大八車に積んだ。",
+   "tts_text": "たつきちは、道具箱と鍋をだいはちぐるまに積んだ。",
+   "image_en": "tatsukichi, tying a wooden toolbox, pots and bedding onto a two-wheeled handcart in the narrow alley of his row-house at dusk, grim face. Place the main person slightly right of center.",
+   "image": "tatsukichi loading a handcart in the alley at dusk",
+   "chars": [
+    "tatsukichi"
+   ]
+  },
+  {
+   "id": "F09",
+   "narration": "はなが、辰吉の袖を引いた。江戸は燃えるの、と聞いた。",
+   "tts_text": "はなが、たつきちの袖を引いた。江戸は燃えるの、と聞いた。",
+   "image_en": "hana, tugging at tatsukichi's sleeve with teary eyes beside the loaded handcart, tatsukichi kneeling down to her level. Place the main person slightly right of center.",
+   "image": "hana tugging tatsukichi's sleeve beside the handcart",
+   "chars": [
+    "tatsukichi",
+    "hana"
+   ]
+  },
+  {
+   "id": "F10",
+   "narration": "夜が明けたら、川を渡る。それだけ覚えとけ。",
+   "same_as": "F09",
+   "voice": "tatsukichi",
+   "chars": []
+  },
+  {
+   "id": "F11",
+   "narration": "3月14日の夜。江戸の町に、明かりはほとんど灯らなかった。",
+   "image_en": "Night. The vast dark rooftops of Edo under a cold moon with almost no lights, a single lantern in an empty street, deep silence.",
+   "image": "The vast dark rooftops of Edo at night with almost no lights",
+   "chars": [],
+   "label": "3月14日の夜"
+  },
+  {
+   "id": "F12",
+   "narration": "3月15日の朝。品川の海に、黒い煙が何本も上がった。",
+   "image_en": "Morning. Several columns of black smoke rising from the sea off Shinagawa, seen from the coastal road with pine trees, soldiers on the road stopping to stare.",
+   "image": "Columns of black smoke rising from the sea off Shinagawa",
+   "chars": []
+  },
+  {
+   "id": "F13",
+   "narration": "幕府の軍艦が、海沿いの道に大砲を向けて、ずらりと並んでいた。",
+   "image_en": "Bright morning off Shinagawa: a line of eight Western-style steam warships of the shogunate anchored close to shore, the largest black three-masted one in front, every cannon port open and aimed at the coastal road lined with pine trees, smoke drifting from their funnels.",
+   "image": "Eight shogunate warships lined up off Shinagawa aiming at the coast road",
+   "chars": [],
+   "label": "品川の海に軍艦",
+   "strong": true,
+   "highlight": [
+    "ずらりと並んでいた"
+   ],
+   "anim": "kling",
+   "peak": true,
+   "motion": true
+  },
+  {
+   "id": "F14",
+   "narration": "江戸へ入る東海道は、品川で、海のすぐ横を通っていた。",
+   "image_en": "The Tokaido road at Shinagawa running right along the seashore with teahouses on one side and the waves on the other, travelers walking. Faded old-memory colors.",
+   "image": "The Tokaido road at Shinagawa running along the seashore",
+   "chars": []
+  },
+  {
+   "id": "F15",
+   "narration": "これは1868年、品川の沖を進む幕府の軍艦を描いた絵だ。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/4/47/8_Tokugawa_Warships_Sailing_Off_Shinagawa_1868_by_Masanoshin_Kosugi.png",
+   "image_en": "An old painting of Western-style warships sailing in a bay in 1868.",
+   "image": "An old painting of Western-style warships sailing in a bay",
+   "label": "品川沖の幕府の軍艦",
+   "chars": []
+  },
+  {
+   "id": "F16",
+   "narration": "海から撃たれる道を、西郷の軍は進めなかった。",
+   "image_en": "saigo, standing on the coastal road with his arm raised to halt his soldiers, staring at the warships out at sea, jaw tight. Place the main person slightly right of center.",
+   "image": "saigo raising his arm to halt his soldiers, staring at warships",
+   "chars": [
+    "saigo"
+   ]
+  },
+  {
+   "id": "F17",
+   "narration": "海から狙われては、進めん。",
+   "same_as": "F16",
+   "voice": "saigo",
+   "chars": []
+  },
+  {
+   "id": "F18",
+   "narration": "横浜のイギリスも、江戸での戦を止めるよう求めた。",
+   "image_en": "A British diplomat in a dark frock coat and top hat speaking firmly to Japanese officers in a Western-style room in Yokohama, a Union-Jack-free plain flag outside the window. No writing.",
+   "image": "A British diplomat speaking firmly to Japanese officers in Yokohama",
+   "chars": []
+  },
+  {
+   "id": "F19",
+   "narration": "辰吉は、大八車の荷を、黙って下ろした。",
+   "tts_text": "たつきちは、だいはちぐるまの荷を、黙って下ろした。",
+   "image_en": "Bright morning in the same narrow alley: tatsukichi, untying the pots and toolbox from the handcart with a tired smile, hana hugging his leg, neighbors opening their doors. Place the main person slightly right of center.",
+   "image": "tatsukichi unloading the handcart in the morning, hana hugging him",
+   "chars": [
+    "tatsukichi",
+    "hana"
+   ]
+  },
+  {
+   "id": "F20",
+   "narration": "本当の歴史では、3月13日と14日、勝海舟と西郷隆盛が会い、江戸攻めは止まった。",
+   "tts_text": "本当の歴史では、3月13日と14日、かつかいしゅうとさいごうたかもりが会い、江戸攻めは止まった。",
+   "image_en": "saigo, sitting across from a slim shogunate official with sharp eyes in a quiet room of a mansion in Edo, both leaning forward in serious talk. Faded old-memory colors. Place the main person slightly right of center.",
+   "image": "saigo in serious talk with a slim shogunate official, faded colors",
+   "chars": [
+    "saigo"
+   ]
+  },
+  {
+   "id": "G01",
+   "chapter": "箱根の関所",
+   "narration": "西の軍は、箱根の山の向こうまで退いた。",
+   "image_en": "Spring afternoon, seen from the same grassy hillside above the Hakone checkpoint: low dark-wooden guardhouses with grey shingle roofs in the foreground, a black wooden palisade fence running down the slope on the right, a few tall cedar trees in the middle, and the wide calm Lake Ashi with forested mountains behind. A long column of samurai troops with plain blank banners walks away westward along the lakeshore road.",
+   "image": "The same hillside above the Hakone checkpoint, troops walking away west",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "G02",
+   "narration": "箱根には、江戸の初めからの関所がある。東海道の、東と西の境だ。",
+   "image_en": "Close view of the heavy wooden gate of the Hakone checkpoint with dark posts and a tiled roof, stone-paved road passing through it, cedar trees around.",
+   "image": "The heavy wooden gate of the Hakone checkpoint on a stone road",
+   "chars": []
+  },
+  {
+   "id": "G03",
+   "narration": "この関所の門が、2つの日本の境になった。",
+   "image_en": "Evening, seen from the same grassy hillside above the Hakone checkpoint: low dark-wooden guardhouses with grey shingle roofs in the foreground, a black wooden palisade fence running down the slope on the right, a few tall cedar trees in the middle, and the wide calm Lake Ashi with forested mountains behind. The gate is shut and barred; guards in dark Western-style uniforms stand on this side, and campfires of the other army glow across the lake.",
+   "image": "The same hillside above the Hakone checkpoint, gate shut, campfires beyond",
+   "chars": [],
+   "label": "2つの日本の境",
+   "strong": true
+  },
+  {
+   "id": "G04",
+   "narration": "1868年5月、東北と越後の30ほどの藩が手を組み、江戸の幕府の側についた。",
+   "image_en": "Lords and retainers of northern domains in kamishimo gathered in a castle hall in Sendai, exchanging deep bows, a large plain scroll on the floor between them.",
+   "image": "Northern lords gathered in a castle hall exchanging bows",
+   "chars": [],
+   "label": "30ほどの藩"
+  },
+  {
+   "id": "G06",
+   "narration": "西には、京都の朝廷と、薩摩・長州・土佐。",
+   "image_en": "Kyoto in spring: soldiers of Satsuma and Choshu guarding the gate of the imperial palace, cherry blossoms falling, court nobles walking inside.",
+   "image": "Satsuma and Choshu soldiers guarding the imperial palace gate in spring",
+   "chars": []
+  },
+  {
+   "id": "G07",
+   "narration": "1つの国に、2つの政府が立った。",
+   "image_en": "Two envoys facing each other across a low table in a guardhouse at Hakone, one in shogunate black, one in Satsuma indigo, both rigid and unsmiling, the lake visible through the window.",
+   "image": "Two envoys from east and west facing each other at Hakone",
+   "chars": []
+  },
+  {
+   "id": "G08",
+   "narration": "江戸城では、慶喜が大名と藩士を集め、新しい会議を開いた。",
+   "tts_text": "江戸城では、よしのぶが大名と藩士を集め、新しい会議を開いた。",
+   "image_en": "yoshinobu, seated at the head of a long hall in Edo Castle where lords in formal kamishimo sit on one side and retainers on the other, a debate in progress, one retainer standing to speak. Place the main person slightly right of center.",
+   "image": "yoshinobu presiding over a new council of lords and retainers",
+   "chars": [
+    "yoshinobu"
+   ]
+  },
+  {
+   "id": "G09",
+   "narration": "その形を考えたのは、幕府の学者、西周だった。",
+   "tts_text": "その形を考えたのは、幕府の学者、にしあまねだった。",
+   "image_en": "A thin scholar in his late thirties with a neat topknot writing a long draft with a brush at a desk piled with Dutch books, lamplight. No writing visible.",
+   "image": "A thin scholar with spectacles writing a draft among Dutch books",
+   "chars": []
+  },
+  {
+   "id": "G10",
+   "narration": "決まりを作るのは、大名と藩士の議政院。国を動かすのは、大君と呼ばれる将軍だ。",
+   "tts_text": "決まりを作るのは、大名と藩士のぎせいいん。国を動かすのは、たいくんと呼ばれる将軍だ。",
+   "same_as": "G08",
+   "label": "議政院と大君",
+   "chars": []
+  },
+  {
+   "id": "G11",
+   "narration": "辰吉の兄は、大坂で大工をしていた。もう、会いに行けない。",
+   "tts_text": "たつきちの兄は、おおさかで大工をしていた。もう、会いに行けない。",
+   "image_en": "tatsukichi, standing at the shut wooden gate of the Hakone checkpoint holding a small travel bundle, a guard blocking him with a rifle, his shoulders sagging. Place the main person slightly right of center.",
+   "image": "tatsukichi blocked at the shut Hakone gate, shoulders sagging",
+   "chars": [
+    "tatsukichi"
+   ]
+  },
+  {
+   "id": "G12",
+   "narration": "本当の歴史では、同じ1868年の7月、江戸は東京と名を改めた。",
+   "image_en": "An official in formal robes posting a large blank notice board at a busy Edo bridge while townspeople gather to look. Faded old-memory colors. No writing.",
+   "image": "An official posting a blank notice at an Edo bridge, faded colors",
+   "chars": []
+  },
+  {
+   "id": "H01",
+   "chapter": "横須賀のドック",
+   "narration": "1871年1月。横須賀で、石で造った大きなドックが出来上がった。",
+   "image_en": "Winter morning at Yokosuka: a huge empty dry dock lined with stepped grey stone walls at the edge of a bay, workers standing along the rim, a crane of timber beside it.",
+   "image": "A huge empty stone dry dock at Yokosuka, workers along the rim",
+   "chars": [],
+   "label": "1871年 横須賀"
+  },
+  {
+   "id": "H02",
+   "narration": "幕府がフランスに頼み、工事を任されたのは、当時28歳の技術者ヴェルニーだ。",
+   "image_en": "A young French engineer with a dark beard in a dark coat and top hat directing Japanese workers on the stone steps of the dock, holding a rolled plan.",
+   "image": "A young French engineer directing workers on the stone dock steps",
+   "chars": [],
+   "label": "ヴェルニー"
+  },
+  {
+   "id": "H03",
+   "narration": "日本で初めての、石造りのドックだ。",
+   "same_as": "H01",
+   "label": "日本初の石のドック",
+   "chars": []
+  },
+  {
+   "id": "H04",
+   "narration": "その完成の日、ドックの前には慶喜が立っていた。",
+   "tts_text": "その完成の日、ドックの前にはよしのぶが立っていた。",
+   "image_en": "yoshinobu, standing at the stone rim of the great dry dock in a black haori, wind from the bay, officials and French engineers behind him, a proud calm look. Place the main person slightly right of center.",
+   "image": "yoshinobu standing at the rim of the great dry dock",
+   "chars": [
+    "yoshinobu"
+   ]
+  },
+  {
+   "id": "H05",
+   "narration": "辰吉も、ここで働いていた。船を乗せる木の台は、江戸の大工が組んだ。",
+   "tts_text": "たつきちも、ここで働いていた。船を乗せる木の台は、江戸の大工が組んだ。",
+   "image_en": "tatsukichi, hammering a large wooden keel block at the bottom of the stone dock with other carpenters, sweat on his face, hana watching from the rim with her mother. Place the main person slightly right of center.",
+   "image": "tatsukichi hammering wooden keel blocks at the bottom of the dock",
+   "chars": [
+    "tatsukichi",
+    "hana"
+   ]
+  },
+  {
+   "id": "H06",
+   "narration": "水を入れたドックに、開陽丸が、ゆっくり入っていく。",
+   "tts_text": "水を入れたドックに、かいようまるが、ゆっくり入っていく。",
+   "image_en": "The large black three-masted steam warship with a single funnel being slowly towed into the flooded stone dry dock by small boats, crowds cheering along the stone rim, bright sky.",
+   "image": "The black steam warship slowly towed into the flooded stone dock",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "H07",
+   "narration": "見ろ、はな。あの船を、江戸の大工が直すんだ。",
+   "same_as": "H05",
+   "voice": "tatsukichi",
+   "chars": []
+  },
+  {
+   "id": "H08",
+   "narration": "東の日本は、フランスの力を借りて、船と鉄の国になっていった。",
+   "image_en": "A busy Yokosuka shipyard with smoking chimneys, iron workshops and ships on slipways, workers in Western-style caps and Japanese clothes mixed.",
+   "image": "A busy Yokosuka shipyard with smoking chimneys",
+   "chars": []
+  },
+  {
+   "id": "H09",
+   "narration": "西の日本も、大坂や神戸の港に、外国の船を呼び込んだはずだ。",
+   "tts_text": "西の日本も、おおさかや神戸の港に、外国の船を呼び込んだはずだ。",
+   "image_en": "A harbor at Kobe with foreign steamships at anchor and Satsuma soldiers guarding the pier, merchants unloading crates.",
+   "image": "Foreign steamships at a western harbor guarded by Satsuma soldiers",
+   "chars": []
+  },
+  {
+   "id": "H10",
+   "narration": "本当の歴史では、このドックが出来た時、頼んだ幕府はもう無かった。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/7/78/Yokosuka-dry_dock-1a.JPG",
+   "image_en": "A photograph of an old stone dry dock with stepped grey stone walls at Yokosuka.",
+   "image": "A photograph of an old stone dry dock at Yokosuka",
+   "label": "横須賀の1号ドック",
+   "chars": []
+  },
+  {
+   "id": "I01",
+   "chapter": "今に残る違い",
+   "narration": "この世界の日本地図には、東京という名前が無い。",
+   "image_en": "An old-style hand-painted map of eastern Japan on a wooden table seen from above, rivers, a bay and a castle drawn with no letters at all, a brush and an inkstone beside it.",
+   "image": "An old-style hand-painted map of eastern Japan with no letters",
+   "chars": [],
+   "label": "「東京」が無い",
+   "strong": true
+  },
+  {
+   "id": "I02",
+   "narration": "将軍の町は、今も江戸と呼ばれているはずだ。",
+   "image_en": "Dusk over the great stone walls, wide moat and white corner turret of Edo Castle, with the lights of a large modern city glowing faintly far behind. No signs or writing.",
+   "image": "Dusk over the stone walls and moat of Edo Castle, city lights behind",
+   "chars": []
+  },
+  {
+   "id": "I03",
+   "narration": "京都には天皇と西の政府。江戸には大君と東の政府。",
+   "tts_text": "京都には天皇と西の政府。江戸にはたいくんと東の政府。",
+   "image_en": "One continuous landscape at dusk: the stone-paved Tokaido road winding over the Hakone mountains, a lone traveler halfway, the western horizon on the left glowing warm orange and the eastern horizon on the right in cool blue.",
+   "image": "The Tokaido road over the Hakone mountains at dusk, warm west and cool east",
+   "chars": []
+  },
+  {
+   "id": "I04",
+   "narration": "芦ノ湖のほとりの関所は、今も2つの国の境の門のはずだ。",
+   "tts_text": "あしのこのほとりの関所は、今も2つの国の境の門のはずだ。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/9/90/Hakone_Sekisho.jpg",
+   "image_en": "A photograph of the Hakone checkpoint buildings beside Lake Ashi seen from a hillside.",
+   "label": "箱根の関所",
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/9/90/Hakone_Sekisho.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Hakone_Sekisho.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/9/90/Hakone_Sekisho.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/9/90/Hakone_Sekisho.jpg",
+    "源": "url",
+    "判定": "gemini",
+    "判定理由": "芦ノ湖のほとりにある箱根関所が写っており、語りの内容に合致します。"
+   }
+  },
+  {
+   "id": "I05",
+   "narration": "旅の人は門の前で手形を見せ、もう1つの日本へ渡る。",
+   "tts_text": "旅の人は門の前でてがたを見せ、もう1つの日本へ渡る。",
+   "image_en": "Morning, seen from the same grassy hillside above the Hakone checkpoint: low dark-wooden guardhouses with grey shingle roofs in the foreground, a black wooden palisade fence running down the slope on the right, a few tall cedar trees in the middle, and the wide calm Lake Ashi with forested mountains behind. A short line of travelers in plain clothes waits at the half-open gate, each showing a small wooden pass to a guard.",
+   "image": "The same hillside above the Hakone checkpoint, travelers showing passes",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "I06",
+   "narration": "そして、この世界には無い言葉がある。大政奉還だ。",
+   "tts_text": "そして、この世界には無い言葉がある。たいせいほうかんだ。",
+   "image_en": "A shelf of old Japanese history books and scrolls in a quiet library at dusk, one empty gap on the shelf where a book is missing, warm lamplight. No writing visible. No people.",
+   "image": "A library shelf of old history books with one empty gap",
+   "chars": []
+  },
+  {
+   "id": "I07",
+   "narration": "慶喜が政権を返さなかったので、その出来事そのものが無い。",
+   "tts_text": "よしのぶが政権を返さなかったので、その出来事そのものが無い。",
+   "same_as": "I06",
+   "chars": []
+  },
+  {
+   "id": "I08",
+   "narration": "本当の歴史でも、大政奉還の4文字は当時の記録に無い。明治に付いた呼び名だ。",
+   "tts_text": "本当の歴史でも、たいせいほうかんの4文字は当時の記録に無い。明治に付いた呼び名だ。",
+   "image_en": "Close-up of old handwritten documents from the 1860s spread on a desk under lamplight, seen from a low side angle so no characters are readable, a magnifying glass resting on them. No people.",
+   "image": "Old documents under lamplight with a magnifying glass, no readable text",
+   "chars": [],
+   "label": "当時の記録に無い",
+   "payoff": true
+  },
+  {
+   "id": "J01",
+   "chapter": "2つの日本",
+   "narration": "政権を返さなかった将軍の先には、2つの日本が考えられる。",
+   "image_en": "Sunset, seen from the same grassy hillside above the Hakone checkpoint: low dark-wooden guardhouses with grey shingle roofs in the foreground, a black wooden palisade fence running down the slope on the right, a few tall cedar trees in the middle, and the wide calm Lake Ashi with forested mountains behind. The gate stands quiet and closed in orange light, no people.",
+   "image": "The same hillside above the Hakone checkpoint at sunset, gate closed",
+   "chars": []
+  },
+  {
+   "id": "J02",
+   "narration": "良い未来。1890年、江戸と京都の議会が1つになった。",
+   "image_en": "A large Western-style assembly hall where lords in kamishimo from the east and officials in frock coats from the west sit together in one curved row of seats, applauding, bright chandeliers.",
+   "image": "Members from east and west sitting together in one assembly hall",
+   "chars": [],
+   "label": "良い未来",
+   "strong": true
+  },
+  {
+   "id": "J03",
+   "narration": "箱根の関所の門は開き、はなの子どもたちが、大坂の親類に会いに走った。",
+   "tts_text": "箱根の関所の門は開き、はなの子どもたちが、おおさかの親類に会いに走った。",
+   "image_en": "Bright spring morning, seen from the same grassy hillside above the Hakone checkpoint: low dark-wooden guardhouses with grey shingle roofs in the foreground, a black wooden palisade fence running down the slope on the right, a few tall cedar trees in the middle, and the wide calm Lake Ashi with forested mountains behind. The gate stands wide open and crowds of travelers and laughing children run through it freely in both directions.",
+   "image": "The same hillside above the Hakone checkpoint, gate wide open, crowds",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "J04",
+   "narration": "悪い未来。1880年、箱根をはさんで、東と西の日本がまた戦になった。",
+   "image_en": "Grey dawn over a mountain pass near Hakone, two lines of soldiers in different dark uniforms facing each other with cannons across a stone road, tense and silent. No blood.",
+   "image": "Two armies facing each other with cannons across a mountain pass",
+   "chars": [],
+   "label": "悪い未来",
+   "strong": true
+  },
+  {
+   "id": "J05",
+   "narration": "関所の門は閉じたまま、芦ノ湖に、大砲の煙が流れた。",
+   "tts_text": "関所の門は閉じたまま、あしのこに、大砲の煙が流れた。",
+   "image_en": "Grey stormy day, seen from the same grassy hillside above the Hakone checkpoint: low dark-wooden guardhouses with grey shingle roofs in the foreground, a black wooden palisade fence running down the slope on the right, a few tall cedar trees in the middle, and the wide calm Lake Ashi with forested mountains behind. The gate is shut and barricaded with timber, cannons stand behind the fence, and white cannon smoke drifts across the lake. No people in the foreground.",
+   "image": "The same hillside above the Hakone checkpoint, gate barricaded, smoke",
+   "chars": []
+  },
+  {
+   "id": "J06",
+   "narration": "あなたは、どっちの日本になったと思いますか。",
+   "image_en": "yoshinobu, older now with a few grey hairs, standing on a hill at sunset looking toward the distant mountains of Hakone, his closed fan in his hand, thoughtful. Place the main person slightly right of center.",
+   "image": "An older yoshinobu on a hill at sunset looking toward Hakone",
+   "chars": [
+    "yoshinobu"
+   ],
+   "label": "どっちの日本？"
+  },
+  {
+   "id": "J07",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えてください。",
+   "image_en": "tatsukichi and hana, sitting side by side on the stone rim of the Yokosuka dock at sunset, eating rice balls and looking at the warship, peaceful. Place the main person slightly right of center.",
+   "image": "tatsukichi and hana sitting on the dock rim at sunset",
+   "chars": [
+    "tatsukichi",
+    "hana"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "J08",
+   "narration": "それでは、また次の世界線で。",
+   "same_as": "A01",
+   "chars": []
+  }
+ ],
+ "tempo": 1.15,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}
