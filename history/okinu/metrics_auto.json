@@ -1887,7 +1887,19 @@
  },
  "S170_裁縫箱に取っておくとお金": {
   "type": null,
-  "video_id": "BZB4_5YtyPc"
+  "video_id": "BZB4_5YtyPc",
+  "h72": {
+   "views": 573,
+   "averageViewPercentage": 74.86,
+   "averageViewDuration": 31,
+   "subscribersGained": 2,
+   "直す所": [
+    "最初の30秒で30%以上が離脱 → つかみの型を変える（ネタ帳の次の3本で別の型のつかみ）",
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る"
+   ],
+   "取った日": "2026-12-10",
+   "再生（公開ページ）": 1056
+  }
  },
  "S151_洗面所で使い続けるとお金": {
   "type": null,
@@ -1912,5 +1924,9 @@
  "S173_本棚に並べたままにすると": {
   "type": null,
   "video_id": "B3Cv9srgvEE"
+ },
+ "S163_食卓で使い続けるとお金が": {
+  "type": null,
+  "video_id": "UGHU7tIRD4I"
  }
 }
