@@ -1754,6 +1754,15 @@
    "直す所": [],
    "取った日": "2026-12-06",
    "再生（公開ページ）": 402
+  },
+  "d7": {
+   "views": 314,
+   "averageViewPercentage": 100.58,
+   "averageViewDuration": 40,
+   "subscribersGained": 1,
+   "直す所": [],
+   "取った日": "2026-12-11",
+   "再生（公開ページ）": 436
   }
  },
  "S157_トイレに置いたままにする": {
@@ -1767,6 +1776,15 @@
    "直す所": [],
    "取った日": "2026-12-06",
    "再生（公開ページ）": 1031
+  },
+  "d7": {
+   "views": 1050,
+   "averageViewPercentage": 89.2,
+   "averageViewDuration": 38,
+   "subscribersGained": 3,
+   "直す所": [],
+   "取った日": "2026-12-11",
+   "再生（公開ページ）": 1054
   }
  },
  "S146_神社でお賽銭をこう入れる": {
@@ -1879,11 +1897,34 @@
  },
  "S150_家に置いておくとお金が逃": {
   "type": null,
-  "video_id": "LK2cQYeWbuc"
+  "video_id": "LK2cQYeWbuc",
+  "h72": {
+   "views": 361,
+   "averageViewPercentage": 237.34000000000003,
+   "averageViewDuration": 99,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-11",
+   "再生（公開ページ）": 488
+  }
  },
  "S161_台所に置いたままにすると": {
   "type": null,
-  "video_id": "IERrMfmob8I"
+  "video_id": "IERrMfmob8I",
+  "h72": {
+   "views": 77,
+   "averageViewPercentage": 43.61,
+   "averageViewDuration": 18,
+   "subscribersGained": 1,
+   "直す所": [
+    "最初の30秒で30%以上が離脱 → つかみの型を変える（ネタ帳の次の3本で別の型のつかみ）",
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る",
+    "11%あたりで急に落ちる（14%）→ その章を後ろに回し、クイズか山場を手前に置く",
+    "最後の2割で多く離脱 → 締めを短くする（振り返りを1文に）"
+   ],
+   "取った日": "2026-12-11",
+   "再生（公開ページ）": 84
+  }
  },
  "S170_裁縫箱に取っておくとお金": {
   "type": null,
@@ -1928,5 +1969,13 @@
  "S163_食卓で使い続けるとお金が": {
   "type": null,
   "video_id": "UGHU7tIRD4I"
+ },
+ "S164_日が暮れてからのお参り": {
+  "type": null,
+  "video_id": "mTeqkFGJi-g"
+ },
+ "S165_掃除で使い続けるとお金が": {
+  "type": null,
+  "video_id": "PiLktUpjpoo"
  }
 }

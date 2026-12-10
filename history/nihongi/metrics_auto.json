@@ -1792,6 +1792,18 @@
    ],
    "取った日": "2026-12-06",
    "再生（公開ページ）": 1328
+  },
+  "d7": {
+   "views": 442,
+   "averageViewPercentage": 76.5,
+   "averageViewDuration": 45,
+   "subscribersGained": 0,
+   "直す所": [
+    "最初の30秒で30%以上が離脱 → つかみの型を変える（ネタ帳の次の3本で別の型のつかみ）",
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る"
+   ],
+   "取った日": "2026-12-11",
+   "再生（公開ページ）": 1335
   }
  },
  "L112_long_s145": {
@@ -1810,6 +1822,18 @@
    ],
    "取った日": "2026-12-06",
    "再生（公開ページ）": 684
+  },
+  "d7": {
+   "views": 941,
+   "averageViewPercentage": 25.72,
+   "averageViewDuration": 124,
+   "subscribersGained": 1,
+   "直す所": [
+    "最初の30秒で30%以上が離脱 → つかみの型を変える（ネタ帳の次の3本で別の型のつかみ）",
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る"
+   ],
+   "取った日": "2026-12-11",
+   "再生（公開ページ）": 945
   }
  },
  "S156_r049": {
@@ -1932,7 +1956,16 @@
  },
  "S160_n013": {
   "type": null,
-  "video_id": "j6LN-Dau3Jc"
+  "video_id": "j6LN-Dau3Jc",
+  "h72": {
+   "views": 1525,
+   "averageViewPercentage": 85.03,
+   "averageViewDuration": 44,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-11",
+   "再生（公開ページ）": 1645
+  }
  },
  "S166_r064": {
   "type": null,
@@ -1953,7 +1986,19 @@
  },
  "S167_n029": {
   "type": null,
-  "video_id": "lo3wzNUK88I"
+  "video_id": "lo3wzNUK88I",
+  "h72": {
+   "views": 531,
+   "averageViewPercentage": 89.96,
+   "averageViewDuration": 41,
+   "subscribersGained": 0,
+   "直す所": [
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る",
+    "最後の2割で多く離脱 → 締めを短くする（振り返りを1文に）"
+   ],
+   "取った日": "2026-12-11",
+   "再生（公開ページ）": 1770
+  }
  },
  "S168_n005": {
   "type": null,
@@ -1982,5 +2027,13 @@
  "S177_r048": {
   "type": null,
   "video_id": "rVRweuI9YCw"
+ },
+ "L115_n023": {
+  "type": null,
+  "video_id": "pCcah2t4EZw"
+ },
+ "S180_r071": {
+  "type": null,
+  "video_id": "X6k4-vAc5I8"
  }
 }
