@@ -3129,5 +3129,186 @@
    "2026-12-06",
    "2026-12-07"
   ]
+ },
+ {
+  "at": "2026-12-10T23:48:58+09:00",
+  "source": "api",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "E5m8Dq2Afn0",
+  "title": "沈んだ人が、何日かあとに浮いてくる理由 #法医学 #雑学",
+  "format": "short",
+  "publish_at": "2026-12-07T19:00:02+09:00",
+  "hours": 76.8,
+  "ana_window": [
+   "2026-12-07",
+   "2026-12-08"
+  ],
+  "views": 1285,
+  "likes": 14,
+  "comments": 1,
+  "duration_sec": 46,
+  "ana_views": 1241,
+  "engaged_views": 672,
+  "avg_view_pct": 77.28,
+  "avg_view_sec": 35,
+  "subs_gained": 2
+ },
+ {
+  "at": "2026-12-10T23:48:58+09:00",
+  "source": "api",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "MncEiEUJLjM",
+  "title": "1995年には 仕入れ先の手違いで｜指名手配ボード #shorts",
+  "format": "short",
+  "publish_at": "2026-12-07T07:00:04+09:00",
+  "hours": 88.8,
+  "ana_window": [
+   "2026-12-07",
+   "2026-12-08"
+  ],
+  "views": 962,
+  "likes": 2,
+  "comments": 0,
+  "duration_sec": 45,
+  "ana_views": 413,
+  "engaged_views": 196,
+  "avg_view_pct": 102.90000000000002,
+  "avg_view_sec": 46,
+  "subs_gained": 0
+ },
+ {
+  "at": "2026-12-10T23:48:58+09:00",
+  "source": "api",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "FN_X5CXaWBw",
+  "title": "溶接の光を見た日、痛むのは夜になってから #雑学 #目",
+  "format": "short",
+  "publish_at": "2026-12-03T19:00:06+09:00",
+  "hours": 172.8,
+  "ana_window": [
+   "2026-12-03",
+   "2026-12-09"
+  ],
+  "views": 1005,
+  "likes": 17,
+  "comments": 0,
+  "duration_sec": 42,
+  "ana_views": 1005,
+  "engaged_views": 449,
+  "avg_view_pct": 124.55000000000001,
+  "avg_view_sec": 52,
+  "subs_gained": 4
+ },
+ {
+  "at": "2026-12-10T23:48:58+09:00",
+  "source": "api",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "cMctcztk8qQ",
+  "title": "手術の糸が、抜かなくても消える理由 #雑学 #医療",
+  "format": "short",
+  "publish_at": "2026-12-03T07:00:28+09:00",
+  "hours": 184.8,
+  "ana_window": [
+   "2026-12-03",
+   "2026-12-09"
+  ],
+  "views": 1722,
+  "likes": 23,
+  "comments": 1,
+  "duration_sec": 42,
+  "ana_views": 373,
+  "engaged_views": 191,
+  "avg_view_pct": 60.28,
+  "avg_view_sec": 25,
+  "subs_gained": 0
+ },
+ {
+  "at": "2026-12-10T23:49:01+09:00",
+  "source": "reporting",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "NUR5SKVrG0I",
+  "title": "刺さったとげを、体が外へ押し出す仕組み #雑学 #体",
+  "format": "short",
+  "impressions": 90,
+  "ctr_pct": 6.67,
+  "reach_days": [
+   "2026-12-07",
+   "2026-12-08"
+  ]
+ },
+ {
+  "at": "2026-12-10T23:49:01+09:00",
+  "source": "reporting",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "36QYsF3pC80",
+  "title": "12歳の少年が、バスにただで乗り続けた方法 #実話 #ハッカー",
+  "format": "short",
+  "impressions": 11,
+  "ctr_pct": 18.18,
+  "reach_days": [
+   "2026-12-07",
+   "2026-12-08"
+  ]
+ },
+ {
+  "at": "2026-12-10T23:49:01+09:00",
+  "source": "reporting",
+  "checkpoint": "48h",
+  "work": null,
+  "video_id": "E5m8Dq2Afn0",
+  "title": "沈んだ人が、何日かあとに浮いてくる理由 #法医学 #雑学",
+  "format": "short",
+  "impressions": 17,
+  "ctr_pct": 0.0,
+  "reach_days": [
+   "2026-12-07",
+   "2026-12-08"
+  ]
+ },
+ {
+  "at": "2026-12-10T23:49:01+09:00",
+  "source": "reporting",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "cMctcztk8qQ",
+  "title": "手術の糸が、抜かなくても消える理由 #雑学 #医療",
+  "format": "short",
+  "impressions": 123,
+  "ctr_pct": 2.44,
+  "reach_days": [
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06",
+   "2026-12-07",
+   "2026-12-08"
+  ]
+ },
+ {
+  "at": "2026-12-10T23:49:01+09:00",
+  "source": "reporting",
+  "checkpoint": "7d",
+  "work": null,
+  "video_id": "feYnrhewdOA",
+  "title": "【実話】盗んだヘリで屋上から現金5億円…警察のヘリを止めたのは\"爆弾\"と書いた袋1つだった",
+  "format": "long",
+  "impressions": 1221,
+  "ctr_pct": 1.06,
+  "reach_days": [
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06",
+   "2026-12-07",
+   "2026-12-08"
+  ]
  }
 ]
