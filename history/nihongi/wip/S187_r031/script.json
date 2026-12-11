@@ -1,0 +1,297 @@
+{
+ "format": "short",
+ "title": "もしも今の会社員が、江戸の初鰹を1本3両で買ったら。長屋の30人で分けて、1切れ約8000円 #もしも #日本史 #江戸時代",
+ "promise": "江戸の初鰹は1本3両と伝わり、米の値で直すと今のお金で約24万円。長屋の30人で1切れずつ分けると、1切れ約8000円になることが分かる。",
+ "desc": "あなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※今の会社員が江戸で初鰹を買うこと、魚売りのセリフ、長屋の30人に1切れずつ配る場面は作り話です。山口素堂の句「目には青葉山ほととぎす初鰹」、初鰹が1本3両もしたと伝わること、3両が武家屋敷勤めの中間の年俸ほどだったといわれること、中村歌右衛門が初鰹を買い上げて大部屋の役者に振る舞ったといわれること、日本橋の初鰹が浮世絵に描かれたことは、史実をもとにしています（imidas 歴史行事、国立国会図書館 錦絵でたのしむ江戸の名所「初鰹」、日本銀行金融研究所 貨幣博物館「江戸時代の1両は今のいくら？」）。今のお金への直し方は貨幣博物館の米の値の目安（1両＝約8万1000円）によります。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "日本史",
+  "江戸時代",
+  "初鰹",
+  "江戸の物価",
+  "中村歌右衛門",
+  "雑学"
+ ],
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯と夕日の暖かい色。縦長で1枚の絵に1つの場面（コマ割り・上下2分割にしない・枠を付けない）。大事な物は画面の縦30〜65%・真ん中。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "banner": [
+  "アナザー日本紀",
+  "1切れ約8000円"
+ ],
+ "fiction": true,
+ "world_rules": [
+  "足すルールは1つだけ：今の会社員が、初夏の江戸の日本橋に来て、初鰹を1本3両で買う（時代ワープ）",
+  "会社員は、今のお金の感覚を持っているが、セリフは言わない。3両が今の約24万円・中間の年俸ほど・1切れ約8000円という値は、語り手だけが言う",
+  "魚売りは、初鰹が3両で売れることを知っている。会社員が今の人だとは知らない。魚売りのセリフ（n08）は値段と売り口上だけ",
+  "長屋の30人は、会社員がくれた1切れを食べるだけで、値段の計算も、会社員が今の人だということも知らない",
+  "素堂の句・初鰹1本3両・中間の年俸・日本橋の浮世絵・米の値で直した約24万円・歌右衛門の振る舞いは語り手が言う史実（説・逸話は『と伝わる』『といわれる』）。会社員が買うこと、30人に配ること、1切れ約8000円は作り話",
+  "現実へ戻るのは、オチのあとの n12 の『実際は』の1文だけ"
+ ],
+ "world_terms": [
+  "会社員",
+  "3両",
+  "24万",
+  "8000",
+  "30人",
+  "1切れ",
+  "振る舞"
+ ],
+ "voices": {
+  "uoya": 53
+ },
+ "characters": {
+  "kaishain": {
+   "name": "江戸に来た今の会社員（30代の男性・作り話の人物）",
+   "desc_en": "A modern Japanese office worker in his thirties: short neat black hair, round friendly face, plain dark grey business suit, white shirt and plain navy tie, a plain black leather wallet, with no marks, letters, numbers or logos anywhere."
+  },
+  "uoya": {
+   "name": "日本橋の魚売り（40代の男性・作り話の人物）",
+   "desc_en": "An Edo-period fish peddler in his forties: tanned muscular arms, sharp loud face with thick eyebrows, chonmage topknot with shaved pate, short plain indigo happi coat with sleeves tied back, a plain white twisted headband, carrying shallow wooden tubs on a shoulder pole."
+  }
+ },
+ "competitor_note": "TTP：題材・ネタ・章の並び・つかみの型・題の型｜題材とネタ＝江戸の暮らしの素朴な疑問を今のお金で比べる（競合メモ『伸びている題材』1：nvPSwMjE6_0 1日17,484・28.8倍、2rEi7JtNCd8 1日8,925・34.6倍の、暮らしの物の値段を今と比べる章）と、うちの伸びた食の時代ワープ（S110 寿司 6911回の、今の物差しで江戸の食を測る形）。章の並び＝句と初夏の人気→値段→今のお金→買う→困る→分ける→実際の逸話。つかみの型＝0秒で結論の数を言い切る（VrOgdCSLK5w・coWDBfcXKhI の0秒の結論）。題の型＝『もしも＜今の立場の人＞が〜たら。』の後ろで結果の数を言い切る（PRsbOJ2b0Hw の結果の数を言い切る所・rAXlroVFEgI の｜の後ろの言い切り）。行く人は『現代人』でぼかさず今の会社員にした（指摘ナレッジ S115）。競合に無い見せ方：谷 n09 と山 n11 を同じ長屋の路地・同じ正面の構図で頼み、1本の鰹を前に1人か、30人が1切れずつ持つかの違いだけで落差が絵で分かるようにした。本物の浮世絵（n03 江戸自慢三十六興『日本橋初鰹』）を開いて見た形（反り橋の木の日本橋・白壁の蔵の並び・遠くの富士・尾を持って下げた鰹）を、作り話の n04・n07・n08 の絵にも書いた",
+ "facts": [
+  "山口素堂（江戸元禄期の俳人、芭蕉と親しい）の句『目には青葉山ほとゝぎすはつ松魚』。『初鰹1本3両。』『3両は当時、武家屋敷勤めの中間（ちゅうげん）の年俸に匹敵する値だったとか。』『これを歌舞伎の大看板中村歌右衛門が買い上げ、大部屋役者に振る舞ったという。』出どころ：imidas 歴史行事 https://imidas.jp/rekigyoji/detail/L-55-122-08-05-G222.html （本文で確認）。台本 n02・n04・n05・n12 の根拠。値段は『と伝わる』、中間の年俸は『ともいわれる』、歌右衛門は『という』と言い切らない。年（文化9年説）は本文に無く、確かめられないので使わない。『千両役者』の語も本文で確かめられないので使わない",
+  "国立国会図書館『錦絵でたのしむ江戸の名所』の『初鰹』の項 https://www.ndl.go.jp/imagebank/theme/hatsugatsuo は、江戸自慢三十六興『日本橋初鰹』・江戸の花名勝会『日本橋初鰹』・十二ケ月の内『四月 ほとゝきす・かつほ』などの錦絵を載せる（ページは画像の題の一覧で、値段や歌右衛門の文は無かった）。台本 n03 の『日本橋の初鰹は、浮世絵にも描かれた』の根拠",
+  "1両の今のお金への目安：日本銀行金融研究所 貨幣博物館『江戸時代の1両は今のいくら？』 https://www.imes.boj.or.jp/cm/history/edojidaino1ryowa/ は、18世紀の米1石＝1両として米5kg約2,700円（2024年）で計算すると1両＝81,000円、大工の賃金では414,000円とし、時代と計り方で大きく違う目安だと断る（本文で確認）。台本 n06 は米の値で 3×81,000＝243,000 → 『約24万円』、n11 は 243,000÷30＝8,100 → 『約8000円』（計算）。『米の値で直すと』と断って言う",
+  "n03 の本物の画像：Wikimedia Commons『File:NDL-DC 1305718-Utagawa Kunisada Hiroshige II-江戸自慢三十六興 日本橋初鰹-crd.jpg』（歌川国貞・二代広重、国立国会図書館デジタルコレクション 1305718、パブリックドメイン、3204×4719px）。幅と許可は Commons の API で確かめ、WebFetch で落として Read で開き、目で見た：手前に青い格子柄の羽織の女が尾を持って鰹を1本さげ、横に格子縞の着物の男。奥に人の行き交う反った木の日本橋、白壁の蔵の並び、川の舟、遠くに雪の富士。この形（反り橋・白壁の蔵・富士・尾を持ってさげた鰹）を n04・n07・n08 の image_en に書いた",
+  "今の会社員が江戸で初鰹を買うこと、魚売りのセリフ、長屋の30人に1切れずつ配ること、1切れ約8000円の場面は作り話"
+ ],
+ "cuts": [
+  {
+   "id": "n01",
+   "hook": "初鰹が\n3両",
+   "narration": "会社員が江戸の初鰹を買うと、1本で約24万円が飛ぶ。",
+   "tts_text": "かいしゃいんが、えどの、はつがつおを、かうと、いっぽんで、やく、にじゅうよんまんえんが、とぶ。",
+   "highlight": [
+    "約24万円"
+   ],
+   "image_en": "A bright early-summer morning at an Edo fish market by a river: the modern office worker stands with his mouth wide open and eyes bulging, holding his open black wallet upside down with nothing falling out, while in front of him the Edo fish peddler proudly lifts one big shining silver-blue bonito by its tail; the office worker's face and the bonito in the middle of the frame, wide space above, nothing written anywhere.",
+   "shots": [
+    "n01",
+    "n01@face",
+    "n01@close"
+   ],
+   "chars": [
+    "kaishain",
+    "uoya"
+   ],
+   "anim": "kling",
+   "image": "A bright early-summer morning at an Edo fish market by a river: the modern office worker stands with his mouth wide open and eyes bulging, holding his open black wallet upside down with nothing falling out, while in front of him the Edo fish peddler proudly lifts one big shining silver-blue bonito by its tail; the office worker's face and the bonito in the middle of the frame, wide space above, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n02",
+   "narration": "目には青葉山ほととぎす初鰹。山口素堂の句だ。",
+   "tts_text": "めにはあおば、やまほととぎす、はつがつお。やまぐちそどうの、くだ。",
+   "highlight": [
+    "初鰹"
+   ],
+   "image_en": "An early-summer Edo scene: fresh bright green leaves on the trees along a quiet hillside path, a small bird flying across a pale blue sky, and below on a riverbank a fishing boat unloading shining silver-blue bonito in the morning light; the bonito in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n02",
+    "n02@close"
+   ],
+   "chars": [],
+   "image": "An early-summer Edo scene: fresh bright green leaves on the trees along a quiet hillside path, a small bird flying across a pale blue sky, and below on a riverbank a fishing boat unloading shining silver-blue bonito in the morning light; the bonito in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n03",
+   "narration": "日本橋の初鰹は、浮世絵にも描かれた。",
+   "tts_text": "にほんばしの、はつがつおは、うきよえにも、えがかれた。",
+   "highlight": [
+    "日本橋の初鰹"
+   ],
+   "real": "https://commons.wikimedia.org/wiki/File:NDL-DC_1305718-Utagawa_Kunisada_Hiroshige_II-江戸自慢三十六興_日本橋初鰹-crd.jpg",
+   "image_en": "An Edo-period woman in a blue lattice-patterned coat walks on green grass carrying one bonito by its tail, a small man in a checked kimono beside her; behind them a high arched wooden bridge crowded with people, a row of white-walled storehouses along a river and a snowy Mount Fuji far away; the bonito in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n03",
+    "n03@close"
+   ],
+   "chars": [],
+   "real_src": {
+    "題": "File:NDL-DC 1305718-Utagawa Kunisada Hiroshige II-江戸自慢三十六興 日本橋初鰹-crd.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/NDL-DC_1305718-Utagawa_Kunisada_Hiroshige_II-%E6%B1%9F%E6%88%B8%E8%87%AA%E6%85%A2%E4%B8%89%E5%8D%81%E5%85%AD%E8%88%88_%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%88%9D%E9%B0%B9-crd.jpg/1920px-NDL-DC_1305718-Utagawa_Kunisada_Hiroshige_II-%E6%B1%9F%E6%88%B8%E8%87%AA%E6%85%A2%E4%B8%89%E5%8D%81%E5%85%AD%E8%88%88_%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%88%9D%E9%B0%B9-crd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:NDL-DC_1305718-Utagawa_Kunisada_Hiroshige_II-%E6%B1%9F%E6%88%B8%E8%87%AA%E6%85%A2%E4%B8%89%E5%8D%81%E5%85%AD%E8%88%88_%E6%97%A5%E6%9C%AC%E6%A9%8B%E5%88%9D%E9%B0%B9-crd.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:NDL-DC_1305718-Utagawa_Kunisada_Hiroshige_II-江戸自慢三十六興_日本橋初鰹-crd.jpg",
+    "源": "wikimedia_commons",
+    "判定": "gemini",
+    "判定理由": "日本橋と初鰹が描かれた浮世絵そのものであり合致するため。"
+   }
+  },
+  {
+   "id": "n04",
+   "narration": "その値段は、1本3両と伝わる。",
+   "tts_text": "そのねだんは、いっぽん、さんりょうと、つたわる。",
+   "highlight": [
+    "1本3両"
+   ],
+   "image_en": "Morning at the foot of a high arched wooden bridge crowded with people, a row of white-walled storehouses along the river and a snowy Mount Fuji far away: the Edo fish peddler holds up one big shining bonito by its tail with a proud grin, and a crowd of townsmen in plain kimono lean back in shock; the bonito and the peddler's face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n04",
+    "n04@face"
+   ],
+   "chars": [
+    "uoya"
+   ],
+   "image": "Morning at the foot of a high arched wooden bridge crowded with people, a row of white-walled storehouses along the river and a snowy Mount Fuji far away: the Edo fish peddler holds up one big shining bonito by its tail with a proud grin, and a crowd of townsmen in plain kimono lean back in shock; the bonito and the peddler's face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n05",
+   "narration": "3両は、武家の中間の1年分の給金ほどともいわれる。",
+   "tts_text": "さんりょうは、ぶけの、ちゅうげんの、いちねんぶんの、きゅうきんほどとも、いわれる。",
+   "highlight": [
+    "1年分の給金"
+   ],
+   "image_en": "In the earthen-floored servants' room of a samurai residence, a thin Edo-period manservant in a plain dark short coat sits stiffly and stares with wide eyes at three small gold oval koban coins resting on his open palm; his face and the coins in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n05",
+    "n05@close"
+   ],
+   "chars": [],
+   "image": "In the earthen-floored servants' room of a samurai residence, a thin Edo-period manservant in a plain dark short coat sits stiffly and stares with wide eyes at three small gold oval koban coins resting on his open palm; his face and the coins in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n06",
+   "narration": "米の値で今のお金に直すと、約24万円。",
+   "tts_text": "こめの、ねで、いまの、おかねに、なおすと、やく、にじゅうよんまんえん。",
+   "highlight": [
+    "約24万円"
+   ],
+   "image_en": "Inside a dim Edo rice shop, a tall stack of straw-wrapped rice bales on the earthen floor, and on the low wooden counter in front of it three gold oval koban coins gleaming in lantern light beside a wooden rice measuring box; the coins and the rice bales in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n06",
+    "n06@close"
+   ],
+   "chars": [],
+   "image": "Inside a dim Edo rice shop, a tall stack of straw-wrapped rice bales on the earthen floor, and on the low wooden counter in front of it three gold oval koban coins gleaming in lantern light beside a wooden rice measuring box; the coins and the rice bales in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n07",
+   "narration": "そこへ今の会社員が来て、ボーナスで1本買う。",
+   "tts_text": "そこへ、いまの、かいしゃいんが、きて、ボーナスで、いっぽん、かう。",
+   "highlight": [
+    "ボーナスで1本"
+   ],
+   "image_en": "Morning at the foot of the same high arched wooden bridge, white-walled storehouses along the river and a snowy Mount Fuji far away: the modern office worker in his suit, sweating and grinning stiffly, hands three gold koban coins to the Edo fish peddler, who holds out one big shining bonito by its tail; townsmen in plain kimono stare at the strange suit; the office worker's face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n07",
+    "n07@face"
+   ],
+   "chars": [
+    "kaishain",
+    "uoya"
+   ],
+   "image": "Morning at the foot of the same high arched wooden bridge, white-walled storehouses along the river and a snowy Mount Fuji far away: the modern office worker in his suit, sweating and grinning stiffly, hands three gold koban coins to the Edo fish peddler, who holds out one big shining bonito by its tail; townsmen in plain kimono stare at the strange suit; the office worker's face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n08",
+   "narration": "へい、初鰹一本、まいどあり！",
+   "voice": "uoya",
+   "tts_text": "へい、はつがつお、いっぽん、まいどあり！",
+   "highlight": [
+    "まいどあり"
+   ],
+   "image_en": "The Edo fish peddler laughs with his mouth wide open and bows deeply, holding three gold koban coins high in one hand, the high arched wooden bridge and white-walled storehouses behind him in the morning light; his face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n08",
+    "n08@face"
+   ],
+   "chars": [
+    "uoya"
+   ],
+   "image": "The Edo fish peddler laughs with his mouth wide open and bows deeply, holding three gold koban coins high in one hand, the high arched wooden bridge and white-walled storehouses behind him in the morning light; his face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n09",
+   "narration": "財布は空。大きな鰹は、1人では食べきれない。",
+   "tts_text": "さいふは、から。おおきな、かつおは、ひとりでは、たべきれない。",
+   "highlight": [
+    "1人では食べきれない"
+   ],
+   "image_en": "Front view down a narrow Edo row-house alley at dusk, a shared well in the middle and plain wooden doors on both sides all shut: the modern office worker sits alone on the well's wooden edge with his tie loosened and his shoulders slumped, an empty black wallet in one hand and one huge whole bonito lying across his lap, staring at it with a lost face; no one else in the alley, his face and the bonito in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n09",
+    "n09@face"
+   ],
+   "chars": [
+    "kaishain"
+   ],
+   "image": "Front view down a narrow Edo row-house alley at dusk, a shared well in the middle and plain wooden doors on both sides all shut: the modern office worker sits alone on the well's wooden edge with his tie loosened and his shoulders slumped, an empty black wallet in one hand and one huge whole bonito lying across his lap, staring at it with a lost face; no one else in the alley, his face and the bonito in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n10",
+   "narration": "会社員は長屋を回り、30人に1切れずつ配る。",
+   "tts_text": "かいしゃいんは、ながやを、まわり、さんじゅうにんに、ひときれずつ、くばる。",
+   "highlight": [
+    "30人に1切れずつ"
+   ],
+   "image_en": "Evening in the narrow Edo row-house alley, the wooden doors now sliding open one after another: the modern office worker with his sleeves rolled up carries a large plate of thick red slices of raw bonito and hands one slice to a surprised old woman in a plain kimono, children peeking out behind her; his face and the plate in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n10",
+    "n10@close"
+   ],
+   "chars": [
+    "kaishain"
+   ],
+   "image": "Evening in the narrow Edo row-house alley, the wooden doors now sliding open one after another: the modern office worker with his sleeves rolled up carries a large plate of thick red slices of raw bonito and hands one slice to a surprised old woman in a plain kimono, children peeking out behind her; his face and the plate in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n11",
+   "narration": "1切れ、約8000円。長屋じゅうが拝んで食べた。",
+   "tts_text": "ひときれ、やく、はっせんえん。ながやじゅうが、おがんで、たべた。",
+   "highlight": [
+    "1切れ、約8000円"
+   ],
+   "image_en": "The same front view down the same narrow Edo row-house alley with the shared well in the middle, now warm with lantern light and every wooden door wide open: about thirty townspeople, old and young, fill the alley, each holding up one single red slice of bonito with both hands and bowing to it with wide joyful eyes, and in the middle the modern office worker sits on the well's edge holding the empty plate and laughing; his face and the raised slices in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n11",
+    "n11@close",
+    "n11@face"
+   ],
+   "chars": [
+    "kaishain"
+   ],
+   "anim": "kling",
+   "peak": true,
+   "image": "The same front view down the same narrow Edo row-house alley with the shared well in the middle, now warm with lantern light and every wooden door wide open: about thirty townspeople, old and young, fill the alley, each holding up one single red slice of bonito with both hands and bowing to it with wide joyful eyes, and in the middle the modern office worker sits on the well's edge holding the empty plate and laughing; his face and the raised slices in the middle of the frame, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n12",
+   "narration": "実際は中村歌右衛門が、大部屋の役者に振る舞ったという。",
+   "tts_text": "じっさいは、なかむらうたえもんが、おおべやの、やくしゃに、ふるまったという。",
+   "highlight": [
+    "大部屋の役者"
+   ],
+   "image_en": "Backstage of an Edo kabuki theater lit by lanterns: a famous kabuki star in a rich black and gold kimono with a dignified smile hands out red slices of bonito from a large plate to a crowd of young actors in plain cotton kimono, who receive them with bows and delighted faces; the star's face and the plate in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n12",
+    "n12@close"
+   ],
+   "chars": [],
+   "image": "Backstage of an Edo kabuki theater lit by lanterns: a famous kabuki star in a rich black and gold kimono with a dignified smile hands out red slices of bonito from a large plate to a crowd of young actors in plain cotton kimono, who receive them with bows and delighted faces; the star's face and the plate in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n13",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えて。",
+   "image_en": "Night in the narrow Edo row-house alley: the modern office worker and the old woman sit side by side on the edge of the shared well under a paper lantern with no writing, laughing, an empty plate between them; nothing written anywhere.",
+   "shots": [
+    "n13"
+   ],
+   "chars": [
+    "kaishain"
+   ],
+   "image": "Night in the narrow Edo row-house alley: the modern office worker and the old woman sit side by side on the edge of the shared well under a paper lantern with no writing, laughing, an empty plate between them; nothing written anywhere."
+  }
+ ],
+ "bgm": null,
+ "characters_dir": "../../characters",
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "tempo": 1.35,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}
