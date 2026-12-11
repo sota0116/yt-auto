@@ -1798,6 +1798,15 @@
    "直す所": [],
    "取った日": "2026-12-07",
    "再生（公開ページ）": 442
+  },
+  "d7": {
+   "views": 401,
+   "averageViewPercentage": 169.95,
+   "averageViewDuration": 78,
+   "subscribersGained": 1,
+   "直す所": [],
+   "取った日": "2026-12-11",
+   "再生（公開ページ）": 446
   }
  },
  "S156_部屋に置いたままにすると": {
@@ -1944,7 +1953,16 @@
  },
  "S151_洗面所で使い続けるとお金": {
   "type": null,
-  "video_id": "vBF3CNqyUbk"
+  "video_id": "vBF3CNqyUbk",
+  "h72": {
+   "views": 4,
+   "averageViewPercentage": 136.74,
+   "averageViewDuration": 58,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-11",
+   "再生（公開ページ）": 35
+  }
  },
  "S160_「ついてない」の口ぐせ": {
   "type": null,
@@ -1977,5 +1995,9 @@
  "S165_掃除で使い続けるとお金が": {
   "type": null,
   "video_id": "PiLktUpjpoo"
+ },
+ "S166_寝室で使い続けるとお金が": {
+  "type": null,
+  "video_id": "x3OdY076q7s"
  }
 }

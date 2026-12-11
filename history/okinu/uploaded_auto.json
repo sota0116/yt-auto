@@ -612,7 +612,7 @@
   "seconds": 37,
   "title_now": "【60代】重い小銭入れ、お札の財布に絶対入れないで",
   "synthetic_on": null,
-  "views_now": 45,
+  "views_now": 47,
   "published": true,
   "published_at": "2026-11-19T12:00:28+09:00",
   "comment_id": "UgyBHKVS7zvyj0_sTUJ4AaABAg",
@@ -691,7 +691,7 @@
   "seconds": 45,
   "title_now": "【60代】神棚に置きっぱなしにしてはいけない物3選",
   "synthetic_on": null,
-  "views_now": 1506,
+  "views_now": 1507,
   "published": true,
   "published_at": "2026-11-21T12:00:01+09:00",
   "comment_id": "Ugw3vD9zJtxc9tm7r5d4AaABAg",
@@ -716,7 +716,7 @@
   "seconds": 44,
   "title_now": "【60代】神棚の置き場所で貧乏になる家の特徴3選、1位は",
   "synthetic_on": null,
-  "views_now": 1528,
+  "views_now": 1529,
   "published": true,
   "published_at": "2026-11-22T19:00:14+09:00"
  },
@@ -739,7 +739,7 @@
   "seconds": 37,
   "title_now": "【60代】2階の真下に神棚を置いてる人、天井を見て",
   "synthetic_on": null,
-  "views_now": 1715,
+  "views_now": 1716,
   "published": true,
   "published_at": "2026-11-23T12:00:28+09:00"
  },
@@ -858,7 +858,7 @@
   "seconds": 1003,
   "title_now": "【60代】御札を●●にしまっていませんか？神棚が無い家のNG5選【金運】",
   "synthetic_on": null,
-  "views_now": 148,
+  "views_now": 149,
   "published": true,
   "published_at": "2026-11-23T18:00:27+09:00"
  },
@@ -980,7 +980,7 @@
   "seconds": 46,
   "title_now": "【60代】神棚の無い家でお札を置くとお金が逃げる場所3選",
   "synthetic_on": null,
-  "views_now": 1314,
+  "views_now": 1319,
   "published": true,
   "published_at": "2026-11-26T07:00:22+09:00"
  },
@@ -1145,7 +1145,7 @@
   "seconds": 40,
   "title_now": "【60代】神棚の榊は造花でもいい？お金が残る家の答え",
   "synthetic_on": null,
-  "views_now": 436,
+  "views_now": 437,
   "_respaced": "2026-12-01T07:00:00+09:00 → 2026-12-03T13:10:00+09:00（respace.py。ショートは6時間・横とは3時間あける）",
   "published": true,
   "published_at": "2026-12-03T13:10:02+09:00"
@@ -1589,7 +1589,7 @@
   "seconds": 37,
   "title_now": "【60代】毎月の神社参り、「この時間」だと金運が逃げる",
   "synthetic_on": null,
-  "views_now": 4,
+  "views_now": 3,
   "published": true,
   "published_at": "2026-12-10T13:10:24+09:00"
  },
@@ -1612,7 +1612,7 @@
   "seconds": 44,
   "title_now": "【60代】黒ずんだ雑巾、掃除するほど金運が逃げる道具3選",
   "synthetic_on": null,
-  "views_now": 0,
+  "views_now": 2,
   "published": true,
   "published_at": "2026-12-10T19:20:09+09:00"
  },
@@ -1630,12 +1630,14 @@
    "【60代】毛玉の毛布、寝ている間に金運が逃げる寝具3選"
   ],
   "comment": "あなたの寝室では、いくつくたびれていましたか。",
-  "privacy_now": "private",
-  "publish_at": "2026-12-10T22:00:00Z",
+  "privacy_now": "public",
+  "publish_at": null,
   "seconds": 42,
   "title_now": "【60代】毛玉の毛布、寝ている間に金運が逃げる寝具3選",
   "synthetic_on": null,
-  "views_now": 0
+  "views_now": 0,
+  "published": true,
+  "published_at": "2026-12-11T07:00:27+09:00"
  },
  {
   "work": "S167_引き出しに取っておくとお",
@@ -1719,7 +1721,7 @@
   "seconds": 42,
   "title_now": "折れた針を裁縫箱に残す人、お金が逃げる裁縫道具3選",
   "synthetic_on": null,
-  "views_now": 1057,
+  "views_now": 1059,
   "published": true,
   "published_at": "2026-12-07T07:00:14+09:00"
  },
