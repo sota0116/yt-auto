@@ -1874,6 +1874,18 @@
    ],
    "取った日": "2026-12-07",
    "再生（公開ページ）": 1271
+  },
+  "d7": {
+   "views": 750,
+   "averageViewPercentage": 59.53000000000001,
+   "averageViewDuration": 28,
+   "subscribersGained": 0,
+   "直す所": [
+    "最初の30秒で30%以上が離脱 → つかみの型を変える（ネタ帳の次の3本で別の型のつかみ）",
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る"
+   ],
+   "取った日": "2026-12-12",
+   "再生（公開ページ）": 1280
   }
  },
  "S158_r051": {
@@ -1889,6 +1901,17 @@
    ],
    "取った日": "2026-12-07",
    "再生（公開ページ）": 1279
+  },
+  "d7": {
+   "views": 1293,
+   "averageViewPercentage": 104.17,
+   "averageViewDuration": 56,
+   "subscribersGained": 0,
+   "直す所": [
+    "11%あたりで急に落ちる（13%）→ その章を後ろに回し、クイズか山場を手前に置く"
+   ],
+   "取った日": "2026-12-12",
+   "再生（公開ページ）": 1299
   }
  },
  "S159_r058": {
@@ -2026,11 +2049,29 @@
  },
  "L114_w006": {
   "type": null,
-  "video_id": "sByjZSLtvo4"
+  "video_id": "sByjZSLtvo4",
+  "h72": {
+   "views": 40,
+   "averageViewPercentage": 31.929999999999996,
+   "averageViewDuration": 158,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-12",
+   "再生（公開ページ）": 160
+  }
  },
  "S173_r011": {
   "type": null,
-  "video_id": "nFwNLjlFa7I"
+  "video_id": "nFwNLjlFa7I",
+  "h72": {
+   "views": 1009,
+   "averageViewPercentage": 111.33999999999999,
+   "averageViewDuration": 63,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-12",
+   "再生（公開ページ）": 2227
+  }
  },
  "S161_r056": {
   "type": null,
@@ -2059,5 +2100,13 @@
  "S181_r075": {
   "type": null,
   "video_id": "cn_-rkSbSGU"
+ },
+ "S165_r008": {
+  "type": null,
+  "video_id": "FxZCqhVD1c0"
+ },
+ "S182_r077": {
+  "type": null,
+  "video_id": "X13u3sMK6FM"
  }
 }

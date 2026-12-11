@@ -1824,6 +1824,20 @@
    ],
    "取った日": "2026-12-07",
    "再生（公開ページ）": 220
+  },
+  "d7": {
+   "views": 220,
+   "averageViewPercentage": 52.81,
+   "averageViewDuration": 24,
+   "subscribersGained": 0,
+   "直す所": [
+    "最初の30秒で30%以上が離脱 → つかみの型を変える（ネタ帳の次の3本で別の型のつかみ）",
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る",
+    "11%あたりで急に落ちる（8%）→ その章を後ろに回し、クイズか山場を手前に置く",
+    "最後の2割で多く離脱 → 締めを短くする（振り返りを1文に）"
+   ],
+   "取った日": "2026-12-12",
+   "再生（公開ページ）": 220
   }
  },
  "S147_神棚を掃除する時お金が逃": {
@@ -1966,11 +1980,29 @@
  },
  "S160_「ついてない」の口ぐせ": {
   "type": null,
-  "video_id": "twi_Tps4T60"
+  "video_id": "twi_Tps4T60",
+  "h72": {
+   "views": 14,
+   "averageViewPercentage": 79.99,
+   "averageViewDuration": 27,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-12",
+   "再生（公開ページ）": 17
+  }
  },
  "S171_引き出しで使い続けるとお": {
   "type": null,
-  "video_id": "DxtMLv8lW4M"
+  "video_id": "DxtMLv8lW4M",
+  "h72": {
+   "views": 12,
+   "averageViewPercentage": 75.27,
+   "averageViewDuration": 33,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-12",
+   "再生（公開ページ）": 103
+  }
  },
  "S162_口にするとお金が逃げる口": {
   "type": null,
@@ -1999,5 +2031,13 @@
  "S166_寝室で使い続けるとお金が": {
   "type": null,
   "video_id": "x3OdY076q7s"
+ },
+ "S167_引き出しに取っておくとお": {
+  "type": null,
+  "video_id": "Q81kigLBTuo"
+ },
+ "S168_メガネまわりで使い続ける": {
+  "type": null,
+  "video_id": "l74mFnxiTx8"
  }
 }
