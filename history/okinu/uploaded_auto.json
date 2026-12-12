@@ -691,7 +691,7 @@
   "seconds": 45,
   "title_now": "【60代】神棚に置きっぱなしにしてはいけない物3選",
   "synthetic_on": null,
-  "views_now": 1507,
+  "views_now": 1509,
   "published": true,
   "published_at": "2026-11-21T12:00:01+09:00",
   "comment_id": "Ugw3vD9zJtxc9tm7r5d4AaABAg",
@@ -716,7 +716,7 @@
   "seconds": 44,
   "title_now": "【60代】神棚の置き場所で貧乏になる家の特徴3選、1位は",
   "synthetic_on": null,
-  "views_now": 1533,
+  "views_now": 1536,
   "published": true,
   "published_at": "2026-11-22T19:00:14+09:00"
  },
@@ -762,7 +762,7 @@
   "seconds": 44,
   "title_now": "【60代】神棚の向きと高さでお金が逃げる置き方3選",
   "synthetic_on": null,
-  "views_now": 1133,
+  "views_now": 1136,
   "published": true,
   "published_at": "2026-11-24T19:00:01+09:00"
  },
@@ -858,7 +858,7 @@
   "seconds": 1003,
   "title_now": "【60代】御札を●●にしまっていませんか？神棚が無い家のNG5選【金運】",
   "synthetic_on": null,
-  "views_now": 149,
+  "views_now": 150,
   "published": true,
   "published_at": "2026-11-23T18:00:27+09:00"
  },
@@ -980,7 +980,7 @@
   "seconds": 46,
   "title_now": "【60代】神棚の無い家でお札を置くとお金が逃げる場所3選",
   "synthetic_on": null,
-  "views_now": 1324,
+  "views_now": 1325,
   "published": true,
   "published_at": "2026-11-26T07:00:22+09:00"
  },
@@ -1145,7 +1145,7 @@
   "seconds": 40,
   "title_now": "【60代】神棚の榊は造花でもいい？お金が残る家の答え",
   "synthetic_on": null,
-  "views_now": 437,
+  "views_now": 438,
   "_respaced": "2026-12-01T07:00:00+09:00 → 2026-12-03T13:10:00+09:00（respace.py。ショートは6時間・横とは3時間あける）",
   "published": true,
   "published_at": "2026-12-03T13:10:02+09:00"
@@ -1193,7 +1193,7 @@
   "seconds": 51,
   "title_now": "【60代】年末の神棚掃除でやりがちなNG3選、1位は",
   "synthetic_on": null,
-  "views_now": 1248,
+  "views_now": 1249,
   "_respaced": "2026-12-02T07:00:00+09:00 → 2026-12-05T07:00:00+09:00（respace.py。ショートは6時間・横とは3時間あける）",
   "published": true,
   "published_at": "2026-12-05T07:00:37+09:00"
@@ -1497,7 +1497,7 @@
   "seconds": 35,
   "title_now": "【60代】「ついてない」が口ぐせの人、今すぐ言い直して",
   "synthetic_on": null,
-  "views_now": 17,
+  "views_now": 18,
   "published": true,
   "published_at": "2026-12-08T19:20:09+09:00"
  },
@@ -1699,12 +1699,14 @@
    "回覧板と薬の袋、茶の間にためると貧乏になる物3選"
   ],
   "comment": "あなたの茶の間には、いくつ置いてありましたか。",
-  "privacy_now": "private",
-  "publish_at": "2026-12-11T22:00:00Z",
+  "privacy_now": "public",
+  "publish_at": null,
   "seconds": 42,
   "title_now": "回覧板と薬の袋、茶の間にためると貧乏になる物3選",
   "synthetic_on": null,
-  "views_now": 0
+  "views_now": 0,
+  "published": true,
+  "published_at": "2026-12-12T07:00:30+09:00"
  },
  {
   "work": "S170_裁縫箱に取っておくとお金",

@@ -1851,6 +1851,15 @@
    "直す所": [],
    "取った日": "2026-12-08",
    "再生（公開ページ）": 1229
+  },
+  "d7": {
+   "views": 319,
+   "averageViewPercentage": 95.37,
+   "averageViewDuration": 48,
+   "subscribersGained": 1,
+   "直す所": [],
+   "取った日": "2026-12-12",
+   "再生（公開ページ）": 1249
   }
  },
  "S158_お風呂で使い続けるとお金": {
@@ -2010,7 +2019,16 @@
  },
  "S172_文房具入れに取っておくと": {
   "type": null,
-  "video_id": "JUW-bgCH2Bo"
+  "video_id": "JUW-bgCH2Bo",
+  "h72": {
+   "views": 3,
+   "averageViewPercentage": 71.77,
+   "averageViewDuration": 33,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-12",
+   "再生（公開ページ）": 16
+  }
  },
  "S173_本棚に並べたままにすると": {
   "type": null,
@@ -2039,5 +2057,9 @@
  "S168_メガネまわりで使い続ける": {
   "type": null,
   "video_id": "l74mFnxiTx8"
+ },
+ "S169_茶の間に置いたままにする": {
+  "type": null,
+  "video_id": "xgR0ZL7Y5kc"
  }
 }
