@@ -1878,6 +1878,19 @@
    ],
    "取った日": "2026-12-08",
    "再生（公開ページ）": 108
+  },
+  "d7": {
+   "views": 108,
+   "averageViewPercentage": 60.41,
+   "averageViewDuration": 26,
+   "subscribersGained": 1,
+   "直す所": [
+    "最初の30秒で30%以上が離脱 → つかみの型を変える（ネタ帳の次の3本で別の型のつかみ）",
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る",
+    "11%あたりで急に落ちる（8%）→ その章を後ろに回し、クイズか山場を手前に置く"
+   ],
+   "取った日": "2026-12-13",
+   "再生（公開ページ）": 108
   }
  },
  "S148_ひびの入った仏壇のおりん": {
@@ -2015,7 +2028,16 @@
  },
  "S162_口にするとお金が逃げる口": {
   "type": null,
-  "video_id": "UeC_Xyj8OTg"
+  "video_id": "UeC_Xyj8OTg",
+  "h72": {
+   "views": 5,
+   "averageViewPercentage": 121.75,
+   "averageViewDuration": 51,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-13",
+   "再生（公開ページ）": 5
+  }
  },
  "S172_文房具入れに取っておくと": {
   "type": null,
@@ -2032,7 +2054,16 @@
  },
  "S173_本棚に並べたままにすると": {
   "type": null,
-  "video_id": "B3Cv9srgvEE"
+  "video_id": "B3Cv9srgvEE",
+  "h72": {
+   "views": 1,
+   "averageViewPercentage": 0,
+   "averageViewDuration": 0,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-13",
+   "再生（公開ページ）": 5
+  }
  },
  "S163_食卓で使い続けるとお金が": {
   "type": null,
@@ -2061,5 +2092,9 @@
  "S169_茶の間に置いたままにする": {
   "type": null,
   "video_id": "xgR0ZL7Y5kc"
+ },
+ "S174_電話台に置いたままにする": {
+  "type": null,
+  "video_id": "gI-kKo2xIns"
  }
 }
