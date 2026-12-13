@@ -1,1 +1,19 @@
-{}
+{
+ "work": "/home/runner/work/yt-auto/yt-auto/channels/job/videos/031_c_j000",
+ "done": [
+  "pick",
+  "write",
+  "gate_script",
+  "voice",
+  "yomi",
+  "reading"
+ ],
+ "started": "2026-12-13T14:25:57+09:00",
+ "tries": 0,
+ "code": "0eec95202859",
+ "stage": "images",
+ "updated": "2026-12-13T14:44:13+09:00",
+ "busy": {
+  "images": 1
+ }
+}
