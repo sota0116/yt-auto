@@ -1932,6 +1932,15 @@
    "直す所": [],
    "取った日": "2026-12-10",
    "再生（公開ページ）": 1016
+  },
+  "d7": {
+   "views": 450,
+   "averageViewPercentage": 110.42,
+   "averageViewDuration": 56,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-14",
+   "再生（公開ページ）": 1017
   }
  },
  "S159_鏡台で使い続けるとお金が": {
@@ -1949,6 +1958,20 @@
     "最後の2割で多く離脱 → 締めを短くする（振り返りを1文に）"
    ],
    "取った日": "2026-12-10",
+   "再生（公開ページ）": 110
+  },
+  "d7": {
+   "views": 110,
+   "averageViewPercentage": 54.31,
+   "averageViewDuration": 23,
+   "subscribersGained": 0,
+   "直す所": [
+    "最初の30秒で30%以上が離脱 → つかみの型を変える（ネタ帳の次の3本で別の型のつかみ）",
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る",
+    "13%あたりで急に落ちる（16%）→ その章を後ろに回し、クイズか山場を手前に置く",
+    "最後の2割で多く離脱 → 締めを短くする（振り返りを1文に）"
+   ],
+   "取った日": "2026-12-14",
    "再生（公開ページ）": 110
   }
  },
@@ -2092,11 +2115,29 @@
  },
  "S164_日が暮れてからのお参り": {
   "type": null,
-  "video_id": "mTeqkFGJi-g"
+  "video_id": "mTeqkFGJi-g",
+  "h72": {
+   "views": 0,
+   "averageViewPercentage": 0,
+   "averageViewDuration": 0,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-14",
+   "再生（公開ページ）": 3
+  }
  },
  "S165_掃除で使い続けるとお金が": {
   "type": null,
-  "video_id": "PiLktUpjpoo"
+  "video_id": "PiLktUpjpoo",
+  "h72": {
+   "views": 0,
+   "averageViewPercentage": 0,
+   "averageViewDuration": 0,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-14",
+   "再生（公開ページ）": 0
+  }
  },
  "S166_寝室で使い続けるとお金が": {
   "type": null,
@@ -2121,5 +2162,17 @@
  "S175_床の間に置いたままにする": {
   "type": null,
   "video_id": "wzW2LTy7fLo"
+ },
+ "S176_洗い物を流しにためたまま": {
+  "type": null,
+  "video_id": "Rz3oDnRGMiA"
+ },
+ "S177_顔を出すとお金が逃げる集": {
+  "type": null,
+  "video_id": "FiVWH1Msk5s"
+ },
+ "111_年末年始の迎え方": {
+  "type": null,
+  "video_id": "9ssDg5l5gyg"
  }
 }
