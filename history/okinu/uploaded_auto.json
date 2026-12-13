@@ -225,7 +225,7 @@
   "seconds": 45,
   "title_now": "【60代】輪ゴムで留めたお札は、金運が止まります",
   "synthetic_on": null,
-  "views_now": 1300,
+  "views_now": 1301,
   "published": true,
   "published_at": "2026-11-08T12:00:09+09:00",
   "comment_id": "UgzZyhlOKWDRgKIg8dF4AaABAg",
@@ -354,7 +354,7 @@
   "seconds": 39,
   "title_now": "【60代】もらったポチ袋、財布に空のまま入れないで",
   "synthetic_on": null,
-  "views_now": 1006,
+  "views_now": 1008,
   "published": true,
   "published_at": "2026-11-12T12:00:09+09:00",
   "comment_id": "UgyjET6e1pqF408vdzl4AaABAg",
@@ -739,7 +739,7 @@
   "seconds": 37,
   "title_now": "【60代】2階の真下に神棚を置いてる人、天井を見て",
   "synthetic_on": null,
-  "views_now": 1720,
+  "views_now": 1721,
   "published": true,
   "published_at": "2026-11-23T12:00:28+09:00"
  },
@@ -980,7 +980,7 @@
   "seconds": 46,
   "title_now": "【60代】神棚の無い家でお札を置くとお金が逃げる場所3選",
   "synthetic_on": null,
-  "views_now": 1329,
+  "views_now": 1333,
   "published": true,
   "published_at": "2026-11-26T07:00:22+09:00"
  },
@@ -1193,7 +1193,7 @@
   "seconds": 51,
   "title_now": "【60代】年末の神棚掃除でやりがちなNG3選、1位は",
   "synthetic_on": null,
-  "views_now": 1263,
+  "views_now": 1267,
   "_respaced": "2026-12-02T07:00:00+09:00 → 2026-12-05T07:00:00+09:00（respace.py。ショートは6時間・横とは3時間あける）",
   "published": true,
   "published_at": "2026-12-05T07:00:37+09:00"
@@ -1520,7 +1520,7 @@
   "seconds": 43,
   "title_now": "焦げた鍋敷きに色あせ鍋つかみ、金運が落ちる布物3選",
   "synthetic_on": null,
-  "views_now": 86,
+  "views_now": 87,
   "published": true,
   "published_at": "2026-12-07T19:20:13+09:00"
  },
@@ -1837,12 +1837,14 @@
    "【60代】空の花瓶に古い色紙、床の間でお金が逃げる物3選"
   ],
   "comment": "あなたの床の間に、いくつ心当たりがありますか。",
-  "privacy_now": "private",
-  "publish_at": "2026-12-12T22:00:00Z",
+  "privacy_now": "public",
+  "publish_at": null,
   "seconds": 41,
   "title_now": "【60代】空の花瓶に古い色紙、床の間でお金が逃げる物3選",
   "synthetic_on": null,
-  "views_now": 0
+  "views_now": 93,
+  "published": true,
+  "published_at": "2026-12-13T07:00:30+09:00"
  },
  {
   "work": "S176_洗い物を流しにためたまま",

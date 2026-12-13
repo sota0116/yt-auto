@@ -1907,6 +1907,18 @@
    ],
    "取った日": "2026-12-10",
    "再生（公開ページ）": 1335
+  },
+  "d7": {
+   "views": 300,
+   "averageViewPercentage": 61.75999999999999,
+   "averageViewDuration": 24,
+   "subscribersGained": 1,
+   "直す所": [
+    "最初の30秒で30%以上が離脱 → つかみの型を変える（ネタ帳の次の3本で別の型のつかみ）",
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る"
+   ],
+   "取った日": "2026-12-13",
+   "再生（公開ページ）": 1342
   }
  },
  "S149_家の中でほこりをためると": {
@@ -2067,7 +2079,16 @@
  },
  "S163_食卓で使い続けるとお金が": {
   "type": null,
-  "video_id": "UGHU7tIRD4I"
+  "video_id": "UGHU7tIRD4I",
+  "h72": {
+   "views": 0,
+   "averageViewPercentage": 0,
+   "averageViewDuration": 0,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-13",
+   "再生（公開ページ）": 0
+  }
  },
  "S164_日が暮れてからのお参り": {
   "type": null,
@@ -2096,5 +2117,9 @@
  "S174_電話台に置いたままにする": {
   "type": null,
   "video_id": "gI-kKo2xIns"
+ },
+ "S175_床の間に置いたままにする": {
+  "type": null,
+  "video_id": "wzW2LTy7fLo"
  }
 }
