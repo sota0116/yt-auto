@@ -1,1 +1,17 @@
-{}
+{
+ "work": "/home/runner/work/yt-auto/yt-auto/channels/okinu/videos/113_仏壇まわり",
+ "done": [
+  "pick",
+  "write",
+  "gate_script",
+  "voice"
+ ],
+ "started": "2026-12-13T19:00:55+09:00",
+ "tries": 0,
+ "code": "0eec95202859",
+ "stage": "images",
+ "updated": "2026-12-13T19:20:10+09:00",
+ "busy": {
+  "images": 1
+ }
+}

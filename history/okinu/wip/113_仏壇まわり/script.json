@@ -1,0 +1,2356 @@
+{
+ "週次の決定": {
+  "W20261130-okinu-1": "入れた",
+  "W20261130-okinu-2": "入れた"
+ },
+ "format": "long",
+ "title": "【実はみんな逆】仏壇の扉と古いお供え｜お金が残る人が仏壇の前でしない5つの習慣【金運】",
+ "titles": [
+  "【実はみんな逆】仏壇の扉と古いお供え｜お金が残る人が仏壇の前でしない5つの習慣【金運】",
+  "【実はみんな逆】仏壇の上の郵便物としなびたみかん｜お金が残る人は絶対しない5つ【金運】",
+  "【60代】仏壇の扉、昼も閉めていませんか？お金が残る人が絶対しない5つ【金運】"
+ ],
+ "thumb": {
+  "layout": "shock",
+  "bg": "F05",
+  "face": "F11",
+  "line1": "仏壇のろうそく",
+  "line2": "●●で消す人は",
+  "judge": "貧乏神が来る",
+  "hl": [
+   "●●"
+  ],
+  "edge": "#FFFFFF",
+  "marks": [
+   {
+    "type": "arrow",
+    "from": [
+     700,
+     330
+    ],
+    "to": [
+     470,
+     300
+    ]
+   }
+  ]
+ },
+ "thumb_kind": "shock",
+ "desc": "仏壇まわりで、お金が残る人が絶対にしない5つと、お金をかけずにできる直し方が分かります。\nいくつ当てはまるか、数えながらご覧ください。\nお参りの作法と、火やお供えの扱い方は、仏教の教えから来ています。\n\nあなたの仏壇まわりは、5つのうちいくつ当てはまりましたか？ コメントで数を教えてくださいね🙏\n\n{CHAPTERS}\n\n※映像とナレーションはAIを使って作っています。\n※お話は創作です。\nVOICEVOX:波音リツ、VOICEVOX:もち子さん",
+ "desc_lead": "仏壇まわりで、お金が残る人が絶対にしない5つと、お金をかけずにできる直し方が分かります。\nいくつ当てはまるか、数えながらご覧ください。\nお参りの作法と、火やお供えの扱い方は、仏教の教えから来ています。\n\nあなたの仏壇まわりは、5つのうちいくつ当てはまりましたか？ コメントで数を教えてくださいね🙏",
+ "tags": [
+  "金運",
+  "金運アップ",
+  "仏壇",
+  "仏壇のマナー",
+  "お供え",
+  "線香",
+  "ろうそく",
+  "先祖供養",
+  "開運",
+  "年金",
+  "60代",
+  "50代",
+  "お金の習慣"
+ ],
+ "promise": "お金が残る人が仏壇まわりでしない5つ（仏壇の上に物を置く・お供え物を置きっぱなし・扉を閉めきったまま・お願いごとばかり・ろうそくや線香の火を息で吹き消す）のわけと、お金をかけずにできる直し方、上が棚板の時・おさがりを食べていいか・昼間も扉を閉めていいか・お願いは全然だめか・線香を振っていいか・太いろうそくは・通帳と印鑑・遺影・焼き魚の答えと、仏様のごちそうが香りであることが持ち帰れる",
+ "competitor_note": "TTP：題材（仏壇まわり）は 561axogVRFQ（仏教の教えの回。ネタ帳の行）、ネタ（仏壇の上に物を置く・お供えの放置・扉の開け閉め・お願いではなく感謝・火を息で消さない）は仏壇店と葬儀社の記事の NG 一覧（osogi・hasegawa・yoshiundo・osohshiki）、章の並び（0秒で5つあると言い切る→第5位から数え下げ→いちばん長い第1位→上がる側→おまけ）は見本 006 と Z6E672G1pQM、題の型（しないこと型・頭【実はみんな逆】）は手順書 §8 F 型と週次の決定 W20261130-okinu-2。見せ方で足した物：第1位は、澄江さんが手のひらで火を消すのを佐和子さんが横で見て気づく芝居で見せる。文・絵は写していない",
+ "fiction": true,
+ "world_rules": [
+  "物語は創作。佐和子さん（68歳）・澄江さんは架空の人物（同じ団地の2人。年金はほとんど同じ。2人とも毎朝仏壇に手を合わせる）",
+  "語り手（おきぬ）は場面の外から話す。人物の心の中は佐和子さんの分だけ語る",
+  "セリフは佐和子さんだけ（もち子さんの声）。澄江さんの言葉は語り手が言い換えて伝える",
+  "金運の話は言い伝えとして話す。効き目の数字は出さない。お金が増えたとは言わない"
+ ],
+ "world_terms": [
+  "言われ",
+  "考え",
+  "されて",
+  "そうです",
+  "仏教",
+  "気",
+  "運気",
+  "仏様",
+  "ご先祖様"
+ ],
+ "voices": {
+  "sawako": 20
+ },
+ "card_theme": "kinun",
+ "tempo": 1.0,
+ "gap": 0.3,
+ "voice": {
+  "engine": "voicevox",
+  "speaker": 9,
+  "speedScale": 1.0
+ },
+ "cuts": [
+  {
+   "id": "A01",
+   "narration": "お金が残る人が仏壇まわりで絶対にしないことが5つあります。",
+   "tts_text": "お金が残る人がぶつだんまわりで絶対にしないことがいつつあります。",
+   "image_en": "Dim evening in a tatami room of a modest present-day Japanese public housing apartment (danchi): a small dark-wood household Buddhist altar (butsudan) with two lacquered doors stands on a low wooden chest against the wall. On top of the altar a messy pile of envelopes turned face down, a paper medicine bag and a pair of reading glasses; in front of it old shriveled mandarin oranges on a small stand; a thin candle flame flickers inside. Gloomy, cluttered mood. No people. No readable text, no logos, no writing anywhere.",
+   "anim": "kling",
+   "motion": true,
+   "image": "Dim evening in a tatami room of a modest present-day Japanese public housing apartment (danchi): a small dark-wood household Buddhist altar (butsudan) with two lacquered doors stands on a low wooden chest against the wall. On top of the altar a messy pile of envelopes turned face down, a paper medicine bag and a pair of reading glasses; in front of it old shriveled mandarin oranges on a small stand; a thin candle flame flickers inside. Gloomy, cluttered mood. No people. No readable text, no logos, no writing anywhere."
+  },
+  {
+   "id": "A02",
+   "narration": "毎朝、ご先祖様に手を合わせているのに、お金が残らない。",
+   "tts_text": "毎朝、ごせんぞさまに手を合わせているのに、お金が残らない。",
+   "same_as": "A01"
+  },
+  {
+   "id": "A03",
+   "narration": "金運の世界では、気の流れが滞った所は、お金の運まで止めてしまうと言われています。",
+   "tts_text": "きんうんの世界では、気の流れがとどこおった所は、お金の運まで止めてしまうと言われています。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "気が滞った所は",
+     "big": "お金の運も止まる",
+     "size": 120
+    }
+   },
+   "img_from": "pose:A17"
+  },
+  {
+   "id": "A04",
+   "narration": "お金が残る人は、仏壇まわりで、この5つを絶対にしません。",
+   "tts_text": "お金が残る人は、ぶつだんまわりで、このいつつを絶対にしません。",
+   "card": {
+    "type": "big_text",
+    "text": "お金が残る人が仏壇まわりで",
+    "text2": "絶対にしない、5つのこと",
+    "accent": "5つ"
+   }
+  },
+  {
+   "id": "A05",
+   "narration": "どれも、ご先祖様を大事にする人ほど、気づかずにやっていることです。",
+   "tts_text": "どれも、ごせんぞさまを大事にする人ほど、気づかずにやっていることです。",
+   "card": {
+    "type": "big_text",
+    "text": "大事にする人ほど",
+    "text2": "気づかずに、やっている",
+    "accent": "気づかず"
+   }
+  },
+  {
+   "id": "A06",
+   "narration": "あなたはいくつやっているか、指を折って数えながら見てください。",
+   "card": {
+    "type": "big_text",
+    "text": "指を折って、数えてください",
+    "text2": "いくつやっている？",
+    "accent": "いくつ"
+   }
+  },
+  {
+   "id": "A07",
+   "narration": "佐和子さん、68歳。年金は月11万円です。",
+   "tts_text": "さわこさん、ろくじゅうはっさい。年金は月じゅういちまんえんです。",
+   "chars": [
+    "sawako"
+   ],
+   "card": {
+    "type": "photo",
+    "name": "佐和子さん",
+    "role": "68歳　年金は月11万円"
+   },
+   "img_from": "pose:s02_A05"
+  },
+  {
+   "id": "A08",
+   "narration": "同じ団地の澄江さんも、年金はほとんど同じです。",
+   "tts_text": "同じ団地のすみえさんも、年金はほとんど同じです。",
+   "chars": [
+    "sumie"
+   ],
+   "card": {
+    "type": "photo",
+    "name": "澄江さん",
+    "role": "同じ団地　年金もほぼ同じ"
+   },
+   "img_from": "pose:A10"
+  },
+  {
+   "id": "A09",
+   "narration": "2人とも、毎朝仏壇に手を合わせるのに、月末にお金が残るのは、澄江さんだけ。",
+   "tts_text": "ふたりとも、毎朝ぶつだんに手を合わせるのに、げつまつにお金が残るのは、すみえさんだけ。",
+   "card": {
+    "type": "two_cards",
+    "items": [
+     {
+      "head": "佐和子さん",
+      "sub": "毎朝お参り　月末0円",
+      "x": true
+     },
+     {
+      "head": "澄江さん",
+      "sub": "毎朝お参り　月末に残る"
+     }
+    ],
+    "sep": "VS"
+   }
+  },
+  {
+   "id": "A10",
+   "narration": "違っていたのは、拝む気持ちではなく、仏壇まわりの、毎日の小さなくせでした。",
+   "tts_text": "違っていたのは、おがむ気持ちではなく、ぶつだんまわりの、毎日の小さなくせでした。",
+   "card": {
+    "type": "big_text",
+    "text": "違っていたのは",
+    "text2": "仏壇まわりの、小さなくせ",
+    "accent": "くせ"
+   }
+  },
+  {
+   "id": "A11",
+   "narration": "お金が残らない人は、仏壇まわりで、この5つをやっています。",
+   "tts_text": "お金が残らない人は、ぶつだんまわりで、このいつつをやっています。",
+   "montage": [
+    "B01",
+    "C01",
+    "D01",
+    "E01"
+   ],
+   "montage_blur": 14,
+   "montage_labels": [
+    "第5位　仏壇の上に●●を置く",
+    "第4位　お供え物を●●●●●",
+    "第3位　仏壇の●を閉めきる",
+    "第2位　仏壇で●●●●ばかり"
+   ]
+  },
+  {
+   "id": "A12",
+   "narration": "第1位は、毎日のお参りで、ほとんどの人が、ついやってしまうことです。",
+   "tts_text": "だいいちいは、毎日のおまいりで、ほとんどの人が、ついやってしまうことです。",
+   "card": {
+    "type": "rank",
+    "num": "第1位",
+    "title": "●●●●の●を●で消す",
+    "sub": "毎日のお参りで、ついやってしまう",
+    "mark": "？"
+   }
+  },
+  {
+   "id": "A13",
+   "narration": "どれも、お金をかけずに、手元にある物で直せます。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "どれも",
+     "big": "お金をかけずに直せる",
+     "size": 100
+    }
+   },
+   "img_from": "pose:C02"
+  },
+  {
+   "id": "B00",
+   "narration": "第5位。仏壇の上に、物を置く。",
+   "tts_text": "だいごい。ぶつだんのうえに、物を置く。",
+   "card": {
+    "type": "rank",
+    "num": "第5位",
+    "title": "仏壇の上に物を置く",
+    "sub": "手紙、薬の袋、眼鏡"
+   },
+   "yt_chapter": "第5位 仏壇の上に物を置く"
+  },
+  {
+   "id": "B01",
+   "narration": "仏壇の上に、届いた手紙や、薬の袋や、外した眼鏡。",
+   "tts_text": "ぶつだんのうえに、届いた手紙や、薬の袋や、外しためがね。",
+   "image_en": "Close-up of the top of a small dark-wood household Buddhist altar (butsudan) in a tatami room of a modest present-day Japanese apartment: on the flat top a messy stack of plain envelopes turned face down, a crumpled plain white paper medicine bag, a pair of reading glasses and a TV remote, with a thin layer of grey dust around them. Dim gloomy light. No people. No readable text, no logos, no writing anywhere.",
+   "image": "Close-up of the top of a small dark-wood household Buddhist altar (butsudan) in a tatami room of a modest present-day Japanese apartment: on the flat top a messy stack of plain envelopes turned face down, a crumpled plain white paper medicine bag, a pair of reading glasses and a TV remote, with a thin layer of grey dust around them. Dim gloomy light. No people. No readable text, no logos, no writing anywhere."
+  },
+  {
+   "id": "B02",
+   "narration": "ちょうどいい高さなので、つい置いてしまっていませんか。",
+   "same_as": "B01"
+  },
+  {
+   "id": "B03",
+   "narration": "仏壇の中には、仏様がいらっしゃいます。その頭の上に物を置くのは、失礼にあたると言われています。",
+   "tts_text": "ぶつだんの中には、ほとけさまがいらっしゃいます。その頭のうえに物を置くのは、失礼にあたると言われています。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "仏様の頭の上に",
+     "big": "物を置くのは失礼",
+     "size": 110
+    }
+   },
+   "img_from": "pose:A16"
+  },
+  {
+   "id": "B04",
+   "narration": "仏壇の上には何も置かない。昔から、そう教えられてきました。",
+   "tts_text": "ぶつだんのうえには何も置かない。昔から、そう教えられてきました。",
+   "card": {
+    "type": "big_text",
+    "text": "仏壇の上は",
+    "text2": "何も置かない所",
+    "accent": "何も"
+   }
+  },
+  {
+   "id": "B04a",
+   "narration": "物が積み重なると、その下に、ほこりもたまっていきます。",
+   "card": {
+    "type": "big_text",
+    "text": "物が積み重なると",
+    "text2": "ほこりも、たまる",
+    "accent": "ほこり"
+   }
+  },
+  {
+   "id": "B04b",
+   "narration": "物とほこりで気が滞った仏壇は、お金の運まで止めてしまう。それが、お金が残らない家のしるしだと言われています。",
+   "tts_text": "物とほこりで気がとどこおったぶつだんは、お金の運まで止めてしまう。それが、お金が残らないいえのしるしだと言われています。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "気が滞った仏壇は",
+     "big": "お金が残らない家のしるし",
+     "size": 100
+    }
+   },
+   "img_from": "pose:F06"
+  },
+  {
+   "id": "B05",
+   "narration": "佐和子さんの仏壇の上には、郵便物の束が、いつも載っていました。",
+   "tts_text": "さわこさんのぶつだんのうえには、郵便物の束が、いつも載っていました。",
+   "image_en": "Afternoon in a tatami room of a modest present-day Japanese public housing apartment (danchi): Sawako reaches up with both hands to lift a thick bundle of face-down envelopes off the top of a small dark-wood household Buddhist altar (butsudan), her brows drawn together in a troubled, slightly guilty face. Soft dim window light. No readable text, no logos, no writing anywhere.",
+   "chars": [
+    "sawako"
+   ],
+   "anim": "kling",
+   "motion": true,
+   "image": "Afternoon in a tatami room of a modest present-day Japanese public housing apartment (danchi): Sawako reaches up with both hands to lift a thick bundle of face-down envelopes off the top of a small dark-wood household Buddhist altar (butsudan), her brows drawn together in a troubled, slightly guilty face. Soft dim window light. No readable text, no logos, no writing anywhere."
+  },
+  {
+   "id": "B06",
+   "narration": "だって、手紙を置くのに、ちょうどいいのよ。",
+   "card": {
+    "type": "big_text",
+    "text": "仏壇の上は",
+    "text2": "ちょうどいい高さなのよ",
+    "kicker": "佐和子さん"
+   },
+   "voice": "sawako"
+  },
+  {
+   "id": "B07",
+   "narration": "下ろしてみると、半年前の、開けていない封筒まで出てきました。",
+   "tts_text": "おろしてみると、はんとしまえの、開けていない封筒まで出てきました。",
+   "same_as": "B05"
+  },
+  {
+   "id": "B08",
+   "narration": "束の下には、白いほこりが、うっすら積もっていました。",
+   "card": {
+    "type": "big_text",
+    "text": "束の下には",
+    "text2": "白いほこりが、積もっていた",
+    "accent": "ほこり"
+   }
+  },
+  {
+   "id": "B08a",
+   "narration": "どうりで、ほこりっぽいと思った。",
+   "card": {
+    "type": "big_text",
+    "text": "仏壇の上が",
+    "text2": "どうりで、ほこりっぽい",
+    "kicker": "どうりで"
+   },
+   "voice": "sawako"
+  },
+  {
+   "id": "B09",
+   "narration": "澄江さんの仏壇の上には、何も載っていません。",
+   "tts_text": "すみえさんのぶつだんのうえには、何も載っていません。",
+   "image_en": "Bright morning in a clean tidy tatami room of a modest present-day Japanese public housing apartment (danchi): a small dark-wood household Buddhist altar (butsudan) with its two doors neatly open, the flat top completely clear and dust-free, a small cup of water and a little bowl of rice placed inside, soft sunlight through a paper shoji window. No people. No readable text, no logos, no writing anywhere.",
+   "image": "Bright morning in a clean tidy tatami room of a modest present-day Japanese public housing apartment (danchi): a small dark-wood household Buddhist altar (butsudan) with its two doors neatly open, the flat top completely clear and dust-free, a small cup of water and a little bowl of rice placed inside, soft sunlight through a paper shoji window. No people. No readable text, no logos, no writing anywhere."
+  },
+  {
+   "id": "B10",
+   "narration": "郵便物は、玄関の小さなかごに入れると、決めていました。",
+   "tts_text": "郵便物は、げんかんの小さなかごに入れると、決めていました。",
+   "same_as": "B09"
+  },
+  {
+   "id": "B10a",
+   "narration": "置き場所が決まっていると、仏壇の上に、物が戻ってこないのです。",
+   "tts_text": "置き場所が決まっていると、ぶつだんのうえに、物が戻ってこないのです。",
+   "card": {
+    "type": "big_text",
+    "text": "置き場所が決まると",
+    "text2": "仏壇の上に、戻らない",
+    "accent": "戻らない"
+   }
+  },
+  {
+   "id": "B11",
+   "narration": "直し方は、仏壇の上の物を、全部下ろすこと。",
+   "tts_text": "なおしかたは、ぶつだんのうえの物を、全部おろすこと。",
+   "card": {
+    "type": "rules",
+    "title": "第5位の直し方",
+    "items": [
+     "上の物を、全部下ろす",
+     "置き場所を、別に決める",
+     "上のほこりを、乾いた布でふく"
+    ],
+    "show": 1,
+    "fresh": true
+   }
+  },
+  {
+   "id": "B12",
+   "narration": "手紙や薬は、置き場所を、別に決めます。",
+   "card": {
+    "type": "rules",
+    "title": "第5位の直し方",
+    "items": [
+     "上の物を、全部下ろす",
+     "置き場所を、別に決める",
+     "上のほこりを、乾いた布でふく"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "id": "B13",
+   "narration": "そして、仏壇の上のほこりを、乾いた布でふいておく。",
+   "tts_text": "そして、ぶつだんのうえのほこりを、かわいた布でふいておく。",
+   "card": {
+    "type": "rules",
+    "title": "第5位の直し方",
+    "items": [
+     "上の物を、全部下ろす",
+     "置き場所を、別に決める",
+     "上のほこりを、乾いた布でふく"
+    ],
+    "show": 3,
+    "all": true
+   }
+  },
+  {
+   "id": "B14",
+   "narration": "上が空いた仏壇は、それだけで、気がすっと流れると言われます。",
+   "tts_text": "うえが空いたぶつだんは、それだけで、気がすっと流れると言われます。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "上が空いた仏壇は",
+     "big": "気がすっと流れる",
+     "size": 110
+    }
+   },
+   "img_from": "pose:C16"
+  },
+  {
+   "id": "B15",
+   "narration": "棚の中に置いていて、上が棚板でふさがっている時は、どうするの？",
+   "tts_text": "たなの中に置いていて、うえがたないたでふさがっている時は、どうするの？",
+   "card": {
+    "type": "big_text",
+    "text": "仏壇の上が",
+    "text2": "棚板でふさがっている時は？",
+    "kicker": "棚板"
+   },
+   "voice": "sawako"
+  },
+  {
+   "id": "B16",
+   "narration": "真上が気になる時は、空や天と書いた紙を、上に貼る形もあると言われます。",
+   "tts_text": "まうえが気になる時は、そらや、てんと書いた紙を、うえに貼る形もあると言われます。",
+   "card": {
+    "type": "big_text",
+    "text": "「空」「天」と書いた紙",
+    "text2": "上に貼る形もある",
+    "accent": "貼る",
+    "kicker": "答え"
+   }
+  },
+  {
+   "id": "B17",
+   "narration": "上が片づいたら、次は、仏壇の前に並べたお供えです。",
+   "tts_text": "うえが片づいたら、次は、ぶつだんの前に並べたおそなえです。",
+   "card": {
+    "type": "big_text",
+    "text": "上の次は",
+    "text2": "仏壇の前のお供え",
+    "accent": "お供え"
+   }
+  },
+  {
+   "id": "C00",
+   "narration": "第4位。お供え物を、下げずに置きっぱなし。",
+   "tts_text": "だいよんい。おそなえものを、さげずに置きっぱなし。",
+   "card": {
+    "type": "rank",
+    "num": "第4位",
+    "title": "お供え物を置きっぱなし",
+    "sub": "いつ供えたか、分からないお菓子"
+   },
+   "yt_chapter": "第4位 お供え物を置きっぱなし"
+  },
+  {
+   "id": "C01",
+   "narration": "いつ供えたか分からない、しなびたみかん。袋の色があせた、おせんべい。",
+   "tts_text": "いつそなえたか分からない、しなびたみかん。袋の色があせた、おせんべい。",
+   "image_en": "Close-up of the offering stand in front of a small dark-wood household Buddhist altar (butsudan): three shriveled wrinkled mandarin oranges on a small lacquered stand, a faded plain wrapped rice-cracker packet and a dusty box of sweets pushed to the back, a light film of dust on everything. Dim gloomy light. No people. No readable text, no logos, no writing anywhere.",
+   "image": "Close-up of the offering stand in front of a small dark-wood household Buddhist altar (butsudan): three shriveled wrinkled mandarin oranges on a small lacquered stand, a faded plain wrapped rice-cracker packet and a dusty box of sweets pushed to the back, a light film of dust on everything. Dim gloomy light. No people. No readable text, no logos, no writing anywhere."
+  },
+  {
+   "id": "C02",
+   "narration": "ご先祖様の物だからと、手をつけずにいませんか。",
+   "tts_text": "ごせんぞさまの物だからと、手をつけずにいませんか。",
+   "same_as": "C01"
+  },
+  {
+   "id": "C03",
+   "narration": "傷んだお供えや、乾いてしまったお供えは、運気をかなり下げる原因になると言われています。",
+   "tts_text": "いたんだおそなえや、かわいてしまったおそなえは、うんきをかなり下げる原因になると言われています。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "傷んだお供えは",
+     "big": "運気を下げる",
+     "size": 130
+    }
+   },
+   "img_from": "pose:E11"
+  },
+  {
+   "id": "C04",
+   "narration": "お供えは、ご先祖様に、召し上がっていただく物です。",
+   "tts_text": "おそなえは、ごせんぞさまに、めしあがっていただく物です。",
+   "card": {
+    "type": "big_text",
+    "text": "お供えは",
+    "text2": "召し上がっていただく物",
+    "accent": "召し上がって"
+   }
+  },
+  {
+   "id": "C05",
+   "narration": "傷むまで置いておくのは、古くなった物を、出したままにしているのと同じこと。",
+   "tts_text": "いたむまで置いておくのは、古くなった物を、出したままにしているのと同じこと。",
+   "card": {
+    "type": "big_text",
+    "text": "傷むまで置くのは",
+    "text2": "古い物を、出したままと同じ",
+    "accent": "古い物"
+   }
+  },
+  {
+   "id": "C05b",
+   "narration": "古い物が並んだ場所には、新しい運が入りにくい。そう考えられてきました。",
+   "tts_text": "古い物が並んだ場所には、新しい運がはいりにくい。そう考えられてきました。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "古い物が並ぶ所に",
+     "big": "新しい運は入りにくい",
+     "size": 100
+    }
+   },
+   "img_from": "pose:F03"
+  },
+  {
+   "id": "C06",
+   "narration": "佐和子さんは、仏壇の奥に、おまんじゅうの箱を見つけました。",
+   "tts_text": "さわこさんは、ぶつだんの奥に、おまんじゅうの箱を見つけました。",
+   "image_en": "Inside a tatami room of a modest present-day Japanese public housing apartment (danchi): Sawako kneels in front of a small dark-wood household Buddhist altar (butsudan) holding up a hard, dried-out, slightly discolored steamed bun (manju) between two fingers, her eyes wide and mouth open in surprise, an open plain paper sweets box on her lap. Soft dim light. No readable text, no logos, no writing anywhere.",
+   "chars": [
+    "sawako"
+   ],
+   "anim": "kling",
+   "motion": true,
+   "image": "Inside a tatami room of a modest present-day Japanese public housing apartment (danchi): Sawako kneels in front of a small dark-wood household Buddhist altar (butsudan) holding up a hard, dried-out, slightly discolored steamed bun (manju) between two fingers, her eyes wide and mouth open in surprise, an open plain paper sweets box on her lap. Soft dim light. No readable text, no logos, no writing anywhere."
+  },
+  {
+   "id": "C07",
+   "narration": "これ、お彼岸の時のだわ。",
+   "tts_text": "これ、おひがんの時のだわ。",
+   "card": {
+    "type": "big_text",
+    "text": "このおまんじゅう",
+    "text2": "お彼岸の時のだわ",
+    "kicker": "お彼岸"
+   },
+   "voice": "sawako"
+  },
+  {
+   "id": "C08",
+   "narration": "持ってみると、石のように、かちかちになっていました。",
+   "same_as": "C06"
+  },
+  {
+   "id": "C08a",
+   "narration": "もったいなくて下げられないうちに、食べられない物にしてしまったのです。",
+   "tts_text": "もったいなくてさげられないうちに、食べられない物にしてしまったのです。",
+   "card": {
+    "type": "big_text",
+    "text": "もったいなくて",
+    "text2": "食べられない物にした",
+    "accent": "食べられない"
+   }
+  },
+  {
+   "id": "C09",
+   "narration": "澄江さんは、お供えを2、3日で下げて、お茶の時間にいただいていました。",
+   "tts_text": "すみえさんは、おそなえをにさんにちでさげて、お茶の時間にいただいていました。",
+   "image_en": "Bright afternoon at a small low table in a clean tatami room of a modest present-day Japanese apartment: an older woman's hands set a small plate with two fresh mandarin oranges and a wrapped sweet next to a cup of green tea, a small household Buddhist altar softly blurred in the background. Only the hands, no face. Warm sunlight. No readable text, no logos, no writing anywhere.",
+   "image": "Bright afternoon at a small low table in a clean tatami room of a modest present-day Japanese apartment: an older woman's hands set a small plate with two fresh mandarin oranges and a wrapped sweet next to a cup of green tea, a small household Buddhist altar softly blurred in the background. Only the hands, no face. Warm sunlight. No readable text, no logos, no writing anywhere."
+  },
+  {
+   "id": "C10",
+   "narration": "下げたお供えは、おさがりと言って、ご先祖様から分けていただく物なのです。",
+   "tts_text": "さげたおそなえは、おさがりと言って、ごせんぞさまから分けていただく物なのです。",
+   "same_as": "C09"
+  },
+  {
+   "id": "C11",
+   "narration": "直し方は、お供え物を、傷む前に下げること。",
+   "tts_text": "なおしかたは、おそなえものを、いたむ前にさげること。",
+   "card": {
+    "type": "rules",
+    "title": "第4位の直し方",
+    "items": [
+     "傷む前に、下げる",
+     "下げたら、いただく",
+     "食べきれる分だけ、供える"
+    ],
+    "show": 1,
+    "fresh": true
+   }
+  },
+  {
+   "id": "C12",
+   "narration": "お菓子や果物なら、2、3日が目安です。下げたら、ありがたくいただく。",
+   "tts_text": "おかしや果物なら、にさんにちが目安です。さげたら、ありがたくいただく。",
+   "card": {
+    "type": "rules",
+    "title": "第4位の直し方",
+    "items": [
+     "傷む前に、下げる",
+     "下げたら、いただく",
+     "食べきれる分だけ、供える"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "id": "C13",
+   "narration": "そして、食べきれる分だけを、供えます。",
+   "tts_text": "そして、食べきれる分だけを、そなえます。",
+   "card": {
+    "type": "rules",
+    "title": "第4位の直し方",
+    "items": [
+     "傷む前に、下げる",
+     "下げたら、いただく",
+     "食べきれる分だけ、供える"
+    ],
+    "show": 3,
+    "all": true
+   }
+  },
+  {
+   "id": "C13a",
+   "narration": "供えた日を忘れそうな時は、器の下に、日付を書いた紙を挟んでおくと、迷いません。",
+   "tts_text": "そなえた日を忘れそうな時は、うつわの下に、日付を書いた紙をはさんでおくと、迷いません。",
+   "card": {
+    "type": "big_text",
+    "text": "忘れそうな時は",
+    "text2": "器の下に、日付の紙",
+    "accent": "日付"
+   }
+  },
+  {
+   "id": "C14",
+   "narration": "下げたお供えって、食べてもいいの？",
+   "tts_text": "さげたおそなえって、食べてもいいの？",
+   "card": {
+    "type": "big_text",
+    "text": "下げたお供えは",
+    "text2": "食べてもいいの？",
+    "kicker": "おさがり"
+   },
+   "voice": "sawako"
+  },
+  {
+   "id": "C15",
+   "narration": "いいと言われます。おさがりを家族でいただくのは、ご先祖様と、食事を分け合うことだからです。",
+   "tts_text": "いいと言われます。おさがりをかぞくでいただくのは、ごせんぞさまと、食事を分け合うことだからです。",
+   "card": {
+    "type": "big_text",
+    "text": "ご先祖様と分け合う",
+    "text2": "いただいて、いい",
+    "accent": "いい",
+    "kicker": "答え"
+   }
+  },
+  {
+   "id": "C16",
+   "narration": "供えて、下げて、ありがたくいただく。それで、お供えがひと回りするのです。",
+   "tts_text": "そなえて、さげて、ありがたくいただく。それで、おそなえがひとまわりするのです。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "供えて、下げて",
+     "big": "ありがたくいただく",
+     "size": 110
+    }
+   },
+   "img_from": "pose:D10"
+  },
+  {
+   "id": "C16a",
+   "narration": "佐和子さんは、固くなったおまんじゅうに、ありがとうと言って、紙に包んで手放しました。",
+   "tts_text": "さわこさんは、固くなったおまんじゅうに、ありがとうと言って、紙に包んで手放しました。",
+   "card": {
+    "type": "big_text",
+    "text": "佐和子さんは",
+    "text2": "ありがとうと言って、手放した",
+    "accent": "ありがとう"
+   }
+  },
+  {
+   "id": "C17",
+   "narration": "ここで、問題です。",
+   "card": {
+    "type": "big_text",
+    "text": "",
+    "text2": "問題",
+    "accent": "問題",
+    "kicker": "ここで"
+   },
+   "tease": true
+  },
+  {
+   "id": "C18",
+   "narration": "仏教では、仏様や亡くなった人のごちそうは、ある物だと言われています。",
+   "tts_text": "ぶっきょうでは、ほとけさまや亡くなった人のごちそうは、ある物だと言われています。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "仏様のごちそうは",
+     "big": "何と言われる？",
+     "size": 130
+    }
+   },
+   "img_from": "pose:E11"
+  },
+  {
+   "id": "C19",
+   "narration": "それは、炊きたてのご飯でしょうか。それとも、香りでしょうか。",
+   "tts_text": "それは、たきたてのご飯でしょうか。それとも、かおりでしょうか。",
+   "card": {
+    "type": "two_cards",
+    "items": [
+     {
+      "head": "炊きたてのご飯",
+      "sub": "？"
+     },
+     {
+      "head": "香り",
+      "sub": "？"
+     }
+    ],
+    "sep": "VS"
+   }
+  },
+  {
+   "id": "C20",
+   "narration": "あなたは、どちらだと思いますか。",
+   "same_as": "C19"
+  },
+  {
+   "id": "M01",
+   "narration": "ここまでで、2つです。",
+   "tts_text": "ここまでで、ふたつです。",
+   "card": {
+    "type": "rules",
+    "title": "お金が残る人が仏壇まわりでしないこと　5つ",
+    "items": [
+     "仏壇の上に物を置く",
+     "お供え物を置きっぱなし",
+     "仏壇の●を●●●る",
+     "●●●●●ばかりする",
+     "●●●●の●を●で消す"
+    ],
+    "show": 2,
+    "fresh": true,
+    "nums": [
+     "5",
+     "4",
+     "3",
+     "2",
+     "1"
+    ]
+   }
+  },
+  {
+   "id": "M02",
+   "narration": "残りの3つは、毎日のお参りの中に、隠れています。",
+   "tts_text": "残りのみっつは、毎日のおまいりの中に、隠れています。",
+   "card": {
+    "type": "rules",
+    "title": "お金が残る人が仏壇まわりでしないこと　5つ",
+    "items": [
+     "仏壇の上に物を置く",
+     "お供え物を置きっぱなし",
+     "仏壇の●を●●●る",
+     "●●●●●ばかりする",
+     "●●●●の●を●で消す"
+    ],
+    "show": 5,
+    "all": true,
+    "nums": [
+     "5",
+     "4",
+     "3",
+     "2",
+     "1"
+    ]
+   }
+  },
+  {
+   "id": "D00",
+   "narration": "第3位。仏壇の扉を、閉めきったまま。",
+   "tts_text": "だいさんい。ぶつだんのとびらを、しめきったまま。",
+   "card": {
+    "type": "rank",
+    "num": "第3位",
+    "title": "仏壇の扉を閉めきったまま",
+    "sub": "ほこりが入らないように"
+   },
+   "yt_chapter": "第3位 仏壇の扉を閉めきったまま"
+  },
+  {
+   "id": "D01",
+   "narration": "ほこりが入らないようにと、仏壇の扉を、ずっと閉めていませんか。",
+   "tts_text": "ほこりがはいらないようにと、ぶつだんのとびらを、ずっとしめていませんか。",
+   "image_en": "A tatami room in a modest present-day Japanese public housing apartment (danchi) on a grey afternoon: a small dark-wood household Buddhist altar (butsudan) stands on a low chest with both lacquered doors tightly shut, a thin layer of dust on its top and on the closed doors, the room dim and stuffy with the curtain half drawn. No people. No readable text, no logos, no writing anywhere.",
+   "image": "A tatami room in a modest present-day Japanese public housing apartment (danchi) on a grey afternoon: a small dark-wood household Buddhist altar (butsudan) stands on a low chest with both lacquered doors tightly shut, a thin layer of dust on its top and on the closed doors, the room dim and stuffy with the curtain half drawn. No people. No readable text, no logos, no writing anywhere."
+  },
+  {
+   "id": "D02",
+   "narration": "手を合わせる時も、扉は閉じたまま、という家もあります。",
+   "tts_text": "手を合わせる時も、とびらは閉じたまま、といういえもあります。",
+   "same_as": "D01"
+  },
+  {
+   "id": "D02a",
+   "narration": "閉めておいた方が、ていねいに見えますよね。",
+   "tts_text": "しめておいたほうが、ていねいに見えますよね。",
+   "card": {
+    "type": "big_text",
+    "text": "閉めておく方が",
+    "text2": "ていねいに見える？",
+    "accent": "ていねい"
+   }
+  },
+  {
+   "id": "D03",
+   "narration": "ところが、閉めきった仏壇の中には湿気がたまって、傷む原因になると言われています。",
+   "tts_text": "ところが、しめきったぶつだんの中にはしっけがたまって、いたむ原因になると言われています。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "閉めきった仏壇は",
+     "big": "湿気がこもる",
+     "size": 130
+    }
+   },
+   "img_from": "pose:A16"
+  },
+  {
+   "id": "D04",
+   "narration": "これは、扉を開いた仏壇です。いちばん奥の高い所に、仏様が祀られています。",
+   "tts_text": "これは、とびらを開いたぶつだんです。いちばん奥の高い所に、ほとけさまがまつられています。",
+   "image_en": "Front view of an open traditional Japanese household Buddhist altar (butsudan) with gilded inner pillars, a small golden Buddha statue on the highest inner tier, brass candle stands and an incense bowl on the lower steps, softly lit. No people. No readable text, no logos, no writing anywhere.",
+   "real": "Butsudan Japanese Buddhist household altar",
+   "image": "Front view of an open traditional Japanese household Buddhist altar (butsudan) with gilded inner pillars, a small golden Buddha statue on the highest inner tier, brass candle stands and an incense bowl on the lower steps, softly lit. No people. No readable text, no logos, no writing anywhere."
+  },
+  {
+   "id": "D05",
+   "narration": "手を合わせる時には、扉を開けるのが、一般的な考え方だと言われます。",
+   "tts_text": "手を合わせる時には、とびらを開けるのが、一般的な考え方だと言われます。",
+   "card": {
+    "type": "big_text",
+    "text": "手を合わせる時は",
+    "text2": "扉を、開ける",
+    "accent": "開ける"
+   }
+  },
+  {
+   "id": "D05a",
+   "narration": "朝に開けて、夕方に閉める。それが、多くの家の習わしです。",
+   "tts_text": "朝に開けて、夕方にしめる。それが、多くのいえのならわしです。",
+   "card": {
+    "type": "big_text",
+    "text": "朝に開けて",
+    "text2": "夕方に、閉める",
+    "accent": "朝"
+   }
+  },
+  {
+   "id": "D05b",
+   "narration": "湿気と一緒に気がこもると、お金の流れまで止まってしまう。閉めきった仏壇も、お金が残らない家のしるしだと言われています。",
+   "tts_text": "しっけと一緒に気がこもると、お金の流れまで止まってしまう。しめきったぶつだんも、お金が残らないいえのしるしだと言われています。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "気がこもると",
+     "big": "お金の流れも止まる",
+     "size": 110
+    }
+   },
+   "img_from": "pose:C16"
+  },
+  {
+   "id": "D06",
+   "narration": "佐和子さんは、久しぶりに、仏壇の扉を、両手で開けてみました。",
+   "tts_text": "さわこさんは、久しぶりに、ぶつだんのとびらを、りょうてで開けてみました。",
+   "image_en": "Morning in a tatami room of a modest present-day Japanese public housing apartment (danchi): Sawako kneels and pulls open the two lacquered doors of a small dark-wood household Buddhist altar (butsudan) with both hands, leaning back slightly and wrinkling her nose with a puzzled uneasy face at the stale air inside. Pale morning light. No readable text, no logos, no writing anywhere.",
+   "chars": [
+    "sawako"
+   ],
+   "anim": "kling",
+   "motion": true,
+   "image": "Morning in a tatami room of a modest present-day Japanese public housing apartment (danchi): Sawako kneels and pulls open the two lacquered doors of a small dark-wood household Buddhist altar (butsudan) with both hands, leaning back slightly and wrinkling her nose with a puzzled uneasy face at the stale air inside. Pale morning light. No readable text, no logos, no writing anywhere."
+  },
+  {
+   "id": "D07",
+   "narration": "なんだか、しめっぽいにおいがする。",
+   "card": {
+    "type": "big_text",
+    "text": "仏壇の中が",
+    "text2": "なんだか、しめっぽい",
+    "kicker": "におい"
+   },
+   "voice": "sawako"
+  },
+  {
+   "id": "D08",
+   "narration": "扉の内側の金色が、くもって見えました。",
+   "tts_text": "とびらの内側のきんいろが、くもって見えました。",
+   "same_as": "D06"
+  },
+  {
+   "id": "D08a",
+   "narration": "ほこりを避けるつもりが、湿気を、閉じこめていたのです。",
+   "tts_text": "ほこりを避けるつもりが、しっけを、閉じこめていたのです。",
+   "chars": [
+    "sawako"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "ほこりを避けて",
+     "big": "湿気を閉じこめた",
+     "size": 110
+    }
+   },
+   "img_from": "pose:s02_A07"
+  },
+  {
+   "id": "D09",
+   "narration": "澄江さんは、朝、お水を替える時に扉を開けて、夕方、雨戸を閉める時に、一緒に閉めていました。",
+   "tts_text": "すみえさんは、朝、お水を替える時にとびらを開けて、夕方、あまどをしめる時に、一緒にしめていました。",
+   "same_as": "B09"
+  },
+  {
+   "id": "D10",
+   "narration": "雨戸と一緒なら、閉め忘れることもありません。",
+   "tts_text": "あまどと一緒なら、しめ忘れることもありません。",
+   "card": {
+    "type": "big_text",
+    "text": "扉を閉めるのは",
+    "text2": "雨戸と、一緒に",
+    "accent": "雨戸"
+   }
+  },
+  {
+   "id": "D11",
+   "narration": "直し方は、朝に扉を開けて、手を合わせること。",
+   "tts_text": "なおしかたは、朝にとびらを開けて、手を合わせること。",
+   "card": {
+    "type": "rules",
+    "title": "第3位の直し方",
+    "items": [
+     "朝に開けて、手を合わせる",
+     "夕方に、閉める",
+     "何日も、閉めきりにしない"
+    ],
+    "show": 1,
+    "fresh": true
+   }
+  },
+  {
+   "id": "D12",
+   "narration": "夕方には、閉めます。",
+   "tts_text": "夕方には、しめます。",
+   "card": {
+    "type": "rules",
+    "title": "第3位の直し方",
+    "items": [
+     "朝に開けて、手を合わせる",
+     "夕方に、閉める",
+     "何日も、閉めきりにしない"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "id": "D13",
+   "narration": "そして、何日も、閉めきりにしないことです。",
+   "tts_text": "そして、なんにちも、しめきりにしないことです。",
+   "card": {
+    "type": "rules",
+    "title": "第3位の直し方",
+    "items": [
+     "朝に開けて、手を合わせる",
+     "夕方に、閉める",
+     "何日も、閉めきりにしない"
+    ],
+    "show": 3,
+    "all": true
+   }
+  },
+  {
+   "id": "D14",
+   "narration": "仏壇の扉を、昼間も閉めたままにしていいの？",
+   "tts_text": "ぶつだんのとびらを、ひるまもしめたままにしていいの？",
+   "card": {
+    "type": "big_text",
+    "text": "仏壇の扉は",
+    "text2": "昼間も閉めたままでいい？",
+    "kicker": "扉"
+   },
+   "voice": "sawako"
+  },
+  {
+   "id": "D15",
+   "narration": "家にいる昼間は、開けておくのが一般的です。昼に家を空ける日は、朝のお参りのあとで閉めても、かまわないと言われます。",
+   "tts_text": "いえにいるひるまは、開けておくのが一般的です。昼にいえを空ける日は、朝のおまいりのあとでしめても、かまわないと言われます。",
+   "card": {
+    "type": "big_text",
+    "text": "家にいる昼間は、開けておく",
+    "text2": "留守の日は、閉めていい",
+    "accent": "留守",
+    "kicker": "答え"
+   }
+  },
+  {
+   "id": "D16",
+   "narration": "朝、扉を開けるのは、仏壇の中に、新しい空気を通す時間でもあるのです。",
+   "tts_text": "朝、とびらを開けるのは、ぶつだんの中に、新しい空気を通す時間でもあるのです。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "朝、扉を開けるのは",
+     "big": "新しい空気を通す時間",
+     "size": 100
+    }
+   },
+   "img_from": "pose:F03"
+  },
+  {
+   "id": "D16a",
+   "narration": "佐和子さんも、次の朝から、お水を替える時に、扉を開けることにしました。",
+   "tts_text": "さわこさんも、次の朝から、お水を替える時に、とびらを開けることにしました。",
+   "card": {
+    "type": "big_text",
+    "text": "佐和子さんは",
+    "text2": "お水を替える時に、扉を開ける",
+    "accent": "扉"
+   }
+  },
+  {
+   "id": "D17",
+   "narration": "扉を開けて向き合ったら、次は、手を合わせて、何を言うかです。",
+   "tts_text": "とびらを開けて向き合ったら、次は、手を合わせて、何を言うかです。",
+   "card": {
+    "type": "big_text",
+    "text": "扉を開けたら",
+    "text2": "手を合わせて、何を言う？",
+    "accent": "何を"
+   }
+  },
+  {
+   "id": "E00",
+   "narration": "第2位。仏壇の前で、お願いごとばかりする。",
+   "tts_text": "だいにい。ぶつだんの前で、おねがいごとばかりする。",
+   "card": {
+    "type": "rank",
+    "num": "第2位",
+    "title": "仏壇でお願いごとばかり",
+    "sub": "お金が足りますように、と頼むだけ"
+   },
+   "yt_chapter": "第2位 仏壇でお願いごとばかり"
+  },
+  {
+   "id": "E01",
+   "narration": "手を合わせるたびに、お金が足りますように、と頼んでいませんか。",
+   "image_en": "Close-up in a dim tatami room: an older woman's hands pressed tightly together in prayer in front of a small dark-wood household Buddhist altar (butsudan), knuckles tense, a thin wisp of incense smoke rising. Only the hands and sleeves of a beige knit cardigan, no face. Dim gloomy light. No readable text, no logos, no writing anywhere.",
+   "image": "Close-up in a dim tatami room: an older woman's hands pressed tightly together in prayer in front of a small dark-wood household Buddhist altar (butsudan), knuckles tense, a thin wisp of incense smoke rising. Only the hands and sleeves of a beige knit cardigan, no face. Dim gloomy light. No readable text, no logos, no writing anywhere."
+  },
+  {
+   "id": "E02",
+   "narration": "ひざが治りますように。孫が受かりますように。お願いごとだけで、終わっていませんか。",
+   "tts_text": "ひざが治りますように。まごが受かりますように。おねがいごとだけで、終わっていませんか。",
+   "same_as": "E01"
+  },
+  {
+   "id": "E03",
+   "narration": "仏壇は、お願いごとをする場所ではなく、ご先祖様に、感謝を伝える場所だと言われています。",
+   "tts_text": "ぶつだんは、おねがいごとをする場所ではなく、ごせんぞさまに、感謝を伝える場所だと言われています。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "仏壇は",
+     "big": "感謝を伝える場所",
+     "size": 120
+    }
+   },
+   "img_from": "pose:E11"
+  },
+  {
+   "id": "E04",
+   "narration": "まず、ありがとう。それが、仏壇でのお参りです。",
+   "tts_text": "まず、ありがとう。それが、ぶつだんでのおまいりです。",
+   "card": {
+    "type": "big_text",
+    "text": "仏壇でのお参りは",
+    "text2": "まず、ありがとう",
+    "accent": "ありがとう"
+   }
+  },
+  {
+   "id": "E04a",
+   "narration": "元気に1日を過ごせたこと。ご飯がおいしくいただけたこと。そのお礼を伝えて、手を合わせます。",
+   "tts_text": "元気にいちにちを過ごせたこと。ご飯がおいしくいただけたこと。そのお礼を伝えて、手を合わせます。",
+   "card": {
+    "type": "big_text",
+    "text": "元気に過ごせたこと",
+    "text2": "そのお礼を、伝える",
+    "accent": "お礼"
+   }
+  },
+  {
+   "id": "E04b",
+   "narration": "お願いだけで終わるお参りは、いちばん大事な感謝が、抜けてしまっているのです。",
+   "tts_text": "おねがいだけで終わるおまいりは、いちばん大事な感謝が、抜けてしまっているのです。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "お願いだけのお参りは",
+     "big": "感謝が抜けている",
+     "size": 110
+    }
+   },
+   "img_from": "pose:A17"
+  },
+  {
+   "id": "E04c",
+   "narration": "足りない物ばかり数えていると、今あるありがたさに、気づけなくなってしまいます。",
+   "tts_text": "足りない物ばかり数えていると、いまあるありがたさに、気づけなくなってしまいます。",
+   "card": {
+    "type": "big_text",
+    "text": "足りない物ばかり数えると",
+    "text2": "あるありがたさに、気づけない",
+    "accent": "ありがたさ"
+   }
+  },
+  {
+   "id": "E05",
+   "narration": "佐和子さんは、手を合わせるたびに、頭の中で、お金の心配を並べていました。",
+   "tts_text": "さわこさんは、手を合わせるたびに、頭の中で、お金の心配を並べていました。",
+   "image_en": "Inside a tatami room of a modest present-day Japanese public housing apartment (danchi): Sawako kneels before a small dark-wood household Buddhist altar (butsudan) with her eyes squeezed shut and hands pressed together, deep worry lines between her brows, shoulders hunched and tense. Dim grey light. No readable text, no logos, no writing anywhere.",
+   "chars": [
+    "sawako"
+   ],
+   "anim": "kling",
+   "motion": true,
+   "image": "Inside a tatami room of a modest present-day Japanese public housing apartment (danchi): Sawako kneels before a small dark-wood household Buddhist altar (butsudan) with her eyes squeezed shut and hands pressed together, deep worry lines between her brows, shoulders hunched and tense. Dim grey light. No readable text, no logos, no writing anywhere."
+  },
+  {
+   "id": "E06",
+   "narration": "今月も、なんとか足りますように。",
+   "tts_text": "こんげつも、なんとか足りますように。",
+   "card": {
+    "type": "big_text",
+    "text": "お願いです",
+    "text2": "今月も、なんとか足りますように",
+    "kicker": "お願い"
+   },
+   "voice": "sawako"
+  },
+  {
+   "id": "E07",
+   "narration": "お参りのあとは、いつも、肩が重くなっていました。",
+   "tts_text": "おまいりのあとは、いつも、肩が重くなっていました。",
+   "same_as": "E05"
+  },
+  {
+   "id": "E08",
+   "narration": "澄江さんは、手を合わせると、まず、ありがとうと言います。",
+   "tts_text": "すみえさんは、手を合わせると、まず、ありがとうと言います。",
+   "image_en": "Bright morning in a clean tidy tatami room of a modest present-day Japanese public housing apartment (danchi): Sumie kneels upright before a small household Buddhist altar (butsudan) with its doors open, hands gently pressed together, eyes softly closed and a calm gentle smile, sunlight through a paper shoji window. No readable text, no logos, no writing anywhere.",
+   "chars": [
+    "sumie"
+   ],
+   "image": "Bright morning in a clean tidy tatami room of a modest present-day Japanese public housing apartment (danchi): Sumie kneels upright before a small household Buddhist altar (butsudan) with its doors open, hands gently pressed together, eyes softly closed and a calm gentle smile, sunlight through a paper shoji window. No readable text, no logos, no writing anywhere."
+  },
+  {
+   "id": "E09",
+   "narration": "それから、昨日あったことを、ひとつだけ報告するのだそうです。",
+   "same_as": "E08"
+  },
+  {
+   "id": "E09a",
+   "narration": "孫から電話があったこと。ベランダの花が咲いたこと。小さなことで、いいのだそうです。",
+   "tts_text": "まごから電話があったこと。ベランダの花が咲いたこと。小さなことで、いいのだそうです。",
+   "card": {
+    "type": "big_text",
+    "text": "報告は",
+    "text2": "小さなことで、いい",
+    "accent": "小さな"
+   }
+  },
+  {
+   "id": "E10",
+   "narration": "直し方は、手を合わせたら、先にありがとうと言うこと。",
+   "tts_text": "なおしかたは、手を合わせたら、先にありがとうと言うこと。",
+   "card": {
+    "type": "rules",
+    "title": "第2位の直し方",
+    "items": [
+     "先に、ありがとうと言う",
+     "あったことを、報告する",
+     "お願いは、そのあとに一言"
+    ],
+    "show": 1,
+    "fresh": true
+   }
+  },
+  {
+   "id": "E11",
+   "narration": "次に、あったことを、ご先祖様に報告します。",
+   "tts_text": "次に、あったことを、ごせんぞさまに報告します。",
+   "card": {
+    "type": "rules",
+    "title": "第2位の直し方",
+    "items": [
+     "先に、ありがとうと言う",
+     "あったことを、報告する",
+     "お願いは、そのあとに一言"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "id": "E12",
+   "narration": "お願いがある時は、そのあとに、一言だけ。",
+   "tts_text": "おねがいがある時は、そのあとに、ひとことだけ。",
+   "card": {
+    "type": "rules",
+    "title": "第2位の直し方",
+    "items": [
+     "先に、ありがとうと言う",
+     "あったことを、報告する",
+     "お願いは、そのあとに一言"
+    ],
+    "show": 3,
+    "all": true
+   }
+  },
+  {
+   "id": "E13",
+   "narration": "お願いごとは、全然しちゃいけないの？",
+   "tts_text": "おねがいごとは、全然しちゃいけないの？",
+   "card": {
+    "type": "big_text",
+    "text": "仏壇で",
+    "text2": "お願いは、全然だめなの？",
+    "kicker": "お願い"
+   },
+   "voice": "sawako"
+  },
+  {
+   "id": "E14",
+   "narration": "だめではありません。お礼を先に伝えて、願いがかなったら、またお礼を言う。その順番が大事だと言われます。",
+   "tts_text": "だめではありません。お礼を先に伝えて、ねがいがかなったら、またお礼を言う。その順番が大事だと言われます。",
+   "card": {
+    "type": "big_text",
+    "text": "お礼が先、願いはあと",
+    "text2": "だめではない",
+    "accent": "お礼",
+    "kicker": "答え"
+   }
+  },
+  {
+   "id": "E15",
+   "narration": "佐和子さんも、次の朝から、ありがとうから始めてみました。",
+   "tts_text": "さわこさんも、次の朝から、ありがとうから始めてみました。",
+   "chars": [
+    "sawako"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "次の朝から",
+     "big": "ありがとうから始める",
+     "size": 100
+    }
+   },
+   "img_from": "pose:s02_A05"
+  },
+  {
+   "id": "E16",
+   "narration": "お礼から始めるお参りは、朝の気持ちまで、軽くしてくれます。",
+   "tts_text": "お礼から始めるおまいりは、朝の気持ちまで、軽くしてくれます。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "お礼から始めると",
+     "big": "朝の気持ちが軽くなる",
+     "size": 100
+    }
+   },
+   "img_from": "pose:C02"
+  },
+  {
+   "id": "E17",
+   "narration": "そして、手を合わせたあとで、ほとんどの人がやってしまうのが、第1位です。",
+   "tts_text": "そして、手を合わせたあとで、ほとんどの人がやってしまうのが、だいいちいです。",
+   "card": {
+    "type": "big_text",
+    "text": "手を合わせたあとで",
+    "text2": "ほとんどの人が、やってしまう",
+    "accent": "ほとんど"
+   }
+  },
+  {
+   "id": "P01",
+   "narration": "ここまでで、4つ。残るは、第1位だけです。",
+   "tts_text": "ここまでで、よっつ。残るは、だいいちいだけです。",
+   "card": {
+    "type": "rules",
+    "title": "お金が残る人が仏壇まわりでしないこと　5つ",
+    "items": [
+     "仏壇の上に物を置く",
+     "お供え物を置きっぱなし",
+     "仏壇の扉を閉めきったまま",
+     "仏壇でお願いごとばかり",
+     "●●●●の●を●で消す"
+    ],
+    "show": 5,
+    "all": true,
+    "fresh": true,
+    "nums": [
+     "5",
+     "4",
+     "3",
+     "2",
+     "1"
+    ]
+   }
+  },
+  {
+   "id": "F00",
+   "narration": "いよいよ、第1位です。",
+   "tts_text": "いよいよ、だいいちいです。",
+   "card": {
+    "type": "big_text",
+    "text": "いよいよ",
+    "text2": "第1位",
+    "accent": "第1位"
+   }
+  },
+  {
+   "id": "F01",
+   "narration": "第1位は、ろうそくや線香の火を、息で吹き消すこと。",
+   "tts_text": "だいいちいは、ろうそくやせんこうの火を、いきで吹き消すこと。",
+   "card": {
+    "type": "rank",
+    "num": "第1位",
+    "title": "ろうそくの火を息で吹き消す",
+    "sub": "お参りのあとで、ついやってしまう"
+   },
+   "yt_chapter": "第1位 お参りのあとで、ついやってしまうこと"
+  },
+  {
+   "id": "F02",
+   "narration": "お参りが終わって、ふっと、ろうそくの火を吹き消す。",
+   "tts_text": "おまいりが終わって、ふっと、ろうそくの火を吹き消す。",
+   "image_en": "Extreme close-up at night: a small white candle on a brass candle stand inside a dark household Buddhist altar, its flame bent sharply sideways and about to go out from a puff of breath coming from the left edge of the frame, a thin curl of smoke rising, an incense stick glowing nearby. Dark moody room. No face visible. No readable text, no logos, no writing anywhere.",
+   "anim": "kling",
+   "motion": true,
+   "peak": true,
+   "strong": true,
+   "highlight": "息で吹き消す",
+   "image": "Extreme close-up at night: a small white candle on a brass candle stand inside a dark household Buddhist altar, its flame bent sharply sideways and about to go out from a puff of breath coming from the left edge of the frame, a thin curl of smoke rising, an incense stick glowing nearby. Dark moody room. No face visible. No readable text, no logos, no writing anywhere."
+  },
+  {
+   "id": "F03",
+   "narration": "毎日のお参りで、ほとんどの人が、ついやってしまうことです。",
+   "tts_text": "毎日のおまいりで、ほとんどの人が、ついやってしまうことです。",
+   "card": {
+    "type": "big_text",
+    "text": "息で吹き消すのは",
+    "text2": "ほとんどの人が、つい",
+    "accent": "つい"
+   }
+  },
+  {
+   "id": "F03a",
+   "narration": "火を消すのは、ほんの一瞬。だからこそ、誰も気にとめないのです。",
+   "tts_text": "火を消すのは、ほんのいっしゅん。だからこそ、誰も気にとめないのです。",
+   "same_as": "F02"
+  },
+  {
+   "id": "F04",
+   "narration": "仏教では、昔から、人の口は、けがれやすい所だと考えられてきました。",
+   "tts_text": "ぶっきょうでは、昔から、人の口は、けがれやすい所だと考えられてきました。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "仏教では、人の口は",
+     "big": "けがれやすい所",
+     "size": 120
+    }
+   },
+   "img_from": "pose:A16"
+  },
+  {
+   "id": "F05",
+   "narration": "うそや悪口、文句も、口から出てくるからです。",
+   "tts_text": "うそやわるくち、文句も、口から出てくるからです。",
+   "image_en": "Bright daytime close-up in a sunny living room of a modest present-day Japanese apartment: inside an open small household Buddhist altar (butsudan), one white candle burning on a brass candle stand beside a brass incense bowl with two lit incense sticks sending up thin smoke, the candle large in the left-lower part of the frame, warm bright daylight from a window, clean light background on the upper left. No people. No readable text, no logos, no writing anywhere.",
+   "image": "Bright daytime close-up in a sunny living room of a modest present-day Japanese apartment: inside an open small household Buddhist altar (butsudan), one white candle burning on a brass candle stand beside a brass incense bowl with two lit incense sticks sending up thin smoke, the candle large in the left-lower part of the frame, warm bright daylight from a window, clean light background on the upper left. No people. No readable text, no logos, no writing anywhere."
+  },
+  {
+   "id": "F06",
+   "narration": "その口から出た息を、仏様に供えた火に、吹きかける。",
+   "tts_text": "その口から出たいきを、ほとけさまにそなえた火に、吹きかける。",
+   "card": {
+    "type": "big_text",
+    "text": "口から出た息を",
+    "text2": "供えた火に、吹きかける",
+    "accent": "吹きかける"
+   }
+  },
+  {
+   "id": "F06a",
+   "narration": "それは、仏様に、失礼にあたると言われています。",
+   "tts_text": "それは、ほとけさまに、失礼にあたると言われています。",
+   "card": {
+    "type": "big_text",
+    "text": "息で吹き消すのは",
+    "text2": "仏様に、失礼",
+    "accent": "失礼"
+   }
+  },
+  {
+   "id": "F07",
+   "narration": "これは、線香を立てた香炉です。ろうそくの明かりと線香の香りは、どちらも仏様へのお供えなのです。",
+   "tts_text": "これは、せんこうを立てたこうろです。ろうそくの明かりとせんこうのかおりは、どちらもほとけさまへのおそなえなのです。",
+   "image_en": "Close-up of Japanese incense sticks (senko) standing in a brass incense burner filled with grey ash, thin lines of fragrant smoke rising in soft light. No people. No readable text, no logos, no writing anywhere.",
+   "real": "Japanese incense sticks senko burning",
+   "image": "Close-up of Japanese incense sticks (senko) standing in a brass incense burner filled with grey ash, thin lines of fragrant smoke rising in soft light. No people. No readable text, no logos, no writing anywhere."
+  },
+  {
+   "id": "F08",
+   "narration": "息で吹き消すのは、せっかく供えた物を、自分の息で、吹き飛ばしているのと同じなのです。",
+   "tts_text": "いきで吹き消すのは、せっかくそなえた物を、自分のいきで、吹き飛ばしているのと同じなのです。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "供えた物を",
+     "big": "息で吹き飛ばすのと同じ",
+     "size": 100
+    }
+   },
+   "img_from": "pose:F06"
+  },
+  {
+   "id": "F08a",
+   "narration": "毎日ていねいに手を合わせても、最後の一息で、台無しにしてしまう。",
+   "tts_text": "毎日ていねいに手を合わせても、さいごのひといきで、だいなしにしてしまう。",
+   "card": {
+    "type": "big_text",
+    "text": "毎日のお参りを",
+    "text2": "最後の一息で、台無しに",
+    "accent": "台無し"
+   }
+  },
+  {
+   "id": "F08b",
+   "narration": "毎日くり返すことだからこそ、5つの中で、いちばん先に直したい所なのです。",
+   "tts_text": "毎日くり返すことだからこそ、いつつの中で、いちばん先に直したい所なのです。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "毎日くり返すから",
+     "big": "いちばん直したい所",
+     "size": 110
+    }
+   },
+   "img_from": "pose:C16"
+  },
+  {
+   "id": "F09",
+   "narration": "線香の火も、同じです。ふうっと吹いて消すのは、仏様の前では避けると言われます。",
+   "tts_text": "せんこうの火も、同じです。ふうっと吹いて消すのは、ほとけさまの前では避けると言われます。",
+   "same_as": "F07"
+  },
+  {
+   "id": "F10",
+   "narration": "佐和子さんは、毎晩、仏壇のろうそくを、ふっと吹き消していました。",
+   "tts_text": "さわこさんは、毎晩、ぶつだんのろうそくを、ふっと吹き消していました。",
+   "image_en": "Evening in a dim tatami room of a modest present-day Japanese public housing apartment (danchi): Sawako kneels in front of a small open household Buddhist altar (butsudan) and leans forward with pursed lips to blow out the small candle flame, her face tired and absent-minded, a lamp glowing behind her. No readable text, no logos, no writing anywhere.",
+   "chars": [
+    "sawako"
+   ],
+   "image": "Evening in a dim tatami room of a modest present-day Japanese public housing apartment (danchi): Sawako kneels in front of a small open household Buddhist altar (butsudan) and leans forward with pursed lips to blow out the small candle flame, her face tired and absent-minded, a lamp glowing behind her. No readable text, no logos, no writing anywhere."
+  },
+  {
+   "id": "F10a",
+   "narration": "ろうそくが消えると、線香の火も、同じように吹いて消します。",
+   "tts_text": "ろうそくが消えると、せんこうの火も、同じように吹いて消します。",
+   "same_as": "F10"
+  },
+  {
+   "id": "F12",
+   "narration": "母も、こうしていたもの。",
+   "tts_text": "ははも、こうしていたもの。",
+   "card": {
+    "type": "big_text",
+    "text": "火を消すのは",
+    "text2": "母も、こうしていたもの",
+    "kicker": "母"
+   },
+   "voice": "sawako"
+  },
+  {
+   "id": "F13",
+   "narration": "ある日、澄江さんの家で、一緒にお線香をあげた時のことです。",
+   "tts_text": "ある日、すみえさんのいえで、一緒におせんこうをあげた時のことです。",
+   "card": {
+    "type": "big_text",
+    "text": "澄江さんの家で",
+    "text2": "一緒に、お線香をあげた",
+    "accent": "お線香"
+   }
+  },
+  {
+   "id": "F14",
+   "narration": "澄江さんは、ろうそくの火を、手のひらで、そっとあおいで消しました。",
+   "tts_text": "すみえさんは、ろうそくの火を、手のひらで、そっとあおいで消しました。",
+   "image_en": "Bright close-up in a clean tatami room: an older woman's open hand gently fanning a small candle flame on a brass candle stand inside a household Buddhist altar so that it goes out, a thin graceful curl of smoke rising, sleeve of an olive-green knit cardigan visible. Only the hand, no face. Warm soft daylight. No readable text, no logos, no writing anywhere.",
+   "image": "Bright close-up in a clean tatami room: an older woman's open hand gently fanning a small candle flame on a brass candle stand inside a household Buddhist altar so that it goes out, a thin graceful curl of smoke rising, sleeve of an olive-green knit cardigan visible. Only the hand, no face. Warm soft daylight. No readable text, no logos, no writing anywhere."
+  },
+  {
+   "id": "F15",
+   "narration": "線香も、持っていない方の手で、軽くあおいで消します。",
+   "tts_text": "せんこうも、持っていないほうの手で、軽くあおいで消します。",
+   "same_as": "F14"
+  },
+  {
+   "id": "F16",
+   "narration": "あら、吹いて消さないの？",
+   "card": {
+    "type": "big_text",
+    "text": "澄江さん",
+    "text2": "吹いて消さないの？",
+    "kicker": "あら"
+   },
+   "voice": "sawako"
+  },
+  {
+   "id": "F17",
+   "narration": "仏様の前では、口で吹かないものよ。澄江さんは、笑って、そう教えてくれました。",
+   "tts_text": "ほとけさまの前では、口で吹かないものよ。すみえさんは、笑って、そう教えてくれました。",
+   "chars": [
+    "sumie"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "仏様の前では",
+     "big": "口で吹かない",
+     "size": 130
+    }
+   },
+   "img_from": "pose:A10"
+  },
+  {
+   "id": "F11",
+   "narration": "佐和子さんは、思わず、頭を抱えました。",
+   "tts_text": "さわこさんは、おもわず、頭を抱えました。",
+   "image_en": "Chest-up portrait filling most of the frame, in a bright sunny living room of a modest present-day Japanese apartment: Sawako clutches her head with both hands, eyes wide open and eyebrows raised in shocked dismay, mouth slightly open, turned a little to the left, plain light wall behind her. No readable text, no logos, no writing anywhere.",
+   "chars": [
+    "sawako"
+   ],
+   "image": "Chest-up portrait filling most of the frame, in a bright sunny living room of a modest present-day Japanese apartment: Sawako clutches her head with both hands, eyes wide open and eyebrows raised in shocked dismay, mouth slightly open, turned a little to the left, plain light wall behind her. No readable text, no logos, no writing anywhere."
+  },
+  {
+   "id": "F18",
+   "narration": "何十年も、毎晩、吹き消していたのです。",
+   "tts_text": "なんじゅうねんも、毎晩、吹き消していたのです。",
+   "same_as": "F11"
+  },
+  {
+   "id": "F19",
+   "narration": "毎晩、仏様に、息をかけていたなんて。",
+   "tts_text": "毎晩、ほとけさまに、いきをかけていたなんて。",
+   "card": {
+    "type": "big_text",
+    "text": "毎晩",
+    "text2": "仏様に、息をかけていたなんて",
+    "kicker": "毎晩"
+   },
+   "voice": "sawako"
+  },
+  {
+   "id": "F19a",
+   "narration": "ご先祖様を大事にしてきたつもりだったからこそ、悔しかったのです。",
+   "tts_text": "ごせんぞさまを大事にしてきたつもりだったからこそ、くやしかったのです。",
+   "card": {
+    "type": "big_text",
+    "text": "大事にしてきたからこそ",
+    "text2": "悔しかった",
+    "accent": "悔しかった"
+   }
+  },
+  {
+   "id": "F19b",
+   "narration": "でも、知った日から、変えればいいのです。",
+   "tts_text": "でも、知った日から、変えればいいのです。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "知った日から",
+     "big": "変えればいい",
+     "size": 130
+    }
+   },
+   "img_from": "pose:D10"
+  },
+  {
+   "id": "F20",
+   "narration": "直し方は、ろうそくの火を、手であおいで消すこと。",
+   "tts_text": "なおしかたは、ろうそくの火を、手であおいで消すこと。",
+   "card": {
+    "type": "rules",
+    "title": "第1位の直し方",
+    "items": [
+     "火は、手であおいで消す",
+     "線香は、持たない方の手で",
+     "ろうそく消しを、使ってもいい"
+    ],
+    "show": 1,
+    "fresh": true
+   }
+  },
+  {
+   "id": "F21",
+   "narration": "線香は、持っていない方の手で、軽くあおぎます。",
+   "tts_text": "せんこうは、持っていないほうの手で、軽くあおぎます。",
+   "card": {
+    "type": "rules",
+    "title": "第1位の直し方",
+    "items": [
+     "火は、手であおいで消す",
+     "線香は、持たない方の手で",
+     "ろうそく消しを、使ってもいい"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "id": "F22",
+   "narration": "ろうそく消しの道具を、使ってもかまいません。",
+   "card": {
+    "type": "rules",
+    "title": "第1位の直し方",
+    "items": [
+     "火は、手であおいで消す",
+     "線香は、持たない方の手で",
+     "ろうそく消しを、使ってもいい"
+    ],
+    "show": 3,
+    "all": true
+   }
+  },
+  {
+   "id": "F23",
+   "narration": "手であおいで、静かに消す。それだけで、お参りが、きちんと終わるのです。",
+   "tts_text": "手であおいで、静かに消す。それだけで、おまいりが、きちんと終わるのです。",
+   "same_as": "F14"
+  },
+  {
+   "id": "F24",
+   "narration": "線香を、振って消すのは、いいの？",
+   "tts_text": "せんこうを、振って消すのは、いいの？",
+   "card": {
+    "type": "big_text",
+    "text": "線香の火",
+    "text2": "振って消すのは、いい？",
+    "kicker": "振る"
+   },
+   "voice": "sawako"
+  },
+  {
+   "id": "F25",
+   "narration": "振って消すのも、よくないと言われます。火の粉や灰が飛んで、危ないからでもあります。",
+   "tts_text": "振って消すのも、よくないと言われます。ひのこや、はいが飛んで、危ないからでもあります。",
+   "card": {
+    "type": "big_text",
+    "text": "火の粉や灰が飛ぶ",
+    "text2": "振って消すのも、よくない",
+    "accent": "よくない",
+    "kicker": "答え"
+   }
+  },
+  {
+   "id": "F26",
+   "narration": "手であおいでも消えない、太いろうそくは？",
+   "card": {
+    "type": "big_text",
+    "text": "手で消えない",
+    "text2": "太いろうそくは？",
+    "kicker": "ろうそく"
+   },
+   "voice": "sawako"
+  },
+  {
+   "id": "F27",
+   "narration": "ろうそく消しを使えば、いいと言われます。上からかぶせて、そっと消す道具です。",
+   "tts_text": "ろうそく消しを使えば、いいと言われます。うえからかぶせて、そっと消す道具です。",
+   "card": {
+    "type": "big_text",
+    "text": "上からかぶせて消す",
+    "text2": "ろうそく消しを使う",
+    "accent": "ろうそく消し",
+    "kicker": "答え"
+   }
+  },
+  {
+   "id": "F28",
+   "narration": "火を消したら、消えたことを確かめてから、仏壇の前を離れます。",
+   "tts_text": "火を消したら、消えたことを確かめてから、ぶつだんの前を離れます。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "火を消したら",
+     "big": "消えたのを確かめる",
+     "size": 110
+    }
+   },
+   "img_from": "pose:F03"
+  },
+  {
+   "id": "F29",
+   "narration": "佐和子さんも、その晩から、手のひらで火を消すようになりました。",
+   "tts_text": "さわこさんも、その晩から、手のひらで火を消すようになりました。",
+   "chars": [
+    "sawako"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "その晩から",
+     "big": "手のひらで火を消す",
+     "size": 110
+    }
+   },
+   "img_from": "pose:s02_A05"
+  },
+  {
+   "id": "F30",
+   "narration": "手を合わせて、ありがとうと言って、そっとあおぐ。お参りの終わりが、ていねいになったのです。",
+   "tts_text": "手を合わせて、ありがとうと言って、そっとあおぐ。おまいりの終わりが、ていねいになったのです。",
+   "same_as": "F14"
+  },
+  {
+   "id": "F31",
+   "narration": "火を消すまでが、お参り。昔の人は、そう教えてきました。",
+   "tts_text": "火を消すまでが、おまいり。昔の人は、そう教えてきました。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "火を消すまでが",
+     "big": "お参り",
+     "size": 130
+    }
+   },
+   "img_from": "pose:C02"
+  },
+  {
+   "id": "Q01",
+   "narration": "仏様のごちそうの問題。答えは、香りです。",
+   "tts_text": "ほとけさまのごちそうの問題。答えは、かおりです。",
+   "card": {
+    "type": "big_text",
+    "text": "仏様のごちそうは",
+    "text2": "香り",
+    "accent": "香り",
+    "kicker": "答え"
+   },
+   "payoff": true
+  },
+  {
+   "id": "Q02",
+   "narration": "仏教では、亡くなった人は、香りを食べると言われています。食べる香りと書いて、食香と呼びます。",
+   "tts_text": "ぶっきょうでは、亡くなった人は、かおりを食べると言われています。食べるかおりと書いて、じきこうと呼びます。",
+   "same_as": "F07"
+  },
+  {
+   "id": "Q03",
+   "narration": "だから、線香の香りが、ご先祖様へのごちそうになるのです。",
+   "tts_text": "だから、せんこうのかおりが、ごせんぞさまへのごちそうになるのです。",
+   "card": {
+    "type": "big_text",
+    "text": "線香の香りは",
+    "text2": "ご先祖様の、ごちそう",
+    "accent": "ごちそう"
+   }
+  },
+  {
+   "id": "Q04",
+   "narration": "炊きたてのご飯を供えるのも、湯気と香りを、召し上がっていただくためだと言われます。",
+   "tts_text": "たきたてのご飯をそなえるのも、ゆげとかおりを、めしあがっていただくためだと言われます。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "炊きたてのご飯も",
+     "big": "湯気と香りを供える",
+     "size": 110
+    }
+   },
+   "img_from": "pose:E11"
+  },
+  {
+   "id": "Q05",
+   "narration": "ご飯も、線香も、仏様が受け取るのは、香りなのです。",
+   "tts_text": "ご飯も、せんこうも、ほとけさまが受け取るのは、かおりなのです。",
+   "card": {
+    "type": "two_cards",
+    "items": [
+     {
+      "head": "ご飯",
+      "sub": "湯気と香り"
+     },
+     {
+      "head": "線香",
+      "sub": "香り"
+     }
+    ],
+    "sep": "＝"
+   }
+  },
+  {
+   "id": "G00",
+   "narration": "逆に、家の運が上向くと言われる行いを、1つ。",
+   "tts_text": "ぎゃくに、いえの運が上向くと言われる行いを、ひとつ。",
+   "card": {
+    "type": "rank",
+    "num": "番外",
+    "title": "朝いちばんのお水とご飯",
+    "sub": "家の運が上向くと言われる行い",
+    "mark": "開運",
+    "good": true
+   },
+   "yt_chapter": "番外 家の運が上向く仏壇の習慣"
+  },
+  {
+   "id": "G01",
+   "narration": "毎朝、お水を1杯と、炊きたてのご飯を、家族が食べる前に、仏壇へ供えることです。",
+   "tts_text": "毎朝、お水をいっぱいと、たきたてのご飯を、かぞくが食べる前に、ぶつだんへそなえることです。",
+   "image_en": "Bright fresh morning in a clean tatami room of a modest present-day Japanese apartment: an older woman's hands place a small brass bowl of steaming freshly cooked white rice and a small cup of clear water on the step of an open household Buddhist altar (butsudan), soft steam rising, golden morning sunlight through a paper shoji window. Only the hands, no face. No readable text, no logos, no writing anywhere.",
+   "anim": "kling",
+   "motion": true,
+   "image": "Bright fresh morning in a clean tatami room of a modest present-day Japanese apartment: an older woman's hands place a small brass bowl of steaming freshly cooked white rice and a small cup of clear water on the step of an open household Buddhist altar (butsudan), soft steam rising, golden morning sunlight through a paper shoji window. Only the hands, no face. No readable text, no logos, no writing anywhere."
+  },
+  {
+   "id": "G02",
+   "narration": "ご先祖様は、家の根っこ。子や孫は、その枝や葉っぱだと言われます。",
+   "tts_text": "ごせんぞさまは、いえのねっこ。こやまごは、その枝や葉っぱだと言われます。",
+   "card": {
+    "type": "big_text",
+    "text": "ご先祖様は、根っこ",
+    "text2": "子や孫は、枝や葉っぱ",
+    "accent": "根っこ"
+   }
+  },
+  {
+   "id": "G03",
+   "narration": "根っこに水をあげると、枝や葉っぱがうるおって、よく茂る。そう言われています。",
+   "tts_text": "ねっこに水をあげると、枝や葉っぱがうるおって、よくしげる。そう言われています。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "根っこに水をあげると",
+     "big": "枝や葉っぱが茂る",
+     "size": 110
+    }
+   },
+   "img_from": "pose:A17"
+  },
+  {
+   "id": "G04",
+   "narration": "毎朝のお水は、ご先祖様という根っこに、水をあげることなのです。",
+   "tts_text": "毎朝のお水は、ごせんぞさまというねっこに、水をあげることなのです。",
+   "card": {
+    "type": "big_text",
+    "text": "毎朝のお水は",
+    "text2": "根っこに、水をあげること",
+    "accent": "水"
+   }
+  },
+  {
+   "id": "G05",
+   "narration": "お水は、毎朝、新しいものに替えます。",
+   "card": {
+    "type": "rules",
+    "title": "朝いちばんのお水とご飯",
+    "items": [
+     "お水は、毎朝替える",
+     "ご飯は、家族より先に",
+     "お昼前に下げて、いただく"
+    ],
+    "show": 1,
+    "fresh": true
+   }
+  },
+  {
+   "id": "G06",
+   "narration": "ご飯は、炊きたてを、家族が食べる前に。",
+   "tts_text": "ご飯は、たきたてを、かぞくが食べる前に。",
+   "card": {
+    "type": "rules",
+    "title": "朝いちばんのお水とご飯",
+    "items": [
+     "お水は、毎朝替える",
+     "ご飯は、家族より先に",
+     "お昼前に下げて、いただく"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "id": "G07",
+   "narration": "そして、お昼前には下げて、ありがたくいただきます。",
+   "tts_text": "そして、おひるまえにはさげて、ありがたくいただきます。",
+   "card": {
+    "type": "rules",
+    "title": "朝いちばんのお水とご飯",
+    "items": [
+     "お水は、毎朝替える",
+     "ご飯は、家族より先に",
+     "お昼前に下げて、いただく"
+    ],
+    "show": 3,
+    "all": true
+   }
+  },
+  {
+   "id": "G08",
+   "narration": "澄江さんは、朝いちばんにお湯を沸かすと、まず仏壇に、お茶を1杯供えていました。",
+   "tts_text": "すみえさんは、朝いちばんにお湯を沸かすと、まずぶつだんに、お茶をいっぱいそなえていました。",
+   "same_as": "G01"
+  },
+  {
+   "id": "G09",
+   "narration": "それだけで、朝がきちんと始まる。澄江さんは、そう話していました。",
+   "tts_text": "それだけで、朝がきちんと始まる。すみえさんは、そう話していました。",
+   "chars": [
+    "sumie"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "朝いちばんのお茶で",
+     "big": "朝がきちんと始まる",
+     "size": 110
+    }
+   },
+   "img_from": "pose:A10"
+  },
+  {
+   "id": "G10",
+   "narration": "佐和子さんも、朝のお水から、始めてみることにしました。",
+   "tts_text": "さわこさんも、朝のお水から、始めてみることにしました。",
+   "same_as": "B09"
+  },
+  {
+   "id": "H00",
+   "narration": "ここからは、仏壇まわりで、よく聞かれる相談に答えます。",
+   "tts_text": "ここからは、ぶつだんまわりで、よく聞かれる相談に答えます。",
+   "card": {
+    "type": "big_text",
+    "text": "仏壇まわりの",
+    "text2": "よくある相談",
+    "accent": "相談"
+   },
+   "yt_chapter": "おまけ よくある相談"
+  },
+  {
+   "id": "H01",
+   "narration": "仏壇の引き出しに、通帳や印鑑をしまってもいい？",
+   "tts_text": "ぶつだんの引き出しに、つうちょうやいんかんをしまってもいい？",
+   "card": {
+    "type": "big_text",
+    "text": "仏壇の引き出しに",
+    "text2": "通帳や印鑑をしまっていい？",
+    "kicker": "相談"
+   }
+  },
+  {
+   "id": "H02",
+   "narration": "入れない方がいい、と言われます。仏壇や神棚は、泥棒がまず探す場所だとも言われるからです。",
+   "tts_text": "入れないほうがいい、と言われます。ぶつだんやかみだなは、どろぼうがまず探す場所だとも言われるからです。",
+   "card": {
+    "type": "big_text",
+    "text": "泥棒も、まず探す場所",
+    "text2": "入れない方がいい",
+    "accent": "入れない",
+    "kicker": "答え"
+   }
+  },
+  {
+   "id": "H03",
+   "narration": "引き出しには、線香やろうそく、お寺からの書類を入れておきます。",
+   "tts_text": "引き出しには、せんこうやろうそく、お寺からの書類を入れておきます。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "引き出しには",
+     "big": "線香とろうそくを",
+     "size": 120
+    }
+   },
+   "img_from": "pose:D10"
+  },
+  {
+   "id": "H04",
+   "narration": "遺影を、仏壇の上や、中に飾ってもいい？",
+   "tts_text": "いえいを、ぶつだんのうえや、中に飾ってもいい？",
+   "card": {
+    "type": "big_text",
+    "text": "遺影は",
+    "text2": "仏壇の上や中に飾っていい？",
+    "kicker": "相談"
+   }
+  },
+  {
+   "id": "H05",
+   "narration": "どちらも、避けるのが基本だと言われます。上に飾るのは、昔からタブーとされてきました。",
+   "tts_text": "どちらも、避けるのが基本だと言われます。うえに飾るのは、昔からタブーとされてきました。",
+   "card": {
+    "type": "big_text",
+    "text": "上も中も、避ける",
+    "text2": "遺影は、仏壇の外に",
+    "accent": "外",
+    "kicker": "答え"
+   }
+  },
+  {
+   "id": "H06",
+   "narration": "仏壇の中は、お浄土をあらわす所。生前の姿が分かる写真は、仏壇の横の台に飾ります。",
+   "tts_text": "ぶつだんの中は、おじょうどをあらわす所。せいぜんの姿が分かる写真は、ぶつだんの横の台に飾ります。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "遺影は",
+     "big": "仏壇の横の台に",
+     "size": 120
+    }
+   },
+   "img_from": "pose:F06"
+  },
+  {
+   "id": "H07",
+   "narration": "亡くなった夫の好きだった焼き魚を、供えてもいい？",
+   "tts_text": "亡くなった夫の好きだった焼き魚を、そなえてもいい？",
+   "card": {
+    "type": "big_text",
+    "text": "好きだった焼き魚を",
+    "text2": "仏壇に供えていい？",
+    "kicker": "相談"
+   }
+  },
+  {
+   "id": "H08",
+   "narration": "ふだんのお供えでは、肉や魚は避けるのが基本です。殺生を戒める、仏教の教えがあるからです。",
+   "tts_text": "ふだんのおそなえでは、肉や魚は避けるのが基本です。せっしょうをいましめる、ぶっきょうの教えがあるからです。",
+   "card": {
+    "type": "big_text",
+    "text": "殺生を戒める教え",
+    "text2": "ふだんは、肉や魚は避ける",
+    "accent": "避ける",
+    "kicker": "答え"
+   }
+  },
+  {
+   "id": "H09",
+   "narration": "ただ、命日などに、好物として少しの間だけ供える家もあると言われます。",
+   "tts_text": "ただ、めいにちなどに、好物として少しの間だけそなえるいえもあると言われます。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo",
+    "pop": {
+     "small": "命日などには",
+     "big": "少しの間だけ供える家も",
+     "size": 100
+    }
+   },
+   "img_from": "pose:C16"
+  },
+  {
+   "id": "H10",
+   "narration": "家ごとに決まりが違う時は、お寺さんに聞いてみるのが、いちばん確かです。",
+   "tts_text": "いえごとに決まりが違う時は、お寺さんに聞いてみるのが、いちばん確かです。",
+   "card": {
+    "type": "big_text",
+    "text": "迷った時は",
+    "text2": "お寺さんに、聞いてみる",
+    "accent": "お寺"
+   }
+  },
+  {
+   "id": "K01",
+   "narration": "お金が残る人が、仏壇まわりでしない5つを、もう一度。",
+   "tts_text": "お金が残る人が、ぶつだんまわりでしないいつつを、もういちど。",
+   "card": {
+    "type": "rules",
+    "title": "お金が残る人が仏壇まわりでしないこと　5つ",
+    "items": [
+     "仏壇の上に物を置く",
+     "お供え物を置きっぱなし",
+     "仏壇の扉を閉めきったまま",
+     "仏壇でお願いごとばかり",
+     "ろうそくの火を息で吹き消す"
+    ],
+    "show": 5,
+    "all": true,
+    "fresh": true,
+    "nums": [
+     "5",
+     "4",
+     "3",
+     "2",
+     "1"
+    ]
+   },
+   "yt_chapter": "まとめ"
+  },
+  {
+   "id": "K02",
+   "narration": "第5位、仏壇の上に物を置く。第4位、お供え物を置きっぱなし。第3位、仏壇の扉を閉めきったまま。",
+   "tts_text": "だいごい、ぶつだんのうえに物を置く。だいよんい、おそなえものを置きっぱなし。だいさんい、ぶつだんのとびらをしめきったまま。",
+   "card": {
+    "type": "rules",
+    "title": "お金が残る人が仏壇まわりでしないこと　5つ",
+    "items": [
+     "仏壇の上に物を置く",
+     "お供え物を置きっぱなし",
+     "仏壇の扉を閉めきったまま",
+     "仏壇でお願いごとばかり",
+     "ろうそくの火を息で吹き消す"
+    ],
+    "show": 3,
+    "nums": [
+     "5",
+     "4",
+     "3",
+     "2",
+     "1"
+    ]
+   }
+  },
+  {
+   "id": "K03",
+   "narration": "第2位、仏壇でお願いごとばかり。そして第1位、ろうそくや線香の火を、息で吹き消す。",
+   "tts_text": "だいにい、ぶつだんでおねがいごとばかり。そしてだいいちい、ろうそくやせんこうの火を、いきで吹き消す。",
+   "card": {
+    "type": "rules",
+    "title": "お金が残る人が仏壇まわりでしないこと　5つ",
+    "items": [
+     "仏壇の上に物を置く",
+     "お供え物を置きっぱなし",
+     "仏壇の扉を閉めきったまま",
+     "仏壇でお願いごとばかり",
+     "ろうそくの火を息で吹き消す"
+    ],
+    "show": 5,
+    "all": true,
+    "nums": [
+     "5",
+     "4",
+     "3",
+     "2",
+     "1"
+    ]
+   }
+  },
+  {
+   "id": "K04",
+   "narration": "3つ以上やっていた人は、まず第1位。次のお参りから、火は手であおいで消してみてください。",
+   "tts_text": "みっつ以上やっていた人は、まずだいいちい。次のおまいりから、火は手であおいで消してみてください。",
+   "card": {
+    "type": "big_text",
+    "text": "3つ以上やっていたら",
+    "text2": "まず、火は手であおいで消す",
+    "accent": "手"
+   }
+  },
+  {
+   "id": "K05",
+   "narration": "次に、仏壇の上の物を下ろす。どちらも、お金はかかりません。",
+   "tts_text": "次に、ぶつだんのうえの物をおろす。どちらも、お金はかかりません。",
+   "card": {
+    "type": "big_text",
+    "text": "火の次は",
+    "text2": "仏壇の上の物を、下ろす",
+    "accent": "下ろす"
+   }
+  },
+  {
+   "id": "K06",
+   "narration": "直しても、すぐにお金が増えるわけではありません。",
+   "tts_text": "なおしても、すぐにお金が増えるわけではありません。",
+   "card": {
+    "type": "big_text",
+    "text": "直しても",
+    "text2": "すぐにお金が増えるわけではない",
+    "accent": "すぐに"
+   }
+  },
+  {
+   "id": "K07",
+   "narration": "それでも、仏壇の前に座った時の気持ちは、その日から変わります。",
+   "tts_text": "それでも、ぶつだんの前に座った時の気持ちは、その日から変わります。",
+   "same_as": "B09"
+  },
+  {
+   "id": "K08",
+   "narration": "あなたの仏壇まわりは、5つのうち、いくつ当てはまりましたか？",
+   "tts_text": "あなたのぶつだんまわりは、いつつのうち、いくつ当てはまりましたか？",
+   "card": {
+    "type": "big_text",
+    "text": "あなたは、5つのうち",
+    "text2": "いくつ当てはまった？",
+    "accent": "いくつ"
+   }
+  },
+  {
+   "id": "K09",
+   "narration": "コメントで、数だけでも教えてくださいね。",
+   "chars": [
+    "okinu"
+   ],
+   "card": {
+    "type": "photo"
+   },
+   "img_from": "pose:K07"
+  }
+ ],
+ "channel": "okinu",
+ "style": "やわらかい手描きアニメ映画の画風、温かく落ち着いた色。人物は設定画でそろえる",
+ "avoid": "文字、ロゴ、実在の紙幣や硬貨の細かい絵柄、実在の人物の肖像、店名",
+ "characters_dir": "../../characters",
+ "bgm": "../../assets/bgm/okinu_bgm_01_seed1.m4a",
+ "comment": "コメントで、数だけでも教えてくださいね。"
+}
