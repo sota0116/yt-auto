@@ -15,7 +15,7 @@ on:
   workflow_dispatch:
     inputs:
       ch:
-        description: "チャンネル（kakure・shimei・karada）。空なら AGENT_CHANNELS の全部"
+        description: "チャンネル（kakure・karada）。空なら AGENT_CHANNELS の全部"
         default: ""
       dry:
         description: "作らずに環境だけ確かめる"
@@ -29,7 +29,7 @@ permissions:
 jobs:
   make:
     # AGENT_CHANNELS が [] の時も止める（空の matrix は「workflow file issue」で毎回落ちて failed メールが来るため。2026-11-28）
-    if: inputs.ch != 'psy' && (inputs.ch != '' || (vars.AGENT_CHANNELS != '' && vars.AGENT_CHANNELS != '[]')) && vars.PAUSED != 'true'
+    if: inputs.ch != 'psy' && inputs.ch != 'urashiten' && inputs.ch != 'spi' && inputs.ch != 'shimei' && (inputs.ch != '' || (vars.AGENT_CHANNELS != '' && vars.AGENT_CHANNELS != '[]')) && vars.PAUSED != 'true'
     strategy:
       fail-fast: false
       matrix:
