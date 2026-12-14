@@ -1716,5 +1716,30 @@
   "言い方の版": 1,
   "bgm": "job_short_bgm_03_lofi.m4a",
   "取った日": "2026-12-11T19:39:20+09:00"
+ },
+ "20261211_1943_0": {
+  "48h": {
+   "views": 540,
+   "averageViewPercentage": 58.160000000000004,
+   "averageViewDuration": 19,
+   "subscribersGained": 0,
+   "likes": 0,
+   "再生の出どころ": "公開の数字",
+   "score": 314.1
+  },
+  "video_id": "W4U_CsvpykU",
+  "title": "調理人の残業は月12時間｜歯科衛生士の倍以上 #年収 #仕事 #調理人",
+  "topic_id": "duel_歯科衛生士_調理人_残業",
+  "kind": "duel",
+  "measure": "残業",
+  "hook": "調理人の\n残業は？",
+  "banner": [
+   "残業は倍以上",
+   "調理人と歯科衛生士"
+  ],
+  "編集の版": 2,
+  "言い方の版": 2,
+  "bgm": "job_short_bgm_03_lofi.m4a",
+  "取った日": "2026-12-14T18:13:22+09:00"
  }
 }
