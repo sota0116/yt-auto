@@ -1873,5 +1873,17 @@
   "源": "wikimedia_commons",
   "判定": "gemini",
   "判定理由": "日本橋と初鰹が描かれた浮世絵そのものであり合致するため。"
+ },
+ {
+  "日": "2026-12-14",
+  "回": "S188_r085",
+  "カット": "n03",
+  "題": "File:Portrait of Hoshun-in.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Portrait_of_Hoshun-in.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Portrait_of_Hoshun-in.png",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Portrait_of_Hoshun-in.png",
+  "源": "wikimedia_commons",
+  "判定": "gemini",
+  "判定理由": "出家したまつ（芳春院）の肖像画であり、語りの内容に合致しているため。"
  }
 ]

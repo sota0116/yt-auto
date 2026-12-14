@@ -1,0 +1,307 @@
+{
+ "format": "short",
+ "title": "もしも前田利家の妻まつの頭に、帰れる年数が見えたら。人質はまつだけ15年、帰る日に江戸の人が道に並んだ #もしも #日本史 #江戸時代",
+ "promise": "1600年に前田利長が母のまつ（芳春院）を人質として江戸へ出し、まつは約15年を江戸で過ごしたこと、そして息子の利長が亡くなった1614年に金沢へ帰ったことが分かる。",
+ "desc": "あなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※人質の頭の上に国へ帰れるまでの年数が見えること、ほかの人質の数字、侍女の場面、帰る日に江戸の人が道に並んで見送る場面は作り話です。1600年（慶長5年）に前田利長が母のまつ（芳春院）を人質として江戸へ出したこと、まつが夫の利家の死後に尼になったこと、約15年を江戸で過ごし慶長19年（1614年）に金沢へ帰ったこと、同じ年に利長が亡くなったことは史実をもとにしています（日本人名大辞典、serai.jp、奈良文化財研究所 全国遺跡報告総覧 ほか）。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "日本史",
+  "江戸時代",
+  "前田利家",
+  "まつ",
+  "芳春院",
+  "前田利長",
+  "人質",
+  "雑学"
+ ],
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯と夕日の暖かい色。縦長で1枚の絵に1つの場面（コマ割り・上下2分割にしない・枠を付けない）。大事な物は画面の縦30〜65%・真ん中。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "banner": [
+  "アナザー日本紀",
+  "まつだけ15年"
+ ],
+ "fiction": true,
+ "world_rules": [
+  "足すルールは1つだけ：江戸へ送られた人質の頭の上に『国へ帰れるまでの年数』が光る札になって浮かぶ（作り話）",
+  "札は本人のほかの全員に見える。本人は自分の頭の上を見られないので、まつは自分の札の15を知らない（侍女も言わない）",
+  "札は年が明けるたびに1つずつ減り、0になるとその人は国へ帰れる。ほかの人質の札が小さい数で、数年で帰っていくのは作り話",
+  "1600年の人質・夫の利家の死と尼になったこと・家康との争いを避けるための人質・1614年の利長の死と金沢へ帰ったことは、語り手だけが言う。まつは誰とも数字の話をしない",
+  "帰る日に江戸の人が道に並んで見送る場面（n13）は作り話。江戸の人が並ぶのは、15年間まつの札を見てきたから",
+  "現実へ戻る『実際は』の文は置かない。n02・n03・n04・n11・n12 の出来事は、作り話の世界の背景として同じ語り口で言う",
+  "絵では数字も字も描かない。札は、ほかの人は手のひらほどの小さく淡い光、まつは2倍の大きさの金の光で見せ、年ごとに小さくなる"
+ ],
+ "world_terms": [
+  "数字",
+  "15",
+  "頭の上",
+  "年数",
+  "見え",
+  "0"
+ ],
+ "voices": {},
+ "characters": {
+  "matsu": {
+   "name": "まつ（芳春院・50〜60代）",
+   "desc_en": "Maeda Matsu (Hoshun-in), a Japanese noblewoman in her fifties who has become a Buddhist nun: head covered by a plain white nun's hood, calm dignified face with gentle tired eyes and fine wrinkles, a dark grey-black Buddhist robe over a white kimono, a Buddhist rosary of dark beads wound around her left hand."
+  }
+ },
+ "competitor_note": "TTP：題材・章の並び・つかみの型・題の型｜題材＝大名家の女性の一生を本人の側から年の順に追う（競合メモ『伸びている題材』3：rAXlroVFEgI 1日11,778・11.4倍、jn3_VdOCRZA 1日5,270・7.4倍。題材2の天下人のそばの女性 Bj-RZHBg_dA）。章の並び＝年の順（1600年→年ごとに減る→1614年）。つかみ＝0秒で結末の数を先に言い切る（VrOgdCSLK5w・jn3_VdOCRZA の結末の先出し）。題の型＝後ろ半分で結末と数を言い切る（rAXlroVFEgI『｜の後ろで結末や数を言い切る』）。競合に無い見せ方：江戸の屋敷の門の前の同じ通り・同じ構図を n05・n07・n12・n13 で頼み、まつの頭の金の光が年ごとに小さくなり、最後に消えて人が並ぶ変化を絵だけで追えるようにした。本物の肖像（n03・總持寺の芳春院像）の説明文にある形（仏の衣・数珠）を、作り話のまつの characters にも書いた",
+ "facts": [
+  "前田利長は慶長4年（1599）に徳川家康との関係が悪化し、母の芳春院を人質として江戸にだした。慶長19年5月20日死去。出どころ：コトバンク『前田利長』デジタル版 日本人名大辞典+Plus https://kotobank.jp/word/前田利長 （本文で確認）。日本大百科全書（ニッポニカ）も『関ヶ原の戦いの直前に徳川家康に屈し、実母芳春院を人質に出し』とする（同ページ本文で確認）。台本の n02・n04・n11 の根拠",
+  "芳春院（まつ）は慶長5年（1600）より徳川氏の人質として15年間江戸にすんだ。元和3年（1617）7月16日、71歳で死去。出どころ：コトバンク『芳春院』デジタル版 日本人名大辞典+Plus https://kotobank.jp/word/芳春院-133190 （本文で確認）。serai.jp https://serai.jp/hobby/1256850 も『慶長5年（1600）から約15年間、江戸で暮らしました』『長男・前田利長は家康に屈し、母・まつを徳川家への人質として差し出しました』とする（本文で確認）。年数は資料で『15年間』『約15年』と幅があり、1600〜1614年は足掛け15年。台本は『15』と数え、言い切りの年数は1600年と1614年だけにした",
+  "金沢へ帰った年：奈良文化財研究所 全国遺跡報告総覧の研究報告（利長の病についての論考）に『慶長５年（1600）上方から人質として江戸に赴き、同19年金沢に帰る』とある。出どころ：https://sitereports.nabunken.go.jp/en/article/122849/pdf_page （2026-12-14 は 429 で本文を開けず、検索の抜粋で確認）。帰った月日と、利長の死の前か後かは確かめられなかったので、台本は『同じ年』とだけ言い、順番や理由は言わない（n12）",
+  "まつは夫の利家の死（1599年）の後に出家して芳春院と号した尼で、總持寺の肖像は仏の衣を着て数珠を持つ姿。出どころ：Wikimedia Commons『File:Portrait of Hoshun-in.png』（江戸時代の絹本著色・101.0×50.3cm・總持寺蔵・パブリックドメイン・1237×2412px）https://commons.wikimedia.org/wiki/File:Portrait_of_Hoshun-in.png の説明文（本文で確認。幅と許可は Commons の API で確かめた）。Commons の構造化データには別の人の名が付いていて食い違うので、台本では『絵に残る』などと像の名を言い切らず、尼になったことだけを言う（n03）。画像そのものは落とす許可が出ず、目で見ていない",
+  "人質の頭の上に国へ帰れるまでの年数が見えること、ほかの人質の数字と数年で帰る場面、侍女の場面、帰る日に江戸の人が道に並んで見送る場面は作り話"
+ ],
+ "cuts": [
+  {
+   "id": "n01",
+   "hook": "帰れる\n年数",
+   "narration": "人質に帰れる年数が見えたら、利家の妻まつだけ15年。",
+   "tts_text": "ひとじちに、かえれる、ねんすうが、みえたら、としいえの、つま、まつだけ、じゅうごねん。",
+   "highlight": [
+    "まつだけ15年"
+   ],
+   "image_en": "In front of the great gate of a samurai mansion on a wide Edo street at dusk, several hostage women and young boys in plain kimono stand in a row, each with a small pale glowing blank tablet of light floating above the head, about the size of a palm; in the middle stands Matsu, and above her head floats a large bright gold glowing blank tablet of light twice their size; townspeople turn to stare. The heads and lights in the middle of the frame with wide empty space above, nothing written anywhere.",
+   "shots": [
+    "n01",
+    "n01@face"
+   ],
+   "chars": [
+    "matsu"
+   ],
+   "anim": "kling",
+   "image": "In front of the great gate of a samurai mansion on a wide Edo street at dusk, several hostage women and young boys in plain kimono stand in a row, each with a small pale glowing blank tablet of light floating above the head, about the size of a palm; in the middle stands Matsu, and above her head floats a large bright gold glowing blank tablet of light twice their size; townspeople turn to stare. The heads and lights in the middle of the frame with wide empty space above, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n02",
+   "narration": "1600年、前田利長は母のまつを人質として江戸へ出す。",
+   "tts_text": "せんろっぴゃくねん、まえだとしながは、ははの、まつを、ひとじちとして、えどへ、だす。",
+   "highlight": [
+    "人質"
+   ],
+   "image_en": "At the gate of Kanazawa Castle in autumn, Maeda Toshinaga, a Japanese daimyo in his late thirties with a long narrow face, thin moustache, chonmage topknot, dark green kimono and black hakama, bows his head deeply and silently as Matsu climbs into a plain black palanquin carried by bearers, a line of retainers waiting on the road; her face and his bowed head in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n02",
+    "n02@close"
+   ],
+   "chars": [
+    "matsu"
+   ],
+   "image": "At the gate of Kanazawa Castle in autumn, Maeda Toshinaga, a Japanese daimyo in his late thirties with a long narrow face, thin moustache, chonmage topknot, dark green kimono and black hakama, bows his head deeply and silently as Matsu climbs into a plain black palanquin carried by bearers, a line of retainers waiting on the road; her face and his bowed head in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n03",
+   "narration": "夫の利家を亡くし、尼になったばかりのまつ。",
+   "tts_text": "おっとの、としいえを、なくし、あまに、なったばかりの、まつ。",
+   "highlight": [
+    "尼"
+   ],
+   "real": "https://commons.wikimedia.org/wiki/File:Portrait_of_Hoshun-in.png",
+   "image_en": "An old Edo-period hanging-scroll portrait on silk of a Buddhist nun seated on a raised tatami mat between curtains, wearing dark Buddhist robes and holding a rosary, with black and white mountains painted behind her; the portrait in the middle of the frame.",
+   "shots": [
+    "n03",
+    "n03@close"
+   ],
+   "chars": [],
+   "real_src": {
+    "題": "File:Portrait of Hoshun-in.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Portrait_of_Hoshun-in.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Portrait_of_Hoshun-in.png",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Portrait_of_Hoshun-in.png",
+    "源": "wikimedia_commons",
+    "判定": "gemini",
+    "判定理由": "出家したまつ（芳春院）の肖像画であり、語りの内容に合致しているため。"
+   }
+  },
+  {
+   "id": "n04",
+   "narration": "家康と争わないための、母の人質だった。",
+   "tts_text": "いえやすと、あらそわないための、ははの、ひとじちだった。",
+   "highlight": [
+    "家康と争わない"
+   ],
+   "image_en": "Inside a dim room of Kanazawa Castle by lantern light, Maeda Toshinaga, a Japanese daimyo in his late thirties with a long narrow face, thin moustache, chonmage topknot, dark green kimono and black hakama, sits alone with clenched fists on his knees and his eyes shut tight, biting his lip; his face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n04",
+    "n04@face"
+   ],
+   "chars": [],
+   "image": "Inside a dim room of Kanazawa Castle by lantern light, Maeda Toshinaga, a Japanese daimyo in his late thirties with a long narrow face, thin moustache, chonmage topknot, dark green kimono and black hakama, sits alone with clenched fists on his knees and his eyes shut tight, biting his lip; his face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n05",
+   "narration": "江戸のほかの人質の頭には、小さな数字が浮かぶ。",
+   "highlight": [
+    "小さな数字"
+   ],
+   "image_en": "The same wide Edo street in front of the great gate of a samurai mansion, seen from the same low angle, on a bright morning: hostage women and young boys in plain kimono walk in and out of the gate, each with a small pale glowing blank tablet of light floating above the head, about the size of a palm; the lights in the middle of the frame with wide space above, nothing written anywhere.",
+   "shots": [
+    "n05",
+    "n05@right"
+   ],
+   "chars": [],
+   "image": "The same wide Edo street in front of the great gate of a samurai mansion, seen from the same low angle, on a bright morning: hostage women and young boys in plain kimono walk in and out of the gate, each with a small pale glowing blank tablet of light floating above the head, about the size of a palm; the lights in the middle of the frame with wide space above, nothing written anywhere."
+  },
+  {
+   "id": "n06",
+   "narration": "みな、数年で国へ帰っていく。",
+   "tts_text": "みな、すうねんで、くにへ、かえっていく。",
+   "highlight": [
+    "数年で"
+   ],
+   "image_en": "On an Edo highway out of town, a young hostage boy in a plain kimono and straw hat waves happily from a palanquin heading home toward distant mountains, the small pale light above his head fading out; retainers walk beside him smiling; his face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n06",
+    "n06@close"
+   ],
+   "chars": [],
+   "image": "On an Edo highway out of town, a young hostage boy in a plain kimono and straw hat waves happily from a palanquin heading home toward distant mountains, the small pale light above his head fading out; retainers walk beside him smiling; his face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n07",
+   "narration": "まつの頭の上だけ、15。",
+   "tts_text": "まつの、あたまのうえだけ、じゅうご。",
+   "highlight": [
+    "15"
+   ],
+   "image_en": "The same wide Edo street in front of the great gate of a samurai mansion, seen from the same low angle: Matsu stands still in the middle of the street, and above her head floats a large bright gold glowing blank tablet of light, twice the size of the small pale lights above the other hostages around her; passing townspeople stop and look up with wide eyes. Her head and the gold light in the middle of the frame with wide space above, nothing written anywhere.",
+   "shots": [
+    "n07",
+    "n07@face"
+   ],
+   "chars": [
+    "matsu"
+   ],
+   "image": "The same wide Edo street in front of the great gate of a samurai mansion, seen from the same low angle: Matsu stands still in the middle of the street, and above her head floats a large bright gold glowing blank tablet of light, twice the size of the small pale lights above the other hostages around her; passing townspeople stop and look up with wide eyes. Her head and the gold light in the middle of the frame with wide space above, nothing written anywhere."
+  },
+  {
+   "id": "n08",
+   "narration": "自分の頭の上は、まつには見えない。",
+   "tts_text": "じぶんの、あたまのうえは、まつには、みえない。",
+   "highlight": [
+    "見えない"
+   ],
+   "image_en": "Inside a quiet room of an Edo mansion, Matsu sits by a paper window and calmly looks out at the sky, unaware of the large gold glowing blank tablet of light floating above her own head; her calm face and the light in the middle of the frame with wide space above, nothing written anywhere.",
+   "shots": [
+    "n08",
+    "n08@face"
+   ],
+   "chars": [
+    "matsu"
+   ],
+   "image": "Inside a quiet room of an Edo mansion, Matsu sits by a paper window and calmly looks out at the sky, unaware of the large gold glowing blank tablet of light floating above her own head; her calm face and the light in the middle of the frame with wide space above, nothing written anywhere."
+  },
+  {
+   "id": "n09",
+   "narration": "侍女は数字を言えず、目をそらした。",
+   "tts_text": "じじょは、すうじを、いえず、めを、そらした。",
+   "highlight": [
+    "目をそらした"
+   ],
+   "image_en": "In the same quiet room of an Edo mansion, a young lady-in-waiting in a plain pale blue kimono kneels behind Matsu holding a tray of tea, glances up at the large gold glowing blank tablet of light above Matsu's head, then turns her tearful face away and bites her lip; the maid's face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n09",
+    "n09@close"
+   ],
+   "chars": [
+    "matsu"
+   ],
+   "image": "In the same quiet room of an Edo mansion, a young lady-in-waiting in a plain pale blue kimono kneels behind Matsu holding a tray of tea, glances up at the large gold glowing blank tablet of light above Matsu's head, then turns her tearful face away and bites her lip; the maid's face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n10",
+   "narration": "数字は、年が明けるたびに1つずつ減る。",
+   "tts_text": "すうじは、としが、あけるたびに、ひとつずつ、へる。",
+   "highlight": [
+    "1つずつ"
+   ],
+   "image_en": "On New Year's morning in the garden of an Edo mansion, plum blossoms in snow, Matsu, a little older, stands with a rosary in her hands and quietly looks toward the north, while the gold glowing blank tablet of light above her head is a little smaller than before; her face and the light in the middle of the frame with wide space above, nothing written anywhere.",
+   "shots": [
+    "n10",
+    "n10@face"
+   ],
+   "chars": [
+    "matsu"
+   ],
+   "image": "On New Year's morning in the garden of an Edo mansion, plum blossoms in snow, Matsu, a little older, stands with a rosary in her hands and quietly looks toward the north, while the gold glowing blank tablet of light above her head is a little smaller than before; her face and the light in the middle of the frame with wide space above, nothing written anywhere."
+  },
+  {
+   "id": "n11",
+   "narration": "1614年、息子の利長が亡くなる。",
+   "tts_text": "せんろっぴゃくじゅうよねん、むすこの、としながが、なくなる。",
+   "highlight": [
+    "利長が亡くなる"
+   ],
+   "image_en": "In a dark room of an Edo mansion at night lit by a single lantern, Matsu, now in her late sixties, kneels with her rosary pressed to her forehead and her eyes shut in grief, a folded blank letter lying before her; above her head only a tiny dim gold glowing blank tablet of light remains; her face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n11",
+    "n11@face"
+   ],
+   "chars": [
+    "matsu"
+   ],
+   "image": "In a dark room of an Edo mansion at night lit by a single lantern, Matsu, now in her late sixties, kneels with her rosary pressed to her forehead and her eyes shut in grief, a folded blank letter lying before her; above her head only a tiny dim gold glowing blank tablet of light remains; her face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n12",
+   "narration": "同じ年、まつの頭の数字が、ついに0になる。",
+   "tts_text": "おなじとし、まつの、あたまの、すうじが、ついに、ゼロになる。",
+   "highlight": [
+    "0"
+   ],
+   "image_en": "The same wide Edo street in front of the great gate of a samurai mansion, seen from the same low angle, at dawn: Matsu in travel clothes over her nun's robe steps out of the open gate, and the last faint gold spark above her head fades away into the morning light; a few townspeople by the gate notice and look up; her face and the fading spark in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n12",
+    "n12@face"
+   ],
+   "chars": [
+    "matsu"
+   ],
+   "image": "The same wide Edo street in front of the great gate of a samurai mansion, seen from the same low angle, at dawn: Matsu in travel clothes over her nun's robe steps out of the open gate, and the last faint gold spark above her head fades away into the morning light; a few townspeople by the gate notice and look up; her face and the fading spark in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n13",
+   "narration": "15年数字を見てきた江戸の人が、道に並んで見送った。",
+   "tts_text": "じゅうごねん、すうじを、みてきた、えどのひとが、みちに、ならんで、みおくった。",
+   "highlight": [
+    "道に並んで見送った"
+   ],
+   "image_en": "The same wide Edo street in front of the great gate of a samurai mansion, seen from the same low angle, on a bright morning: both sides of the street are lined with crowds of townspeople, merchants and children bowing their heads and waving as Matsu walks slowly toward the road home with a gentle smile and tears in her eyes, no light at all above her head now; her face and the lines of people in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n13",
+    "n13@close",
+    "n13@face"
+   ],
+   "chars": [
+    "matsu"
+   ],
+   "anim": "kling",
+   "peak": true,
+   "image": "The same wide Edo street in front of the great gate of a samurai mansion, seen from the same low angle, on a bright morning: both sides of the street are lined with crowds of townspeople, merchants and children bowing their heads and waving as Matsu walks slowly toward the road home with a gentle smile and tears in her eyes, no light at all above her head now; her face and the lines of people in the middle of the frame, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n14",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えて。",
+   "image_en": "Matsu in travel clothes over her nun's robe walks along a country road between autumn rice fields toward distant mountains under a soft sunset sky, seen from behind, no light above her head; nothing written anywhere.",
+   "shots": [
+    "n14"
+   ],
+   "chars": [
+    "matsu"
+   ],
+   "image": "Matsu in travel clothes over her nun's robe walks along a country road between autumn rice fields toward distant mountains under a soft sunset sky, seen from behind, no light above her head; nothing written anywhere."
+  }
+ ],
+ "bgm": null,
+ "characters_dir": "../../characters",
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "tempo": 1.35,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}
