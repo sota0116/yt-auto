@@ -21,7 +21,7 @@ on:
         description: "auto か 本数"
         default: "auto"
       ch:
-        description: "all か チャンネル（job・nihongi・okinu）。手で1つだけ回す時"
+        description: "all か チャンネル（job・nihongi）。手で1つだけ回す時（okinu は v2.0 再設計のため一時停止中）"
         default: "all"
 
 permissions:
@@ -31,12 +31,12 @@ permissions:
 
 jobs:
   make:
-    if: inputs.ch != 'psy' && inputs.ch != 'urashiten' && inputs.ch != 'spi' && inputs.ch != 'shimei'
+    if: inputs.ch != 'psy' && inputs.ch != 'urashiten' && inputs.ch != 'spi' && inputs.ch != 'shimei' && inputs.ch != 'okinu'
     strategy:
       fail-fast: false
       matrix:
-        # 2026-12-13 job を再開。spi・shimei・urashiten は制作対象外。
-        ch: ${{ fromJSON((inputs.ch && inputs.ch != 'all') && format('["{0}"]', inputs.ch) || '["job", "nihongi", "okinu"]') }}
+        # 2026-12-14 okinu を v2.0 再設計のため一時停止。spi・shimei・urashiten も制作対象外。
+        ch: ${{ fromJSON((inputs.ch && inputs.ch != 'all') && format('["{0}"]', inputs.ch) || '["job", "nihongi"]') }}
     concurrency:
       group: daily-${{ matrix.ch }}
       cancel-in-progress: false
