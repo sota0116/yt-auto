@@ -2090,6 +2090,15 @@
    "直す所": [],
    "取った日": "2026-12-12",
    "再生（公開ページ）": 17
+  },
+  "d7": {
+   "views": 18,
+   "averageViewPercentage": 57.72999999999999,
+   "averageViewDuration": 20,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-16",
+   "再生（公開ページ）": 21
   }
  },
  "S171_引き出しで使い続けるとお": {
@@ -2138,6 +2147,15 @@
    "直す所": [],
    "取った日": "2026-12-12",
    "再生（公開ページ）": 16
+  },
+  "d7": {
+   "views": 4,
+   "averageViewPercentage": 71.77,
+   "averageViewDuration": 33,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-16",
+   "再生（公開ページ）": 17
   }
  },
  "S173_本棚に並べたままにすると": {
@@ -2264,7 +2282,18 @@
  },
  "S175_床の間に置いたままにする": {
   "type": null,
-  "video_id": "wzW2LTy7fLo"
+  "video_id": "wzW2LTy7fLo",
+  "h72": {
+   "views": 176,
+   "averageViewPercentage": 90.09,
+   "averageViewDuration": 36,
+   "subscribersGained": 0,
+   "直す所": [
+    "最後の2割で多く離脱 → 締めを短くする（振り返りを1文に）"
+   ],
+   "取った日": "2026-12-16",
+   "再生（公開ページ）": 412
+  }
  },
  "S176_洗い物を流しにためたまま": {
   "type": null,
@@ -2281,5 +2310,9 @@
  "S178_人と比べるとお金が逃げる": {
   "type": null,
   "video_id": "va-VXxGh1EY"
+ },
+ "112_お金が残る人が避ける場所": {
+  "type": null,
+  "video_id": "0_mdLIqtkuU"
  }
 }
