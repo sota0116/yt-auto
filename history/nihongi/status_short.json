@@ -4,13 +4,17 @@
   "pick",
   "write",
   "gate_script",
-  "voice"
+  "voice",
+  "images",
+  "motion",
+  "gate_images",
+  "build"
  ],
  "started": "2026-12-14T16:06:52+09:00",
- "tries": 0,
+ "tries": 1,
  "code": "0eec95202859",
- "stage": "images",
- "updated": "2026-12-14T16:11:58+09:00",
+ "stage": "gate_video",
+ "updated": "2026-12-17T00:25:36+09:00",
  "busy": {
   "images": 15
  }
