@@ -2202,6 +2202,15 @@
    "直す所": [],
    "取った日": "2026-12-13",
    "再生（公開ページ）": 1025
+  },
+  "d7": {
+   "views": 1026,
+   "averageViewPercentage": 161.73,
+   "averageViewDuration": 92,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-16",
+   "再生（公開ページ）": 1026
   }
  },
  "S175_r037": {
@@ -2413,7 +2422,18 @@
  },
  "S172_r004": {
   "type": null,
-  "video_id": "CtvtYq7mYao"
+  "video_id": "CtvtYq7mYao",
+  "h72": {
+   "views": 998,
+   "averageViewPercentage": 87.51,
+   "averageViewDuration": 51,
+   "subscribersGained": 1,
+   "直す所": [
+    "12%あたりで急に落ちる（10%）→ その章を後ろに回し、クイズか山場を手前に置く"
+   ],
+   "取った日": "2026-12-16",
+   "再生（公開ページ）": 1026
+  }
  },
  "S174_r020": {
   "type": null,

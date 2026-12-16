@@ -2134,6 +2134,15 @@
    "直す所": [],
    "取った日": "2026-12-13",
    "再生（公開ページ）": 5
+  },
+  "d7": {
+   "views": 5,
+   "averageViewPercentage": 121.75,
+   "averageViewDuration": 51,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-16",
+   "再生（公開ページ）": 7
   }
  },
  "S172_文房具入れに取っておくと": {
@@ -2323,11 +2332,31 @@
  },
  "S177_顔を出すとお金が逃げる集": {
   "type": null,
-  "video_id": "FiVWH1Msk5s"
+  "video_id": "FiVWH1Msk5s",
+  "h72": {
+   "views": 772,
+   "averageViewPercentage": 89.3,
+   "averageViewDuration": 38,
+   "subscribersGained": 1,
+   "直す所": [],
+   "取った日": "2026-12-16",
+   "再生（公開ページ）": 872
+  }
  },
  "111_年末年始の迎え方": {
   "type": null,
-  "video_id": "9ssDg5l5gyg"
+  "video_id": "9ssDg5l5gyg",
+  "h72": {
+   "views": 165,
+   "averageViewPercentage": 35.53,
+   "averageViewDuration": 355,
+   "subscribersGained": 0,
+   "直す所": [
+    "最初の30秒で30%以上が離脱 → つかみの型を変える（ネタ帳の次の3本で別の型のつかみ）"
+   ],
+   "取った日": "2026-12-16",
+   "再生（公開ページ）": 5135
+  }
  },
  "S178_人と比べるとお金が逃げる": {
   "type": null,
