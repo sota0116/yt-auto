@@ -1885,5 +1885,41 @@
   "源": "wikimedia_commons",
   "判定": "gemini",
   "判定理由": "出家したまつ（芳春院）の肖像画であり、語りの内容に合致しているため。"
+ },
+ {
+  "日": "2026-12-17",
+  "回": "L118_long_s139",
+  "カット": "B04",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hokusai09_waterwheel.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hokusai09_waterwheel.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hokusai09_waterwheel.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hokusai09_waterwheel.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-17",
+  "回": "L118_long_s139",
+  "カット": "C06",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Circa_1880_Transplanting_Rice_%28hand-colored_albumen_print%2C_Japan%29.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Circa_1880_Transplanting_Rice_%28hand-colored_albumen_print%2C_Japan%29.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Circa_1880_Transplanting_Rice_%28hand-colored_albumen_print%2C_Japan%29.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Circa_1880_Transplanting_Rice_%28hand-colored_albumen_print%2C_Japan%29.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-17",
+  "回": "L118_long_s139",
+  "カット": "G11",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Raimund_von_Stillfried_%28attr%29_Equipment_of_Japanese_firefighters_1870s.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Raimund_von_Stillfried_%28attr%29_Equipment_of_Japanese_firefighters_1870s.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Raimund_von_Stillfried_%28attr%29_Equipment_of_Japanese_firefighters_1870s.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Raimund_von_Stillfried_%28attr%29_Equipment_of_Japanese_firefighters_1870s.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]

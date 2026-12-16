@@ -1,5 +1,5 @@
 {
- "work": "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/L117_w008",
+ "work": "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/L118_long_s139",
  "done": [
   "pick",
   "write",
@@ -8,14 +8,18 @@
   "images",
   "motion",
   "gate_images",
-  "build"
+  "build",
+  "gate_video",
+  "thumb",
+  "upload"
  ],
- "started": "2026-12-10T20:18:03+09:00",
+ "started": "2026-12-17T04:08:58+09:00",
  "tries": 0,
  "code": "0eec95202859",
- "stage": "build",
- "updated": "2026-12-17T03:53:28+09:00",
- "busy": {
-  "images": 39
- }
+ "stage": "upload",
+ "updated": "2026-12-17T08:26:43+09:00",
+ "video_swapped": {
+  "A01": "A02"
+ },
+ "video_redo": 2
 }
