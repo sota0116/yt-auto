@@ -1,0 +1,1231 @@
+{
+ "format": "long",
+ "type": "C",
+ "frame": "C-1",
+ "hook_type": "場面",
+ "sub_copy": 2,
+ "line_copy": 2,
+ "pub_date": "",
+ "target": "資格を取って公認会計士・税理士を目指そうか迷っている、または今の仕事の時給が割に合うか気になっている20〜40代の会社員",
+ "fun_core": "謎：公認会計士・税理士は、働く時間が平均より週に約4時間短いのに、年収は約265万円高い。3月には夜まで灯りが残るのに、なぜ短く働いて高く稼げるのか｜自分ごと：あなたの1時間の値段は、公認会計士・税理士の約4,300円より上か（年収を1年に働いた時間で割って確かめる）｜判定：法律が資格のある人にしか任せない仕事を持つので、1時間の値段が高い。科目をそろえるまでの年月を払える人には、時間あたりで割に合う",
+ "key_numbers": [
+  "約265万円高い",
+  "週に約4時間短い",
+  "約4,300円"
+ ],
+ "promise": "公認会計士・税理士が短い時間で高く稼げるわけが分かり、年収を働いた時間で割る式で、自分の1時間の値段がそれより上か下かを確かめられるようになる",
+ "cast": "40代前半の女性の公認会計士・税理士。細身、肩までの黒髪を後ろで1つに結び、細い黒縁の眼鏡、紺のパンツスーツに白いブラウス。",
+ "characters": {
+  "hero": {
+   "name": "平均的な公認会計士・税理士さん（40代前半）",
+   "desc_en": "A Japanese woman in her early forties who works as a certified public accountant and tax accountant: slim, shoulder-length black hair tied back in a low ponytail, thin black-rimmed glasses, wears a navy trouser suit with a white blouse."
+  },
+  "rookie": {
+   "name": "新人スタッフ（20代前半）",
+   "desc_en": "A Japanese man in his early twenties, a new staff member at an accounting office: slim, short neat black hair, earnest face, wears a light grey suit that is slightly too big, a white shirt and no tie."
+  },
+  "senpai": {
+   "name": "先輩の会計士（50代後半）",
+   "desc_en": "A Japanese man in his late fifties, a senior accountant: sturdy build, short grey hair combed back, gold-rimmed reading glasses, wears a dark brown three-piece suit with a pale blue shirt."
+  }
+ },
+ "style": "はっきりした主線のアニメ調、メリハリのある色（紺の地に黄と赤のさし色）、ドラマのような強い光と影、職場や現場の生活感、人物の表情は大きくはっきり",
+ "avoid": "読める文字、実在の企業のロゴと制服、有名なキャラクターに似た顔、血やけが、裸",
+ "title": "【士業の謎】公認会計士・税理士は、なぜ平均より短く働いて年収が約265万円高いのか",
+ "titles": [
+  "【士業の謎】公認会計士・税理士は、なぜ平均より短く働いて年収が約265万円高いのか",
+  "公認会計士・税理士の1日を追った結果、年収約811万円なのに働く時間は平均より短かった",
+  "あなたの1時間は公認会計士・税理士より高い？ 資格が無いとタダでもできない仕事と比べたら"
+ ],
+ "thumb_kind": "裏側",
+ "thumb_top": "税の申告書づくり",
+ "thumb_text": "無資格はタダでも禁止",
+ "thumb_lines": [
+  "無資格は",
+  "タダでも禁止"
+ ],
+ "thumb_band": "短く働いて稼げる士業、その裏の決まり",
+ "thumb_bg": "C0307",
+ "tags": [
+  "公認会計士",
+  "税理士",
+  "公認会計士 年収",
+  "税理士 年収",
+  "士業",
+  "資格",
+  "時給",
+  "年収"
+ ],
+ "competitor_note": "競合メモ7の2（w1J0uviRuHU の『ある仕事の1日を朝から時刻で追う』13章の並び：はじめに→朝の支度→移動中の経歴（電車でそろえる5科目）→現場に着く・あいさつ回り（顧問先の領収書）→身近な人の目線（新人の机）→段取りの打ち合わせ（監査）→本番前の見回り（倉庫）→本番と資格（判）→仲間の夕方（3月の灯り）→身近な人の目線②（先輩の年収の山）→締めの問い。はじめに＋本編10章＋答え＋まとめの13にした）と、7の3（1案目のタイトルを頭の【】＋『〇〇は、なぜ△△なのか』の一息の問い）、4の欲求『隠れた答えを知りたい』（w1J0uviRuHU）をサムネの裏側の字に取り入れた。手順書 C-1 の『山場は1日でいちばん長い仕事の場面』と違い、山場は答えの章の1時間の値段にした",
+ "learn_note": "試す_12-16：前置きの次の章（朝7時半 出かける前の帳簿）の10カットに印を付けた。『それ以外』は C0102（帳簿を開く情景）と C0109（電卓をしまう情景）の2つで、続く所は0。最初の下書きでは章の頭 C0101 が謎につながらない聞き手の問い『朝から、どんな1日なんですか？』だったので、前置きの聞き手の謎のセリフと1つにまとめ、『短く働いて稼ぎが上なんて、ありえる？』（謎につながる問い）に書き換えた。新しい数字は足していない",
+ "desc": "公認会計士・税理士を含む、主な職業の年収と労働時間の一覧表を、LINEで無料で受け取れます。\n{LINE_URL}\n\n出典\n・厚生労働省「令和7年賃金構造基本統計調査」一般労働者 職種 第1表 職種（小分類）別きまって支給する現金給与額、所定内給与額及び年間賞与その他特別給与額（産業計） https://www.e-stat.go.jp/stat-search/files?layout=datalist&toukei=00450091&tstat=000001011429&cycle=0&tclass1=000001229845&tclass2=000001229849&tclass3=000001229855\n・厚生労働省「令和7年賃金構造基本統計調査」一般労働者 職種 第5表 職種（小分類）、年齢階級別きまって支給する現金給与額、所定内給与額及び年間賞与その他特別給与額（産業計）（同上）\n・厚生労働省「令和7年賃金構造基本統計調査」一般労働者 産業大分類 第1表（全産業の平均） https://www.e-stat.go.jp/stat-search/files?layout=datalist&toukei=00450091&tstat=000001011429&cycle=0&tclass1=000001229845&tclass2=000001229849&tclass3=000001229868\n・国税庁 タックスアンサー No.9204「にせ税理士にご注意」 https://www.nta.go.jp/taxes/shiraberu/taxanswer/osirase/9204.htm\n・国税庁「税理士試験の概要」 https://www.nta.go.jp/taxes/zeirishi/zeirishishiken/gaiyo/gaiyou.htm\n・公認会計士法 第2条・第47条の2（e-Gov法令検索） https://laws.e-gov.go.jp/law/323AC0000000103\n・税理士法 第3条（e-Gov法令検索） https://laws.e-gov.go.jp/law/326AC0000000237\n・国税庁 タックスアンサー No.2020「確定申告」 https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2020.htm\n厚生労働省「令和7年賃金構造基本統計調査」を加工して作成\nこのサービスは、政府統計総合窓口(e-Stat)のAPI機能を使用していますが、サービスの内容は国によって保証されたものではありません。\n\n人の手では数えきれない統計をプログラムで計算し、AIで映像と声にしています。数字は全部、出典と照らしています。\n\nチャプター\n{CHAPTERS}\n\n音声：VOICEVOX:雀松朱司、VOICEVOX:冥鳴ひまり",
+ "cuts": [
+  {
+   "id": "C0001",
+   "speaker": "narrator",
+   "narration": "公認会計士・税理士が、短く働いて高く稼げるわけが分かります。あなたの1時間がそれより上かも、確かめられます。",
+   "image": "寄り：主役が、電卓を片手に眼鏡を押し上げ、自信ありげに口の端を上げている。背景は暗い事務所。",
+   "chars": [
+    "hero"
+   ],
+   "label": "あなたの1時間は上か"
+  },
+  {
+   "id": "C0002",
+   "speaker": "narrator",
+   "narration": "3月の夜。事務所の机に、税の申告書の束が積み上がり、灯りが遅くまで消えません。",
+   "image": "見下ろし：夜の事務所で、主役の机にだけ灯りがつき、書類の束が山のように積まれている。紙の字は読めない。",
+   "chars": [
+    "hero"
+   ],
+   "tease": true,
+   "wow": true,
+   "label": "3月の夜の机",
+   "tts_text": "3月の夜。事務所の机に、税の申告書の束がつみあがり、あかりが遅くまで消えません。"
+  },
+  {
+   "id": "C0003",
+   "speaker": "listener",
+   "narration": "その時期って、毎晩終電コースでしょ。",
+   "image": "寄り：麻衣が、腕を組んで得意げに言い切る顔。背景は夜の駅のホーム。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0004",
+   "speaker": "narrator",
+   "narration": "ところが1年を通した記録では、働く時間は働く人の平均より週に約4時間短いんです。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "月の労働時間"
+    ],
+    "highlight": "月の労働時間"
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "週に約4時間短い"
+  },
+  {
+   "id": "C0005",
+   "speaker": "listener",
+   "narration": "毎晩終電のはずなのに、短いって何？",
+   "image": "寄り：麻衣が、夜の駅のホームで終電の時刻表の前に立ち、目を見開いて振り返っている。時刻表の字は見えない向き。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0009",
+   "speaker": "narrator",
+   "narration": "3月の夜の時間は、1年のどこで帳尻が合うのか。答えは、年齢ごとの給料の線と、法律の条文に残っています。統計の平均から作った、平均的な公認会計士・税理士さんの1日を、朝から追います。",
+   "image": "引き：朝の駅前を、主役がかばんを提げて事務所のビルへ歩いていく。周りに出勤する人たち。",
+   "chars": [
+    "hero"
+   ],
+   "label": "統計の平均から作った、平均的な公認会計士・税理士さん"
+  },
+  {
+   "id": "C0101",
+   "chapter": "朝7時半 出かける前の帳簿",
+   "speaker": "listener",
+   "narration": "短く働いて稼ぎが上なんて、ありえる？",
+   "image": "寄り：麻衣が、目を細めて首をかしげ、腑に落ちない顔をしている。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0102",
+   "speaker": "narrator",
+   "narration": "朝7時半。家を出る前に彼女が開くのは、その日に会う会社の帳簿です。",
+   "image": "引き：朝の台所のテーブルで、主役がコーヒーを横に置き、ノートパソコンの画面を見つめている。画面の字は見えない向き。",
+   "chars": [
+    "hero"
+   ],
+   "label": "朝ごはんより先に帳簿"
+  },
+  {
+   "id": "C0103",
+   "speaker": "listener",
+   "narration": "朝ごはんより先に、他人の会社のお金？",
+   "image": "寄り：麻衣が、トーストをくわえたまま目を丸くしている。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0104",
+   "speaker": "narrator",
+   "narration": "この仕事の年収は、働く人の平均と比べて、いくら高いと思いますか。",
+   "chart": {
+    "kind": "quiz",
+    "question": "平均との年収の差は？",
+    "choices": [
+     "少し上",
+     "ずっと上"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C0105",
+   "speaker": "listener",
+   "narration": "少し上、くらいじゃないですか。",
+   "same_as": "C0103",
+   "tts_text": "すこしうえ、くらいじゃないですか。"
+  },
+  {
+   "id": "C0106",
+   "speaker": "narrator",
+   "narration": "約265万円高いんです。月にすると、約22万円の差です。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "年収"
+    ],
+    "highlight": "年収"
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "平均より約265万円高い"
+  },
+  {
+   "id": "C0107",
+   "speaker": "narrator",
+   "narration": "毎月、家賃をもうひと部屋ぶん払えるくらいの差です。",
+   "image": "見下ろし：主役が、テーブルの上で給与明細の封筒をそっと開く手元。紙の字は見えない向き。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true,
+   "label": "家賃ひと部屋ぶん"
+  },
+  {
+   "id": "C0108",
+   "speaker": "listener",
+   "narration": "それで短く働けるなんて、話がうますぎる。",
+   "image": "寄り：麻衣が、口をとがらせて疑うように目を細めている。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0109",
+   "speaker": "narrator",
+   "narration": "かばんに入れるのは、ノートパソコンと電卓。パソコンがあっても、電卓だけは手放しません。",
+   "image": "寄り：主役が、使い込んだ大きな電卓をかばんにしまう手元。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0110",
+   "speaker": "narrator",
+   "narration": "ただ、この電卓を仕事で叩けるようになるまでに、長い試験の道がありました。",
+   "image": "引き：朝の住宅街の坂道を、主役が駅へ向かって歩いていく後ろ姿。",
+   "chars": [
+    "hero"
+   ],
+   "tts_text": "ただ、この電卓を仕事でたたけるようになるまでに、長い試験の道がありました。"
+  },
+  {
+   "id": "C0201",
+   "chapter": "朝8時 電車でそろえる5科目",
+   "speaker": "narrator",
+   "narration": "朝8時の電車。つり革につかまる人の中に、厚い参考書を開く新人がいます。",
+   "image": "目線：混んだ朝の電車の中。つり革につかまりながら、新人が参考書を開いて読んでいる。本の字は見えない向き。",
+   "chars": [
+    "rookie"
+   ]
+  },
+  {
+   "id": "C0202",
+   "speaker": "listener",
+   "narration": "通勤中まで、何の試験の勉強？",
+   "image": "寄り：麻衣が、電車の中で新人をのぞき込み、あきれ半分に笑う顔。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0203",
+   "speaker": "narrator",
+   "narration": "税理士の試験は、1科目ずつ受けてよい決まりです。合わせて5科目そろうと、合格になります。",
+   "image": "寄り：新人が、参考書のページに付箋を貼りながら、真剣な目で読み込んでいる。",
+   "chars": [
+    "rookie"
+   ],
+   "wow": true,
+   "label": "1科目ずつでいい"
+  },
+  {
+   "id": "C0204",
+   "speaker": "listener",
+   "narration": "ひとつずつなら、働きながらでもいけそう。",
+   "image": "寄り：麻衣が、指を折って数えながら、ちょっと乗り気な顔をする。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0205",
+   "speaker": "narrator",
+   "narration": "そうです。働きながら、何年もかけて、科目をひとつずつ集める人がいます。",
+   "image": "見下ろし：夜の机の上に、表紙の色が違う参考書が何冊も積まれ、新人が突っ伏して眠っている。本の字は見えない向き。",
+   "chars": [
+    "rookie"
+   ]
+  },
+  {
+   "id": "C0206",
+   "speaker": "narrator",
+   "narration": "そして、今の勤め先にいる年数は、働く人の平均より短めです。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "勤続年数"
+    ],
+    "highlight": "勤続年数"
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "勤め先の年数は短め"
+  },
+  {
+   "id": "C0207",
+   "speaker": "listener",
+   "narration": "資格がそろったら、すぐ移っちゃうとか？",
+   "same_as": "C0204"
+  },
+  {
+   "id": "C0208",
+   "speaker": "narrator",
+   "narration": "その手がかりは、そろえた資格が現場で何を許すかにあります。",
+   "image": "引き：朝の駅の改札を、新人と主役が前後して出ていく。",
+   "chars": [
+    "rookie",
+    "hero"
+   ]
+  },
+  {
+   "id": "C0301",
+   "chapter": "朝9時半 紙袋いっぱいの領収書",
+   "speaker": "narrator",
+   "narration": "朝9時半。最初に向かうのは、顧問をしている小さな会社です。",
+   "real": "small office building Japanese residential street",
+   "real_src": {
+    "題": "James G. Blaine Mansion, Dupont Circle, Washington, D.C., United States",
+    "url": "https://live.staticflickr.com/65535/52711651450_3d10476e62_b.jpg",
+    "説明ページ": "https://www.flickr.com/photos/32132568@N06/52711651450",
+    "検索語": "small office building Japanese residential street",
+    "源": "openverse",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C0302",
+   "speaker": "listener",
+   "narration": "顧問って、何をしに行くんですか？",
+   "image": "寄り：麻衣が、手帳を開いてメモの構えをしている。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0303",
+   "speaker": "narrator",
+   "narration": "社長が笑って差し出すのは、領収書でふくらんだ紙袋です。",
+   "image": "寄り：茂が、領収書でぱんぱんの紙袋を、照れ笑いで主役に差し出している。",
+   "chars": [
+    "shigeru",
+    "hero"
+   ],
+   "wow": true,
+   "label": "紙袋いっぱいの領収書"
+  },
+  {
+   "id": "C0304",
+   "speaker": "listener",
+   "narration": "それ、うちの経費精算の締め日と同じ光景。",
+   "image": "寄り：麻衣が、自分の机で領収書の束を前に、げんなりした顔をする。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0304b",
+   "speaker": "narrator",
+   "narration": "この紙の山を、税の書類に変えるまでが仕事です。",
+   "same_as": "C0303",
+   "label": "紙の山を税の書類に"
+  },
+  {
+   "id": "C0305",
+   "speaker": "narrator",
+   "narration": "では、資格の無い人がタダで引き受けたら、問題ないと思いますか。",
+   "chart": {
+    "kind": "quiz",
+    "question": "資格の無い人がタダで税の書類づくりを引き受けたら？",
+    "choices": [
+     "タダなら問題なし",
+     "タダでも違反"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C0306",
+   "speaker": "listener",
+   "narration": "お金をもらわなければ、セーフでしょ。",
+   "same_as": "C0304"
+  },
+  {
+   "id": "C0307",
+   "speaker": "narrator",
+   "narration": "違反です。資格の無い人が仕事として引き受けると、タダでも罰の対象になります。",
+   "image": "寄り：主役が、目を大きく見開き口を開けて、申告書にペンを伸ばす手を片手で止めている。額に冷や汗。背景は暗く色が濃く、顔と手にだけ強い光。顔は画面の高さの4割以上で真ん中の高さ、上下2割をあけ、顔は右寄りで左と下に空き。紙の字は読めない。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true,
+   "label": "タダでも違反"
+  },
+  {
+   "id": "C0308",
+   "speaker": "listener",
+   "narration": "タダで手伝っても罰って、厳しすぎない？",
+   "image": "寄り：麻衣が、両手を広げて思わず声を上げる顔。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0309",
+   "speaker": "narrator",
+   "narration": "それだけ、税の書類は、資格のある人の手に任された仕事です。",
+   "same_as": "C0307"
+  },
+  {
+   "id": "C0309b",
+   "speaker": "narrator",
+   "narration": "この紙袋を受け取れる人は、最初から限られています。",
+   "image": "見下ろし：会社の応接机の上で、主役が紙袋から領収書を出し、種類ごとに並べていく。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0310",
+   "speaker": "narrator",
+   "narration": "では、その仕事を覚えている最中の、隣の席の新人は、いくらもらっているのか。",
+   "image": "引き：昼前の会計事務所。窓際の机で、新人がノートパソコンに向かっている。",
+   "chars": [
+    "rookie"
+   ]
+  },
+  {
+   "id": "C0401",
+   "chapter": "午前11時 新人の机",
+   "speaker": "listener",
+   "narration": "新人なら、平均よりだいぶ下でしょ。",
+   "image": "寄り：麻衣が、ほおづえをついて予想を言う顔。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0402",
+   "speaker": "narrator",
+   "narration": "20代前半の年収は、約482万円です。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "年収_万円",
+    "marks": [
+     "20～24歳"
+    ]
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "20代前半で約482万円"
+  },
+  {
+   "id": "C0403",
+   "speaker": "listener",
+   "narration": "私の今の年収、軽く超えてるんですけど。",
+   "image": "寄り：麻衣が、自分の給与明細を見下ろして、ぼうぜんとしている。紙の字は見えない向き。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0404",
+   "speaker": "narrator",
+   "narration": "新人の机でまず目に入るのは、電卓を見ずに数字を打ち込む指の動きです。",
+   "image": "寄り：新人の指が、電卓のキーを見ないまま素早く打ち込んでいる手元。",
+   "chars": [
+    "rookie"
+   ],
+   "wow": true,
+   "label": "電卓を見ずに打つ"
+  },
+  {
+   "id": "C0405",
+   "speaker": "listener",
+   "narration": "その指で、年収もどんどん上がるの？",
+   "image": "見上げ：麻衣が、事務所の高い棚の前で、指を見つめて首をひねっている。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0406",
+   "speaker": "narrator",
+   "narration": "上がります。ただ、新人の机には、資格の科目がまだ届いていない仕事も回ってきます。",
+   "image": "見下ろし：新人の机の上に、参考書とファイルの束が並んでいる。新人が困った顔で両方を見比べる。",
+   "chars": [
+    "rookie"
+   ]
+  },
+  {
+   "id": "C0407",
+   "speaker": "narrator",
+   "narration": "その差が、昼の会議室ではっきり分かれます。新人がまだ入れない仕事が、そこで決まるからです。",
+   "image": "引き：昼の会計事務所の奥の会議室のドアが少し開き、中で人が集まり始めている。",
+   "chars": [
+    "senpai"
+   ]
+  },
+  {
+   "id": "C0501",
+   "chapter": "昼12時半 監査の段取り",
+   "speaker": "narrator",
+   "narration": "昼12時半。弁当を片手に、大きな会社の決算を確かめる、監査の段取りが始まります。",
+   "image": "引き：会議室の長机で、主役と先輩が弁当を広げながら、分厚いファイルを開いている。",
+   "chars": [
+    "hero",
+    "senpai"
+   ]
+  },
+  {
+   "id": "C0502",
+   "speaker": "listener",
+   "narration": "監査って、税理士さんでもできるんですか？",
+   "image": "寄り：麻衣が、箸を止めて素朴に聞く顔。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0503",
+   "speaker": "narrator",
+   "narration": "会社の決算書を監査する仕事。お金をもらってできるのは、公認会計士か監査法人だけです。",
+   "image": "寄り：先輩が、分厚いファイルを指でとんと叩き、得意げに片眉を上げる。",
+   "chars": [
+    "senpai"
+   ],
+   "wow": true,
+   "label": "監査は会計士だけ"
+  },
+  {
+   "id": "C0504",
+   "speaker": "listener",
+   "narration": "同じ士業でも、できる仕事が違うんだ。",
+   "same_as": "C0502"
+  },
+  {
+   "id": "C0505",
+   "speaker": "narrator",
+   "narration": "その線の内側にいる人たちが、短い時間で、平均より上の年収を受け取っています。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "年収",
+     "月の労働時間"
+    ],
+    "highlight": "年収"
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "短い時間で上の年収"
+  },
+  {
+   "id": "C0506",
+   "speaker": "listener",
+   "narration": "私の給料、ほかの仕事と比べてどのへんだろう。",
+   "image": "寄り：麻衣が、弁当のふたを持ったまま遠い目をして苦笑いしている。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0506b",
+   "speaker": "narrator",
+   "narration": "自分の仕事の年収が、ほかの職業と比べてどのあたりか。一覧表で確かめられます。概要欄のLINEからどうぞ。",
+   "chart": {
+    "kind": "tokuten"
+   },
+   "anim": "card",
+   "line": true,
+   "label": "主な職業の一覧表"
+  },
+  {
+   "id": "C0507",
+   "speaker": "narrator",
+   "narration": "監査の段取りでは、弁当のふたを閉める前に、午後に誰が倉庫へ行くかが決まります。",
+   "image": "見下ろし：長机の上で、主役が倉庫の見取り図を指さし、新人がうなずいている。図の字は読めない。",
+   "chars": [
+    "hero",
+    "rookie"
+   ]
+  },
+  {
+   "id": "C0601",
+   "chapter": "午後2時 倉庫で数える箱",
+   "speaker": "narrator",
+   "narration": "午後2時。彼女が立っているのは、取引先の会社の倉庫です。",
+   "image": "引き：天井の高い倉庫の通路に、主役と新人がヘルメットをかぶって立っている。",
+   "chars": [
+    "hero",
+    "rookie"
+   ]
+  },
+  {
+   "id": "C0602",
+   "speaker": "listener",
+   "narration": "会計士さんが、倉庫で何をするんですか？",
+   "same_as": "C0502"
+  },
+  {
+   "id": "C0603",
+   "speaker": "narrator",
+   "narration": "帳簿に書いてある在庫が、本当に棚にあるか。箱を、自分の目で数えます。",
+   "image": "寄り：主役が、クリップボードを手に、段ボール箱を指さしながら数えている。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true,
+   "label": "在庫を目で数える"
+  },
+  {
+   "id": "C0604",
+   "speaker": "narrator",
+   "narration": "高い棚の奥まで、ひとつずつ確かめていきます。",
+   "real": "warehouse tall shelves cardboard boxes inventory",
+   "real_src": {
+    "題": "Efficient warehouse storage techniques - Mecalux.com",
+    "url": "https://mecaluxcom.cdnwm.com/documents/20128/537063/M38P06+tecnicas-almacenamiento.jpg/d084e4e7-d1a1-76da-073d-7a0ef9e2482a?t=1690878105085&e=jpg",
+    "説明ページ": "https://www.mecalux.com/blog/warehouse-storage-techniques",
+    "検索語": "warehouse tall shelves cardboard boxes inventory",
+    "源": "bing_sns",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C0605",
+   "speaker": "listener",
+   "narration": "机の仕事だと思ってたら、足で稼ぐんだ。",
+   "image": "寄り：麻衣が、自分のふくらはぎをさすって苦笑いする。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0606",
+   "speaker": "narrator",
+   "narration": "それでも、1か月に働く時間は、働く人の平均より短いままです。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "月の労働時間"
+    ],
+    "highlight": "月の労働時間"
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "それでも平均より短い"
+  },
+  {
+   "id": "C0607",
+   "speaker": "listener",
+   "narration": "倉庫まで行って、なんで短く収まるの？",
+   "same_as": "C0605"
+  },
+  {
+   "id": "C0609",
+   "speaker": "narrator",
+   "narration": "その手がかりは、午後4時に押す、ひとつの判にあります。",
+   "image": "引き：倉庫の前の道を、主役と新人が並んで駅のほうへ戻っていく。",
+   "chars": [
+    "hero",
+    "rookie"
+   ]
+  },
+  {
+   "id": "C0701",
+   "chapter": "午後4時 判を押す人の資格",
+   "speaker": "narrator",
+   "narration": "午後4時。事務所に戻った彼女が、確かめ終えた書類に判を押します。",
+   "image": "寄り：主役が、書類に印鑑をまっすぐ押し当てる手元と、引き締まった横顔。紙の字は読めない。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0702",
+   "speaker": "listener",
+   "narration": "その判は、税理士として押すの？",
+   "same_as": "C0502"
+  },
+  {
+   "id": "C0703",
+   "speaker": "narrator",
+   "narration": "会計士として押す人もいます。公認会計士は、税法の研修を終えれば、税理士にもなれる決まりです。",
+   "image": "見上げ：主役が、壁に掛けた2枚の額縁を見上げている。額の中の字は読めない。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true,
+   "label": "会計士は税理士にもなれる"
+  },
+  {
+   "id": "C0704",
+   "speaker": "listener",
+   "narration": "ひとつの試験で、看板がふたつ？",
+   "image": "寄り：麻衣が、口をあんぐり開けて固まっている。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0705",
+   "speaker": "narrator",
+   "narration": "だから、税の書類と監査、両方の線の内側に立てる人がいます。",
+   "same_as": "C0703"
+  },
+  {
+   "id": "C0706",
+   "speaker": "narrator",
+   "narration": "そして年齢が上がっても、1か月に働く時間は、ほとんど増えません。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "月の労働時間",
+    "marks": [
+     "25～29歳",
+     "45～49歳",
+     "60～64歳"
+    ]
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "時間は増えない"
+  },
+  {
+   "id": "C0707",
+   "speaker": "listener",
+   "narration": "時間は同じで、給料だけ上がっていくの？",
+   "image": "寄り：麻衣が、メモ帳に線を引きながら眉を寄せる顔。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0708",
+   "speaker": "narrator",
+   "narration": "上がっていきます。ただ、夕方の事務所には、3月だけ別の顔があります。",
+   "image": "引き：夕暮れの会計事務所。窓の外が赤く、机の列に人がまばらに残っている。",
+   "chars": [
+    "hero",
+    "rookie"
+   ]
+  },
+  {
+   "id": "C0801",
+   "chapter": "夕方6時 3月だけ消えない灯り",
+   "speaker": "narrator",
+   "narration": "夕方6時。ふだんの事務所は、この時間には、ほとんどの机の灯りが消えます。",
+   "image": "引き：夕方の会計事務所で、主役がコートを羽織り、灯りの消えた机の列の間を出口へ歩いていく。",
+   "chars": [
+    "hero"
+   ],
+   "tts_text": "夕方6時。ふだんの事務所は、この時間には、ほとんどの机のあかりが消えます。"
+  },
+  {
+   "id": "C0802",
+   "speaker": "listener",
+   "narration": "え、定時に近い時間で帰れるの？",
+   "image": "寄り：麻衣が、自分の会社のまだ明るいフロアで、うらやましそうに口をとがらせる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0803",
+   "speaker": "narrator",
+   "narration": "ところが3月は別です。所得税の確定申告の締め切りに向けて、申告書の束が机を埋めます。",
+   "image": "見下ろし：3月の夜の事務所で、主役と新人の机が申告書の束で埋まり、2人が書類の間で手を動かしている。紙の字は読めない。",
+   "chars": [
+    "hero",
+    "rookie"
+   ],
+   "wow": true,
+   "label": "3月だけは別"
+  },
+  {
+   "id": "C0804",
+   "speaker": "listener",
+   "narration": "やっぱり繁忙期は地獄なんだ。",
+   "image": "寄り：麻衣が、両手で頭を抱えて天を仰ぐ。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0805",
+   "speaker": "narrator",
+   "narration": "それでも記録の上の1か月は、働く人の平均より短い側です。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "月の労働時間",
+     "時給に直した額"
+    ],
+    "highlight": "月の労働時間"
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "記録では短い側"
+  },
+  {
+   "id": "C0806",
+   "speaker": "listener",
+   "narration": "地獄の月があっても短い側って、謎すぎる。",
+   "same_as": "C0804"
+  },
+  {
+   "id": "C0807",
+   "speaker": "narrator",
+   "narration": "このチャンネルでは、仕事や会社を、統計の数字で見ています。次の回も見たい方は、チャンネル登録をお願いします。",
+   "image": "引き：夕方の駅前を、仕事帰りの人たちが行き交う。その中に麻衣。",
+   "chars": [
+    "mai"
+   ],
+   "subscribe": true,
+   "label": "チャンネル登録",
+   "tts_text": "このチャンネルでは、仕事や会社を、統計の数字で見ています。次の回も見たいかたは、チャンネル登録をお願いします。"
+  },
+  {
+   "id": "C0808",
+   "speaker": "narrator",
+   "narration": "では、短い時間のまま年齢を重ねると、年収の線はどこまで上がるのか。",
+   "image": "見上げ：夕方の高層ビルを見上げる主役の横顔。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0901",
+   "chapter": "夜7時 先輩の年収の山",
+   "speaker": "narrator",
+   "narration": "夜7時。帰りぎわの彼女に、50代後半の先輩が声をかけます。",
+   "image": "引き：事務所の出口で、先輩がコートを手に主役を呼び止めている。",
+   "chars": [
+    "senpai",
+    "hero"
+   ]
+  },
+  {
+   "id": "C0902",
+   "speaker": "narrator",
+   "narration": "この先輩の年代の年収は、どこまで上がると思いますか。",
+   "image": "寄り：先輩が、金縁の眼鏡を外して、にやりと笑う顔。",
+   "chars": [
+    "senpai"
+   ]
+  },
+  {
+   "id": "C0903",
+   "speaker": "listener",
+   "narration": "さすがに大台には届かないくらい？",
+   "image": "寄り：麻衣が、親指と人さし指で小さな幅を作って予想を言う。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0904",
+   "speaker": "narrator",
+   "narration": "50代後半で、約1248万円。年齢の線の、いちばん高い山です。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "年収_万円",
+    "marks": [
+     "20～24歳",
+     "50～54歳",
+     "55～59歳"
+    ]
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "50代後半 約1248万円",
+   "tts_text": "50代後半で、約1248万円。年齢の線の、いちばん高いやまです。"
+  },
+  {
+   "id": "C0904b",
+   "speaker": "narrator",
+   "narration": "20代前半の約482万円から、山の上まで上っていきます。",
+   "same_as": "C0904"
+  },
+  {
+   "id": "C0905",
+   "speaker": "listener",
+   "narration": "大台、軽く超えてた。",
+   "image": "寄り：麻衣が、目を見開いて口をぱくぱくさせている。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0905b",
+   "speaker": "narrator",
+   "narration": "しかもこの年代の1か月の時間は、20代前半の新人と、ほとんど変わりません。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "月の労働時間",
+    "marks": [
+     "20～24歳",
+     "55～59歳"
+    ]
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "時間は新人と同じ"
+  },
+  {
+   "id": "C0905c",
+   "speaker": "listener",
+   "narration": "同じ時間で、給料は山の上ってこと？",
+   "same_as": "C0905",
+   "tts_text": "同じ時間で、給料は山のうえってこと？"
+  },
+  {
+   "id": "C0906",
+   "speaker": "narrator",
+   "narration": "しかもこの線は、50代前半でいったんへこんでから、もう一度跳ね上がります。",
+   "image": "見下ろし：先輩と主役が、夜の歩道橋の上を並んで歩いていく姿を上から見た構図。",
+   "chars": [
+    "senpai",
+    "hero"
+   ],
+   "wow": true,
+   "label": "へこんでから跳ねる"
+  },
+  {
+   "id": "C0907",
+   "speaker": "listener",
+   "narration": "なんで、まっすぐ上がらないの？",
+   "image": "寄り：麻衣が、空中に指で波線を描きながら首をかしげる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0908",
+   "speaker": "narrator",
+   "narration": "年代ごとに、勤め先も立場も違う人たちの平均なので、線は波を打ちます。",
+   "same_as": "C0906"
+  },
+  {
+   "id": "C0908b",
+   "speaker": "narrator",
+   "narration": "そして山を越えた60代前半では、線は大きく下がります。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "年収_万円",
+    "marks": [
+     "55～59歳",
+     "60～64歳"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C0908c",
+   "speaker": "listener",
+   "narration": "じゃあ、山の高さは何で決まるの？",
+   "same_as": "C0907"
+  },
+  {
+   "id": "C0909",
+   "speaker": "narrator",
+   "narration": "少なくとも、働いた時間の長さではありません。その手がかりが、3月の夜の机に残っています。",
+   "real": "Tokyo office buildings windows lights at night",
+   "real_src": {
+    "題": "Condominium Blocks",
+    "url": "https://live.staticflickr.com/5559/14968603118_ce31a40ce2_b.jpg",
+    "説明ページ": "https://www.flickr.com/photos/72396314@N00/14968603118",
+    "検索語": "Tokyo office buildings windows lights at night",
+    "源": "openverse",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C1001",
+   "chapter": "夜9時 机に残る申告書",
+   "speaker": "narrator",
+   "narration": "夜9時。3月の事務所に戻ると、彼女の机にだけ灯りが残っています。",
+   "same_as": "C0002",
+   "payoff": true,
+   "wow": true,
+   "label": "灯りが残る机",
+   "tts_text": "夜9時。3月の事務所に戻ると、彼女の机にだけあかりが残っています。"
+  },
+  {
+   "id": "C1002",
+   "speaker": "listener",
+   "narration": "結局、残ってるじゃないですか。",
+   "same_as": "C0108"
+  },
+  {
+   "id": "C1002b",
+   "speaker": "narrator",
+   "narration": "確定申告の受付は、原則として2月の半ばから3月の半ばまで。その終わりが、この机の締め切りです。",
+   "image": "目線：主役の机から見た、壁のカレンダーと時計。時計の針は夜遅くを指す。カレンダーの字は読めない。",
+   "chars": [
+    "hero"
+   ],
+   "label": "締め切りは3月の半ば"
+  },
+  {
+   "id": "C1003",
+   "speaker": "narrator",
+   "narration": "この机に着くまでに、働きながら科目を集めた年月もあります。",
+   "image": "寄り：主役が、眼鏡を外して目頭を押さえている。後ろの棚に、古い参考書が並ぶ。本の字は見えない向き。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true,
+   "label": "科目を集めた年月"
+  },
+  {
+   "id": "C1004",
+   "speaker": "listener",
+   "narration": "勉強の年月を入れたら、割に合わないとか？",
+   "image": "寄り：麻衣が、腕を組んで疑わしそうに目を細める。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C1005",
+   "speaker": "narrator",
+   "narration": "では、1時間あたりにすると、働く人の平均より上か、下か。",
+   "chart": {
+    "kind": "quiz",
+    "question": "公認会計士・税理士の1時間の値段は？",
+    "choices": [
+     "平均より下",
+     "平均より上"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C1006",
+   "speaker": "listener",
+   "narration": "3月の夜を思えば、下でしょ。",
+   "same_as": "C1004"
+  },
+  {
+   "id": "C1101",
+   "chapter": "答え 短く働いて高く稼げるのは、なぜか",
+   "speaker": "narrator",
+   "narration": "答えです。1時間の値段は、約4,300円。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "時給に直した額"
+    ],
+    "highlight": "時給に直した額"
+   },
+   "anim": "card",
+   "peak": true,
+   "strong": true,
+   "wow": true,
+   "label": "1時間 約4,300円"
+  },
+  {
+   "id": "C1102",
+   "speaker": "narrator",
+   "narration": "働く人の平均の約2,630円より、ずっと上です。",
+   "image": "見上げ：朝日の差す事務所で、主役が胸を張って窓の前に立っている。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C1103",
+   "speaker": "listener",
+   "narration": "時間で割っても、まだ上なんだ。",
+   "image": "寄り：麻衣が、手をぽんと打って目を見開く。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C1103b",
+   "speaker": "narrator",
+   "narration": "差は約1,680円。1時間ごとに、ちょっといいランチ1食ぶんが上乗せされる差です。",
+   "same_as": "C1101",
+   "wow": true,
+   "label": "毎時間ランチ1食ぶん"
+  },
+  {
+   "id": "C1103c",
+   "speaker": "listener",
+   "narration": "毎時間ランチ代が上乗せって、強すぎる。",
+   "same_as": "C1103"
+  },
+  {
+   "id": "C1104",
+   "speaker": "narrator",
+   "narration": "短く働いて高く稼げるのは、1時間の値段そのものが高いからです。",
+   "same_as": "C1102"
+  },
+  {
+   "id": "C1105",
+   "speaker": "narrator",
+   "narration": "その値段の裏には、2つの決まりがあります。資格が無ければタダでも引き受けられない税の書類。そして、会計士にしかできない監査です。",
+   "image": "見下ろし：机の上に、申告書の束と監査のファイルが並び、その間に主役の電卓が置かれている。紙の字は読めない。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true,
+   "label": "法律が守る1時間"
+  },
+  {
+   "id": "C1106",
+   "speaker": "listener",
+   "narration": "資格の線が、そのまま時給の線だったのか。",
+   "image": "寄り：麻衣が、自分の手のひらを見つめて、はっとした顔をする。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C1106b",
+   "speaker": "narrator",
+   "narration": "倉庫で箱を数えた時間も、判を押した時間も、その値段で払われています。",
+   "same_as": "C0603"
+  },
+  {
+   "id": "C1106c",
+   "speaker": "listener",
+   "narration": "じゃあ、割に合う仕事ってこと？",
+   "same_as": "C1106"
+  },
+  {
+   "id": "C1107",
+   "speaker": "narrator",
+   "narration": "判定です。科目をそろえるまでの年月を払える人には、時間あたりで割に合う仕事です。",
+   "image": "引き：朝の事務所で、主役と新人が並んで机に向かい、新人の手元に参考書がある。",
+   "chars": [
+    "hero",
+    "rookie"
+   ],
+   "wow": true,
+   "label": "年月を払える人に得"
+  },
+  {
+   "id": "C1108",
+   "speaker": "narrator",
+   "narration": "ただし、3月の締め切り前の夜とは、引き換えになります。",
+   "same_as": "C0002"
+  },
+  {
+   "id": "C1109",
+   "speaker": "listener",
+   "narration": "結局、謎の正体はなんだったの？",
+   "same_as": "C1106"
+  },
+  {
+   "id": "C1110",
+   "speaker": "narrator",
+   "narration": "時間を延ばして稼ぐのではなく、1時間の値段で稼ぐ。それが、短く働いて高い年収の正体です。",
+   "same_as": "C1105"
+  },
+  {
+   "id": "C1201",
+   "chapter": "まとめ あなたの1時間は、いくらか",
+   "speaker": "narrator",
+   "narration": "あなたの1時間の値段は、年収を、1年に働いた時間で割ると出ます。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "時給に直した額"
+    ],
+    "highlight": "時給に直した額"
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C1201b",
+   "speaker": "narrator",
+   "narration": "比べる相手は、公認会計士・税理士の約4,300円です。",
+   "same_as": "C1201"
+  },
+  {
+   "id": "C1202",
+   "speaker": "listener",
+   "narration": "計算したら、半分にも届かなかった。",
+   "image": "寄り：麻衣が、スマートフォンの電卓を見て、がっくり肩を落とす。画面の字は見えない向き。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C1203",
+   "speaker": "narrator",
+   "narration": "差が大きい人ほど、長く働くより、1時間の値段を上げる道を考える価値があります。",
+   "image": "寄り：健二が、電卓をたたきながら考え込んでいる。",
+   "chars": [
+    "kenji"
+   ]
+  },
+  {
+   "id": "C1203b",
+   "speaker": "narrator",
+   "narration": "資格の科目でも、職場で自分しかできない作業でも、1時間の値段は上げられます。",
+   "same_as": "C1203"
+  },
+  {
+   "id": "C1204",
+   "speaker": "listener",
+   "narration": "資格の科目、ひとつ調べてみようかな。",
+   "image": "見下ろし：麻衣が、本屋の資格の棚の前で、1冊を手に取っている。本の字は見えない向き。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C1205",
+   "speaker": "narrator",
+   "narration": "あなたの職場で、資格が無いと任せてもらえない仕事は何ですか。コメントで教えてください。",
+   "image": "引き：夕方の事務所の窓際で、主役と麻衣が並んで外を見ながら話している。",
+   "chars": [
+    "hero",
+    "mai"
+   ]
+  },
+  {
+   "id": "C1206",
+   "speaker": "narrator",
+   "narration": "次に給与明細を開いたら、金額の横に、その月に働いた時間を並べてみてください。",
+   "image": "目線：自分の部屋の机の上に置かれた給与明細と電卓。人は描かない。紙の字は読めない。"
+  }
+ ]
+}

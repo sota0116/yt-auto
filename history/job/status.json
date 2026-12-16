@@ -1,5 +1,5 @@
 {
- "work": "/home/runner/work/yt-auto/yt-auto/channels/job/videos/031_c_j000",
+ "work": "/home/runner/work/yt-auto/yt-auto/channels/job/videos/032_c_j033",
  "done": [
   "pick",
   "write",
@@ -8,12 +8,12 @@
   "yomi",
   "reading"
  ],
- "started": "2026-12-13T14:25:57+09:00",
+ "started": "2026-12-16T15:50:16+09:00",
  "tries": 0,
  "code": "0eec95202859",
  "stage": "images",
- "updated": "2026-12-13T14:44:13+09:00",
+ "updated": "2026-12-16T16:08:58+09:00",
  "busy": {
-  "images": 19
+  "images": 1
  }
 }
