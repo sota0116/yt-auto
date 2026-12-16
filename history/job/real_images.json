@@ -58,5 +58,65 @@
   "源": "openverse",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-17",
+  "回": "034_a4_d6326174",
+  "カット": "C0404",
+  "題": "Intelligence Summary Nos 3150 - 3152, Intelligence Data Covering the Military Counterintelligence, Economic and Political Fields in Japan, Korea, Philippines, China-Manchuria and Southeast Asia, 25 - 27 Apr 1951",
+  "url": "https://www.dl.ndl.go.jp/api/iiif/8341824/R0000001/full/1920,/0/default.jpg",
+  "説明ページ": "http://dl.ndl.go.jp/info:ndljp/pid/8341824",
+  "検索語": "pharmacy faculty university laboratory Japan",
+  "源": "japan_search",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-17",
+  "回": "034_a4_d6326174",
+  "カット": "C0604",
+  "題": "NW A330-200 N858NW",
+  "url": "https://live.staticflickr.com/220/535905844_ed7b28d005_b.jpg",
+  "説明ページ": "https://www.flickr.com/photos/87857621@N00/535905844",
+  "検索語": "aircraft emergency evacuation slide",
+  "源": "openverse",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-17",
+  "回": "034_a4_d6326174",
+  "カット": "C0710",
+  "題": "File:A man who sanding with a grinder and prepares the paint for the car in a home service. - Flickr - shixart1985.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/A_man_who_sanding_with_a_grinder_and_prepares_the_paint_for_the_car_in_a_home_service._-_Flickr_-_shixart1985.jpg/1920px-A_man_who_sanding_with_a_grinder_and_prepares_the_paint_for_the_car_in_a_home_service._-_Flickr_-_shixart1985.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:A_man_who_sanding_with_a_grinder_and_prepares_the_paint_for_the_car_in_a_home_service._-_Flickr_-_shixart1985.jpg",
+  "検索語": "car repair garage workshop tools",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-17",
+  "回": "035_a4_d3cd8f87",
+  "カット": "C0306",
+  "題": "The recent economic development of Japan",
+  "url": "https://www.dl.ndl.go.jp/api/iiif/1675653/R0000001/full/1920,/0/default.jpg",
+  "説明ページ": "http://dl.ndl.go.jp/info:ndljp/pid/1675653",
+  "検索語": "traffic control baton safety cone road work Japan",
+  "源": "japan_search",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-17",
+  "回": "035_a4_d3cd8f87",
+  "カット": "C0605",
+  "題": "300.6: SCAPIN-A'S 601-800 #4",
+  "url": "https://www.dl.ndl.go.jp/api/iiif/13692158/R0000001/full/1920,/0/default.jpg",
+  "説明ページ": "http://dl.ndl.go.jp/info:ndljp/pid/13692158",
+  "検索語": "nursery school playground equipment Japan",
+  "源": "japan_search",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]
