@@ -34,5 +34,29 @@
   "源": "openverse",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-17",
+  "回": "033_a4_93290f65",
+  "カット": "C0103",
+  "題": "35b - Cochran Residence - 2248 S Hobart Blvd (E)",
+  "url": "https://live.staticflickr.com/5491/14584727491_b5df1d16c7_b.jpg",
+  "説明ページ": "https://www.flickr.com/photos/8896423@N04/14584727491",
+  "検索語": "Japanese residential street houses",
+  "源": "openverse",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-17",
+  "回": "033_a4_93290f65",
+  "カット": "C0605",
+  "題": "Apartments of Setagaya",
+  "url": "https://live.staticflickr.com/2262/2368897432_bc924b9096_b.jpg",
+  "説明ページ": "https://www.flickr.com/photos/27917561@N00/2368897432",
+  "検索語": "laundry drying on apartment balcony Japan",
+  "源": "openverse",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]
