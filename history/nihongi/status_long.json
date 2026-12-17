@@ -4,11 +4,15 @@
   "pick",
   "write",
   "gate_script",
-  "voice"
+  "voice",
+  "images"
  ],
  "started": "2026-12-17T11:28:19+09:00",
  "tries": 0,
  "code": "0eec95202859",
- "stage": "images",
- "updated": "2026-12-17T11:48:36+09:00"
+ "stage": "motion",
+ "updated": "2026-12-17T16:38:00+09:00",
+ "busy": {
+  "motion": 1
+ }
 }
