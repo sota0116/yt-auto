@@ -1741,5 +1741,30 @@
   "言い方の版": 2,
   "bgm": "job_short_bgm_03_lofi.m4a",
   "取った日": "2026-12-14T18:13:22+09:00"
+ },
+ "20261214_1818_0": {
+  "48h": {
+   "views": 708,
+   "averageViewPercentage": 71.98,
+   "averageViewDuration": 20,
+   "subscribersGained": 0,
+   "likes": 0,
+   "再生の出どころ": "公開の数字",
+   "score": 509.6
+  },
+  "video_id": "mnb_7BL2hxc",
+  "title": "保険の営業と薬剤師、残業の差は月に9時間 #年収 #仕事",
+  "topic_id": "duel_保険の営業_薬剤師_残業",
+  "kind": "duel",
+  "measure": "残業",
+  "hook": "残業の差\n月9時間",
+  "banner": [
+   "残業の差9時間",
+   "保険営業と薬剤師"
+  ],
+  "編集の版": 2,
+  "言い方の版": 2,
+  "bgm": "job_short_bgm_02_drive.m4a",
+  "取った日": "2026-12-17T10:39:13+09:00"
  }
 }
