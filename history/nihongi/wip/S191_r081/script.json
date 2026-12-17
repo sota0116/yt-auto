@@ -1,0 +1,318 @@
+{
+ "format": "short",
+ "title": "もしも秀吉の小田原攻めで、米の残り日数が見えたら。城の数字は毎日減り、秀吉の陣だけ減らない #もしも #日本史 #戦国時代",
+ "promise": "1590年の小田原攻めで、22万ともいわれる大軍が周り9キロの総構えの小田原城を約3か月囲み、秀吉が城を見下ろす山に一夜城を築いたと伝わること、そして先に米に困ったのは豊臣軍だったという説もあることが分かる。",
+ "desc": "あなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※城と陣の上に兵糧の残り日数が見えること、秀吉の陣の数字だけが減らないこと、秀吉のセリフ、北条が数字の尽きる前に門を開ける場面は作り話です。1590年に21万〜22万ともいわれる大軍が小田原城を囲んだこと、北条氏が城と町を周り約9キロの堀と土塁（総構え）で囲み、兵糧や武器を蓄えて籠城したこと、秀吉が城を見下ろす山に石垣山城（一夜城）を築いたこと、約3か月の籠城ののち北条氏直が降伏したこと、先に兵糧不足に陥ったのは豊臣軍だという見方があることは、史実をもとにしています（小田原市『新・北條五代記』、山川 日本史小辞典、serai.jp、PRESIDENT Online ほか）。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "日本史",
+  "戦国時代",
+  "小田原攻め",
+  "豊臣秀吉",
+  "北条氏",
+  "一夜城",
+  "雑学"
+ ],
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯と夕日の暖かい色。縦長で1枚の絵に1つの場面（コマ割り・上下2分割にしない・枠を付けない）。大事な物は画面の縦30〜65%・真ん中。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "banner": [
+  "アナザー日本紀",
+  "北条が米を残して開城"
+ ],
+ "fiction": true,
+ "world_rules": [
+  "足すルールは1つだけ：1590年の小田原攻めで、小田原城の上と秀吉の陣の上に『兵糧の残り日数』が光の玉になって浮かぶ（作り話）。人の頭の上ではなく、城と陣の上",
+  "数字は誰にでも見える。城の中の北条の兵にも、秀吉にも、豊臣の兵にも、城の数字と陣の数字の両方が見える",
+  "城の数字は朝ごとに1つ減る。秀吉の陣の数字は何日たっても同じ。理由は誰も知らない（作り話の世界の決まり）",
+  "22万・周り9キロ・米と武器の蓄え・4月の築城・6月の一夜城の言い伝え・約3か月は、語り手だけが言う。人物は年や兵の数を口にしない",
+  "秀吉のセリフ（n12）は、自分の陣の上と城の上の数字を山から見て言う。城の兵の気持ちは知らない",
+  "北条が城の数字の尽きる前に門を開ける（n14）のは作り話。本当の降伏の理由は台本で言わない",
+  "現実へ戻るのは、オチのあとの n15 の『実際は』の1文だけ。n02〜n05・n09・n10・n13 の出来事は、作り話の世界の背景として同じ語り口で言う",
+  "絵では数字も字も描かない。城の上は青白く、だんだん小さくなる光。陣の上は大きさの変わらない金の光"
+ ],
+ "world_terms": [
+  "数字",
+  "日数",
+  "減",
+  "米",
+  "尽き"
+ ],
+ "characters": {
+  "hojo_heishi": {
+   "name": "北条の城の足軽（20代・作り話の人物）",
+   "desc_en": "a young Hojo foot soldier about twenty-two inside Odawara Castle: thin tired face, short topknot under a plain dark conical jingasa hat, faded indigo cotton armor coat over a grey kimono, holding a long spear"
+  }
+ },
+ "voices": {
+  "hideyoshi": 12
+ },
+ "competitor_note": "TTP：題材・つかみの型・題の型｜題材＝戦国の大きな出来事の勝ち負けを数で見せる（競合メモ『伸びている題材』4：PRsbOJ2b0Hw 1日11,266・60.9倍『戦国を何度もやり直したら』の、結果の数を言い切る所）を、うちの主力の見える化＋1人だけ異常値（S001『光秀だけ99%』）で小田原攻め1つに絞った。つかみ＝0秒で結論を言い切る（競合メモ：Gemini の15本の0秒のうち結論か結末が5本。VrOgdCSLK5w ほか）。題の型＝｜の後ろで結末を言い切る（rAXlroVFEgI・089yfq1vli4・nNaXKFuTW7Y）を、ショートの「もしも〜。結果」の形にした。競合に無い見せ方：数字を城と陣の上の光の大きさと色だけで見せ、hook n01・n07・谷 n11・オチ n14 を同じ西の山腹からの構図で頼み、城の上の光の大きさだけで減り方が絵で分かるようにした",
+ "facts": [
+  "小田原城包囲の戦いは天正18年（1590）4月3日から始まり、秀吉の軍は『二十一万ないし二十二万』、北条方は領国から約5万6千を動員した。北条は戦いの前に城と町を囲む惣構を築き、武器・兵糧・弾薬を蓄えて籠城した。秀吉は小田原を見下ろす笠懸山に城を築いて本陣とし、石垣山一夜城と呼ばれる。7月5日、氏直は城を開いて降伏した。出どころ：小田原市『新・北條五代記』第11章 小田原合戦（小和田哲男） https://www.city.odawara.kanagawa.jp/encycl/neohojo5/011/ （本文で確認）。台本の n02・n03・n04・n05・n09・n13 の根拠。n03 は『22万ともいわれる』と言い切らない",
+  "小田原市の観光ページは、秀吉は『約18万の大軍で陸海から小田原攻めを開始』、北条方は約5万で籠城、7月5日に氏直が降伏、7月9日に城を明け渡したとする。出どころ：小田原市 https://www.city.odawara.kanagawa.jp/kanko/corridor/battle/p10012.html （本文で確認）。兵の数が市の2ページで18万と21〜22万に分かれるので、台本は『22万ともいわれる』にした",
+  "小田原北条氏は、天正18年（1590）の小田原合戦までに、堀と土塁で周囲9キロメートルにわたる総構を構築した。出どころ：小田原市「小田原写真館」三の丸外郭新堀土塁 https://www.city.odawara.kanagawa.jp/darc/item/685/ ・PRESIDENT Online『全周約9キロにわたって総構と呼ばれる城壁』 https://president.jp/articles/-/74397 （どちらも本文で確認）。台本の n04 の根拠",
+  "山川 日本史小辞典『小田原攻め』：1590年（天正18）、3月1日に秀吉が京都を発ち、『4月，秀吉も石垣山（現，神奈川県小田原市）に一夜城を築いて持久戦となるが』『7月5日，北条氏直が降伏』。出どころ：コトバンク https://kotobank.jp/word/小田原攻め-40019 （本文で確認）。n09 の『4月』の根拠。neta.json は降伏の日付を未確認としていたので、台本では日付を言わず『約3か月』とだけ言う（4月3日〜7月5日）",
+  "serai.jp：秀吉は『22万人の兵士の200日分の米を準備させました』、4月に小田原城の完全包囲網を敷いた。石垣山の城は4月6日から造り始め、6月26日に出現したが『実際には一夜で完成したわけではありません』。城内では守備担当以外は碁や双六で遊び、宴を開くこともあった。出どころ：https://serai.jp/hobby/1131745/2 （本文で確認）。n10 の根拠。一夜で現れた話は『と伝わる』で言う",
+  "歴史家の乃至政彦氏は、北条軍は開戦前から伊勢経由で兵糧を買い込んで籠城に備え、北条領の百姓が逃げたため豊臣軍は現地で兵糧を買えず、『先に兵糧不足に陥ったのは豊臣軍のほうだった』とする。出どころ：PRESIDENT Online https://president.jp/articles/-/74401 （本文で確認）。n15 の根拠。説なので『という説もある』と言い切らない",
+  "neta.json の『城内では兵糧が減って士気が下がっていったとされる』は、読めた出どころ（小田原市・山川・serai・PRESIDENT）の本文に書かれていなかった（serai は城内で碁や宴もあったとする）。台本では史実として言わず、城の数字が減る所は作り話の世界の中だけで見せた",
+  "本物の画像 n05：『相州小田原城図』（日本古城絵図・国立国会図書館デジタルコレクション、江戸中期〜末期、パブリックドメイン、3000×3700px）https://commons.wikimedia.org/wiki/File:Map-of-Odawara-Castle.jpg 。開いて見た形（青い堀が本丸と二の丸を何重にも囲み、外を黄色の道が大きく回る）を、作り話の城の絵 n01・n07・n11・n14 の『幾重もの青い堀』に書いた。江戸の絵図なので、このカットの語りは年を言わず、城に米と武器を蓄えたこと（小田原市の本文）だけを言う",
+  "城と陣の上に兵糧の残り日数が見えること、秀吉の陣の数字が減らないこと、秀吉のセリフ、北条が城の数字の尽きる前に門を開けることは作り話"
+ ],
+ "cuts": [
+  {
+   "id": "n01",
+   "hook": "兵糧の\n残り日数",
+   "narration": "城と陣の米の残り日数が見えたら、秀吉だけ減らない。",
+   "image_en": "Odawara Castle at dawn seen from a western hillside: a white castle keep in the middle of a wide town ringed by several blue moats and long earthen walls; a large pale-blue glowing orb floats in the open sky just above the keep, and far to the left on a dark mountain ridge a big steady golden glowing orb floats above an army camp. Wide empty sky at the top.",
+   "shots": [
+    "n01",
+    "n01@face"
+   ],
+   "chars": [],
+   "highlight": [
+    "秀吉だけ減らない"
+   ],
+   "anim": "kling",
+   "image": "Odawara Castle at dawn seen from a western hillside: a white castle keep in the middle of a wide town ringed by several blue moats and long earthen walls; a large pale-blue glowing orb floats in the open sky just above the keep, and far to the left on a dark mountain ridge a big steady golden glowing orb floats above an army camp. Wide empty sky at the top.",
+   "motion": true
+  },
+  {
+   "id": "n02",
+   "narration": "1590年、秀吉の大軍が小田原城を囲む。",
+   "image_en": "Countless samurai troops with tall banners and spears spread across the hills and the shore around a distant castle town, ships with sails on the sea behind them, dust and morning light.",
+   "shots": [
+    "n02",
+    "n02@close"
+   ],
+   "chars": [],
+   "highlight": [
+    "1590年"
+   ],
+   "image": "Countless samurai troops with tall banners and spears spread across the hills and the shore around a distant castle town, ships with sails on the sea behind them, dust and morning light."
+  },
+  {
+   "id": "n03",
+   "narration": "その数、22万ともいわれる。",
+   "image_en": "A sea of armored samurai helmets and spear tips filling the whole picture from edge to edge, seen from slightly above, plain banners without any marks.",
+   "shots": [
+    "n03",
+    "n03@close"
+   ],
+   "chars": [],
+   "highlight": [
+    "22万"
+   ],
+   "image": "A sea of armored samurai helmets and spear tips filling the whole picture from edge to edge, seen from slightly above, plain banners without any marks."
+  },
+  {
+   "id": "n04",
+   "narration": "北条は町ごと、周り9キロの堀で囲んだ。",
+   "image_en": "A long deep dry moat and a tall grassy earthen wall curving for miles around a whole castle town of wooden houses, Hojo foot soldiers walking on top of the wall, the castle keep small in the distance.",
+   "shots": [
+    "n04",
+    "n04@right"
+   ],
+   "chars": [],
+   "highlight": [
+    "9キロ"
+   ],
+   "image": "A long deep dry moat and a tall grassy earthen wall curving for miles around a whole castle town of wooden houses, Hojo foot soldiers walking on top of the wall, the castle keep small in the distance."
+  },
+  {
+   "id": "n05",
+   "narration": "米も武器も、城に蓄えてある。",
+   "image_en": "Inside a castle storehouse lit by a lantern, rice straw bales stacked to the ceiling beside racks of spears and bows, no people.",
+   "real": "https://commons.wikimedia.org/wiki/File:Map-of-Odawara-Castle.jpg",
+   "shots": [
+    "n05",
+    "n05@close"
+   ],
+   "chars": [],
+   "real_src": {
+    "題": "File:Map-of-Odawara-Castle.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Map-of-Odawara-Castle.jpg/1920px-Map-of-Odawara-Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Map-of-Odawara-Castle.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Map-of-Odawara-Castle.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "n06",
+   "narration": "城の上に、米の残り日数が浮かぶ。",
+   "image_en": "From a castle courtyard, the young Hojo foot soldier and several comrades look up open-mouthed at a large pale-blue glowing orb floating in the sky above the castle keep; their heads and the orb sit in the middle of the picture with wide empty sky above.",
+   "shots": [
+    "n06",
+    "n06@face"
+   ],
+   "chars": [
+    "hojo_heishi"
+   ],
+   "highlight": [
+    "残り日数"
+   ],
+   "image": "From a castle courtyard, the young Hojo foot soldier and several comrades look up open-mouthed at a large pale-blue glowing orb floating in the sky above the castle keep; their heads and the orb sit in the middle of the picture with wide empty sky above."
+  },
+  {
+   "id": "n07",
+   "narration": "朝ごとに、城の数字は1つ減る。",
+   "image_en": "The same view of Odawara Castle from the western hillside at morning: the white keep in the middle of the town ringed by several blue moats and long earthen walls; the pale-blue orb above the keep is now noticeably smaller and dimmer than before. Wide empty sky at the top.",
+   "shots": [
+    "n07",
+    "n07@face"
+   ],
+   "chars": [],
+   "highlight": [
+    "1つ減る"
+   ],
+   "image": "The same view of Odawara Castle from the western hillside at morning: the white keep in the middle of the town ringed by several blue moats and long earthen walls; the pale-blue orb above the keep is now noticeably smaller and dimmer than before. Wide empty sky at the top."
+  },
+  {
+   "id": "n08",
+   "narration": "秀吉の陣の上は、ずっと同じ数字。",
+   "image_en": "A busy army camp of tents and plain cloth curtains on a mountain ridge; above it a big bright golden glowing orb floats unchanged in the sky, soldiers cooking rice in large pots below it, smoke rising.",
+   "shots": [
+    "n08",
+    "n08@face"
+   ],
+   "chars": [],
+   "highlight": [
+    "同じ数字"
+   ],
+   "image": "A busy army camp of tents and plain cloth curtains on a mountain ridge; above it a big bright golden glowing orb floats unchanged in the sky, soldiers cooking rice in large pots below it, smoke rising."
+  },
+  {
+   "id": "n09",
+   "narration": "4月、秀吉は城を見下ろす山に城を築く。",
+   "image_en": "Hideyoshi stands on a mountain top pointing down toward a castle town far below, while laborers haul large angular grey stones up the slope behind him to build tall stone walls.",
+   "shots": [
+    "n09",
+    "n09@close"
+   ],
+   "chars": [
+    "hideyoshi"
+   ],
+   "highlight": [
+    "4月"
+   ],
+   "image": "Hideyoshi stands on a mountain top pointing down toward a castle town far below, while laborers haul large angular grey stones up the slope behind him to build tall stone walls."
+  },
+  {
+   "id": "n10",
+   "narration": "6月、山に城が一夜で現れたと伝わる。",
+   "image_en": "The young Hojo foot soldier on the castle wall at sunrise stares up in shock at a white castle with stone walls standing suddenly on the green mountain top across the valley, the golden orb glowing steadily above it.",
+   "shots": [
+    "n10",
+    "n10@face"
+   ],
+   "chars": [
+    "hojo_heishi"
+   ],
+   "highlight": [
+    "一夜"
+   ],
+   "tts_text": "6月、山に城がいちやで現れたと伝わる。",
+   "image": "The young Hojo foot soldier on the castle wall at sunrise stares up in shock at a white castle with stone walls standing suddenly on the green mountain top across the valley, the golden orb glowing steadily above it."
+  },
+  {
+   "id": "n11",
+   "narration": "城の兵は毎晩、2つの数字を見比べる。",
+   "image_en": "The same view of Odawara Castle from the western hillside at night: the keep in the middle of the dark town ringed by several moats and earthen walls; above the keep only a tiny faint pale-blue orb flickers, while on the mountain to the left the big golden orb still shines. On the wall in the foreground the young Hojo foot soldier sits with his head in his hands.",
+   "shots": [
+    "n11",
+    "n11@face"
+   ],
+   "chars": [
+    "hojo_heishi"
+   ],
+   "highlight": [
+    "見比べる"
+   ],
+   "image": "The same view of Odawara Castle from the western hillside at night: the keep in the middle of the dark town ringed by several moats and earthen walls; above the keep only a tiny faint pale-blue orb flickers, while on the mountain to the left the big golden orb still shines. On the wall in the foreground the young Hojo foot soldier sits with his head in his hands."
+  },
+  {
+   "id": "n12",
+   "narration": "わしの数字、城からもよう見えるのう。",
+   "voice": "hideyoshi",
+   "image_en": "Hideyoshi on the mountain-top castle at dusk grins broadly with a folding fan, the big golden orb glowing above his head and the small pale-blue orb above the distant castle below.",
+   "shots": [
+    "n12",
+    "n12@face"
+   ],
+   "chars": [
+    "hideyoshi"
+   ],
+   "image": "Hideyoshi on the mountain-top castle at dusk grins broadly with a folding fan, the big golden orb glowing above his head and the small pale-blue orb above the distant castle below."
+  },
+  {
+   "id": "n13",
+   "narration": "約3か月。城の数字は、まだ残っている。",
+   "image_en": "Inside a castle storehouse lit by a lantern, a few rice straw bales still stand in the corner of the half-empty room; the young Hojo foot soldier touches one bale and looks up through the open door at the small pale-blue orb in the sky.",
+   "shots": [
+    "n13",
+    "n13@close"
+   ],
+   "chars": [
+    "hojo_heishi"
+   ],
+   "highlight": [
+    "約3か月"
+   ],
+   "image": "Inside a castle storehouse lit by a lantern, a few rice straw bales still stand in the corner of the half-empty room; the young Hojo foot soldier touches one bale and looks up through the open door at the small pale-blue orb in the sky."
+  },
+  {
+   "id": "n14",
+   "narration": "それでも北条は、城の門を開けた。",
+   "image_en": "The same view of Odawara Castle from the western hillside in the afternoon: the big wooden castle gate stands wide open and a long line of Hojo soldiers walks out across the bridge over the blue moat; the small pale-blue orb still glows above the keep, and the golden orb shines on the mountain to the left.",
+   "shots": [
+    "n14",
+    "n14@face"
+   ],
+   "chars": [],
+   "highlight": [
+    "門を開けた"
+   ],
+   "anim": "kling",
+   "peak": true,
+   "image": "The same view of Odawara Castle from the western hillside in the afternoon: the big wooden castle gate stands wide open and a long line of Hojo soldiers walks out across the bridge over the blue moat; the small pale-blue orb still glows above the keep, and the golden orb shines on the mountain to the left.",
+   "motion": true
+  },
+  {
+   "id": "n15",
+   "narration": "実際は、先に米に困ったのは豊臣軍という説もある。",
+   "image_en": "In a mountain army camp, worried samurai officers look into nearly empty rice sacks and a cold cooking pot, grey cloudy sky above, no orb in the sky.",
+   "shots": [
+    "n15",
+    "n15@close"
+   ],
+   "chars": [],
+   "highlight": [
+    "豊臣軍"
+   ],
+   "tts_text": "実際は、先に米に困ったのはとよとみぐんという説もある。",
+   "image": "In a mountain army camp, worried samurai officers look into nearly empty rice sacks and a cold cooking pot, grey cloudy sky above, no orb in the sky."
+  },
+  {
+   "id": "n16",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えて。",
+   "image_en": "The young Hojo foot soldier sits on a grassy earthen wall at sunset looking toward a distant mountain, a simple rice ball in his hand.",
+   "shots": [
+    "n16"
+   ],
+   "chars": [
+    "hojo_heishi"
+   ],
+   "image": "The young Hojo foot soldier sits on a grassy earthen wall at sunset looking toward a distant mountain, a simple rice ball in his hand."
+  }
+ ],
+ "bgm": null,
+ "characters_dir": "../../characters",
+ "tempo": 1.35,
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}
