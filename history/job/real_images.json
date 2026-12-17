@@ -178,5 +178,29 @@
   "源": "openverse",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-18",
+  "回": "038_c_j067",
+  "カット": "C0201",
+  "題": "21700 US GOVERNMENT-STATE, Reports from State in Reply to Circular Radio SVC5063, 15 Aug. 46 (Plants under Japanese Management in Other Countries & Interim Reports on Japanese Assets)",
+  "url": "https://www.dl.ndl.go.jp/api/iiif/12982986/R0000001/full/1920,/0/default.jpg",
+  "説明ページ": "http://dl.ndl.go.jp/info:ndljp/pid/12982986",
+  "検索語": "Japanese bank branch counter interior",
+  "源": "japan_search",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-18",
+  "回": "038_c_j067",
+  "カット": "C0501",
+  "題": "Closed Sign ing On A Glass Item · Free Stock Photo",
+  "url": "https://images.pexels.com/photos/4040717/pexels-photo-4040717.jpeg?cs=srgb&dl=closed-sign-ing-on-a-glass-item-4040717.jpg&fm=jpg",
+  "説明ページ": "https://www.pexels.com/photo/closed-sign-ing-on-a-glass-item-4040717/",
+  "検索語": "closed shutter storefront Japan afternoon",
+  "源": "bing_web",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]
