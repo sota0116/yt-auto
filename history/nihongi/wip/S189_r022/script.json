@@ -1,0 +1,323 @@
+{
+ "format": "short",
+ "title": "もしも牛丼屋の店員が、200年前の江戸で一晩そば屋台をやったら。250杯でやっと小判1枚 #もしも #日本史 #江戸時代",
+ "promise": "江戸のかけそば1杯16文が、お米に直すと約600グラム分で、今の牛丼1杯で買えるお米とほぼ同じ値打ちだったことが分かる。",
+ "desc": "あなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※今の牛丼屋の店員が江戸の屋台でそばを売る話と、一晩で250杯を売る場面は作り話です。江戸の中ごろから後のそば1杯16文、幕府の決めた相場で1両＝4000文、1両で買える米が約150kgという目安は、日本銀行金融研究所貨幣博物館の資料などをもとにしています。今の牛丼1杯474円（2024年）と米5kg 4,018円（2024年12月）は、総務省統計局の小売物価統計（東京都区部）の値です。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "日本史",
+  "江戸時代",
+  "二八そば",
+  "江戸の物価",
+  "小判",
+  "牛丼",
+  "雑学"
+ ],
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯と夕日の暖かい色。縦長で1枚の絵に1つの場面（コマ割り・上下2分割にしない・枠を付けない）。大事な物は画面の縦30〜65%・真ん中。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "banner": [
+  "アナザー日本紀",
+  "そば1杯＝米600g"
+ ],
+ "fiction": true,
+ "world_rules": [
+  "足すルールは1つだけ：今の牛丼屋の店員（作り話の20代の男）が、文政のころ（約200年前）の江戸の夜に、屋台のそば屋を一晩だけやる（作り話）",
+  "店員は今から来たので、今の牛丼の値段と米の値段を知っている。江戸の客は、店員が今から来たことも牛丼のことも知らない",
+  "店員は一言もしゃべらない。値段・相場・米の重さ・割り算は、すべて語り手が言う",
+  "そば16文・1両4000文（幕府の決めた相場）・1両で米約150kg（目安）・今の牛丼474円・米5kg 4,018円は史実の値。一晩で250杯売る・銭が小判に変わる場面は作り話",
+  "現実へ戻る『実際は』の文は置かない。今の値段（n02・n13）は、作り話の世界の背景として同じ語り口で言う",
+  "絵では数字も字も描かない。夜の進みは、同じ屋台・同じ正面の構図で、銭の山の大きさ（小さい→半分→大きな山）だけで見せる"
+ ],
+ "world_terms": [
+  "店員",
+  "牛丼",
+  "474",
+  "600",
+  "250"
+ ],
+ "voices": {},
+ "characters_dir": "../../characters",
+ "characters": {
+  "tenin": {
+   "name": "今の牛丼屋の店員（20代・作り話）",
+   "desc_en": "A modern Japanese beef-bowl restaurant clerk in his twenties: short black hair, plain friendly round face, a plain black short-sleeve work shirt, a plain dark brown waist apron, dark work trousers, with no logos, letters or name tag anywhere."
+  }
+ },
+ "competitor_note": "TTP：題材・題の型・章の並び・つかみの型｜題材＝今の人が昔で一晩働き、お米の値で今と比べる（neta の元 wrQIWXzc8II『〇〇年前で1日暮らしたら（お米の値で今と比べる）』）。題の型＝『200年前の日本人の1日を再現したら』（competitors.json 横動画上位 y7ELNcSonJA 92万回）の年数の頭と、追う時間の幅を題に入れる形（競合メモ『タイトルの部品』nvPSwMjE6_0・2rEi7JtNCd8・cIhE9xuQHJY）に、後ろ半分で結果の数を言い切る形（PRsbOJ2b0Hw）。章の並び＝1人を時刻の順に追う（nvPSwMjE6_0 の夜中→翌朝。宵→夜更け→明け方）。つかみ＝0秒で結果の数を先に言い切る（VrOgdCSLK5w・bqoui7YZiF8 の0秒の意外な事実）。競合に無い見せ方：同じ屋台・同じ正面の構図の7カット（n01・n03・n05・n08・n09・n10・n13）で、銭の山の大きさだけで夜の進みを見せ、山場 n13 ではそばの丼と今の牛丼の丼の横に同じ大きさの米の山を並べ、数を表にせず絵だけで『同じ値打ち』と分かるようにした。本物の文政小判（n11）を開いて見た形（淡い金の小判形・表に細かい横の打ち目）を、作り話の小判の絵（n06・n10）にも同じ文で書いた",
+ "facts": [
+  "そば1杯16文（江戸中〜後期）：日本銀行金融研究所貨幣博物館『お金の豆知識 江戸時代の1両は今のいくら？』（2017年9月）1ページ『江戸時代のそばの値段 1杯 16文とすると…（江戸中〜後期）』。出どころ：https://www.imes.boj.or.jp/cm/history/historyfaq/mod/1ryou.pdf （PDF の本文で確認）。東京都公文書館『東京市史稿産業篇 第五十五 解読の手引き』（平成26年3月）2ページにも『蕎麦一杯が二八の十六文というのですから』とある（https://www.soumu.metro.tokyo.lg.jp/01soumu/archives/0601ooedo10.pdf 、PDF の本文で確認）。東洋経済オンライン（大石学監修『江戸のお勘定』からの抜粋 https://toyokeizai.net/articles/-/455958 ）は文化・文政年間（1804〜1830）を基準に『当時はそば1杯が16文』とする（本文で確認）。台本の n04 の根拠",
+  "1両＝4000文（幕府の決めた相場）：同じ貨幣博物館の PDF 2ページ『三貨公定相場』に『中期（1700年〜）1両＝銀60匁＝銭4,000文』『後期（1842年〜）1両＝銀60匁＝銭6,500文』、『それぞれの交換レートとして幕府による公定相場がありましたが、実際には毎日変動しました』とある（PDF の本文で確認）。金融広報中央委員会『くらし塾 きんゆう塾』2021年夏号15ページの図も『小判1枚 1両＝4歩＝16朱＝4000文（4貫）』（出所：貨幣博物館資料。https://www.shiruporuto.jp/public/document/container/kurashijuku/pdf/202107/vol_057_005.pdf 、PDF の本文で確認）。文政は1842年より前なので、台本は『幕府の決めた相場では』と断って4000文と言う（n06）。4000÷16＝250杯は計算（n07）",
+  "1両で買える米は中〜後期で約150kg：同じ貨幣博物館の PDF 2ページ『江戸の各時期に1両で買えた量をみると、目安としては江戸初期で約350kg、中～後期で約150kg、幕末の1867（慶応3）年頃で約15～30kg』、1ページ『米1石（約150ｋｇ）＝1両とすると…（18世紀）』（PDF の本文で確認）。台本は『約150キロ』と目安で言う（n11）。150kg÷250杯＝600g は計算（n12）",
+  "今の値段：総務省統計局『小売物価統計調査のはなし』2025年版（https://www.stat.go.jp/data/kouri/handbook/pdf/hanashi08_2025.pdf 、PDF の本文で確認）。東京都区部の『牛丼（外食）』1杯は2024年に474円、『うるち米（コシヒカリ）』5kg 袋入りは2024年12月に4,018円。474÷4,018×5kg＝約0.59kg で、約600g は計算（n13）。同じ年の値でそろえるため、2026年版の牛丼489円（2025年）は使わず、2つとも2025年版の値にした（n02・n13）",
+  "本物の画像：Wikimedia Commons『File:Shinbunji-koban.jpg』（説明『Shinbunji(Bunsei)-koban(Japanese traditional gold coin)』・1280×1080px・パブリックドメイン。幅と許可は Commons の API で確認）。画像を開いて目で見た形：淡いくすんだ金の、角の丸い縦長の小判形で、表に細かい横の打ち目が並ぶ。文政小判は文政のころの小判（n11）",
+  "今の牛丼屋の店員が文政の江戸で一晩そば屋台をやること、一晩で250杯を売る場面、夜更けに客が途切れる場面、明け方に銭の山が小判に変わる場面は作り話"
+ ],
+ "cuts": [
+  {
+   "id": "n01",
+   "hook": "牛丼屋が\n江戸の屋台",
+   "narration": "もしも牛丼屋が江戸でそばを売ったら、小判1枚は何杯分か。",
+   "tts_text": "もしも、ぎゅうどんやが、えどで、そばを、うったら、こばん、いちまいは、なんばいぶんか。",
+   "highlight": [
+    "小判1枚",
+    "何杯分"
+   ],
+   "image_en": "A small two-box shoulder-carried wooden soba stall with a blank white paper lantern stands in the middle of a narrow Edo street corner at night, seen straight from the front at eye level, a wooden bridge railing and dark row houses behind. Behind the stall the modern clerk, wide-eyed and sweating, ladles hot noodles into a plain bowl, a tiny heap of round copper coins with square holes on the stall board in front of him, Edo townsmen in plain kimono waiting in line. His face and the coins in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n01",
+    "n01@close"
+   ],
+   "chars": [
+    "tenin"
+   ],
+   "anim": "kling",
+   "image": "A small two-box shoulder-carried wooden soba stall with a blank white paper lantern stands in the middle of a narrow Edo street corner at night, seen straight from the front at eye level, a wooden bridge railing and dark row houses behind. Behind the stall the modern clerk, wide-eyed and sweating, ladles hot noodles into a plain bowl, a tiny heap of round copper coins with square holes on the stall board in front of him, Edo townsmen in plain kimono waiting in line. His face and the coins in the middle of the frame, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n02",
+   "narration": "東京の牛丼は、平均で1杯474円。",
+   "tts_text": "とうきょうの、ぎゅうどんは、へいきんで、いっぱい、よんひゃくななじゅうよえん。",
+   "highlight": [
+    "474円"
+   ],
+   "image_en": "Inside a bright modern Japanese beef-bowl restaurant with a plain wooden counter, the clerk sets down a plain white bowl of beef over rice in front of a customer in a business suit, steam rising. No signs, menus or screens visible. The bowl and the clerk's hands in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n02",
+    "n02@close"
+   ],
+   "chars": [
+    "tenin"
+   ],
+   "image": "Inside a bright modern Japanese beef-bowl restaurant with a plain wooden counter, the clerk sets down a plain white bowl of beef over rice in front of a customer in a business suit, steam rising. No signs, menus or screens visible. The bowl and the clerk's hands in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n03",
+   "narration": "その店員が、文政の江戸の夜、屋台に立つ。",
+   "tts_text": "その、てんいんが、ぶんせいの、えどの、よる、やたいに、たつ。",
+   "highlight": [
+    "江戸の夜"
+   ],
+   "image_en": "A small two-box shoulder-carried wooden soba stall with a blank white paper lantern stands in the middle of a narrow Edo street corner at night, seen straight from the front at eye level, a wooden bridge railing and dark row houses behind. The modern clerk stands behind the stall alone, looking around in confusion at the dark old street, no coins on the stall board yet. His face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n03",
+    "n03@face"
+   ],
+   "chars": [
+    "tenin"
+   ],
+   "image": "A small two-box shoulder-carried wooden soba stall with a blank white paper lantern stands in the middle of a narrow Edo street corner at night, seen straight from the front at eye level, a wooden bridge railing and dark row houses behind. The modern clerk stands behind the stall alone, looking around in confusion at the dark old street, no coins on the stall board yet. His face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n04",
+   "narration": "屋台のかけそばは、1杯16文。",
+   "tts_text": "やたいの、かけそばは、いっぱい、じゅうろくもん。",
+   "highlight": [
+    "16文"
+   ],
+   "image_en": "Close view on the wooden board of a night soba stall: a steaming plain bowl of hot buckwheat noodles in dark broth with sliced green onion, and an Edo townsman's rough hand placing a few round copper coins with square holes beside it, lantern light. The bowl and coins in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n04",
+    "n04@close"
+   ],
+   "chars": [],
+   "image": "Close view on the wooden board of a night soba stall: a steaming plain bowl of hot buckwheat noodles in dark broth with sliced green onion, and an Edo townsman's rough hand placing a few round copper coins with square holes beside it, lantern light. The bowl and coins in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n05",
+   "narration": "牛丼屋の速さで、次々にそばを出す。",
+   "highlight": [
+    "次々に"
+   ],
+   "image_en": "A small two-box shoulder-carried wooden soba stall with a blank white paper lantern stands in the middle of a narrow Edo street corner at night, seen straight from the front at eye level, a wooden bridge railing and dark row houses behind. The modern clerk works at blazing speed, hands blurred, handing out bowl after bowl of soba to a crowd of surprised Edo townsmen; a small heap of copper coins on the stall board. His face and hands in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n05",
+    "n05@close"
+   ],
+   "chars": [
+    "tenin"
+   ],
+   "image": "A small two-box shoulder-carried wooden soba stall with a blank white paper lantern stands in the middle of a narrow Edo street corner at night, seen straight from the front at eye level, a wooden bridge railing and dark row houses behind. The modern clerk works at blazing speed, hands blurred, handing out bowl after bowl of soba to a crowd of surprised Edo townsmen; a small heap of copper coins on the stall board. His face and hands in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n06",
+   "narration": "幕府の決めた相場では、小判1両が4000文。",
+   "tts_text": "ばくふの、きめた、そうばでは、こばん、いちりょうが、よんせんもん。",
+   "highlight": [
+    "4000文"
+   ],
+   "image_en": "Inside an Edo money changer's shop lit by an oil lamp, on a low wooden counter lies one small flat oval gold coin of pale dull gold with rounded corners and fine horizontal hammered lines across its face, and beside it a towering stack of many long strings of round copper coins with square holes; an old merchant in a dark kimono looks at them. The single gold coin and the huge copper stack in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n06",
+    "n06@close"
+   ],
+   "chars": [],
+   "image": "Inside an Edo money changer's shop lit by an oil lamp, on a low wooden counter lies one small flat oval gold coin of pale dull gold with rounded corners and fine horizontal hammered lines across its face, and beside it a towering stack of many long strings of round copper coins with square holes; an old merchant in a dark kimono looks at them. The single gold coin and the huge copper stack in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n07",
+   "narration": "そばにすると、250杯売ってやっと届く。",
+   "tts_text": "そばに、すると、にひゃくごじゅっぱい、うって、やっと、とどく。",
+   "highlight": [
+    "250杯"
+   ],
+   "image_en": "Close-up of the modern clerk's face at the night soba stall, eyes wide open and jaw dropped in shock, cold sweat on his brow, lantern light from below, the dark Edo street blurred behind. His face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n07",
+    "n07@face"
+   ],
+   "chars": [
+    "tenin"
+   ],
+   "image": "Close-up of the modern clerk's face at the night soba stall, eyes wide open and jaw dropped in shock, cold sweat on his brow, lantern light from below, the dark Edo street blurred behind. His face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n08",
+   "narration": "夜が更けても、銭の山はまだ半分。",
+   "tts_text": "よるが、ふけても、ぜにの、やまは、まだ、はんぶん。",
+   "highlight": [
+    "まだ半分"
+   ],
+   "image_en": "A small two-box shoulder-carried wooden soba stall with a blank white paper lantern stands in the middle of a narrow Edo street corner at night, seen straight from the front at eye level, a wooden bridge railing and dark row houses behind. Late at night only two customers remain; on the stall board a medium heap of copper coins with square holes, half the size of a small hill; the tired clerk wipes his forehead and stares at the heap. The coin heap and his face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n08",
+    "n08@close"
+   ],
+   "chars": [
+    "tenin"
+   ],
+   "image": "A small two-box shoulder-carried wooden soba stall with a blank white paper lantern stands in the middle of a narrow Edo street corner at night, seen straight from the front at eye level, a wooden bridge railing and dark row houses behind. Late at night only two customers remain; on the stall board a medium heap of copper coins with square holes, half the size of a small hill; the tired clerk wipes his forehead and stares at the heap. The coin heap and his face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n09",
+   "narration": "冷えた手が止まり、客は来なくなる。",
+   "highlight": [
+    "来なくなる"
+   ],
+   "image_en": "A small two-box shoulder-carried wooden soba stall with a blank white paper lantern stands in the middle of a narrow Edo street corner at night, seen straight from the front at eye level, a wooden bridge railing and dark row houses behind. Deep in a cold windy night the street is completely empty, the lantern burns low and dim, the same medium heap of copper coins sits unchanged on the stall board, and the exhausted clerk hunches over, blowing on his red frozen hands. His bowed face and the coins in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n09",
+    "n09@face"
+   ],
+   "chars": [
+    "tenin"
+   ],
+   "image": "A small two-box shoulder-carried wooden soba stall with a blank white paper lantern stands in the middle of a narrow Edo street corner at night, seen straight from the front at eye level, a wooden bridge railing and dark row houses behind. Deep in a cold windy night the street is completely empty, the lantern burns low and dim, the same medium heap of copper coins sits unchanged on the stall board, and the exhausted clerk hunches over, blowing on his red frozen hands. His bowed face and the coins in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n10",
+   "narration": "明け方、最後の1杯。銭の山が小判に変わる。",
+   "tts_text": "あけがた、さいごの、いっぱい。ぜにの、やまが、こばんに、かわる。",
+   "highlight": [
+    "小判"
+   ],
+   "image_en": "A small two-box shoulder-carried wooden soba stall with a blank white paper lantern stands in the middle of a narrow Edo street corner at dawn, seen straight from the front at eye level, a wooden bridge railing and dark row houses behind, the first pale gold light in the sky. On the stall board a big hill of copper coins with square holes; the clerk holds up one small flat oval gold coin of pale dull gold with rounded corners and fine horizontal hammered lines across its face, staring at it in disbelief. The gold coin and his face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n10",
+    "n10@close"
+   ],
+   "chars": [
+    "tenin"
+   ],
+   "image": "A small two-box shoulder-carried wooden soba stall with a blank white paper lantern stands in the middle of a narrow Edo street corner at dawn, seen straight from the front at eye level, a wooden bridge railing and dark row houses behind, the first pale gold light in the sky. On the stall board a big hill of copper coins with square holes; the clerk holds up one small flat oval gold coin of pale dull gold with rounded corners and fine horizontal hammered lines across its face, staring at it in disbelief. The gold coin and his face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n11",
+   "narration": "その小判で買える米は、約150キロ。",
+   "tts_text": "その、こばんで、かえる、こめは、やく、ひゃくごじゅっきろ。",
+   "highlight": [
+    "150キロ"
+   ],
+   "real": "https://commons.wikimedia.org/wiki/File:Shinbunji-koban.jpg",
+   "image_en": "A single old Japanese gold koban coin of pale dull gold, a flat upright oval with rounded ends and fine horizontal hammered lines across its face, lying alone on plain dark cloth. The coin in the middle of the frame.",
+   "shots": [
+    "n11",
+    "n11@close"
+   ],
+   "chars": [],
+   "real_src": {
+    "題": "File:Shinbunji-koban.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Shinbunji-koban.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Shinbunji-koban.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Shinbunji-koban.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "n12",
+   "narration": "そば1杯にすると、米およそ600グラム。",
+   "tts_text": "そば、いっぱいに、すると、こめ、およそ、ろっぴゃくぐらむ。",
+   "highlight": [
+    "600グラム"
+   ],
+   "image_en": "Close view on the wooden board of a soba stall at dawn: one plain bowl of hot buckwheat noodles, and right beside it a small neat heap of raw white rice grains about the size of two cupped hands on a plain wooden tray. The bowl and the rice heap in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n12",
+    "n12@close"
+   ],
+   "chars": [],
+   "image": "Close view on the wooden board of a soba stall at dawn: one plain bowl of hot buckwheat noodles, and right beside it a small neat heap of raw white rice grains about the size of two cupped hands on a plain wooden tray. The bowl and the rice heap in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n13",
+   "narration": "今の牛丼1杯で買える米も、約600グラム。",
+   "tts_text": "いまの、ぎゅうどん、いっぱいで、かえる、こめも、やく、ろっぴゃくぐらむ。",
+   "highlight": [
+    "約600グラム"
+   ],
+   "image_en": "A small two-box shoulder-carried wooden soba stall with a blank white paper lantern stands in the middle of a narrow Edo street corner at dawn, seen straight from the front at eye level, a wooden bridge railing and dark row houses behind, golden morning light. On the stall board stand side by side a plain bowl of Edo soba and a modern plain white bowl of beef over rice, and in front of each sits a small heap of raw white rice of exactly the same size; the clerk leans in close with eyes wide open in amazement. The two bowls, the two equal rice heaps and his face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n13",
+    "n13@close",
+    "n13@face"
+   ],
+   "chars": [
+    "tenin"
+   ],
+   "anim": "kling",
+   "peak": true,
+   "image": "A small two-box shoulder-carried wooden soba stall with a blank white paper lantern stands in the middle of a narrow Edo street corner at dawn, seen straight from the front at eye level, a wooden bridge railing and dark row houses behind, golden morning light. On the stall board stand side by side a plain bowl of Edo soba and a modern plain white bowl of beef over rice, and in front of each sits a small heap of raw white rice of exactly the same size; the clerk leans in close with eyes wide open in amazement. The two bowls, the two equal rice heaps and his face in the middle of the frame, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n14",
+   "narration": "安く見えた16文は、今の牛丼と同じ値打ち。",
+   "tts_text": "やすく、みえた、じゅうろくもんは、いまの、ぎゅうどんと、おなじ、ねうち。",
+   "highlight": [
+    "同じ値打ち"
+   ],
+   "image_en": "At the same Edo street corner at sunrise, the modern clerk smiles broadly and hands a steaming bowl of soba with both hands to a delighted Edo carpenter in a plain indigo work coat and headband. Their faces and the bowl in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n14",
+    "n14@face"
+   ],
+   "chars": [
+    "tenin"
+   ],
+   "image": "At the same Edo street corner at sunrise, the modern clerk smiles broadly and hands a steaming bowl of soba with both hands to a delighted Edo carpenter in a plain indigo work coat and headband. Their faces and the bowl in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n15",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えて。",
+   "image_en": "The modern clerk walks away along a quiet Edo street at sunrise carrying the small two-box soba stall on a shoulder pole, the blank paper lantern swaying, his long shadow on the earth road, row houses on both sides. His figure in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n15",
+    "n15@close"
+   ],
+   "chars": [
+    "tenin"
+   ],
+   "image": "The modern clerk walks away along a quiet Edo street at sunrise carrying the small two-box soba stall on a shoulder pole, the blank paper lantern swaying, his long shadow on the earth road, row houses on both sides. His figure in the middle of the frame, nothing written anywhere."
+  }
+ ],
+ "bgm": null,
+ "tempo": 1.35,
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}

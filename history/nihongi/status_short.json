@@ -1,5 +1,5 @@
 {
- "work": "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/S188_r085",
+ "work": "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/S189_r022",
  "done": [
   "pick",
   "write",
@@ -7,27 +7,12 @@
   "voice",
   "images",
   "motion",
-  "gate_images"
+  "gate_images",
+  "build"
  ],
- "started": "2026-12-14T16:06:52+09:00",
- "tries": 2,
+ "started": "2026-12-17T19:30:46+09:00",
+ "tries": 1,
  "code": "0eec95202859",
- "stage": "build",
- "updated": "2026-12-17T11:28:01+09:00",
- "busy": {
-  "images": 16
- },
- "restored": {
-  "日時": "2026-12-17T09:00:46+09:00",
-  "前の済み": [
-   "pick",
-   "write",
-   "gate_script",
-   "voice",
-   "images",
-   "motion",
-   "gate_images",
-   "build"
-  ]
- }
+ "stage": "gate_video",
+ "updated": "2026-12-17T21:13:22+09:00"
 }
