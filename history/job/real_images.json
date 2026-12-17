@@ -118,5 +118,41 @@
   "源": "japan_search",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-17",
+  "回": "036_c_j036",
+  "カット": "C0005",
+  "題": "631 Adminstration & Recreation Buildings. Binder #5, 1 Jan 51 thru 31 Dec 51",
+  "url": "https://www.dl.ndl.go.jp/api/iiif/14674554/R0000001/full/1920,/0/default.jpg",
+  "説明ページ": "http://dl.ndl.go.jp/info:ndljp/pid/14674554",
+  "検索語": "Japanese elementary school building at night",
+  "源": "japan_search",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-17",
+  "回": "036_c_j036",
+  "カット": "C0501",
+  "題": "[200+] Classroom Backgrounds | Wallpapers.com",
+  "url": "https://wallpapers.com/images/hd/classroom-background-pwyjkr49pmlw2cwa.jpg",
+  "説明ページ": "https://wallpapers.com/classroom-background",
+  "検索語": "empty Japanese elementary school classroom",
+  "源": "bing_web",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-17",
+  "回": "036_c_j036",
+  "カット": "C0801",
+  "題": "Def. Doc. No. 440: The School Pupils' Problem in San Francisco and the Interdiction of Recently of Japanese from Hawaii Extract from \"The Development of U.S. Japanese Negotiations Concerning Japanese Emigration to America\", Compiled by the Third Section of the Commercial Affairs Bureau of Foreign Office, Dec 1933",
+  "url": "https://www.dl.ndl.go.jp/api/iiif/11919381/R0000001/full/1920,/0/default.jpg",
+  "説明ページ": "http://dl.ndl.go.jp/info:ndljp/pid/11919381",
+  "検索語": "school campus Japan evening gate",
+  "源": "japan_search",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]

@@ -1,0 +1,1198 @@
+{
+ "format": "long",
+ "type": "C",
+ "frame": "C-1",
+ "hook_type": "問い",
+ "sub_copy": 3,
+ "line_copy": 1,
+ "pub_date": "",
+ "target": "小・中学校の先生を目指そうか迷っている、または今の自分の残業と時給が割に合うか気になっている20〜40代",
+ "fun_core": "謎：小・中学校の先生は残業代も出ない激務と言われるのに、記録の残業は月5時間で平均の半分以下、年収は平均より約190万円高い。噂の先生と記録の先生、どちらが本当か｜自分ごと：あなたの残業は先生の記録より多いか。先月の給料を、持ち帰りも含めた本当に働いた時間で割り、記録の上の先生の約3,480円と比べる｜判定：記録どおりに帰れる先生なら、時給で割に合う。噂の「残業代なし」は記録の外にいる公立の先生の決まりで、記録に乗らない時間が増えるほど1時間の値段は下がる",
+ "key_numbers": [
+  "月5時間",
+  "約190万円高い",
+  "約3,480円"
+ ],
+ "promise": "小・中学校の先生の残業が記録では月に何時間かと、「残業代が出ない」という噂とのずれの正体が分かり、持ち帰りも含めた時間で給料を割って、自分の1時間の値段を先生と比べられる",
+ "cast": "40代前半の男性の小・中学校の先生。中肉、短い黒髪、黒縁の眼鏡、紺のジャージの上着に白いポロシャツ、首から笛を下げている。",
+ "characters": {
+  "hero": {
+   "name": "平均的な小・中学校の先生さん（40代前半）",
+   "desc_en": "A Japanese male elementary and junior high school teacher in his early forties: medium build, short black hair, black-rimmed glasses, wears a navy track jacket over a white polo shirt with a whistle hanging from his neck."
+  },
+  "shinjin": {
+   "name": "1年目の先生役（20代前半）",
+   "desc_en": "A Japanese female new teacher in her early twenties: slim, shoulder-length black hair tied in a ponytail, bright eager face, wears a light pink cardigan over a white blouse, beige chino trousers and white indoor shoes."
+  },
+  "veteran": {
+   "name": "ベテランの先生（50代後半）",
+   "desc_en": "A Japanese male veteran teacher in his late fifties: lean, short grey hair, thin face with smile lines, silver reading glasses on his nose, wears a brown knit vest over a light blue shirt and grey slacks."
+  }
+ },
+ "style": "はっきりした主線のアニメ調、メリハリのある色（紺の地に黄と赤のさし色）、ドラマのような強い光と影、職場や現場の生活感、人物の表情は大きくはっきり",
+ "avoid": "読める文字、実在の企業のロゴと制服、有名なキャラクターに似た顔、血やけが、裸",
+ "title": "【給料の謎】小・中学校の先生は、タダ働きと言われるのに年収は平均より約190万円高い理由",
+ "titles": [
+  "【給料の謎】小・中学校の先生は、タダ働きと言われるのに年収は平均より約190万円高い理由",
+  "もし小・中学校の先生になったら、1時間の値段は約3,480円。持ち帰りの丸つけを足した結果",
+  "小・中学校の先生より、あなたは残業している？ 記録では月5時間の仕事と比べたら"
+ ],
+ "thumb_kind": "謎",
+ "thumb_top": "教師の残業は記録で月5時間",
+ "thumb_text": "噂の残業はどこへ？",
+ "thumb_lines": [
+  "噂の残業は",
+  "どこへ？"
+ ],
+ "thumb_band": "夜の職員室の明かりは、どこへ消えた？",
+ "thumb_bg": "C0706",
+ "tags": [
+  "教員",
+  "小学校の先生",
+  "中学校の先生",
+  "先生 年収",
+  "教員 残業",
+  "教職調整額",
+  "時給",
+  "年収"
+ ],
+ "competitor_note": "競合メモ7の3（w1J0uviRuHU の『ある仕事の1日を朝から時刻で追う』並び：はじめに→朝の支度（上履き）→現場に着く（教壇と免許）→身近な人の目線（隣の教室の新人）→昼休憩（給食）→合間（子どもが帰った後）→身近な人の目線②（50代の先生）→夕方〜夜の2章→答え→締めの問い。032 と同じ型C C-1 の2本目として、はじめに＋本編9章＋答え＋まとめの12章にした）と、7の2の冒頭の拍（問い→通説→食い違い→本題）、3の頭の【】＋1文の謎をタイトル1案目、4の欲求『隠れた答えを知りたい』をサムネの謎の字に取り入れた。手順書 C-1 の『山場は1日でいちばん長い仕事の場面』と違い、山場は答えの章の1時間の値段にした",
+ "learn_note": "試す_12-17：型C の金額を2つ続けて言うカットを分けた。C0106『上です。平均より約190万円高いんです。』→ C0107 聞き手『タダ働きの噂、どこへ行ったの？』→ C0108『月にすると、約16万円の差。…』。山場 C1005 は前の書き方なら『約3,480円。平均の約2,630円より、ずっと上です。』になる所を『約3,480円です。働く人の平均より、ずっと上です。』にして、平均の値は図に任せた。新しい数字は足していない",
+ "desc": "小・中学校の先生を含む、主な職業の年収と労働時間の一覧表を、LINEで無料で受け取れます。\n{LINE_URL}\n\n出典\n・厚生労働省「令和7年賃金構造基本統計調査」一般労働者 職種 第1表 職種（小分類）別きまって支給する現金給与額、所定内給与額及び年間賞与その他特別給与額（産業計） https://www.e-stat.go.jp/stat-search/files?layout=datalist&toukei=00450091&tstat=000001011429&cycle=0&tclass1=000001229845&tclass2=000001229849&tclass3=000001229855\n・厚生労働省「令和7年賃金構造基本統計調査」一般労働者 職種 第5表 職種（小分類）、年齢階級別きまって支給する現金給与額、所定内給与額及び年間賞与その他特別給与額（産業計）（同上）\n・厚生労働省「令和7年賃金構造基本統計調査」一般労働者 産業大分類 第1表（全産業の平均） https://www.e-stat.go.jp/stat-search/files?layout=datalist&toukei=00450091&tstat=000001011429&cycle=0&tclass1=000001229845&tclass2=000001229849&tclass3=000001229868\n・労働政策研究・研修機構「公立学校教員の教職調整額を段階的引き上げ」 https://www.jil.go.jp/kokunai/blt/backnumber/2025/08_09/kyoushokuin_01.html\n・文部科学省「教員免許状に関するQ&A」 https://www.mext.go.jp/a_menu/shotou/kyoin/main13_a2.htm\n※年収・労働時間は、民営事業所（私立などの学校）で働く「小・中学校教員」の値です。\n厚生労働省「令和7年賃金構造基本統計調査」を加工して作成\nこのサービスは、政府統計総合窓口(e-Stat)のAPI機能を使用していますが、サービスの内容は国によって保証されたものではありません。\n\n人の手では数えきれない統計をプログラムで計算し、AIで映像と声にしています。数字は全部、出典と照らしています。\n\nチャプター\n{CHAPTERS}\n\n音声：VOICEVOX:雀松朱司、VOICEVOX:冥鳴ひまり",
+ "cuts": [
+  {
+   "id": "C0001",
+   "speaker": "narrator",
+   "narration": "小・中学校の先生の残業は、記録では月に何時間か。あなたの先月の残業より、多いと思いますか。",
+   "image": "寄り：主役が、夜の職員室で壁の時計を見上げ、目を見開いて固まっている。背景は暗く、顔にだけ机の灯り。",
+   "chars": [
+    "hero"
+   ],
+   "label": "先生の残業は月何時間？"
+  },
+  {
+   "id": "C0002",
+   "speaker": "listener",
+   "narration": "先生って、残業代も出ない激務って聞きますよ。",
+   "image": "寄り：麻衣が、腕を組んで得意げに言い切る顔。背景は会社の休憩室。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0003",
+   "speaker": "narrator",
+   "narration": "記録の上の残業は、月にたった5時間。働く人の平均の、半分にも届きません。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "月の労働時間"
+    ],
+    "highlight": "月の労働時間"
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "残業は月5時間"
+  },
+  {
+   "id": "C0004",
+   "speaker": "listener",
+   "narration": "え、私のほうがよっぽど残業してるんですけど。",
+   "image": "寄り：麻衣が、自分のスマートフォンの勤怠の画面を見下ろし、口をあんぐり開けている。画面の字は見えない向き。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0005",
+   "speaker": "narrator",
+   "narration": "なのに夜の学校は、職員室の明かりが遅くまで消えないと言われます。噂の先生と記録の先生、どちらが本当か。",
+   "real": "Japanese elementary school building at night",
+   "tease": true,
+   "wow": true,
+   "label": "噂と記録のずれ",
+   "real_src": {
+    "題": "631 Adminstration & Recreation Buildings. Binder #5, 1 Jan 51 thru 31 Dec 51",
+    "url": "https://www.dl.ndl.go.jp/api/iiif/14674554/R0000001/full/1920,/0/default.jpg",
+    "説明ページ": "http://dl.ndl.go.jp/info:ndljp/pid/14674554",
+    "検索語": "Japanese elementary school building at night",
+    "源": "japan_search",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C0006",
+   "speaker": "narrator",
+   "narration": "手がかりは、記録に載っている先生の顔ぶれにあります。統計の平均から作った、平均的な小・中学校の先生さんの1日を、朝から追います。",
+   "image": "引き：朝の通学路を、主役がかばんを提げて校門へ歩いていく。周りにランドセルの子どもたち。",
+   "chars": [
+    "hero"
+   ],
+   "label": "統計の平均から作った、平均的な小・中学校の先生さん"
+  },
+  {
+   "id": "C0101",
+   "chapter": "朝7時半 子どもより早い上履き",
+   "speaker": "narrator",
+   "narration": "朝7時半。まだ子どもの声がしない校舎に、先生は上履きで入っていきます。",
+   "image": "引き：朝の昇降口で、主役が外履きを脱いで上履きに履き替えている。並んだ下駄箱は空っぽ。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0102",
+   "speaker": "listener",
+   "narration": "その時間から、もう残業ですか？",
+   "image": "寄り：麻衣が、通勤電車のつり革につかまりながら首をかしげる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0103",
+   "speaker": "narrator",
+   "narration": "その答えの前に、もう1つよく聞く噂があります。先生の給料は安い、という噂です。",
+   "image": "見下ろし：職員室の机で、主役が給与明細の封筒を手に取り、眉を寄せている。紙の字は見えない向き。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0104",
+   "speaker": "narrator",
+   "narration": "先生の年収は、働く人の平均と比べて、上だと思いますか、下だと思いますか。",
+   "chart": {
+    "kind": "quiz",
+    "question": "先生の年収は、働く人の平均より？",
+    "choices": [
+     "下",
+     "上"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C0105",
+   "speaker": "listener",
+   "narration": "タダ働きなら、下に決まってます。",
+   "image": "見上げ：麻衣が、胸を張って人さし指を下に向け、自信満々に言い切っている。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0106",
+   "speaker": "narrator",
+   "narration": "上です。平均より約190万円高いんです。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "年収"
+    ],
+    "highlight": "年収"
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "平均より約190万円高い"
+  },
+  {
+   "id": "C0107",
+   "speaker": "listener",
+   "narration": "タダ働きの噂、どこへ行ったの？",
+   "image": "寄り：麻衣が、目を丸くして、持っていた缶コーヒーを落としかけている。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0108",
+   "speaker": "narrator",
+   "narration": "月にすると、約16万円の差。毎月、新しいスマートフォンを1台買えるくらいです。",
+   "image": "見下ろし：主役が、職員室の机で給与明細の封筒をそっと開き、思わず口元をゆるめる手元と顔。紙の字は見えない向き。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true,
+   "label": "月に約16万円の差"
+  },
+  {
+   "id": "C0109",
+   "speaker": "listener",
+   "narration": "それで残業も少ないなら、天職じゃん。",
+   "image": "引き：麻衣が、会社の休憩室の窓辺で、両手を上げて大きく伸びをしている。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0110",
+   "speaker": "narrator",
+   "narration": "ところが、この年収の先生が教壇に立つまでには、意外な入口がありました。",
+   "image": "引き：朝の廊下を、主役が出席簿を抱えて教室へ歩いていく。窓から朝日。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0201",
+   "chapter": "朝8時半 黒板の前の免許",
+   "speaker": "narrator",
+   "narration": "朝8時半。チャイムと同時に、先生は黒板の前に立ち、子どもたちを見渡します。",
+   "image": "見上げ：教室のうしろの席から見た、黒板の前に立つ主役と、手を挙げる子どもたちのうしろ姿。黒板の字は読めない。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0202",
+   "speaker": "listener",
+   "narration": "先生って、大学で免許を取るだけでしょ？",
+   "image": "寄り：麻衣が、ほおづえをついて軽く言う顔。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0203",
+   "speaker": "narrator",
+   "narration": "小・中学校の免許を取るには、介護などの体験が7日間以上いります。",
+   "image": "引き：学生のころの新人の先生が、介護施設の廊下で、お年寄りの車いすを笑顔で押している。",
+   "chars": [
+    "shinjin"
+   ],
+   "wow": true,
+   "label": "介護の体験が7日以上"
+  },
+  {
+   "id": "C0204",
+   "speaker": "listener",
+   "narration": "教室じゃなくて、介護の現場で？",
+   "image": "寄り：麻衣が、ほおづえから顔を上げて目をぱちくりさせている。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0205",
+   "speaker": "narrator",
+   "narration": "子ども以外の人の暮らしに触れることも、先生の準備に入っています。",
+   "same_as": "C0203"
+  },
+  {
+   "id": "C0206",
+   "speaker": "narrator",
+   "narration": "そして取った免許は、今は一生有効です。前にあった更新の決まりは、無くなりました。",
+   "image": "見上げ：主役が、職員室の壁に掛かった額縁を見上げて胸を張っている。額の中の字は読めない。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true,
+   "label": "免許は一生有効"
+  },
+  {
+   "id": "C0207",
+   "speaker": "listener",
+   "narration": "運転免許より、更新が楽なんだ。",
+   "image": "見下ろし：麻衣が、財布から自分の運転免許証を出して、眉をひそめて見ている。カードの字は見えない向き。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0208",
+   "speaker": "narrator",
+   "narration": "しかも先生の平均年齢は、働く人の平均より少し若めです。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "平均年齢"
+    ],
+    "highlight": "平均年齢"
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "平均より少し若め"
+  },
+  {
+   "id": "C0209",
+   "speaker": "listener",
+   "narration": "若い先生、意外と多いってこと？",
+   "image": "寄り：麻衣が、指をあごに当てて考える顔。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0210",
+   "speaker": "narrator",
+   "narration": "その若い先生の年収は、隣の教室をのぞくと分かります。",
+   "image": "引き：隣の教室の入り口から、黒板に図を描く新人の先生が見える。",
+   "chars": [
+    "shinjin"
+   ]
+  },
+  {
+   "id": "C0301",
+   "chapter": "午前10時半 隣の教室の新人",
+   "speaker": "narrator",
+   "narration": "午前10時半。隣の教室では、20代前半の新人の先生が、算数を教えています。",
+   "image": "寄り：新人の先生が、チョークを持って振り向き、子どもたちに笑いかけている。黒板の字は読めない。",
+   "chars": [
+    "shinjin"
+   ]
+  },
+  {
+   "id": "C0302",
+   "speaker": "narrator",
+   "narration": "この新人の年収は、いくらだと思いますか。",
+   "same_as": "C0301"
+  },
+  {
+   "id": "C0303",
+   "speaker": "listener",
+   "narration": "平均より上の仕事なら、新人も上でしょ。",
+   "image": "寄り：麻衣が、自信ありげに人さし指を立てる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0304",
+   "speaker": "narrator",
+   "narration": "20代前半の年収は、約377万円。働く人の平均よりは、下です。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "年収_万円",
+    "marks": [
+     "20～24歳"
+    ]
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "20代前半 約377万円"
+  },
+  {
+   "id": "C0305",
+   "speaker": "listener",
+   "narration": "平均より上の仕事なのに、新人は下？",
+   "same_as": "C0303"
+  },
+  {
+   "id": "C0306",
+   "speaker": "narrator",
+   "narration": "新人のうちは、ほかの仕事とそう変わらない給料から、教壇に立ち始めます。",
+   "image": "見下ろし：新人の先生が、職員室の机でプリントの束に赤ペンで丸をつけている。紙の字は読めない。",
+   "chars": [
+    "shinjin"
+   ]
+  },
+  {
+   "id": "C0307",
+   "speaker": "narrator",
+   "narration": "それでも休み時間は、子どもたちに囲まれて、なかなか机に戻れません。",
+   "image": "引き：休み時間の校庭で、新人の先生が子どもたちに両腕を引っぱられ、困ったように笑っている。",
+   "chars": [
+    "shinjin"
+   ],
+   "wow": true,
+   "label": "休み時間も机に戻れない"
+  },
+  {
+   "id": "C0308",
+   "speaker": "listener",
+   "narration": "休み時間が休みじゃない仕事なんだ。",
+   "image": "寄り：麻衣が、自分の昼休みのお弁当を見つめて苦笑いしている。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0309",
+   "speaker": "narrator",
+   "narration": "昼になると、その忙しさがもう1段上がります。教室での給食の時間です。",
+   "image": "引き：教室のうしろで、白衣の子どもたちが配膳台に並び、新人の先生が見守っている。",
+   "chars": [
+    "shinjin"
+   ]
+  },
+  {
+   "id": "C0401",
+   "chapter": "昼12時半 給食も仕事のうち",
+   "speaker": "narrator",
+   "narration": "昼12時半。先生は、子どもと同じ給食を、教室で一緒に食べます。",
+   "image": "引き：教室で机を寄せた子どもたちの間に主役が座り、同じ給食のトレーを前にしている。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0402",
+   "speaker": "listener",
+   "narration": "給食って、休憩時間に入るんですか？",
+   "image": "寄り：麻衣が、箸を持ったまま素朴に聞く顔。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0403",
+   "speaker": "narrator",
+   "narration": "給食も、食べ方や片付けの順番を子どもに教える、指導の場なんです。",
+   "image": "寄り：主役が、牛乳をこぼした子の机をふきながら、別の子に片付けの順番を指さしている。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true,
+   "label": "給食も指導の時間"
+  },
+  {
+   "id": "C0404",
+   "speaker": "listener",
+   "narration": "ゆっくり味わう暇、なさそう。",
+   "image": "寄り：麻衣が、自分のコンビニのおにぎりを片手に、同情するように眉を下げている。",
+   "chars": [
+    "mai"
+   ],
+   "tts_text": "ゆっくり味わうひま、なさそう。"
+  },
+  {
+   "id": "C0405",
+   "speaker": "narrator",
+   "narration": "では、1か月に働く時間の合計は、平均と比べて長いと思いますか。",
+   "chart": {
+    "kind": "quiz",
+    "question": "先生の1か月の働く時間は？",
+    "choices": [
+     "ずっと長い",
+     "ほぼ同じ"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C0406",
+   "speaker": "listener",
+   "narration": "残業が少なくても、ずっと長いはず。",
+   "image": "寄り：麻衣が、両手を大きく広げて、これくらいと示している。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0407",
+   "speaker": "narrator",
+   "narration": "ほぼ同じです。週にすると、約1時間長いだけ。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "月の労働時間"
+    ],
+    "highlight": "月の労働時間"
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "週に約1時間長いだけ"
+  },
+  {
+   "id": "C0408",
+   "speaker": "listener",
+   "narration": "記録の上だと、ふつうの会社員と同じだ。",
+   "same_as": "C0406"
+  },
+  {
+   "id": "C0408b",
+   "speaker": "narrator",
+   "narration": "噂の激務とは逆に、記録の上の1か月は、会社勤めの人とほとんど変わりません。",
+   "same_as": "C0407"
+  },
+  {
+   "id": "C0410",
+   "speaker": "narrator",
+   "narration": "では、子どもが帰った後の先生は、教室で何をしているのか。",
+   "image": "引き：午後の校門で、主役が手を振って、下校する子どもたちを見送っている。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0501",
+   "chapter": "午後3時半 子どもが帰った後",
+   "speaker": "narrator",
+   "narration": "午後3時半。子どもが帰ると、教室は急に静かになります。",
+   "real": "empty Japanese elementary school classroom",
+   "real_src": {
+    "題": "[200+] Classroom Backgrounds | Wallpapers.com",
+    "url": "https://wallpapers.com/images/hd/classroom-background-pwyjkr49pmlw2cwa.jpg",
+    "説明ページ": "https://wallpapers.com/classroom-background",
+    "検索語": "empty Japanese elementary school classroom",
+    "源": "bing_web",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C0502",
+   "speaker": "listener",
+   "narration": "子どもが帰ったら、先生も帰れる？",
+   "image": "寄り：麻衣が、期待するように目を輝かせる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0503",
+   "speaker": "narrator",
+   "narration": "静かな教室で始まるのが、明日の授業の準備と、ノートの丸つけです。",
+   "image": "見下ろし：主役の机の上に子どものノートが山のように積まれ、主役が赤ペンで丸をつけている。字は読めない。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true,
+   "label": "ノートの山に丸つけ"
+  },
+  {
+   "id": "C0504",
+   "speaker": "listener",
+   "narration": "丸つけって、クラス全員ぶんですか？",
+   "same_as": "C0502"
+  },
+  {
+   "id": "C0505",
+   "speaker": "narrator",
+   "narration": "そこへ、保護者からの電話が入ります。受話器を置くと、また次の1冊に戻ります。",
+   "image": "寄り：主役が、受話器を肩にはさんで頭を下げながら、片手でノートをめくっている。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true,
+   "label": "電話の合間に次の1冊"
+  },
+  {
+   "id": "C0506",
+   "speaker": "listener",
+   "narration": "私の給料、先生と比べてどのあたりだろう。",
+   "image": "寄り：麻衣が、帰りの電車でスマートフォンを見つめて考え込む。画面の字は見えない向き。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0507",
+   "speaker": "narrator",
+   "narration": "小・中学校の先生を含む、主な職業の年収と労働時間を、1枚の表にまとめました。概要欄のLINEから受け取れます。",
+   "chart": {
+    "kind": "tokuten"
+   },
+   "anim": "card",
+   "line": true,
+   "label": "主な職業の一覧表"
+  },
+  {
+   "id": "C0508",
+   "speaker": "narrator",
+   "narration": "丸つけが終わるころ、職員室のいちばん奥では、ずっと年上の先生が残っています。",
+   "image": "引き：夕方の職員室の奥の机で、ベテランの先生が老眼鏡をかけて書類を広げている。",
+   "chars": [
+    "veteran"
+   ]
+  },
+  {
+   "id": "C0601",
+   "chapter": "夕方5時 50代の先生の机",
+   "speaker": "narrator",
+   "narration": "夕方5時。50代後半の先生が、学年の行事の段取りを、黙々と組んでいます。",
+   "image": "寄り：ベテランの先生が、大きな予定表に付箋を貼りながら、口をへの字にして考えている。紙の字は読めない。",
+   "chars": [
+    "veteran"
+   ]
+  },
+  {
+   "id": "C0602",
+   "speaker": "narrator",
+   "narration": "この年代の年収は、どこまで上がると思いますか。",
+   "same_as": "C0601"
+  },
+  {
+   "id": "C0603",
+   "speaker": "listener",
+   "narration": "ゆるやかに上がるくらいじゃない？",
+   "image": "寄り：麻衣が、手のひらでゆるい坂を描いて予想する。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0604",
+   "speaker": "narrator",
+   "narration": "50代後半で、約988万円。年齢の線の、いちばん高い山です。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "年収_万円",
+    "marks": [
+     "20～24歳",
+     "55～59歳"
+    ]
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "50代後半 約988万円",
+   "tts_text": "50代後半で、約988万円。年齢の線の、いちばん高いやまです。"
+  },
+  {
+   "id": "C0604b",
+   "speaker": "narrator",
+   "narration": "20代前半の約377万円から、山の上まで上っていく線です。",
+   "same_as": "C0604"
+  },
+  {
+   "id": "C0605",
+   "speaker": "listener",
+   "narration": "新人の倍以上ってこと？",
+   "image": "寄り：麻衣が、両手で頭を抱えて天井を見上げる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0606",
+   "speaker": "narrator",
+   "narration": "しかも、1か月に働く時間は、新人のころとほとんど変わりません。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "月の労働時間",
+    "marks": [
+     "20～24歳",
+     "55～59歳"
+    ]
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "時間は新人と同じ"
+  },
+  {
+   "id": "C0607",
+   "speaker": "listener",
+   "narration": "時間はそのまま、給料だけ育つんだ。",
+   "same_as": "C0605"
+  },
+  {
+   "id": "C0607b",
+   "speaker": "narrator",
+   "narration": "長く続けるほど報われる仕事に見えます。噂のタダ働きとは、まるで逆です。",
+   "same_as": "C0601"
+  },
+  {
+   "id": "C0608",
+   "speaker": "narrator",
+   "narration": "ただ、この山がどの先生の記録なのかに、噂の先生とのずれの種があります。",
+   "image": "見下ろし：ベテランの先生が、職員室の机で古い名簿をめくり、ふと手を止める。紙の字は読めない。",
+   "chars": [
+    "veteran"
+   ]
+  },
+  {
+   "id": "C0701",
+   "chapter": "夕方6時 記録に残る時間",
+   "speaker": "narrator",
+   "narration": "夕方6時。記録の上の残業は、月に5時間でした。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "月の労働時間",
+     "勤続年数"
+    ],
+    "highlight": "月の労働時間"
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C0702",
+   "speaker": "listener",
+   "narration": "毎晩明かりがついてるなら、もっとあるでしょ。",
+   "image": "寄り：麻衣が、口をとがらせて疑うように目を細める。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0703",
+   "speaker": "narrator",
+   "narration": "この記録は、学校が給料の記録として届け出た勤務の時間です。",
+   "image": "見下ろし：事務室の机で、ベテランの先生が勤務の記録の紙の束をとじている手元。紙の字は読めない。",
+   "chars": [
+    "veteran"
+   ],
+   "wow": true,
+   "label": "学校が届け出た時間"
+  },
+  {
+   "id": "C0704",
+   "speaker": "listener",
+   "narration": "届け出ていない時間は、数に入らない？",
+   "image": "見下ろし：麻衣が、自分の会社の勤怠の紙を両手で持ち、首をひねっている。紙の字は読めない。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0705",
+   "speaker": "narrator",
+   "narration": "入りません。家に持ち帰った丸つけは、この記録の外です。",
+   "image": "見下ろし：夜の台所のテーブルに子どものノートが広がり、主役が赤ペンを持ったまま湯のみを口に運んでいる。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true,
+   "label": "持ち帰りは記録の外"
+  },
+  {
+   "id": "C0706",
+   "speaker": "narrator",
+   "narration": "夜の職員室で時計の針が進んでも、届け出の外の時間は、記録に増えません。",
+   "image": "寄り：主役が、夜の職員室で目を大きく見開き口を開けて、夜9時過ぎを指す壁の時計を振り返っている。片手には空欄だらけの勤務の記録表を握りしめ、額に冷や汗。背景は暗く色が濃く、顔と手にだけ強い光。顔は画面の高さの4割以上で真ん中の高さ、上下2割をあけ、顔は右寄りで左と下に空き。紙の字は読めない。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true
+  },
+  {
+   "id": "C0706b",
+   "speaker": "narrator",
+   "narration": "残業代が出るかどうかの前に、残業として数えられるかが分かれ目です。",
+   "same_as": "C0706"
+  },
+  {
+   "id": "C0707",
+   "speaker": "listener",
+   "narration": "それ、残業代ゼロの残業じゃないですか。",
+   "image": "寄り：麻衣が、机をたたいて身を乗り出す。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0708",
+   "speaker": "narrator",
+   "narration": "その噂には、記録の先生とは別の、もう1つの先生の決まりが関わっています。",
+   "same_as": "C0705"
+  },
+  {
+   "id": "C0801",
+   "chapter": "夜7時 記録に載る先生の顔ぶれ",
+   "speaker": "narrator",
+   "narration": "夜7時。記録に載っている先生の顔ぶれには、実はある偏りがあります。",
+   "real": "school campus Japan evening gate",
+   "real_src": {
+    "題": "Def. Doc. No. 440: The School Pupils' Problem in San Francisco and the Interdiction of Recently of Japanese from Hawaii Extract from \"The Development of U.S. Japanese Negotiations Concerning Japanese Emigration to America\", Compiled by the Third Section of the Commercial Affairs Bureau of Foreign Office, Dec 1933",
+    "url": "https://www.dl.ndl.go.jp/api/iiif/11919381/R0000001/full/1920,/0/default.jpg",
+    "説明ページ": "http://dl.ndl.go.jp/info:ndljp/pid/11919381",
+    "検索語": "school campus Japan evening gate",
+    "源": "japan_search",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C0802",
+   "speaker": "listener",
+   "narration": "顔ぶれって、先生は先生でしょ？",
+   "image": "寄り：麻衣が、きょとんとして首をかしげる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0803",
+   "speaker": "narrator",
+   "narration": "この記録は、民間の学校、つまり私立などの学校で働く先生の数字です。",
+   "image": "引き：私立学校の職員室で、主役とベテランの先生が並んで書類に向かっている。",
+   "chars": [
+    "hero",
+    "veteran"
+   ],
+   "wow": true,
+   "label": "私立などの先生の記録"
+  },
+  {
+   "id": "C0804",
+   "speaker": "listener",
+   "narration": "えっ、公立の先生は入ってないの？",
+   "image": "寄り：麻衣が、目を見開いてのけぞる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0805",
+   "speaker": "narrator",
+   "narration": "入っていません。町の公立の学校の先生は、この記録の外です。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "年収",
+     "月の労働時間"
+    ],
+    "highlight": "年収"
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "公立の先生は記録の外"
+  },
+  {
+   "id": "C0806",
+   "speaker": "listener",
+   "narration": "じゃあ噂の先生と記録の先生、別人？",
+   "same_as": "C0804"
+  },
+  {
+   "id": "C0806b",
+   "speaker": "narrator",
+   "narration": "記録の年収も、働く時間も、私立などの学校の先生だけで出した数字なんです。",
+   "same_as": "C0803"
+  },
+  {
+   "id": "C0807",
+   "speaker": "narrator",
+   "narration": "次の回も、別の職場の数字を届けます。見逃したくない方は、チャンネル登録をしておいてください。",
+   "image": "引き：夜の駅前を、仕事帰りの人たちが行き交う。その中に麻衣。",
+   "chars": [
+    "mai"
+   ],
+   "subscribe": true,
+   "label": "チャンネル登録",
+   "tts_text": "次の回も、別の職場の数字を届けます。見逃したくないかたは、チャンネル登録をしておいてください。"
+  },
+  {
+   "id": "C0808",
+   "speaker": "narrator",
+   "narration": "では、記録の外にいる公立の先生には、残業についてどんな決まりがあるのか。",
+   "image": "見上げ：夜の公立の小学校。職員室の窓に、何人もの先生の影が映っている。"
+  },
+  {
+   "id": "C0901",
+   "chapter": "夜8時 残業代の無い決まり",
+   "speaker": "narrator",
+   "narration": "夜8時。町の公立の学校の職員室には、まだ何人もの先生が残っています。",
+   "image": "引き：夜の公立の学校の職員室。机の列で、何人もの先生がパソコンや書類に向かっている。顔は小さく、誰とも分からない。"
+  },
+  {
+   "id": "C0902",
+   "speaker": "listener",
+   "narration": "その時間の分、残業代は出るんですよね？",
+   "image": "寄り：麻衣が、身を乗り出して聞く顔。",
+   "chars": [
+    "mai"
+   ],
+   "tts_text": "その時間のぶん、残業代は出るんですよね？"
+  },
+  {
+   "id": "C0903",
+   "speaker": "narrator",
+   "narration": "出ません。公立の先生には、残業代を出さない決まりがあります。",
+   "image": "寄り：夜の職員室で、名も知らない先生が給与明細を見つめ、ぽかんと口を開けている。紙の字は見えない向き。",
+   "wow": true,
+   "label": "公立は残業代なし"
+  },
+  {
+   "id": "C0904",
+   "speaker": "narrator",
+   "narration": "代わりに、働いた時間に関係なく、給料の4%が上乗せされます。",
+   "image": "見下ろし：職員室の机の上で、給与明細の封筒の横に、小さな硬貨が数枚だけ置かれている。紙の字は読めない。",
+   "wow": true,
+   "label": "給料の4%を上乗せ"
+  },
+  {
+   "id": "C0905",
+   "speaker": "listener",
+   "narration": "何時間残っても、上乗せは同じ？",
+   "image": "寄り：麻衣が、両手で頬を押さえて青ざめる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0906",
+   "speaker": "narrator",
+   "narration": "同じです。この上乗せは、10%まで段階的に上げる改正が決まりました。",
+   "image": "引き：夜の職員室の窓辺で、名も知らない先生たちが新聞を囲んでのぞき込んでいる。新聞の字は読めない。",
+   "wow": true,
+   "label": "10%まで段階的に"
+  },
+  {
+   "id": "C0906b",
+   "speaker": "narrator",
+   "narration": "子どもが帰った後の丸つけも、夜の電話も、この上乗せの中に入っている計算です。",
+   "same_as": "C0904"
+  },
+  {
+   "id": "C0907",
+   "speaker": "narrator",
+   "narration": "では、公立の先生の残業は、さっきの記録にどれだけ入っていると思いますか。",
+   "chart": {
+    "kind": "quiz",
+    "question": "公立の先生の残業は、記録にどれだけ入る？",
+    "choices": [
+     "少しは入る",
+     "まったく入らない"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C0908",
+   "speaker": "listener",
+   "narration": "少しは入ってますよね？",
+   "image": "寄り：麻衣が、祈るように両手を合わせる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0909",
+   "speaker": "narrator",
+   "narration": "まったく入っていません。そもそも、記録の外にいる先生だからです。",
+   "same_as": "C0901"
+  },
+  {
+   "id": "C0910",
+   "speaker": "listener",
+   "narration": "夜の明かりの先生、記録にいなかったんだ。",
+   "same_as": "C0908"
+  },
+  {
+   "id": "C0910b",
+   "speaker": "narrator",
+   "narration": "公立の先生の夜は、どれだけ長くても、記録の5時間には少しも足されません。",
+   "same_as": "C0901"
+  },
+  {
+   "id": "C0911",
+   "speaker": "narrator",
+   "narration": "では、記録に載っている先生の1時間の値段は、いくらになるのか。",
+   "image": "見上げ：夜の学校の校門を、主役がかばんを提げて出ていく。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C1001",
+   "chapter": "答え 噂の残業は、記録のどこにあったのか",
+   "speaker": "narrator",
+   "narration": "答えです。残業代が出ないという噂は、記録の外にいる、公立の先生の決まりでした。",
+   "image": "引き：2つの校舎が道をはさんで向かい合い、片方の職員室の窓だけが遅くまで明るい。",
+   "wow": true,
+   "label": "噂は記録の外の話"
+  },
+  {
+   "id": "C1002",
+   "speaker": "listener",
+   "narration": "記録の先生と噂の先生、別の先生だった。",
+   "image": "寄り：麻衣が、手をぽんと打ってはっとした顔。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C1001b",
+   "speaker": "narrator",
+   "narration": "夜遅くまで職員室に残る公立の先生の時間は、残業代として払われない時間でした。",
+   "same_as": "C0903"
+  },
+  {
+   "id": "C1002b",
+   "speaker": "narrator",
+   "narration": "公立の先生は、残業代の代わりに上乗せを受け取る決まりで、この記録にはいません。",
+   "same_as": "C1001"
+  },
+  {
+   "id": "C1003",
+   "speaker": "narrator",
+   "narration": "では、記録に載る先生の1時間の値段は、働く人の平均より上か、下か。",
+   "chart": {
+    "kind": "quiz",
+    "question": "先生の1時間の値段は？",
+    "choices": [
+     "平均より下",
+     "平均より上"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C1004",
+   "speaker": "listener",
+   "narration": "噂を聞いたあとだと、下な気がする。",
+   "same_as": "C1002"
+  },
+  {
+   "id": "C1005",
+   "speaker": "narrator",
+   "narration": "約3,480円です。働く人の平均より、ずっと上です。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "時給に直した額"
+    ],
+    "highlight": "時給に直した額"
+   },
+   "anim": "card",
+   "peak": true,
+   "strong": true,
+   "wow": true,
+   "label": "1時間 約3,480円"
+  },
+  {
+   "id": "C1006",
+   "speaker": "listener",
+   "narration": "記録の上だと、かなり割のいい仕事だ。",
+   "image": "寄り：麻衣が、目を見開いて口をぱくぱくさせている。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C1007",
+   "speaker": "narrator",
+   "narration": "1時間ごとに、ちょっといい弁当1個ぶんが上乗せされる差です。",
+   "same_as": "C1005",
+   "wow": true,
+   "label": "毎時間お弁当1個ぶん"
+  },
+  {
+   "id": "C1007b",
+   "speaker": "narrator",
+   "narration": "記録の上の先生は、残業が少なく、1時間の値段も高い側にいます。",
+   "same_as": "C1005"
+  },
+  {
+   "id": "C1008",
+   "speaker": "listener",
+   "narration": "じゃあ、噂の夜の明かりは？",
+   "same_as": "C1006"
+  },
+  {
+   "id": "C1009",
+   "speaker": "narrator",
+   "narration": "夜の明かりも、記録の5時間も、どちらも本当でした。見ていた先生が、違っていただけです。",
+   "image": "見下ろし：夜の道で、職員室の窓が明るい学校と、窓の暗い学校が並んでいる。",
+   "payoff": true
+  },
+  {
+   "id": "C1010",
+   "speaker": "narrator",
+   "narration": "そして記録の外の時間が増えるほど、本当の1時間の値段は下がっていきます。",
+   "same_as": "C0705"
+  },
+  {
+   "id": "C1011",
+   "speaker": "listener",
+   "narration": "持ち帰りが多い先生だと、話が変わる？",
+   "image": "寄り：麻衣が、腕を組んで眉を寄せる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C1012",
+   "speaker": "narrator",
+   "narration": "変わります。持ち帰りが増えるほど、割り直した1時間の値段は、平均に近づきます。",
+   "same_as": "C0705"
+  },
+  {
+   "id": "C1013",
+   "speaker": "narrator",
+   "narration": "判定です。記録どおりに帰れる先生なら、時給で十分に割に合う仕事です。",
+   "image": "引き：夕方の校門を、主役が晴れやかな顔で出ていく。夕日が背中を照らす。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true,
+   "label": "記録どおりなら割に合う"
+  },
+  {
+   "id": "C1101",
+   "chapter": "まとめ あなたの残業は、給料に乗っているか",
+   "speaker": "listener",
+   "narration": "私の1時間って、どうやって出すんですか？",
+   "image": "寄り：麻衣が、スマートフォンの電卓を開いて首をかしげる。画面の字は見えない向き。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C1102",
+   "speaker": "narrator",
+   "narration": "先月の給料を、実際に働いた時間で割ると出ます。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "時給に直した額"
+    ],
+    "highlight": "時給に直した額"
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C1102b",
+   "speaker": "narrator",
+   "narration": "家でこなした仕事の時間も、割る時間に足してください。",
+   "same_as": "C1102",
+   "label": "家の仕事も時間に足す",
+   "tts_text": "家でこなした仕事の時間も、わる時間に足してください。"
+  },
+  {
+   "id": "C1103",
+   "speaker": "listener",
+   "narration": "家のメールまで足したら、だいぶ下がった。",
+   "image": "寄り：麻衣が、スマートフォンの電卓を見て、がっくり肩を落とす。画面の字は見えない向き。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C1103b",
+   "speaker": "narrator",
+   "narration": "夜のメールの返信も、資料づくりも、家でやれば会社の記録には残りません。",
+   "same_as": "C1101"
+  },
+  {
+   "id": "C1104",
+   "speaker": "narrator",
+   "narration": "比べる相手は、記録の上の先生の約3,480円。働く人の平均より、ずっと上の値段です。",
+   "image": "寄り：健二が、電卓をたたきながら眉間にしわを寄せている。",
+   "chars": [
+    "kenji"
+   ]
+  },
+  {
+   "id": "C1105",
+   "speaker": "listener",
+   "narration": "持ち帰りまで入れたら、先生に負けた。",
+   "same_as": "C1103"
+  },
+  {
+   "id": "C1105b",
+   "speaker": "narrator",
+   "narration": "その残業が給料に乗っていないなら、あなたの1時間は、記録より安いんです。",
+   "same_as": "C1104"
+  },
+  {
+   "id": "C1106",
+   "speaker": "narrator",
+   "narration": "あなたの職場で、記録に残らない仕事は何ですか。コメントで教えてください。",
+   "image": "引き：夕方の職員室の窓際で、主役と麻衣が並んで外を見ながら話している。",
+   "chars": [
+    "hero",
+    "mai"
+   ]
+  },
+  {
+   "id": "C1107",
+   "speaker": "narrator",
+   "narration": "次に給与明細を開いたら、届け出た時間と、本当に働いた時間を並べてみてください。",
+   "image": "目線：自分の部屋の机の上に置かれた給与明細と電卓。人は描かない。紙の字は読めない。"
+  }
+ ]
+}
