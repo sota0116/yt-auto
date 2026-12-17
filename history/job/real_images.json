@@ -154,5 +154,29 @@
   "源": "japan_search",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-18",
+  "回": "037_c_j116",
+  "カット": "C0302",
+  "題": "地蔵信仰が育んだ日本最大の大山牛馬市　ストーリー動画",
+  "url": "https://cb-contents.s3.ap-northeast-1.amazonaws.com/contents/0a9e864c-7250-4912-af44-1cd61aa8cea0/0a9e864c-7250-4912-af44-1cd61aa8cea0_thumbnail.jpg",
+  "説明ページ": "https://cb.bunka.go.jp/ja/contents/4628bbbd-e6ed-4f5e-859e-628f32767cec",
+  "検索語": "Japanese commuter train arriving at station platform morning",
+  "源": "japan_search",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-18",
+  "回": "037_c_j116",
+  "カット": "C0403",
+  "題": "Footplate of the Japan built steam locomotive plinthed at the River Kwai bridge",
+  "url": "https://live.staticflickr.com/7094/6998460486_fa3559765b_b.jpg",
+  "説明ページ": "https://www.flickr.com/photos/77742560@N06/6998460486",
+  "検索語": "steam locomotive cab Japan",
+  "源": "openverse",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]
