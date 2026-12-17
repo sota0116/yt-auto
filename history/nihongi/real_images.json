@@ -1921,5 +1921,65 @@
   "源": "url",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-17",
+  "回": "L119_w008",
+  "カット": "B01",
+  "題": "File:1867 Osaka Yoshinobu Tokugawa.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/1867_Osaka_Yoshinobu_Tokugawa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:1867_Osaka_Yoshinobu_Tokugawa.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:1867_Osaka_Yoshinobu_Tokugawa.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-17",
+  "回": "L119_w008",
+  "カット": "B06",
+  "題": "File:Kyoto Nijo-jo Ninomaru-goten-Palast 09.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Kyoto_Nijo-jo_Ninomaru-goten-Palast_09.jpg/1920px-Kyoto_Nijo-jo_Ninomaru-goten-Palast_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Kyoto_Nijo-jo_Ninomaru-goten-Palast_09.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Kyoto_Nijo-jo_Ninomaru-goten-Palast_09.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-17",
+  "回": "L119_w008",
+  "カット": "B07",
+  "題": "File:Ohiroma of Ninomaru-Goden Hall of Nijo Castle.JPG",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ohiroma_of_Ninomaru-Goden_Hall_of_Nijo_Castle.JPG/1920px-Ohiroma_of_Ninomaru-Goden_Hall_of_Nijo_Castle.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Ohiroma_of_Ninomaru-Goden_Hall_of_Nijo_Castle.JPG",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Ohiroma_of_Ninomaru-Goden_Hall_of_Nijo_Castle.JPG",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-17",
+  "回": "L119_w008",
+  "カット": "B09",
+  "題": "File:Taisei Hōkan.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Taisei_H%C5%8Dkan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Taisei_H%C5%8Dkan.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Taisei_H%C5%8Dkan.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-17",
+  "回": "L119_w008",
+  "カット": "C06",
+  "題": "File:Warship Kaiyo Maru in Dordrecht August 1866.png",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Warship_Kaiyo_Maru_in_Dordrecht_August_1866.png/1920px-Warship_Kaiyo_Maru_in_Dordrecht_August_1866.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Warship_Kaiyo_Maru_in_Dordrecht_August_1866.png",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Warship_Kaiyo_Maru_in_Dordrecht_August_1866.png",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]
