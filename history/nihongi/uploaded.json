@@ -1239,7 +1239,7 @@
   "seconds": 506,
   "title_now": "もしも武田信玄が生きていたら｜長篠の鉄砲は1発も撃たれなかった【もしも歴史】",
   "synthetic_on": null,
-  "views_now": 2119,
+  "views_now": 2160,
   "published": true,
   "published_at": "2026-12-01T20:00:36+09:00"
  },
@@ -1402,7 +1402,7 @@
   "seconds": 56,
   "title_now": "もしも江戸の侍の頭に「内職の稼ぎ」が見えたら。御徒町で朝顔の家だけ桁違い、傘張りの侍まで庭を朝顔に #もしも #日本史 #江戸時代",
   "synthetic_on": null,
-  "views_now": 1998,
+  "views_now": 1999,
   "published": true,
   "published_at": "2026-12-05T13:10:12+09:00"
  },
@@ -1613,7 +1613,7 @@
   "seconds": 495,
   "title_now": "もしも大坂の陣で豊臣家が生き残っていたら｜秀吉の金の天守が今も大阪に立っていた【もしも歴史】",
   "synthetic_on": null,
-  "views_now": 252,
+  "views_now": 262,
   "published": true,
   "published_at": "2026-12-08T20:00:36+09:00"
  },
@@ -1822,7 +1822,7 @@
   "seconds": 59,
   "title_now": "もしも江戸の相撲取りの頭に勝率が見えたら。張り手を禁じられた雷電の札だけ、96%のまま光る #もしも #日本史 #江戸時代",
   "synthetic_on": null,
-  "views_now": 1639,
+  "views_now": 1640,
   "published": true,
   "published_at": "2026-12-14T13:10:37+09:00"
  },
@@ -1980,12 +1980,14 @@
    "もしも家康を裏切った過去が札で見えたら。札付きは本多正信だけ、なのに家康の隣の席へ #もしも #日本史 #戦国時代"
   ],
   "comment": "",
-  "privacy_now": "private",
-  "publish_at": "2026-12-17T11:00:00Z",
+  "privacy_now": "public",
+  "publish_at": null,
   "seconds": 59,
   "title_now": "もしも家康を裏切った過去が札で見えたら。札付きは本多正信だけ、なのに家康の隣の席へ #もしも #日本史 #戦国時代",
   "synthetic_on": null,
-  "views_now": 0
+  "views_now": 384,
+  "published": true,
+  "published_at": "2026-12-17T20:00:17+09:00"
  },
  {
   "work": "L118_long_s139",
@@ -2004,7 +2006,7 @@
   "thumb_set": true,
   "thumb": "thumb_a.jpg",
   "privacy_now": "private",
-  "publish_at": "2026-12-18T20:00:00+09:00",
+  "publish_at": "2026-12-18T11:00:00Z",
   "seconds": 461,
   "title_now": "もしも村八分の家に「付き合う人数」が見えたら｜0の家に村中が手桶を持って走った【もしも歴史】",
   "synthetic_on": null,
@@ -2019,13 +2021,18 @@
   "video": "long.mp4",
   "privacy": "private",
   "uploaded_at": "2026-12-17T22:52:32+09:00",
-  "missing": false,
   "type": null,
   "titles": [
    "もしも大政奉還しなかったら｜東京は江戸のままだった【もしも歴史】"
   ],
   "comment": "",
   "thumb_set": true,
-  "thumb": "thumb_a.jpg"
+  "thumb": "thumb_a.jpg",
+  "privacy_now": "private",
+  "publish_at": "2026-12-20T20:00:00+09:00",
+  "seconds": 473,
+  "title_now": "もしも大政奉還しなかったら｜東京は江戸のままだった【もしも歴史】",
+  "synthetic_on": null,
+  "views_now": 0
  }
 ]

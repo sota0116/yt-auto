@@ -2244,6 +2244,15 @@
    "直す所": [],
    "取った日": "2026-12-14",
    "再生（公開ページ）": 0
+  },
+  "d7": {
+   "views": 0,
+   "averageViewPercentage": 0,
+   "averageViewDuration": 0,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-18",
+   "再生（公開ページ）": 2
   }
  },
  "S166_寝室で使い続けるとお金が": {
@@ -2378,7 +2387,16 @@
  },
  "S178_人と比べるとお金が逃げる": {
   "type": null,
-  "video_id": "va-VXxGh1EY"
+  "video_id": "va-VXxGh1EY",
+  "h72": {
+   "views": 0,
+   "averageViewPercentage": 0,
+   "averageViewDuration": 0,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-18",
+   "再生（公開ページ）": 336
+  }
  },
  "112_お金が残る人が避ける場所": {
   "type": null,
@@ -2387,5 +2405,9 @@
  "S179_去年のまま掛けているカレ": {
   "type": null,
   "video_id": "bhuVgE4Lmh4"
+ },
+ "S180_日が暮れてから行くとお金": {
+  "type": null,
+  "video_id": "LvMZljmbPf4"
  }
 }
