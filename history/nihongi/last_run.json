@@ -1,24 +1,20 @@
 {
  "ch": "nihongi",
- "started": "2026-12-18T11:11:07+09:00",
+ "started": "2026-12-18T15:34:29+09:00",
  "made": [
-  "S192_r031",
-  "S193_r042"
+  "S194_r092"
  ],
- "stopped": "時間の枠の残りが20分を切ったので、voice の前で区切りました。次の実行で続きから作ります（short）",
+ "stopped": "images が時間の枠の中で終わりませんでした。次の実行で続きから作ります（short）",
  "在庫": {
-  "short": 1,
+  "short": 3,
   "long": 2
  },
  "作る本数": {
   "short": 3,
   "long": 0
  },
- "飛ばした回": [
-  "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/S191_r081"
- ],
  "待ち": true,
  "途中": true,
- "ended": "2026-12-18T15:16:09+09:00",
+ "ended": "2026-12-18T19:54:29+09:00",
  "今月の制作費_円": 0.0
 }

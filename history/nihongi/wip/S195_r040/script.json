@@ -1,0 +1,320 @@
+{
+ "format": "short",
+ "title": "もしも天ぷら職人が、1串4文の江戸の屋台に立ったら。日本橋の屋台の名人が、串を置いて弟子入り #もしも #日本史 #江戸時代",
+ "promise": "江戸の屋台の天ぷらはひと串4文ほどで、江戸では野菜の揚げ物を天ぷらと呼ばなかったといわれることが分かる。",
+ "desc": "あなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※今の天ぷら職人が江戸の日本橋で屋台を出すこと、野菜の天ぷらが売れない場面、吉兵衛が職人の串を食べて弟子入りする場面とセリフは作り話です。『守貞謾稿』に屋台は寿司と天ぷらが主とあり、人の多い夜道には1町に3、4軒あったこと、屋台の天ぷらが1串4文ほどだったといわれること、江戸では野菜の揚げ物を天ぷらと呼ばなかったといわれること、『嬉遊笑覧』（文政13年・1830年）に日本橋の吉兵衛が白魚や鴨など高い具を揚げる屋台で評判になったと伝わることは、史実をもとにしています（nippon.com『守貞漫稿』その3、飯野亮一の解説）。\n※屋台の写真：DryPot（Wikimedia Commons・CC BY-SA 3.0）。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "日本史",
+  "江戸時代",
+  "天ぷら",
+  "屋台",
+  "江戸の食べ物",
+  "守貞謾稿",
+  "雑学"
+ ],
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯と夕日の暖かい色。縦長で1枚の絵に1つの場面（コマ割り・上下2分割にしない・枠を付けない）。大事な物は画面の縦30〜65%・真ん中。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "banner": [
+  "アナザー日本紀",
+  "屋台の名人が弟子入り"
+ ],
+ "fiction": true,
+ "world_rules": [
+  "足すルールは1つだけ：今の天ぷら職人が、江戸の日本橋の屋台通りに来て、自分も屋台を借りて天ぷらを揚げる（時代ワープ）",
+  "天ぷら職人は今の揚げ方と今の値段の感覚を持っているが、セリフは言わない。ひと串4文という値は、語り手だけが言う",
+  "吉兵衛と江戸の客は、職人が今の人だとは知らない。吉兵衛が知るのは、隣の屋台の串を1本食べた味だけ。吉兵衛のセリフ（n12）は弟子入りを頼む言葉だけ",
+  "守貞謾稿の屋台の記事・1町に3、4軒・1串4文ほど・野菜は天ぷらと呼ばない・嬉遊笑覧の吉兵衛・白魚や鴨を揚げた話は、語り手が言う史実（説・逸話は『といわれる』『と伝わる』）。職人の屋台・野菜が売れない・魚に替えて衣を薄く揚げる・吉兵衛の弟子入りは作り話",
+  "現実へ戻るのは、オチのあとの n14 の『実際は』の1文だけ"
+ ],
+ "world_terms": [
+  "職人",
+  "吉兵衛",
+  "弟子",
+  "名人",
+  "親方",
+  "4文",
+  "野菜",
+  "空っぽ"
+ ],
+ "voices": {
+  "kichibei": 53
+ },
+ "characters": {
+  "chef": {
+   "name": "江戸に来た今の天ぷら職人（40代の男性・作り話の人物）",
+   "desc_en": "A modern Japanese tempura chef in his forties: short neat black hair, calm serious eyes, square jaw, plain white chef's coat with a plain white apron and a plain white cap, with no marks, letters, numbers or logos anywhere."
+  },
+  "kichibei": {
+   "name": "日本橋の屋台の主 吉兵衛（50代の男性・見た目は作り話）",
+   "desc_en": "An Edo-period street-stall cook in his fifties: weathered tanned face with deep smile lines, thick grey eyebrows, chonmage topknot with shaved pate, short plain brown work kimono with sleeves tied back by a cord, a plain white cloth tied around his head, long cooking chopsticks in his hand."
+  }
+ },
+ "competitor_note": "TTP：題材・ネタ・つかみの型・題の型｜題材とネタ＝江戸の暮らしを今の物差しで測る（競合メモ『伸びている題材』2 nvPSwMjE6_0 1日17,831・50.3倍、見た人の期待『今の暮らしとの違いが分かる／隠れた答えを知りたい』）と、うちで伸びた食の時代ワープ（S110 寿司 6911回）。つかみの型＝0秒で結末を言い切る（競合メモ『台本と構成の傾向』の0秒に結論か結末を置く5本：VrOgdCSLK5w・jn3_VdOCRZA ほか）。題の型＝仮定の後ろで結果を言い切る（PRsbOJ2b0Hw）。行く人は『現代人』でぼかさず今の天ぷら職人にし、今の武器（野菜の天ぷら）が江戸では天ぷらと呼ばれず逆さになる所を谷にした（指摘ナレッジ S115・S116）。競合に無い見せ方：谷 n10 と山 n13 を、n09 と同じ『2軒の屋台が並ぶ夜の通りの正面』の構図で頼み、人だかりが左の吉兵衛の屋台から右の職人の屋台へ移る所だけで逆転を見せる。屋台の形は、開いて見た本物の写真 n02（板の切妻屋根・広い木の台・白い紙の袖板・箱のかまどの上の小さな鉄鍋・茶色の壺）と同じ文を n07・n09・n10・n13 に書いた",
+ "facts": [
+  "nippon.com『寿司は江戸の昔からお手軽ファストフードだった：『守貞漫稿』（その3）』 https://www.nippon.com/ja/japan-topics/g00962/ （本文で確認）：『守貞漫稿』の引用として「屋台見世（やたいみせ）は鮓、天麩羅（てんぷら）を専（もっぱら）とす。（中略）鮓と天麩羅の屋台見世は、夜行繁き所には毎町各三、四ケあり」。台本 n02・n03 の根拠",
+  "飯野亮一（飲食文化史研究家）『丼丼丼丼丼』台湾商務印書館版の抜粋 https://www.foodnext.net/life/culture/paper/5616665363 （本文で確認・中国語）：天ぷらは屋台から売り始めた（油煙と火事の危険のため）。屋台の海鮮の揚げ串は『一串大約4文』で、江戸の人は道ばたで立って食べた。『守貞謾稿』（嘉永6年・1853年）を引いて、江戸の天ぷらは穴子・芝海老・こはだ・貝柱・するめで、野菜の揚げ物は江戸では天ぷらと呼ばず揚げ物と呼んだ。台本 n04・n07 の根拠。値段は『相場といわれる』、野菜は『といわれる』で言う（n07『江戸の天ぷらは魚介』は、本文の天ぷらの具が穴子・芝海老・こはだ・貝柱・するめの魚介だけであることによる）。書き直しの時（2026-12-18）にもう一度『守貞謾稿 天麩羅 四文』で探したが、原文の行は見つからず、出てきたのは nippon.com・foodnext・thenewslens の二次の記事だけだった。『守貞謾稿』の原文で4文の字は今回確かめられなかった（PDF の本文は道具が無く読めず、国立国会図書館の全文検索にも届かなかった）。ほかの出どころで4文を書くのは同じ本の別の抜粋（thenewslens）だけで、これは開けなかった",
+  "同じ飯野亮一の抜粋：日本橋の南の端に吉兵衛という者が屋台を出し、それまでの安い天ぷらと違い、初鰹・卵・鴨・白魚など高い具を揚げたので、江戸の人が押し寄せた。これが屋台の天ぷらの姿を変える転機になったと『嬉遊笑覧』（文政13年）が述べる。台本 n09・n14 の根拠（『と伝わる』で言う）。初鰹は S192 の主役なので台本では白魚と鴨だけを言う",
+  "neta.json の fact_main を出どころの本文と1文ずつ照らした：『文政13年（1830）の嬉遊笑覧に』『日本橋で吉兵衛という者が』『屋台を出し』『大変な人気』（本文は『蜂擁而至』＝押し寄せた）は本文にある。『魚を揚げて売る』は本文では『初鰹・卵・鴨・白魚など高い具』で、魚だけではない。台本では『白魚や鴨』と本文どおりに言う。neta の note の kikkoman の PDF（屋台の三大食）は、PDF を読む道具が無く本文を読めなかったので使わない",
+  "n02 の本物の画像：Wikimedia Commons『File:Japanese Edo Period Tempura Shop.JPG』（DryPot 撮影・2011年・4000×3000px・CC BY-SA 3.0。復元された江戸の天ぷらの屋台。撮った場所は説明ページに書かれていない）を Commons の API で確かめ、画像を開いて目で見た。形：板の切妻屋根の小さな木の屋台、前が開いた広い木の台、右に白い紙の袖板、箱のかまどの上に小さな鉄鍋、茶色の壺と皿。屋台の看板とのぼりに字があるので、本物の写真のほかは字を描かせない。この形を n07・n09・n10・n13 の屋台に書いた",
+  "今の天ぷら職人が日本橋で屋台を出すこと、野菜が売れない場面、魚に替えて衣を薄く揚げること、吉兵衛が1本食べて弟子入りすることとそのセリフは作り話"
+ ],
+ "cuts": [
+  {
+   "id": "n01",
+   "hook": "令和の職人\n江戸の屋台",
+   "narration": "天ぷら職人が江戸に来たら、名人吉兵衛は弟子入りするか。",
+   "tts_text": "てんぷらしょくにんが、えどに、きたら、めいじん、きちべえは、でしいり、するか。",
+   "highlight": [
+    "弟子入り"
+   ],
+   "image_en": "Night on a lantern-lit Edo street with two small wooden stalls side by side: on the right the modern tempura chef stands behind his stall lifting a golden fried skewer from a small iron pot with a calm, confident look, and on the left the old Edo stall cook leans over his own counter glaring at him with narrowed eyes, long chopsticks gripped tight, as if a contest is about to begin; the two faces in the middle of the frame, wide space above, nothing written anywhere.",
+   "shots": [
+    "n01",
+    "n01@face",
+    "n01@close"
+   ],
+   "chars": [
+    "chef",
+    "kichibei"
+   ],
+   "anim": "kling",
+   "image": "Night on a lantern-lit Edo street with two small wooden stalls side by side: on the right the modern tempura chef stands behind his stall lifting a golden fried skewer from a small iron pot with a calm, confident look, and on the left the old Edo stall cook leans over his own counter glaring at him with narrowed eyes, long chopsticks gripped tight, as if a contest is about to begin; the two faces in the middle of the frame, wide space above, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n02",
+   "narration": "職人が江戸へ飛ぶと、夜の屋台はすしと天ぷらが主役。",
+   "tts_text": "しょくにんが、えどへとぶと、よるの、やたいは、すしと、てんぷらが、しゅやく。",
+   "highlight": [
+    "すしと天ぷら"
+   ],
+   "real": "https://commons.wikimedia.org/wiki/File:Japanese_Edo_Period_Tempura_Shop.JPG",
+   "image_en": "A small Edo-period wooden yatai stall standing alone on a street: a gabled roof of plain pale wooden planks, an open front with a wide wooden counter, a plain white paper side panel, a small iron frying pot on a wooden box stove, a brown glazed jar and a plate on the counter, a bare tree and a white cloth flag beside it; the stall in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n02",
+    "n02@close"
+   ],
+   "chars": [],
+   "real_src": {
+    "題": "File:Japanese Edo Period Tempura Shop.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Japanese_Edo_Period_Tempura_Shop.JPG/1920px-Japanese_Edo_Period_Tempura_Shop.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Japanese_Edo_Period_Tempura_Shop.JPG",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Japanese_Edo_Period_Tempura_Shop.JPG",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "n03",
+   "narration": "にぎわう通りなら、一町ごとに三、四軒。",
+   "tts_text": "にぎわう、とおりなら、いっちょうごとに、さん、よんけん。",
+   "highlight": [
+    "三、四軒"
+   ],
+   "image_en": "A busy Edo street at night seen from above: several small wooden food stalls lit by paper lanterns stand along the road, crowds of townsmen in plain cotton kimono gather around each stall in the warm glow, dark tiled roofs on both sides; the row of glowing stalls in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n03",
+    "n03@close"
+   ],
+   "chars": [],
+   "image": "A busy Edo street at night seen from above: several small wooden food stalls lit by paper lanterns stand along the road, crowds of townsmen in plain cotton kimono gather around each stall in the warm glow, dark tiled roofs on both sides; the row of glowing stalls in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n04",
+   "narration": "職人がかじった串は、ひと串4文が相場といわれる。",
+   "tts_text": "しょくにんが、かじった、くしは、ひとくし、よんもんが、そうばと、いわれる。",
+   "highlight": [
+    "4文"
+   ],
+   "image_en": "At a lantern-lit Edo food stall at night, the modern tempura chef stands among Edo townsmen and bites into one golden fried fish skewer, his eyes wide with surprise, while his other hand holds out a few small round copper coins with square holes toward the stall's counter; his face and the skewer in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n04",
+    "n04@face"
+   ],
+   "chars": [
+    "chef"
+   ],
+   "image": "At a lantern-lit Edo food stall at night, the modern tempura chef stands among Edo townsmen and bites into one golden fried fish skewer, his eyes wide with surprise, while his other hand holds out a few small round copper coins with square holes toward the stall's counter; his face and the skewer in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n06",
+   "narration": "職人は日本橋で屋台を借り、野菜を揚げる。",
+   "tts_text": "しょくにんは、にほんばしで、やたいをかり、やさいを、あげる。",
+   "highlight": [
+    "野菜"
+   ],
+   "image_en": "Evening by a high arched wooden bridge in Edo: the modern tempura chef stands proudly behind a small wooden stall with a gabled roof of plain pale wooden planks, a wide wooden counter and a plain white paper side panel, lifting golden fried slices of pumpkin and eggplant from a small iron pot on a wooden box stove with long chopsticks; his face and the vegetables in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n06",
+    "n06@close"
+   ],
+   "chars": [
+    "chef"
+   ],
+   "image": "Evening by a high arched wooden bridge in Edo: the modern tempura chef stands proudly behind a small wooden stall with a gabled roof of plain pale wooden planks, a wide wooden counter and a plain white paper side panel, lifting golden fried slices of pumpkin and eggplant from a small iron pot on a wooden box stove with long chopsticks; his face and the vegetables in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n07",
+   "narration": "江戸の天ぷらは魚介。野菜は別物だったといわれる。",
+   "tts_text": "えどの、てんぷらは、ぎょかい。やさいは、べつものだったと、いわれる。",
+   "highlight": [
+    "別物"
+   ],
+   "image_en": "In front of the same small wooden stall with a gabled roof of plain pale wooden planks and a plain white paper side panel, two Edo townsmen in plain cotton kimono frown and wave their hands no at a plate of golden fried pumpkin and eggplant, turning away, while the modern tempura chef behind the counter freezes with his chopsticks in the air; the plate and the chef's stunned face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n07",
+    "n07@face"
+   ],
+   "chars": [
+    "chef"
+   ],
+   "image": "In front of the same small wooden stall with a gabled roof of plain pale wooden planks and a plain white paper side panel, two Edo townsmen in plain cotton kimono frown and wave their hands no at a plate of golden fried pumpkin and eggplant, turning away, while the modern tempura chef behind the counter freezes with his chopsticks in the air; the plate and the chef's stunned face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n08",
+   "narration": "隣は、嬉遊笑覧に載る吉兵衛の屋台。",
+   "tts_text": "となりは、きゆうしょうらんに、のる、きちべえの、やたい。",
+   "highlight": [
+    "吉兵衛"
+   ],
+   "image_en": "Close view of the old Edo stall cook behind his small wooden stall with a gabled roof of plain pale wooden planks, a wide wooden counter and a plain white paper side panel, grinning as he lifts a golden fried whitebait skewer from a small iron pot on a wooden box stove, a brown glazed jar beside him, warm lantern light on his face; his face and the skewer in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n08",
+    "n08@face"
+   ],
+   "chars": [
+    "kichibei"
+   ],
+   "image": "Close view of the old Edo stall cook behind his small wooden stall with a gabled roof of plain pale wooden planks, a wide wooden counter and a plain white paper side panel, grinning as he lifts a golden fried whitebait skewer from a small iron pot on a wooden box stove, a brown glazed jar beside him, warm lantern light on his face; his face and the skewer in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n09",
+   "narration": "客は吉兵衛に群がり、職人の屋台は空っぽ。",
+   "tts_text": "きゃくは、きちべえに、むらがり、しょくにんの、やたいは、からっぽ。",
+   "highlight": [
+    "空っぽ"
+   ],
+   "image_en": "Front view of a dark Edo street at night with two identical small wooden stalls side by side, each with a gabled roof of plain pale wooden planks, a wide wooden counter, a plain white paper side panel and a small iron pot on a wooden box stove: the left stall of the old Edo stall cook is bright with lantern light and packed with a crowd of townsmen holding skewers, while the right stall is dim with its lantern out, and the modern tempura chef stands alone behind it with slumped shoulders over a full plate of unsold fried vegetables; the chef's lonely face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n09",
+    "n09@face"
+   ],
+   "chars": [
+    "chef",
+    "kichibei"
+   ],
+   "image": "Front view of a dark Edo street at night with two identical small wooden stalls side by side, each with a gabled roof of plain pale wooden planks, a wide wooden counter, a plain white paper side panel and a small iron pot on a wooden box stove: the left stall of the old Edo stall cook is bright with lantern light and packed with a crowd of townsmen holding skewers, while the right stall is dim with its lantern out, and the modern tempura chef stands alone behind it with slumped shoulders over a full plate of unsold fried vegetables; the chef's lonely face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n10",
+   "narration": "職人は江戸の魚に替え、衣を薄くして揚げた。",
+   "tts_text": "しょくにんは、えどの、さかなにかえ、ころもを、うすくして、あげた。",
+   "highlight": [
+    "衣を薄く"
+   ],
+   "image_en": "Close view inside the dim right stall with a small iron pot on a wooden box stove: the modern tempura chef's hands lift a conger eel skewer and a small shrimp skewer from bubbling oil, each wrapped in a very thin, crisp, lacy golden coating, his eyes sharp and focused under the plain white cap; the thin-coated skewers in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n10",
+    "n10@close"
+   ],
+   "chars": [
+    "chef"
+   ],
+   "image": "Close view inside the dim right stall with a small iron pot on a wooden box stove: the modern tempura chef's hands lift a conger eel skewer and a small shrimp skewer from bubbling oil, each wrapped in a very thin, crisp, lacy golden coating, his eyes sharp and focused under the plain white cap; the thin-coated skewers in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n11",
+   "narration": "1本かじった吉兵衛の手が止まる。",
+   "tts_text": "いっぽん、かじった、きちべえの、てが、とまる。",
+   "highlight": [
+    "手が止まる"
+   ],
+   "image_en": "Close view of the old Edo stall cook standing at the counter of the right stall, holding one thin-coated golden conger eel skewer with one bite taken, frozen with eyes bulging and mouth open, his long chopsticks slipping from his other hand; his face and the skewer in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n11",
+    "n11@face"
+   ],
+   "chars": [
+    "kichibei"
+   ],
+   "image": "Close view of the old Edo stall cook standing at the counter of the right stall, holding one thin-coated golden conger eel skewer with one bite taken, frozen with eyes bulging and mouth open, his long chopsticks slipping from his other hand; his face and the skewer in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n12",
+   "narration": "親方、弟子にしてくだせえ！",
+   "voice": "kichibei",
+   "tts_text": "おやかた、でしに、してくだせえ！",
+   "image_en": "The old Edo stall cook drops to his knees on the street in front of the right stall and bows his head to the ground, both hands flat on the earth, his headband slipping, in warm lantern light; his bowed head in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n12",
+    "n12@close"
+   ],
+   "chars": [
+    "kichibei"
+   ],
+   "image": "The old Edo stall cook drops to his knees on the street in front of the right stall and bows his head to the ground, both hands flat on the earth, his headband slipping, in warm lantern light; his bowed head in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n13",
+   "narration": "屋台の名人が、串を置いて弟子入り。",
+   "tts_text": "やたいの、めいじんが、くしを、おいて、でしいり。",
+   "highlight": [
+    "弟子入り"
+   ],
+   "image_en": "The same front view of the same Edo street at night with the same two identical small wooden stalls side by side, each with a gabled roof of plain pale wooden planks, a wide wooden counter, a plain white paper side panel and a small iron pot on a wooden box stove: now the left stall is dim and empty with its long chopsticks laid down on the counter, while the right stall is bright with lantern light and packed with a crowd of townsmen holding thin-coated golden skewers, and in front of it the old Edo stall cook kneels and bows to the modern tempura chef, who stands behind the counter with his chopsticks raised in astonishment; the bowing cook and the chef's face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n13",
+    "n13@face",
+    "n13@close"
+   ],
+   "chars": [
+    "chef",
+    "kichibei"
+   ],
+   "anim": "kling",
+   "peak": true,
+   "image": "The same front view of the same Edo street at night with the same two identical small wooden stalls side by side, each with a gabled roof of plain pale wooden planks, a wide wooden counter, a plain white paper side panel and a small iron pot on a wooden box stove: now the left stall is dim and empty with its long chopsticks laid down on the counter, while the right stall is bright with lantern light and packed with a crowd of townsmen holding thin-coated golden skewers, and in front of it the old Edo stall cook kneels and bows to the modern tempura chef, who stands behind the counter with his chopsticks raised in astonishment; the bowing cook and the chef's face in the middle of the frame, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n14",
+   "narration": "実際は吉兵衛が、白魚や鴨を揚げて名を上げたと伝わる。",
+   "tts_text": "じっさいは、きちべえが、しらうおや、かもを、あげて、なを、あげたと、つたわる。",
+   "highlight": [
+    "白魚や鴨"
+   ],
+   "image_en": "The old Edo stall cook alone behind his own bright stall at night, proudly holding up golden fried skewers of small white fish and slices of duck with his long chopsticks, a crowd of delighted townsmen reaching toward him in warm lantern light; his face and the skewers in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n14",
+    "n14@close"
+   ],
+   "chars": [
+    "kichibei"
+   ],
+   "image": "The old Edo stall cook alone behind his own bright stall at night, proudly holding up golden fried skewers of small white fish and slices of duck with his long chopsticks, a crowd of delighted townsmen reaching toward him in warm lantern light; his face and the skewers in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n15",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えて。",
+   "image_en": "Late night on the quiet Edo street: the modern tempura chef sits on a wooden bench beside his small wooden stall under a paper lantern with no writing, eating one golden fried fish skewer and smiling, a few copper coins with square holes on the counter beside him; nothing written anywhere.",
+   "shots": [
+    "n15"
+   ],
+   "chars": [
+    "chef"
+   ],
+   "image": "Late night on the quiet Edo street: the modern tempura chef sits on a wooden bench beside his small wooden stall under a paper lantern with no writing, eating one golden fried fish skewer and smiling, a few copper coins with square holes on the counter beside him; nothing written anywhere."
+  }
+ ],
+ "bgm": null,
+ "characters_dir": "../../characters",
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "tempo": 1.35,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}
