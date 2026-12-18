@@ -1239,7 +1239,7 @@
   "seconds": 506,
   "title_now": "もしも武田信玄が生きていたら｜長篠の鉄砲は1発も撃たれなかった【もしも歴史】",
   "synthetic_on": null,
-  "views_now": 2195,
+  "views_now": 2196,
   "published": true,
   "published_at": "2026-12-01T20:00:36+09:00"
  },
@@ -1519,7 +1519,7 @@
   "seconds": 458,
   "title_now": "もしもペリーが来なかったら｜30年後も、横浜の浜には網が干してあった【もしも歴史】",
   "synthetic_on": null,
-  "views_now": 55,
+  "views_now": 56,
   "published": true,
   "published_at": "2026-12-06T20:00:35+09:00"
  },
@@ -1613,7 +1613,7 @@
   "seconds": 495,
   "title_now": "もしも大坂の陣で豊臣家が生き残っていたら｜秀吉の金の天守が今も大阪に立っていた【もしも歴史】",
   "synthetic_on": null,
-  "views_now": 264,
+  "views_now": 266,
   "published": true,
   "published_at": "2026-12-08T20:00:36+09:00"
  },
@@ -1799,7 +1799,7 @@
   "seconds": 489,
   "title_now": "もしも平安貴族の宴会に今の板前が座ったら｜ごちそうの味付けは食べる人の仕事だった【もしも歴史】",
   "synthetic_on": null,
-  "views_now": 738,
+  "views_now": 739,
   "published": true,
   "published_at": "2026-12-10T20:00:23+09:00"
  },
@@ -1893,7 +1893,7 @@
   "seconds": 480,
   "title_now": "もしも元寇で負けていたら｜元の兵10万が九州で田を耕した【もしも歴史】",
   "synthetic_on": null,
-  "views_now": 81,
+  "views_now": 121,
   "published": true,
   "published_at": "2026-12-15T20:00:27+09:00"
  },
@@ -1985,7 +1985,7 @@
   "seconds": 59,
   "title_now": "もしも家康を裏切った過去が札で見えたら。札付きは本多正信だけ、なのに家康の隣の席へ #もしも #日本史 #戦国時代",
   "synthetic_on": null,
-  "views_now": 874,
+  "views_now": 951,
   "published": true,
   "published_at": "2026-12-17T20:00:17+09:00"
  },
@@ -2005,12 +2005,14 @@
   "comment": "",
   "thumb_set": true,
   "thumb": "thumb_a.jpg",
-  "privacy_now": "private",
-  "publish_at": "2026-12-18T11:00:00Z",
+  "privacy_now": "public",
+  "publish_at": null,
   "seconds": 461,
   "title_now": "もしも村八分の家に「付き合う人数」が見えたら｜0の家に村中が手桶を持って走った【もしも歴史】",
   "synthetic_on": null,
-  "views_now": 0
+  "views_now": 0,
+  "published": true,
+  "published_at": "2026-12-18T20:00:19+09:00"
  },
  {
   "work": "L119_w008",
@@ -2050,7 +2052,7 @@
   ],
   "comment": "",
   "privacy_now": "private",
-  "publish_at": "2026-12-19T07:00:00+09:00",
+  "publish_at": "2026-12-18T22:00:00Z",
   "seconds": 59,
   "title_now": "もしも家康の家臣に、元の主君が札で見えたら。井伊直政の赤い隊だけ全員「武田」 #もしも #日本史 #戦国時代",
   "synthetic_on": null,
@@ -2071,7 +2073,7 @@
   ],
   "comment": "",
   "privacy_now": "private",
-  "publish_at": "2026-12-19T13:10:00+09:00",
+  "publish_at": "2026-12-19T04:10:00Z",
   "seconds": 56,
   "title_now": "もしも寿司職人が、江戸の初鰹を1本3両で買ったら。30切れに分けて、千両役者も長屋の列で1切れ #もしも #日本史 #江戸時代",
   "synthetic_on": null,
@@ -2090,7 +2092,13 @@
   "titles": [
    "もしも徳川慶喜が大政奉還をしなかったら。40藩の重臣が平伏する二条城に、空の机だけ #もしも #日本史 #幕末"
   ],
-  "comment": ""
+  "comment": "",
+  "privacy_now": "private",
+  "publish_at": "2026-12-19T22:00:00Z",
+  "seconds": 59,
+  "title_now": "もしも徳川慶喜が大政奉還をしなかったら。40藩の重臣が平伏する二条城に、空の机だけ #もしも #日本史 #幕末",
+  "synthetic_on": null,
+  "views_now": 0
  },
  {
   "work": "S194_r092",
@@ -2101,12 +2109,17 @@
   "video": "short.mp4",
   "privacy": "private",
   "uploaded_at": "2026-12-18T18:03:33+09:00",
-  "missing": false,
   "type": null,
   "titles": [
    "もしもパン職人が、日本初の国産パンを焼いた1842年の窯に立ったら。ふわふわはかびて、歯も立たぬ固いパンだけ残る #もしも #日本史 #幕末"
   ],
-  "comment": ""
+  "comment": "",
+  "privacy_now": "private",
+  "publish_at": "2026-12-20T13:10:00+09:00",
+  "seconds": 54,
+  "title_now": "もしもパン職人が、日本初の国産パンを焼いた1842年の窯に立ったら。ふわふわはかびて、歯も立たぬ固いパンだけ残る #もしも #日本史 #幕末",
+  "synthetic_on": null,
+  "views_now": 0
  },
  {
   "work": "S195_r040",
@@ -2117,12 +2130,17 @@
   "video": "short.mp4",
   "privacy": "private",
   "uploaded_at": "2026-12-18T21:03:39+09:00",
-  "missing": false,
   "type": null,
   "titles": [
    "もしも天ぷら職人が、1串4文の江戸の屋台に立ったら。日本橋の屋台の名人が、串を置いて弟子入り #もしも #日本史 #江戸時代"
   ],
-  "comment": ""
+  "comment": "",
+  "privacy_now": "private",
+  "publish_at": "2026-12-21T07:00:00+09:00",
+  "seconds": 56,
+  "title_now": "もしも天ぷら職人が、1串4文の江戸の屋台に立ったら。日本橋の屋台の名人が、串を置いて弟子入り #もしも #日本史 #江戸時代",
+  "synthetic_on": null,
+  "views_now": 0
  },
  {
   "work": "S196_r043",
@@ -2133,12 +2151,17 @@
   "video": "short.mp4",
   "privacy": "private",
   "uploaded_at": "2026-12-18T22:09:18+09:00",
-  "missing": false,
   "type": null,
   "titles": [
    "もしも会社員が、江戸で200文の鰻丼を見たら。16文の串をご飯にのせ、長屋の晩ごはんが鰻丼に #もしも #日本史 #江戸時代"
   ],
-  "comment": ""
+  "comment": "",
+  "privacy_now": "private",
+  "publish_at": "2026-12-26T07:00:00+09:00",
+  "seconds": 56,
+  "title_now": "もしも会社員が、江戸で200文の鰻丼を見たら。16文の串をご飯にのせ、長屋の晩ごはんが鰻丼に #もしも #日本史 #江戸時代",
+  "synthetic_on": null,
+  "views_now": 0
  },
  {
   "work": "S197_r046",
@@ -2149,11 +2172,16 @@
   "video": "short.mp4",
   "privacy": "private",
   "uploaded_at": "2026-12-18T23:05:49+09:00",
-  "missing": false,
   "type": null,
   "titles": [
    "もしもコンビニ店員が、江戸の番屋で焼き芋を割ったら。『栗に負ける芋』が一晩で十三里、雪の番屋に行列 #もしも #日本史 #江戸時代"
   ],
-  "comment": ""
+  "comment": "",
+  "privacy_now": "private",
+  "publish_at": "2026-12-26T13:10:00+09:00",
+  "seconds": 57,
+  "title_now": "もしもコンビニ店員が、江戸の番屋で焼き芋を割ったら。『栗に負ける芋』が一晩で十三里、雪の番屋に行列 #もしも #日本史 #江戸時代",
+  "synthetic_on": null,
+  "views_now": 0
  }
 ]

@@ -2383,6 +2383,15 @@
    ],
    "取った日": "2026-12-15",
    "再生（公開ページ）": 1397
+  },
+  "d7": {
+   "views": 1402,
+   "averageViewPercentage": 119.92,
+   "averageViewDuration": 51,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-19",
+   "再生（公開ページ）": 1402
   }
  },
  "S182_r077": {
@@ -2522,10 +2531,23 @@
  },
  "L116_w007": {
   "type": null,
-  "video_id": "JB9tnKheaiU"
+  "video_id": "JB9tnKheaiU",
+  "h72": {
+   "views": 8,
+   "averageViewPercentage": 28.58,
+   "averageViewDuration": 137,
+   "subscribersGained": 0,
+   "直す所": [],
+   "取った日": "2026-12-19",
+   "再生（公開ページ）": 121
+  }
  },
  "S185_r079": {
   "type": null,
   "video_id": "csnOlI5WXS4"
+ },
+ "L118_long_s139": {
+  "type": null,
+  "video_id": "t5czqRjwrIY"
  }
 }
