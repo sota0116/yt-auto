@@ -226,5 +226,53 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-19",
+  "回": "040_c_j066",
+  "カット": "C0105",
+  "題": "300.6: SCAPIN-A'S 801-1000 #5",
+  "url": "https://www.dl.ndl.go.jp/api/iiif/13692159/R0000001/full/1920,/0/default.jpg",
+  "説明ページ": "http://dl.ndl.go.jp/info:ndljp/pid/13692159",
+  "検索語": "Tokyo business district crosswalk morning commuters",
+  "源": "japan_search",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-19",
+  "回": "040_c_j066",
+  "カット": "C0206",
+  "題": "Two Person Shaking Each Others Hands - Credit to http://homedust.com/",
+  "url": "https://live.staticflickr.com/1728/28861151058_f26227ac42_b.jpg",
+  "説明ページ": "https://www.flickr.com/photos/159630537@N08/28861151058",
+  "検索語": "business contract documents pen signing desk",
+  "源": "openverse",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-19",
+  "回": "040_c_j066",
+  "カット": "C0401",
+  "題": "TCR Move Rack Diagram v5",
+  "url": "https://live.staticflickr.com/2398/2568174879_6e3e79baf3_b.jpg",
+  "説明ページ": "https://www.flickr.com/photos/12967790@N00/2568174879",
+  "検索語": "server room racks cables",
+  "源": "openverse",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-19",
+  "回": "040_c_j066",
+  "カット": "C0503",
+  "題": "日本国創成のとき―飛鳥を翔（かけ）た女性たち―　ストーリー動画",
+  "url": "https://cb-contents.s3.ap-northeast-1.amazonaws.com/contents/c1530919-e820-4b6a-b476-a6d409ef2c5b/c1530919-e820-4b6a-b476-a6d409ef2c5b_thumbnail.jpg",
+  "説明ページ": "https://cb.bunka.go.jp/ja/contents/a87dce9f-8c9b-430e-b38f-aae6ce53fadb",
+  "検索語": "Japanese revenue stamp shunyu inshi",
+  "源": "japan_search",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]

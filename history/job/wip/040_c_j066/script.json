@@ -1,0 +1,1229 @@
+{
+ "format": "long",
+ "type": "C",
+ "frame": "C-1",
+ "hook_type": "統計",
+ "sub_copy": 3,
+ "line_copy": 2,
+ "pub_date": "",
+ "target": "会社に機械やシステムを売る営業に就こうか迷っている、または今その仕事をしていて、外回りの働き方で本当に稼げるのかが気になっている20〜40代",
+ "fun_core": "謎：機械・通信・システムの営業は、夜まで外回りで働くと思われがちなのに、1か月に働く時間は働く人全体と2時間しか違わない。それで年収は約114万円高い。長く働かずに、どこで稼いでいるのか｜自分ごと：あなたの1時間の値段は、この営業の約3,140円に届くか。年収を1年に働いた時間で割って測る｜判定：会社相手に長く取引を続けられる人には割に合う仕事。働く時間は年齢で変わらず1時間の値段だけが育つので、すぐ稼ぎたい人には入口が低い",
+ "key_numbers": [
+  "約114万円高い",
+  "2時間",
+  "約3,140円"
+ ],
+ "promise": "会社に機械やシステムを売る営業が、残業は人並みなのに年収が平均より高い訳と、外回りの時間の数え方の決まりが分かり、自分の1時間の値段がこの営業に届くかを測れる",
+ "cast": "40代前半の男性の営業。中肉、短く整えた黒髪、銀縁の四角い眼鏡、ロゴの無いチャコールグレーのスーツに白いシャツ、無地の紺のネクタイ、黒い営業かばん。",
+ "characters": {
+  "hero": {
+   "name": "平均的な機械・通信・システムの営業さん（40代前半）",
+   "desc_en": "A Japanese male B2B sales representative in his early forties: medium build, short neatly combed black hair, rectangular silver-rimmed glasses, wears a plain charcoal-grey suit without any logo, a white shirt and a plain navy tie, and carries a black business bag."
+  },
+  "shinjin": {
+   "name": "若手の男性営業（20代前半）",
+   "desc_en": "A Japanese male sales trainee in his early twenties: slim, short slightly messy black hair, eager round face, wears a plain navy suit that is a little too big, a white shirt and a plain light-blue tie, and holds a small notebook."
+  },
+  "rokujuu": {
+   "name": "年配の男性営業（60代前半）",
+   "desc_en": "A Japanese male salesman in his early sixties: small build, thinning white hair combed back, reading glasses on his nose, warm wrinkled smile, wears a plain beige suit jacket over a light-grey shirt with no tie."
+  }
+ },
+ "style": "はっきりした主線のアニメ調、メリハリのある色（紺の地に黄と赤のさし色）、ドラマのような強い光と影、職場や現場の生活感、人物の表情は大きくはっきり",
+ "avoid": "読める文字、実在の企業のロゴと制服、有名なキャラクターに似た顔、血やけが、裸",
+ "title": "【残業の謎】機械・通信・システムの営業、残業は人並みなのに、なぜ年収は約114万円も上なのか",
+ "titles": [
+  "【残業の謎】機械・通信・システムの営業、残業は人並みなのに、なぜ年収は約114万円も上なのか",
+  "機械・通信・システムの営業の1日を追った結果、夜まで外回りの噂と記録は違っていた",
+  "機械・通信・システムの営業より、あなたの1時間は高い？ 職場に売りに来るあの人と比べたら"
+ ],
+ "thumb_kind": "裏側",
+ "thumb_top": "外回りで数えにくい日は",
+ "thumb_text": "決まった時間とみなす",
+ "thumb_lines": [
+  "決まった時間と",
+  "みなす"
+ ],
+ "thumb_band": "それでも年収は、働く人の平均より上",
+ "thumb_bg": "C0103",
+ "tags": [
+  "機械・通信・システムの営業",
+  "法人営業 年収",
+  "IT営業 給料",
+  "営業職 残業",
+  "年収",
+  "みなし労働時間",
+  "クーリング・オフ",
+  "収入印紙"
+ ],
+ "competitor_note": "競合メモ2の2（w1J0uviRuHU・rqQkDNEvEHc の『ある仕事の1日を朝から時刻で追う』並び）を C-1 の朝8時〜夜7時の章に、7の2（ol3LEd07jNU の冒頭の拍：場面→通説とぶつける食い違い→見る人への問い→本題の手がかり）を6カットの前置きに、3の『なぜ〇〇なのか』の1文の謎と頭の【】をタイトル1案目に、3の『〜した結果』をタイトル2案目に、6の締め（どちら側かをコメントで問う：時間で稼ぐ型か値段で稼ぐ型か）をまとめに、4の欲求『隠れた答えを知りたい』（w1J0uviRuHU）をサムネの裏側の字に取り入れた。見せ方で競合に無い所は、章ごとに1つずつ置いた3つの決まり（外回りのみなし・会社相手のクーリング・オフ外・継続取引の印紙）を、答えの章で『時間で測られない仕事』の手がかりとして束ねて回収した点。7の3（2種類の人を並べる題）は C-1 の回なので採らなかった。C-3 は 037 と同じ新人とベテランの1時間の値段の比べになるので避けた",
+ "learn_note": "試す_12-18：つかみの最後のカット C0006 を、ぼかした予告にせず『手がかりは、外回りの日の時間の数え方。それと、会社相手の契約にだけある決まりです。』と、手がかりを仕組みの名前で言い切る文にした（前の回の型の『坂の途中』『意外な動き』のようなぼかしは書いていない）。最初の30秒の統計の数字は C0001 の『約114万円』の1つだけで、新しい数字は足していない。答え（差は時間でなく1時間の値段・約510円高い）は C0704〜C0706 まで伏せた",
+ "desc": "機械・通信・システムの営業を含む、主な職業の年収と労働時間の一覧表を、LINEで無料で受け取れます。\n{LINE_URL}\n\n出典\n・厚生労働省「令和7年賃金構造基本統計調査」一般労働者 職種 第1表 職種（小分類）別きまって支給する現金給与額、所定内給与額及び年間賞与その他特別給与額（産業計） https://www.e-stat.go.jp/stat-search/files?layout=datalist&toukei=00450091&tstat=000001011429&cycle=0&tclass1=000001229845&tclass2=000001229849&tclass3=000001229855\n・厚生労働省「令和7年賃金構造基本統計調査」一般労働者 職種 第5表 職種（小分類）、年齢階級別きまって支給する現金給与額、所定内給与額及び年間賞与その他特別給与額（産業計）（同上）\n・厚生労働省「令和7年賃金構造基本統計調査」一般労働者 産業大分類 第1表（全産業の平均） https://www.e-stat.go.jp/stat-search/files?layout=datalist&toukei=00450091&tstat=000001011429&cycle=0&tclass1=000001229845&tclass2=000001229849&tclass3=000001229868\n・労働基準法 第38条の2（e-Gov法令検索） https://laws.e-gov.go.jp/law/322AC0000000049\n・特定商取引に関する法律 第26条（e-Gov法令検索） https://laws.e-gov.go.jp/law/351AC0000000057\n・国税庁 タックスアンサー No.7141 印紙税額の一覧表（その2） https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7141.htm\n・高年齢者等の雇用の安定等に関する法律 第8条・第9条（e-Gov法令検索） https://laws.e-gov.go.jp/law/346AC0000000068\n※職種は「機械器具・通信・システム営業職業従事者（自動車を除く）」。年齢ごとの値は、今年の年齢ごとに別の人たちの平均で、同じ人の記録ではありません。\n厚生労働省「令和7年賃金構造基本統計調査」を加工して作成\nこのサービスは、政府統計総合窓口(e-Stat)のAPI機能を使用していますが、サービスの内容は国によって保証されたものではありません。\n\n人の手では数えきれない統計をプログラムで計算し、AIで映像と声にしています。数字は全部、出典と照らしています。\n\nチャプター\n{CHAPTERS}\n\n音声：VOICEVOX:雀松朱司、VOICEVOX:冥鳴ひまり",
+ "cuts": [
+  {
+   "id": "C0001",
+   "speaker": "narrator",
+   "narration": "機械・通信・システムの営業は、年収が平均より約114万円高い仕事です。それでいて、働く時間はほぼ人並みです。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "年収",
+     "月の労働時間"
+    ],
+    "highlight": "年収"
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "年収は上 時間は人並み"
+  },
+  {
+   "id": "C0002",
+   "speaker": "listener",
+   "narration": "コピー機の営業って、夜まで外回りの人でしょ？",
+   "image": "寄り：麻衣が、会社の受付の奥で、かばんを提げた営業の後ろ姿をちらりと見て、肩をすくめる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0003",
+   "speaker": "narrator",
+   "narration": "記録の上では、残業は働く人全体とほとんど変わりません。では、長く働かずに、どこで稼いでいるのか。",
+   "image": "引き：夕方のオフィス街で、主役がお客さんの会社のビルから出てきて、腕時計を見ながら駅へ歩き出す。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true,
+   "label": "残業は人並み"
+  },
+  {
+   "id": "C0004",
+   "speaker": "listener",
+   "narration": "私より働いてないのに、私より稼いでるってこと？",
+   "image": "寄り：麻衣が、自分の席で給与明細を両手で持ち、眉を寄せて口をとがらせる。紙の字は読めない。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0005",
+   "speaker": "narrator",
+   "narration": "統計の平均から作った、平均的な機械・通信・システムの営業さん。朝の直行から夜まで、その1日についていきます。",
+   "image": "見上げ：朝の駅の改札を抜けた主役が、黒い営業かばんを肩にかけ、胸を張って空を見上げる。",
+   "chars": [
+    "hero"
+   ],
+   "label": "統計の平均から作った、平均的な機械・通信・システムの営業さん"
+  },
+  {
+   "id": "C0006",
+   "speaker": "narrator",
+   "narration": "手がかりは、外回りの日の時間の数え方。それと、会社相手の契約にだけある決まりです。",
+   "image": "見下ろし：電車の座席で、主役がひざの上のかばんを開け、契約書の束と腕時計を確かめている。紙の字は読めない。",
+   "chars": [
+    "hero"
+   ],
+   "tease": true,
+   "label": "手がかりは2つの決まり"
+  },
+  {
+   "id": "C0101",
+   "chapter": "朝8時 会社に寄らない朝",
+   "speaker": "narrator",
+   "narration": "朝8時。平均的な営業さんは、会社に寄らず、駅からお客さんの会社へ直行します。",
+   "image": "引き：朝の混んだ駅のホームで、主役がかばんを提げ、人の流れと反対の出口へ向かう。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0102",
+   "speaker": "listener",
+   "narration": "朝から直行、やっぱり長い1日の始まり？",
+   "image": "寄り：麻衣が、満員電車のつり革につかまり、あくびをかみ殺している。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0103",
+   "speaker": "narrator",
+   "narration": "外回りで時間を数えにくい日は、決まった時間だけ働いたとみなす決まりがあります。",
+   "image": "寄り：夜のオフィス街のビルの前で、主役が片手に分厚い見積書の束を握ったまま、もう片方の手首の腕時計を見て、目を見開き口を大きく開けて驚いている。額に冷や汗。背景は暗く色が濃く、顔と手にだけ強い光。顔は画面の高さの4割以上で真ん中の高さ、上下2割をあけ、顔は右寄りで左と下に空き。紙の字は読めない。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true,
+   "label": "数えにくい日はみなし"
+  },
+  {
+   "id": "C0104",
+   "speaker": "listener",
+   "narration": "遅くまで回っても、同じ扱いってこと？",
+   "same_as": "C0102"
+  },
+  {
+   "id": "C0105",
+   "speaker": "narrator",
+   "narration": "使えるのは、時間を数えにくい時だけ。労働基準法にある、外回りのための決まりです。",
+   "real": "Tokyo business district crosswalk morning commuters",
+   "real_src": {
+    "題": "300.6: SCAPIN-A'S 801-1000 #5",
+    "url": "https://www.dl.ndl.go.jp/api/iiif/13692159/R0000001/full/1920,/0/default.jpg",
+    "説明ページ": "http://dl.ndl.go.jp/info:ndljp/pid/13692159",
+    "検索語": "Tokyo business district crosswalk morning commuters",
+    "源": "japan_search",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C0106",
+   "speaker": "narrator",
+   "narration": "では、この営業が1か月に働く時間は、働く人全体と比べてどうか。",
+   "chart": {
+    "kind": "quiz",
+    "question": "1か月に働く時間は、働く人全体より？",
+    "choices": [
+     "ずっと長い",
+     "ほぼ同じ"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C0107",
+   "speaker": "listener",
+   "narration": "外回りなんだし、ずっと長いに決まってる。",
+   "image": "寄り：麻衣が、腕を組んで自信満々にうなずく。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0108",
+   "speaker": "narrator",
+   "narration": "ほぼ同じです。差は、1か月でたった2時間。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "月の労働時間"
+    ],
+    "highlight": "月の労働時間"
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "差は月2時間"
+  },
+  {
+   "id": "C0109",
+   "speaker": "listener",
+   "narration": "それ、残業1回ぶんにもならない差？",
+   "same_as": "C0107"
+  },
+  {
+   "id": "C0110",
+   "speaker": "narrator",
+   "narration": "最初の訪問先。営業さんは受付で名刺を出し、首に入館証をかけて、奥の応接室へ通されます。",
+   "image": "引き：明るい会社の受付で、主役が陽子に名刺を差し出し、首に無地の入館証をかけている。",
+   "chars": [
+    "hero",
+    "yoko"
+   ]
+  },
+  {
+   "id": "C0111",
+   "speaker": "listener",
+   "narration": "売り込みなんて、門前払いされそう。",
+   "image": "寄り：麻衣が、顔の前で手を振って苦笑いする。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0112",
+   "speaker": "narrator",
+   "narration": "この日の相手は、何年もつきあいのあるお客さん。話は、古くなった機械の入れ替えです。",
+   "image": "寄り：健二が、古い大きなコピー機の上に手を置いて笑い、隣で主役がうなずいている。",
+   "chars": [
+    "kenji",
+    "hero"
+   ]
+  },
+  {
+   "id": "C0112b",
+   "speaker": "narrator",
+   "narration": "コピー機や電話、社内のシステム。会社がいつも使う機械を、会社に売るのがこの営業です。",
+   "same_as": "C0112"
+  },
+  {
+   "id": "C0113",
+   "speaker": "listener",
+   "narration": "長いつきあいって、営業の財産ってやつ？",
+   "same_as": "C0111"
+  },
+  {
+   "id": "C0114",
+   "speaker": "narrator",
+   "narration": "その財産を守る契約には、家電の買い物とは違う、取り消しの決まりがあります。",
+   "image": "見下ろし：エレベーターの中で、主役がかばんから契約書のファイルを取り出している。紙の字は読めない。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0201",
+   "chapter": "午前10時 応接室の契約書",
+   "speaker": "narrator",
+   "narration": "午前10時。応接室の机に、入れ替えの見積もりと契約書が並びます。",
+   "image": "見下ろし：応接室の机の上に見積書と契約書が並び、健二と主役の手が書類をはさんで向き合っている。紙の字は読めない。",
+   "chars": [
+    "kenji",
+    "hero"
+   ]
+  },
+  {
+   "id": "C0202",
+   "speaker": "narrator",
+   "narration": "では、会社が仕事のために結んだ契約に、クーリング・オフは使えるのか。",
+   "chart": {
+    "kind": "quiz",
+    "question": "会社が仕事で結んだ契約に、クーリング・オフは？",
+    "choices": [
+     "使える",
+     "使えない"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C0203",
+   "speaker": "listener",
+   "narration": "訪問販売なら、取り消せるはずでしょ？",
+   "image": "寄り：麻衣が、人さし指を立てて得意げに言う。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0204",
+   "speaker": "narrator",
+   "narration": "使えません。会社が仕事のために結ぶ契約は、訪問販売の決まりの外です。",
+   "image": "寄り：健二が真剣な顔で契約書に判を押し、向かいで主役が息を止めて見守っている。紙の字は読めない。",
+   "chars": [
+    "kenji",
+    "hero"
+   ],
+   "wow": true,
+   "label": "クーリング・オフ無し"
+  },
+  {
+   "id": "C0205",
+   "speaker": "listener",
+   "narration": "えっ、判を押したら後戻りなし？",
+   "same_as": "C0203"
+  },
+  {
+   "id": "C0206",
+   "speaker": "narrator",
+   "narration": "特定商取引法に、営業のために結ぶ契約には当てはめない、と書かれています。",
+   "real": "business contract documents pen signing desk",
+   "real_src": {
+    "題": "Two Person Shaking Each Others Hands - Credit to http://homedust.com/",
+    "url": "https://live.staticflickr.com/1728/28861151058_f26227ac42_b.jpg",
+    "説明ページ": "https://www.flickr.com/photos/159630537@N08/28861151058",
+    "検索語": "business contract documents pen signing desk",
+    "源": "openverse",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C0207",
+   "speaker": "listener",
+   "narration": "買う側は、家電よりずっと慎重にならないと。",
+   "image": "寄り：麻衣が、2枚のパンフレットを見比べて眉間にしわを寄せる。紙の字は見えない向き。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0208",
+   "speaker": "narrator",
+   "narration": "だから買う側の会社は、何社もの見積もりを机に広げて、じっくり見比べます。",
+   "image": "引き：会議室で、健二と陽子が何枚もの見積書を机に広げ、指でさして話し合っている。紙の字は読めない。",
+   "chars": [
+    "kenji",
+    "yoko"
+   ]
+  },
+  {
+   "id": "C0209",
+   "speaker": "listener",
+   "narration": "見比べられて、負けたら全部ふりだし？",
+   "same_as": "C0207"
+  },
+  {
+   "id": "C0210",
+   "speaker": "narrator",
+   "narration": "勝って契約しても、仕事は終わりません。入れ替えた機械の使い方を、社員さんに教えます。",
+   "image": "引き：オフィスの新しいコピー機の前で、主役が操作の画面を指さし、陽子がうなずきながら聞いている。画面の字は見えない向き。",
+   "chars": [
+    "hero",
+    "yoko"
+   ]
+  },
+  {
+   "id": "C0211",
+   "speaker": "listener",
+   "narration": "売ったあとまで、説明係なの？",
+   "image": "寄り：麻衣が、目を丸くして首をかしげる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0212",
+   "speaker": "narrator",
+   "narration": "機械の調子が悪い時、最初に電話がかかってくるのも、担当の営業さんです。",
+   "image": "寄り：廊下で主役がスマートフォンを耳に当て、あわてた顔で手帳をめくっている。画面の字は見えない向き。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0213",
+   "speaker": "listener",
+   "narration": "休みの日に鳴るやつだ。",
+   "same_as": "C0211"
+  },
+  {
+   "id": "C0214",
+   "speaker": "narrator",
+   "narration": "それでも、記録の残業は多くない。昼の定食屋では、入ったばかりの新人が先に席を取って待っています。",
+   "image": "目線：昼のビルの谷間に、のれんの下がった小さな定食屋が見える。人は描かない。"
+  },
+  {
+   "id": "C0301",
+   "chapter": "昼12時 定食屋の新人",
+   "speaker": "narrator",
+   "narration": "昼12時。定食屋のカウンターで、20代前半の新人の営業が、こちらに手を振ります。",
+   "image": "引き：昼の定食屋のカウンターで、新人の営業が笑顔で手を振り、主役が店に入ってくる。",
+   "chars": [
+    "shinjin",
+    "hero"
+   ]
+  },
+  {
+   "id": "C0302",
+   "speaker": "listener",
+   "narration": "新人なのに、もう外回り？",
+   "image": "寄り：麻衣が、箸を持ったまま目をぱちくりさせる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0303",
+   "speaker": "narrator",
+   "narration": "新人は先輩について回り、商談の席では、まずメモを取る係です。",
+   "image": "寄り：新人の営業が、応接室の端の席で、小さなノートに必死にメモを書いている。紙の字は読めない。",
+   "chars": [
+    "shinjin"
+   ]
+  },
+  {
+   "id": "C0303b",
+   "speaker": "narrator",
+   "narration": "商談が終わると、新人は先輩の言い回しを、そのまま手帳に書き写します。",
+   "image": "見下ろし：ビルのロビーのソファで、新人の営業が手帳に書きこみ、横で主役が腕時計を見ている。紙の字は読めない。",
+   "chars": [
+    "shinjin",
+    "hero"
+   ]
+  },
+  {
+   "id": "C0304",
+   "speaker": "listener",
+   "narration": "メモ係でも、営業なら給料は高そう。",
+   "same_as": "C0302"
+  },
+  {
+   "id": "C0305",
+   "speaker": "narrator",
+   "narration": "定食屋で頼むのは、いちばん早く出てくる日替わり。どちらも、あっという間に食べ終えます。",
+   "image": "見下ろし：カウンターの上の日替わり定食を、主役と新人の営業が急いでかきこんでいる。",
+   "chars": [
+    "hero",
+    "shinjin"
+   ]
+  },
+  {
+   "id": "C0306",
+   "speaker": "narrator",
+   "narration": "では、20代前半の新人の年収は、働く人全体の平均より上か、下か。",
+   "chart": {
+    "kind": "quiz",
+    "question": "20代前半の年収は、働く人全体の平均より？",
+    "choices": [
+     "上",
+     "下"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C0307",
+   "speaker": "listener",
+   "narration": "営業手当とかで、平均より上でしょ。",
+   "image": "寄り：麻衣が、胸を張って親指を立てる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0308",
+   "speaker": "narrator",
+   "narration": "約404万円です。働く人全体の平均には、まだ届きません。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "年収_万円",
+    "marks": [
+     "20～24歳"
+    ]
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "20代前半 約404万円"
+  },
+  {
+   "id": "C0309",
+   "speaker": "listener",
+   "narration": "高い仕事なのに、入口は平均より下？",
+   "same_as": "C0307"
+  },
+  {
+   "id": "C0309b",
+   "speaker": "narrator",
+   "narration": "20代後半でもまだ届かず、平均を越えるのは、30代に入ってからです。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "年収_万円",
+    "marks": [
+     "20～24歳",
+     "25～29歳",
+     "30～34歳"
+    ]
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "平均越えは30代から"
+  },
+  {
+   "id": "C0310",
+   "speaker": "narrator",
+   "narration": "新人のかばんには、自分の名刺の束と、先輩から引き継いだお客さんの名簿。",
+   "image": "見下ろし：新人の営業のかばんの中に、名刺の箱と、表紙を伏せた名簿のファイルが入っている。字は見えない。",
+   "chars": [
+    "shinjin"
+   ]
+  },
+  {
+   "id": "C0311",
+   "speaker": "listener",
+   "narration": "その名簿が、いつか財産に化けるの？",
+   "image": "寄り：麻衣が、ほおづえをついて考えこむ。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0312",
+   "speaker": "narrator",
+   "narration": "自分の仕事の年収が、ほかの職業と比べてどのあたりか。一覧表で確かめられます。概要欄のLINEからどうぞ。",
+   "chart": {
+    "kind": "tokuten"
+   },
+   "anim": "card",
+   "line": true,
+   "label": "主な職業の一覧表"
+  },
+  {
+   "id": "C0313",
+   "speaker": "narrator",
+   "narration": "名簿が化けるかどうか。午後の2軒目で、営業の時間の使い方が見えてきます。",
+   "image": "引き：昼下がりの歩道を、主役と新人の営業が並んで次の訪問先へ歩いていく。",
+   "chars": [
+    "hero",
+    "shinjin"
+   ]
+  },
+  {
+   "id": "C0401",
+   "chapter": "午後2時 新人と回る2軒目",
+   "speaker": "narrator",
+   "narration": "午後2時。2軒目は、会社の通信の回線と、社内のシステムをまとめて見直したいという相談です。",
+   "real": "server room racks cables",
+   "real_src": {
+    "題": "TCR Move Rack Diagram v5",
+    "url": "https://live.staticflickr.com/2398/2568174879_6e3e79baf3_b.jpg",
+    "説明ページ": "https://www.flickr.com/photos/12967790@N00/2568174879",
+    "検索語": "server room racks cables",
+    "源": "openverse",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C0402",
+   "speaker": "listener",
+   "narration": "システムの話に、新人はついていける？",
+   "image": "寄り：麻衣が、こめかみに指を当てて難しい顔をする。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0403",
+   "speaker": "narrator",
+   "narration": "相手の担当者は、名刺を受け取りながら、前の担当の営業さんの名前を口にします。",
+   "image": "寄り：健二が、新人の営業の名刺を受け取りながら、懐かしそうに笑っている。",
+   "chars": [
+    "kenji",
+    "shinjin"
+   ]
+  },
+  {
+   "id": "C0404",
+   "speaker": "listener",
+   "narration": "前の人と比べられるの、気まずいやつ。",
+   "same_as": "C0402"
+  },
+  {
+   "id": "C0405",
+   "speaker": "narrator",
+   "narration": "新人は、聞き慣れない言葉をメモして、帰りの電車でこっそり調べます。",
+   "image": "寄り：夕方の電車で、新人の営業がスマートフォンをのぞきこみ、ノートに書きこんでいる。画面の字は見えない向き。",
+   "chars": [
+    "shinjin"
+   ]
+  },
+  {
+   "id": "C0405b",
+   "speaker": "narrator",
+   "narration": "新人も先輩も、移動の電車の中で、お客さんへのメールの返事を片付けます。",
+   "same_as": "C0405"
+  },
+  {
+   "id": "C0406",
+   "speaker": "listener",
+   "narration": "勉強に追われて、夜まで残業まみれでしょ。",
+   "image": "寄り：麻衣が、両手で頭を抱えてうめく。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0407",
+   "speaker": "narrator",
+   "narration": "では、この営業の1か月の残業は、働く人全体と比べてどれくらいか。",
+   "chart": {
+    "kind": "quiz",
+    "question": "1か月の残業は、働く人全体と比べて？",
+    "choices": [
+     "倍くらい",
+     "ほぼ同じ"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C0408",
+   "speaker": "listener",
+   "narration": "営業なんだから、倍はいくでしょ。",
+   "image": "寄り：麻衣が、指を2本立てて身を乗り出す。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0409",
+   "speaker": "narrator",
+   "narration": "記録では、月13時間。働く人全体と、2時間しか違いません。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "月の労働時間",
+     "年収"
+    ],
+    "highlight": "月の労働時間"
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "残業は月13時間"
+  },
+  {
+   "id": "C0410",
+   "speaker": "listener",
+   "narration": "営業って、そんなに定時で帰れるの？",
+   "same_as": "C0408"
+  },
+  {
+   "id": "C0411",
+   "speaker": "narrator",
+   "narration": "夕方、先輩と新人は事務所に戻り、お客さんに出す見積もりを打ち直します。",
+   "image": "見上げ：夕方の事務所で、主役と新人の営業がパソコンに向かい、窓から西日が差している。画面の字は見えない向き。",
+   "chars": [
+    "hero",
+    "shinjin"
+   ]
+  },
+  {
+   "id": "C0412",
+   "speaker": "listener",
+   "narration": "時間が人並みなら、どこで差がつくの？",
+   "image": "寄り：麻衣が、ペンで机をとんとんたたいて考える。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0413",
+   "speaker": "narrator",
+   "narration": "差が見えるのは、新人のとなりで、契約書に小さな紙を貼っている先輩の手元です。",
+   "image": "寄り：茂の手が、契約書の端に切手のような小さな紙を丁寧に貼っている。紙の字は読めない。",
+   "chars": [
+    "shigeru"
+   ]
+  },
+  {
+   "id": "C0501",
+   "chapter": "午後4時 契約書に貼る4千円",
+   "speaker": "narrator",
+   "narration": "午後4時。50代後半の先輩が、事務所の机で、契約書に収入印紙を貼っています。",
+   "image": "見下ろし：事務所の机で、茂が老眼鏡をずらし、契約書をそろえている。紙の字は読めない。",
+   "chars": [
+    "shigeru"
+   ]
+  },
+  {
+   "id": "C0502",
+   "speaker": "listener",
+   "narration": "印紙って、切手みたいなあれ？",
+   "image": "寄り：麻衣が、指で四角を作って首をかしげる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0503",
+   "speaker": "narrator",
+   "narration": "会社と会社が続けて取引するための基本の契約書には、4千円の印紙が要ります。",
+   "real": "Japanese revenue stamp shunyu inshi",
+   "wow": true,
+   "label": "基本の契約書に4千円",
+   "real_src": {
+    "題": "日本国創成のとき―飛鳥を翔（かけ）た女性たち―　ストーリー動画",
+    "url": "https://cb-contents.s3.ap-northeast-1.amazonaws.com/contents/c1530919-e820-4b6a-b476-a6d409ef2c5b/c1530919-e820-4b6a-b476-a6d409ef2c5b_thumbnail.jpg",
+    "説明ページ": "https://cb.bunka.go.jp/ja/contents/a87dce9f-8c9b-430e-b38f-aae6ce53fadb",
+    "検索語": "Japanese revenue stamp shunyu inshi",
+    "源": "japan_search",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C0504",
+   "speaker": "listener",
+   "narration": "切手のつもりで貼ったら、高すぎる。",
+   "same_as": "C0502"
+  },
+  {
+   "id": "C0505",
+   "speaker": "narrator",
+   "narration": "一度きりの売り買いではなく、何年も続く取引のための契約書だからです。",
+   "image": "引き：応接室で、茂と健二が立ち上がって笑顔で握手している。",
+   "chars": [
+    "shigeru",
+    "kenji"
+   ]
+  },
+  {
+   "id": "C0505b",
+   "speaker": "narrator",
+   "narration": "取引が続く限り、入れ替えの時期が来るたびに、また同じ営業さんに声がかかります。",
+   "image": "引き：オフィスの一角に新しいコピー機と電話機が並び、茂が健二に操作の手順を見せている。",
+   "chars": [
+    "shigeru",
+    "kenji"
+   ]
+  },
+  {
+   "id": "C0506",
+   "speaker": "listener",
+   "narration": "続く取引を、何本も抱えてるのが先輩？",
+   "image": "寄り：麻衣が、オフィスの奥の席をそっとのぞく。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0507",
+   "speaker": "narrator",
+   "narration": "では、この営業の年収がいちばん高いのは、何歳ごろか。",
+   "chart": {
+    "kind": "quiz",
+    "question": "年収がいちばん高いのは何歳ごろ？",
+    "choices": [
+     "40代後半",
+     "50代後半"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C0508",
+   "speaker": "listener",
+   "narration": "体力があるうちの、40代後半でしょ。",
+   "same_as": "C0506"
+  },
+  {
+   "id": "C0509",
+   "speaker": "narrator",
+   "narration": "50代後半です。年収は約820万円。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "年収_万円",
+    "marks": [
+     "20～24歳",
+     "40～44歳",
+     "55～59歳"
+    ]
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "50代後半 約820万円"
+  },
+  {
+   "id": "C0510",
+   "speaker": "listener",
+   "narration": "新人から倍ちかくって、どんな坂なの？",
+   "image": "寄り：麻衣が、口をあんぐり開けて固まる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0511",
+   "speaker": "narrator",
+   "narration": "働く時間はほとんど変わらないのに、年収だけが坂を上がっていきます。",
+   "image": "見上げ：夕日の坂道を、茂が営業かばんを提げて、ゆっくり上っていく。",
+   "chars": [
+    "shigeru"
+   ]
+  },
+  {
+   "id": "C0512",
+   "speaker": "narrator",
+   "narration": "次の回も、別の職場の数字を届けます。見逃したくない方は、チャンネル登録をしておいてください。",
+   "image": "引き：夕方の駅前を仕事帰りの人たちが行き交い、その中で麻衣がスマートフォンを手に歩いている。",
+   "chars": [
+    "mai"
+   ],
+   "subscribe": true,
+   "label": "チャンネル登録",
+   "tts_text": "次の回も、別の職場の数字を届けます。見逃したくないかたは、チャンネル登録をしておいてください。"
+  },
+  {
+   "id": "C0513",
+   "speaker": "narrator",
+   "narration": "ただ、この坂は、60歳を越えた所で急に折れます。",
+   "same_as": "C0511"
+  },
+  {
+   "id": "C0514",
+   "speaker": "listener",
+   "narration": "まさか、そこから下り坂？",
+   "same_as": "C0510"
+  },
+  {
+   "id": "C0601",
+   "chapter": "夕方6時 60歳を越えた先輩",
+   "speaker": "narrator",
+   "narration": "夕方6時。事務所の奥の席で、60代前半の先輩が、日報を書いています。",
+   "image": "引き：夕方の事務所の奥の窓際の席で、60代前半の先輩営業が老眼鏡をかけ、日報を書いている。紙の字は読めない。",
+   "chars": [
+    "rokujuu"
+   ]
+  },
+  {
+   "id": "C0602",
+   "speaker": "listener",
+   "narration": "60代なら、給料はもっと上でしょ？",
+   "image": "寄り：麻衣が、自信ありげに人さし指を立てる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0603",
+   "speaker": "narrator",
+   "narration": "下がります。60代前半の年収は、約597万円。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "年収_万円",
+    "marks": [
+     "50～54歳",
+     "55～59歳",
+     "60～64歳"
+    ]
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "60代前半 約597万円"
+  },
+  {
+   "id": "C0604",
+   "speaker": "listener",
+   "narration": "山から、いきなり崖じゃん！",
+   "image": "寄り：麻衣が、両手をほおに当てて青ざめる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0605",
+   "speaker": "narrator",
+   "narration": "会社が定年を決めるなら、60歳より下にはできない、と法律で決まっています。",
+   "image": "寄り：60代前半の先輩営業が、机の上の卓上カレンダーを指でめくっている。字は見えない向き。",
+   "chars": [
+    "rokujuu"
+   ],
+   "wow": true,
+   "label": "定年は60歳以上"
+  },
+  {
+   "id": "C0606",
+   "speaker": "listener",
+   "narration": "つまり60歳で、いったん区切られる？",
+   "same_as": "C0604"
+  },
+  {
+   "id": "C0607",
+   "speaker": "narrator",
+   "narration": "さらに定年が65歳より前の会社は、65歳まで働ける道を用意しなければなりません。",
+   "image": "引き：事務所の会議スペースで、健二が60代前半の先輩営業と向き合い、書類を前に話している。紙の字は読めない。",
+   "chars": [
+    "kenji",
+    "rokujuu"
+   ],
+   "wow": true,
+   "label": "65歳まで働ける道"
+  },
+  {
+   "id": "C0608",
+   "speaker": "listener",
+   "narration": "働けるけど、給料は崖の下ってこと？",
+   "image": "寄り：麻衣が、机につっぷしてため息をつく。",
+   "chars": [
+    "mai"
+   ],
+   "tts_text": "働けるけど、給料は崖のしたってこと？"
+  },
+  {
+   "id": "C0609",
+   "speaker": "narrator",
+   "narration": "年収の線が折れるのは、ちょうど定年の年齢を越えた所です。",
+   "same_as": "C0601"
+  },
+  {
+   "id": "C0609b",
+   "speaker": "narrator",
+   "narration": "しかも60歳の前と後で、1か月に働く時間は、ほとんど変わりません。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "月の労働時間",
+    "marks": [
+     "55～59歳",
+     "60～64歳"
+    ]
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "時間はそのまま",
+   "tts_text": "しかも60歳のまえとあとで、1か月に働く時間は、ほとんど変わりません。"
+  },
+  {
+   "id": "C0610",
+   "speaker": "narrator",
+   "narration": "それでも先輩は、日報を書き終えると新人を呼びます。話すのは、長いつきあいのお客さんのことです。",
+   "image": "引き：60代前半の先輩営業が、隣に座った新人の営業に名簿のファイルを見せながら、笑って話している。紙の字は読めない。",
+   "chars": [
+    "rokujuu",
+    "shinjin"
+   ]
+  },
+  {
+   "id": "C0611",
+   "speaker": "listener",
+   "narration": "長年のお客さんを、新人に渡すんだ。",
+   "image": "寄り：麻衣が、ふっと口元をゆるめる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0612",
+   "speaker": "narrator",
+   "narration": "坂を上らせたのが時間でないなら、何だったのか。手がかりは、朝と午前と午後の3つの決まりです。",
+   "image": "引き：夜の事務所に明かりが1つ残り、主役が机で明日の訪問先の地図を広げている。地図の字は読めない。",
+   "chars": [
+    "hero"
+   ],
+   "label": "手がかりは3つの決まり"
+  },
+  {
+   "id": "C0613",
+   "speaker": "listener",
+   "narration": "みなし、クーリング・オフ、印紙の3つ？",
+   "same_as": "C0611"
+  },
+  {
+   "id": "C0701",
+   "chapter": "夜7時 答え 時間でないなら、何で稼ぐのか",
+   "speaker": "narrator",
+   "narration": "夜7時。平均的な営業さんは、事務所で、明日の訪問の順番を組んでいます。",
+   "image": "見下ろし：夜の事務所の机で、主役が手帳に訪問先の順番を書きこみ、横に冷めたコーヒー。字は読めない。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0702",
+   "speaker": "narrator",
+   "narration": "では、この営業の1時間の値段は、働く人全体と比べて高いか、安いか。",
+   "chart": {
+    "kind": "quiz",
+    "question": "1時間の値段は、働く人全体より？",
+    "choices": [
+     "高い",
+     "安い"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C0703",
+   "speaker": "listener",
+   "narration": "時間が人並みなら、値段も人並みでしょ。",
+   "image": "寄り：麻衣が、両手のひらを上に向けて肩をすくめる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0704",
+   "speaker": "narrator",
+   "narration": "約3,140円。働く人全体より、1時間で約510円高いんです。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "時給に直した額"
+    ],
+    "highlight": "時給に直した額"
+   },
+   "anim": "card",
+   "peak": true,
+   "strong": true,
+   "wow": true,
+   "label": "1時間 約510円高い"
+  },
+  {
+   "id": "C0705",
+   "speaker": "listener",
+   "narration": "同じ1時間なのに、値段が違う！",
+   "image": "寄り：麻衣が、目を見開いて椅子から腰を浮かせる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0706",
+   "speaker": "narrator",
+   "narration": "年収の差は、長い時間ではなく、1時間の値段の差でした。",
+   "image": "寄り：夜の事務所で、主役が電卓を手に、はっとした顔で顔を上げる。",
+   "chars": [
+    "hero"
+   ],
+   "payoff": true,
+   "wow": true,
+   "label": "差は時間でなく値段"
+  },
+  {
+   "id": "C0707",
+   "speaker": "listener",
+   "narration": "じゃあ、その値段は何で上がるの？",
+   "same_as": "C0705"
+  },
+  {
+   "id": "C0708",
+   "speaker": "narrator",
+   "narration": "1つ目の手がかり。外回りの営業は、そもそも時間で測りにくい仕事です。",
+   "same_as": "C0101"
+  },
+  {
+   "id": "C0709",
+   "speaker": "narrator",
+   "narration": "2つ目と3つ目。取り消しの効かない契約と、何年も続く取引の契約書。",
+   "same_as": "C0505"
+  },
+  {
+   "id": "C0710",
+   "speaker": "listener",
+   "narration": "どれも、時間より信用の話？",
+   "image": "寄り：麻衣が、ぱっと顔を明るくして手を打つ。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0711",
+   "speaker": "narrator",
+   "narration": "記録で言えるのは、勤めた年数が、働く人全体より長いことです。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "勤続年数"
+    ],
+    "highlight": "勤続年数"
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "勤めた年数も長い"
+  },
+  {
+   "id": "C0712",
+   "speaker": "narrator",
+   "narration": "そして、1か月に働く時間は、20代でも50代でも、ほとんど変わりません。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "月の労働時間",
+    "marks": [
+     "20～24歳",
+     "35～39歳",
+     "55～59歳"
+    ]
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "時間は年齢で変わらない"
+  },
+  {
+   "id": "C0712b",
+   "speaker": "narrator",
+   "narration": "20代前半から50代後半まで、上がり続けたのは、1時間の値段の方でした。",
+   "same_as": "C0712"
+  },
+  {
+   "id": "C0713",
+   "speaker": "listener",
+   "narration": "時間は同じで、値段だけ育つ仕事か。",
+   "same_as": "C0710"
+  },
+  {
+   "id": "C0714",
+   "speaker": "narrator",
+   "narration": "判定です。会社相手に長く取引を続けられる人には、割に合う仕事。",
+   "image": "見上げ：夜のビルの窓辺で、主役が街の明かりを背に、口元をきゅっと結んで前を見る。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true,
+   "label": "長く続ける人の仕事"
+  },
+  {
+   "id": "C0715",
+   "speaker": "listener",
+   "narration": "私なら、入口の年収で心が折れるかも。",
+   "same_as": "C0608"
+  },
+  {
+   "id": "C0716",
+   "speaker": "narrator",
+   "narration": "すぐ稼ぎたい人には、20代前半の入口が低すぎます。値段が育つまで、待てるかどうかです。",
+   "same_as": "C0303"
+  },
+  {
+   "id": "C0801",
+   "chapter": "まとめ あなたの1時間は、営業に届くか",
+   "speaker": "narrator",
+   "narration": "あなたの1時間の値段は、年収を、1年に働いた時間で割ると出ます。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "時給に直した額",
+     "年収",
+     "月の労働時間"
+    ],
+    "highlight": "時給に直した額"
+   },
+   "anim": "card",
+   "label": "年収÷1年の時間"
+  },
+  {
+   "id": "C0802",
+   "speaker": "narrator",
+   "narration": "物差しは、この営業の約3,140円です。",
+   "image": "見下ろし：麻衣の机の上に、給与明細と電卓が並び、麻衣の指が電卓のキーを押している。紙の字は読めない。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0803",
+   "speaker": "listener",
+   "narration": "計算したら、私はまだ届いてない。",
+   "image": "寄り：麻衣が、電卓を見つめて苦笑いする。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0804",
+   "speaker": "narrator",
+   "narration": "届かない差が時間でなく値段なら、伸ばすのは、1時間の中身の方です。",
+   "same_as": "C0802"
+  },
+  {
+   "id": "C0805",
+   "speaker": "listener",
+   "narration": "残業を増やしても、値段は上がらないのか。",
+   "same_as": "C0803"
+  },
+  {
+   "id": "C0805b",
+   "speaker": "narrator",
+   "narration": "長く働いて稼ぐ仕事なら、時間を減らすと給料も減ります。この営業は、その逆の形でした。",
+   "same_as": "C0802"
+  },
+  {
+   "id": "C0806",
+   "speaker": "narrator",
+   "narration": "あなたの仕事は、時間で稼ぐ型か、1時間の値段で稼ぐ型か。コメントで教えてください。",
+   "image": "引き：夜の住宅街を、主役がかばんを提げて家の明かりへ向かって歩いていく。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0807",
+   "speaker": "narrator",
+   "narration": "次に職場へ営業の人が来たら、その名刺の裏にある、長い取引を思い出してください。",
+   "image": "寄り：会社の受付で、陽子が主役から名刺を受け取り、にこやかに会釈している。",
+   "chars": [
+    "yoko",
+    "hero"
+   ]
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "work": "/home/runner/work/yt-auto/yt-auto/channels/job/videos/039_c_j037",
+ "work": "/home/runner/work/yt-auto/yt-auto/channels/job/videos/040_c_j066",
  "done": [
   "pick",
   "write",
@@ -12,9 +12,13 @@
   "gate_images",
   "build"
  ],
- "started": "2026-12-19T00:17:10+09:00",
- "tries": 3,
+ "started": "2026-12-19T06:05:10+09:00",
+ "tries": 1,
  "code": "0eec95202859",
  "stage": "gate_video",
- "updated": "2026-12-19T01:39:55+09:00"
+ "updated": "2026-12-19T06:57:01+09:00",
+ "video_swapped": {
+  "C0005": "C0004"
+ },
+ "video_redo": 2
 }
