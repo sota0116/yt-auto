@@ -1766,5 +1766,30 @@
   "言い方の版": 2,
   "bgm": "job_short_bgm_02_drive.m4a",
   "取った日": "2026-12-17T10:39:13+09:00"
+ },
+ "20261214_1823_1": {
+  "48h": {
+   "views": 3,
+   "averageViewPercentage": 12.920000000000002,
+   "averageViewDuration": 4,
+   "subscribersGained": 0,
+   "likes": 0,
+   "再生の出どころ": "公開の数字",
+   "score": 0.4
+  },
+  "video_id": "os-e9F-8-JE",
+  "title": "主な職業38で年収が一番低いのは？｜下から5つの差は約14万円 #年収 #仕事",
+  "topic_id": "rank_全体_年収_lo",
+  "kind": "rank",
+  "measure": "年収",
+  "hook": "年収が\n低いのは？",
+  "banner": [
+   "年収が低い順",
+   "主な職業38の下5つ"
+  ],
+  "編集の版": 2,
+  "言い方の版": 2,
+  "bgm": "job_short_bgm_02_drive.m4a",
+  "取った日": "2026-12-18T08:56:05+09:00"
  }
 }

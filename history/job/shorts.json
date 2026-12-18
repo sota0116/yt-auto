@@ -1411,5 +1411,35 @@
   "ok": true,
   "why": "",
   "made_at": "2026-12-17T10:42:43+09:00"
+ },
+ {
+  "work": "20261218_0856_k0",
+  "topic_id": "kigyo_shosha",
+  "kind": "kigyo",
+  "measure": "企業_総合商社",
+  "title": "もし三菱商事に就職したら｜パン工場の社長が戻る日 #年収 #就活 #総合商社",
+  "hook": "どこに\n入る？",
+  "banner": null,
+  "編集の版": 2,
+  "言い方の版": 1,
+  "bgm": "job_short_bgm_01_tense.m4a",
+  "ok": true,
+  "why": "",
+  "made_at": "2026-12-18T09:18:28+09:00"
+ },
+ {
+  "work": "20261218_0918_r1",
+  "topic_id": "routine_訪問介護員（ヘルパー）",
+  "kind": "routine",
+  "measure": "1日_医療・福祉",
+  "title": "訪問介護員の1日｜1日5件前後を回る、朝9時から夜6時 #年収 #仕事",
+  "hook": "職場は\n毎回別の家",
+  "banner": null,
+  "編集の版": 2,
+  "言い方の版": 1,
+  "bgm": "job_short_bgm_01_tense.m4a",
+  "ok": true,
+  "why": "",
+  "made_at": "2026-12-18T09:33:35+09:00"
  }
 ]
