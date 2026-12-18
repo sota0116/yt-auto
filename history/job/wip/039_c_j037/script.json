@@ -1,0 +1,1246 @@
+{
+ "format": "long",
+ "type": "C",
+ "frame": "C-1",
+ "hook_type": "問い",
+ "sub_copy": 2,
+ "line_copy": 2,
+ "pub_date": "",
+ "target": "高校の先生になろうか迷っている、または今その仕事をしていて、自分の給料の山が何歳で来るのかが気になっている20〜40代",
+ "fun_core": "謎：高校の先生は、入口の20代前半の年収が働く人全体の平均よりずっと下なのに、全体では平均より約121万円高い。年収の山は何歳にあり、なぜ定年の手前まで上がり続けるのか｜自分ごと：あなたの給料の山は何歳で来るか。高校の先生の山の50代後半を物差しにして、職場の50代後半の先輩が40代の先輩より多くもらっているかで測る｜判定：1つの学校に長く勤めたい人には割に合う仕事。入口は約362万円と低く、20代で稼ぎたい人には合わない",
+ "key_numbers": [
+  "約121万円高い",
+  "約362万円",
+  "約864万円"
+ ],
+ "promise": "高校の先生の年収の山が何歳に来て、なぜ定年の手前まで上がり続けるのかが分かり、自分の給料の山がいつ来るかを、50代後半という物差しで測れる",
+ "cast": "40代前半の男性の高校の先生。中肉、短い黒髪にこめかみの白髪、細い黒縁の眼鏡、ロゴの無い紺のジャケットに白いシャツ、ネクタイ無し、首に無地のストラップ。",
+ "characters": {
+  "hero": {
+   "name": "平均的な高校の先生さん（40代前半）",
+   "desc_en": "A Japanese male high school teacher in his early forties: medium build, short black hair with grey at the temples, thin black-rimmed glasses, wears a plain navy jacket without any logo over a white shirt with no tie, and a plain lanyard around his neck."
+  },
+  "shinjin": {
+   "name": "若手の女性教員（20代前半）",
+   "desc_en": "A Japanese female high school teacher in her early twenties: slim, black hair in a neat low ponytail, earnest round face, wears a plain light-grey cardigan over a white blouse and navy trousers, with a plain lanyard around her neck."
+  },
+  "rokujuu": {
+   "name": "年配の女性教員（60代）",
+   "desc_en": "A Japanese female high school teacher in her early sixties: small build, short grey bob haircut, reading glasses hanging on a chain, calm gentle face, wears a moss-green knit cardigan over a cream blouse and a dark brown skirt."
+  }
+ },
+ "style": "はっきりした主線のアニメ調、メリハリのある色（紺の地に黄と赤のさし色）、ドラマのような強い光と影、職場や現場の生活感、人物の表情は大きくはっきり",
+ "avoid": "読める文字、実在の企業のロゴと制服、有名なキャラクターに似た顔、血やけが、裸",
+ "title": "【給料の山の謎】高校の先生は、なぜ定年の手前まで年収が上がり続けるのか",
+ "titles": [
+  "【給料の山の謎】高校の先生は、なぜ定年の手前まで年収が上がり続けるのか",
+  "高校の先生を60代後半まで続けた結果、年収はまだ働く人の平均より上だった",
+  "高校の先生の新人は年収約362万円。あなたの給料の山は、何歳で来る？"
+ ],
+ "thumb_kind": "落差",
+ "thumb_top": "高校の先生、新人は平均より下",
+ "thumb_text": "60代でもまだ上",
+ "thumb_lines": [
+  "60代でも",
+  "まだ上"
+ ],
+ "thumb_band": "入口から一度も下がらない坂",
+ "thumb_bg": "C0804",
+ "tags": [
+  "高校の先生",
+  "高校教師 年収",
+  "教員 給料",
+  "先生 年収",
+  "年収",
+  "給料のピーク",
+  "教員免許",
+  "部活動指導員"
+ ],
+ "competitor_note": "競合メモ2の2・6（w1J0uviRuHU・rqQkDNEvEHc の『ある仕事の1日を朝から時刻で追う』並び）を C-1 の朝7時半〜夜8時の章に、7の2（ol3LEd07jNU の冒頭の拍：見る人への問い→予想→通説とぶつける食い違い→本題の手がかり）を前置きに、3の『なぜ〇〇なのか』の1文の謎と頭の【】をタイトル1案目に、3の『〜した結果』をタイトル2案目に、6の締め（どちら側かをコメントで問う）をまとめに、4の欲求『自分のことか確かめたい』をサムネの落差の字に取り入れた。見せ方で競合に無い所は、年齢の線の上に『年収の山』と『勤めた年数の山』の2つを重ね、同じ50代後半で重なる所を答えにした点。7の3（2種類の人を並べる題）は C-1 で2人を並べないので採らなかった",
+ "learn_note": "試す_12-18：つかみの最後のカット C0007 を、ぼかした予告にせず『同じ職員室で同じ教壇に立つ、新人と白髪の先輩。給与明細の額が、まるで違うんです。』と手がかりを具体の物（給与明細）で言い切り、『坂は、何歳で急になるのか。』の問いで本編へ渡した。1文目は『安く入って、最後は平均より得をする』の食い違いと『あなたの給料の山が何歳で来るか』の持ち帰りを一緒に言う。答え（年収の山は50代後半で、勤めた年数の山と重なる）は C0803〜C0807 まで伏せ、最初の30秒の統計の数字は家計に置ける『月にすると約10万円』の1つに絞った（約121万円は1章の C0108 で年に直して出す）。新しい数字は足していない",
+ "desc": "高校の先生を含む、主な職業の年収と労働時間の一覧表を、LINEで無料で受け取れます。\n{LINE_URL}\n\n出典\n・厚生労働省「令和7年賃金構造基本統計調査」一般労働者 職種 第1表 職種（小分類）別きまって支給する現金給与額、所定内給与額及び年間賞与その他特別給与額（産業計） https://www.e-stat.go.jp/stat-search/files?layout=datalist&toukei=00450091&tstat=000001011429&cycle=0&tclass1=000001229845&tclass2=000001229849&tclass3=000001229855\n・厚生労働省「令和7年賃金構造基本統計調査」一般労働者 職種 第5表 職種（小分類）、年齢階級別きまって支給する現金給与額、所定内給与額及び年間賞与その他特別給与額（産業計）（同上）\n・厚生労働省「令和7年賃金構造基本統計調査」一般労働者 産業大分類 第1表（全産業の平均） https://www.e-stat.go.jp/stat-search/files?layout=datalist&toukei=00450091&tstat=000001011429&cycle=0&tclass1=000001229845&tclass2=000001229849&tclass3=000001229868\n・教育職員免許法 第4条・第5条（e-Gov法令検索） https://laws.e-gov.go.jp/law/324AC0000000147\n・文部科学省「学校教育法施行規則の一部を改正する省令の施行について（通知）」 https://www.mext.go.jp/sports/b_menu/hakusho/nc/1383344.htm\n※職種は「高等学校教員」（民営事業所）。年齢ごとの値は、今年の年齢ごとに別の人たちの平均で、同じ人の記録ではありません。\n厚生労働省「令和7年賃金構造基本統計調査」を加工して作成\nこのサービスは、政府統計総合窓口(e-Stat)のAPI機能を使用していますが、サービスの内容は国によって保証されたものではありません。\n\n人の手では数えきれない統計をプログラムで計算し、AIで映像と声にしています。数字は全部、出典と照らしています。\n\nチャプター\n{CHAPTERS}\n\n音声：VOICEVOX:雀松朱司、VOICEVOX:冥鳴ひまり",
+ "cuts": [
+  {
+   "id": "C0001",
+   "speaker": "narrator",
+   "narration": "高校の先生は、安く入って、最後は働く人の平均より得をする仕事です。その給料の坂を追うと、あなたの給料の山が何歳で来るかも見えてきます。",
+   "image": "寄り：夕方の職員室で、主役が採点の赤ペンを止め、机の上の給与明細を見つめて首をかしげている。紙の字は読めない。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true,
+   "label": "安く入って最後に得"
+  },
+  {
+   "id": "C0002",
+   "speaker": "listener",
+   "narration": "給料の山なら、40代後半あたりでしょ？",
+   "image": "寄り：麻衣が、通勤電車のつり革につかまり、指を4本立てて自信ありげに言う。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0003",
+   "speaker": "narrator",
+   "narration": "もっと後ろです。しかも入口の20代前半は、働く人全体の平均より下から始まります。",
+   "image": "見下ろし：朝の職員室の端の机で、新人の先生が分厚い教科書を抱え、緊張した顔で席に着く。",
+   "chars": [
+    "shinjin"
+   ],
+   "wow": true,
+   "label": "入口は平均より下"
+  },
+  {
+   "id": "C0005",
+   "speaker": "narrator",
+   "narration": "ところが全体では、働く人全体の平均より、月にすると約10万円多いんです。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "年収"
+    ],
+    "highlight": "年収"
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "月にすると約10万円多い"
+  },
+  {
+   "id": "C0006",
+   "speaker": "listener",
+   "narration": "安く入って、どこで取り返してるの？",
+   "image": "寄り：麻衣が、目を丸くして、つり革から手を離しかける。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0007",
+   "speaker": "narrator",
+   "narration": "統計の平均から作った、平均的な高校の先生さん。同じ職員室に新人と白髪の先輩が並び、給与明細の額はまるで違います。坂は、何歳で急になるのか。",
+   "image": "引き：朝の高校の職員室に、主役が鞄を持って入ってくる。奥の机では茂が給与明細の封筒を開けて中を眺めている。紙の字は読めない。",
+   "chars": [
+    "hero",
+    "shigeru"
+   ],
+   "tease": true,
+   "wow": true,
+   "label": "統計の平均から作った、平均的な高校の先生さん",
+   "tts_text": "統計の平均から作った、平均的な高校の先生さん。同じ職員室に新人としらがの先輩が並び、給与明細の額はまるで違います。坂は、何歳で急になるのか。"
+  },
+  {
+   "id": "C0101",
+   "chapter": "朝7時半 白髪の先輩の机",
+   "speaker": "narrator",
+   "narration": "朝7時半。まだ生徒のいない職員室で、いちばん奥の机の明かりだけが先についています。",
+   "image": "引き：朝の静かな職員室。並んだ机の中で、奥の机のスタンドだけが光り、茂が背中を丸めて座っている。",
+   "chars": [
+    "shigeru"
+   ]
+  },
+  {
+   "id": "C0102",
+   "speaker": "listener",
+   "narration": "一番乗りは、若手の仕事じゃないんですか？",
+   "image": "寄り：麻衣が、会社の入口で鍵を手にきょとんとしている。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0103",
+   "speaker": "narrator",
+   "narration": "座っているのは、50代後半の先輩。この学校に、職員室の誰よりも長く勤めています。",
+   "image": "寄り：茂が、眼鏡をかけ直しながら、生徒の提出物の束に赤ペンで丸をつけている。紙の字は読めない。",
+   "chars": [
+    "shigeru"
+   ]
+  },
+  {
+   "id": "C0104",
+   "speaker": "narrator",
+   "narration": "では、高校の先生が同じ職場に勤めた年数は、働く人全体と比べて長いのか。",
+   "chart": {
+    "kind": "quiz",
+    "question": "同じ職場に勤めた年数は、働く人全体より？",
+    "choices": [
+     "長い",
+     "短い"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C0105",
+   "speaker": "listener",
+   "narration": "先生は学校を移りそうだし、短いはず。",
+   "image": "寄り：麻衣が、人さし指を立てて得意げに言い切る。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0106",
+   "speaker": "narrator",
+   "narration": "長いんです。平均の先生でも、働く人全体より少し長く、同じ職場にいます。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "勤続年数"
+    ],
+    "highlight": "勤続年数"
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "勤めた年数は平均より長い"
+  },
+  {
+   "id": "C0107",
+   "speaker": "listener",
+   "narration": "長くいるほど、給料も上がる仕組み？",
+   "same_as": "C0105"
+  },
+  {
+   "id": "C0108",
+   "speaker": "narrator",
+   "narration": "年にならすと、その差は約121万円になります。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "年収",
+     "月の労働時間"
+    ],
+    "highlight": "年収"
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "年にすると約121万円",
+   "tts_text": "ねんにならすと、その差は約121万円になります。"
+  },
+  {
+   "id": "C0109",
+   "speaker": "listener",
+   "narration": "1年でそれだけ違うと、貯金の速さがまるで違う。",
+   "image": "寄り：麻衣が、スマートフォンの電卓を見て口をぽかんと開ける。画面の字は見えない向き。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0110",
+   "speaker": "narrator",
+   "narration": "高校の職員室は、教科ごとに机の島が分かれているのがよくある形です。",
+   "image": "見下ろし：朝の職員室を上から見ると、机が島のようにいくつか固まって並び、主役が自分の島の席に鞄を置いている。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0111",
+   "speaker": "listener",
+   "narration": "数学の島と国語の島、空気が違いそう。",
+   "image": "寄り：麻衣が、両手で2つの山を作って見比べ、にやりとする。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0111b",
+   "speaker": "narrator",
+   "narration": "打ち合わせ前の職員室では、コピー機の前に、プリントを抱えた列ができます。",
+   "image": "引き：朝の職員室のコピー機の前に、主役と若手の女性教員がプリントの束を抱えて並んでいる。紙の字は読めない。",
+   "chars": [
+    "hero",
+    "shinjin"
+   ]
+  },
+  {
+   "id": "C0112",
+   "speaker": "narrator",
+   "narration": "その教科の分け方に、高校の先生だけの決まりが1つ隠れています。",
+   "image": "目線：主役の席から見える、教科書と問題集が背を向けて積まれた机の島。奥に黒板の端。本の字は見えない向き。"
+  },
+  {
+   "id": "C0201",
+   "chapter": "朝8時40分 教科の数だけある免許",
+   "speaker": "narrator",
+   "narration": "朝8時40分。チャイムが鳴ると、平均的な先生は数学の教室へ向かいます。",
+   "image": "引き：朝の校舎の廊下を、主役が教科書と三角定規を抱えて早足で歩いていく。生徒たちは後ろ姿で小さい。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0202",
+   "speaker": "listener",
+   "narration": "先生なら、どの教科でも教えられるでしょ？",
+   "image": "寄り：麻衣が、学生時代を思い出すように天井を見上げる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0203",
+   "speaker": "narrator",
+   "narration": "教えられません。高校の先生の免許は、国語や数学のように、教科ごとに出ます。",
+   "image": "寄り：主役が、黒板にチョークで図形を描きながら、生徒の方を振り返る。黒板の字は読めない。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true,
+   "label": "免許は教科ごと"
+  },
+  {
+   "id": "C0204",
+   "speaker": "listener",
+   "narration": "数学の先生が、英語の授業はできないんだ。",
+   "same_as": "C0202"
+  },
+  {
+   "id": "C0205",
+   "speaker": "narrator",
+   "narration": "教科ごとの専門家として、教壇に立つ仕事なんです。",
+   "real": "Japanese high school classroom desks blackboard",
+   "real_src": {
+    "題": "File:Classroom2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Classroom2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Classroom2.jpg",
+    "検索語": "Japanese high school classroom desks blackboard",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C0206",
+   "speaker": "narrator",
+   "narration": "では、教員免許を持たない人は、高校の先生になれないのか。",
+   "same_as": "C0203"
+  },
+  {
+   "id": "C0207",
+   "speaker": "listener",
+   "narration": "免許がなきゃ、さすがに無理でしょ。",
+   "image": "寄り：麻衣が、両手で大きくバツを作る。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0208",
+   "speaker": "narrator",
+   "narration": "なれる道があります。教科の専門の知識や技能があれば、検定に受かって特別免許状がもらえます。",
+   "image": "見上げ：健二が、スーツ姿で初めて教壇に立ち、緊張でこわばった顔のまま胸を張っている。",
+   "chars": [
+    "kenji"
+   ],
+   "wow": true,
+   "label": "免許なしでも道がある"
+  },
+  {
+   "id": "C0209",
+   "speaker": "listener",
+   "narration": "会社員から、いきなり先生になれるの？",
+   "same_as": "C0207"
+  },
+  {
+   "id": "C0210",
+   "speaker": "narrator",
+   "narration": "推薦を受けて検定に通れば、その教科の先生として教壇に立てます。",
+   "same_as": "C0208"
+  },
+  {
+   "id": "C0211",
+   "speaker": "narrator",
+   "narration": "では、高校の先生は、ほかの人より長く働いて稼いでいるのか。",
+   "chart": {
+    "kind": "quiz",
+    "question": "1か月に働く時間は、働く人全体より？",
+    "choices": [
+     "長い",
+     "短い"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C0212",
+   "speaker": "listener",
+   "narration": "授業に部活に、長いに決まってます。",
+   "image": "寄り：麻衣が、指を折って数えながら言い切る。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0213",
+   "speaker": "narrator",
+   "narration": "わずかに短いんです。1か月に働く時間は、働く人全体とほぼ同じです。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "月の労働時間"
+    ],
+    "highlight": "月の労働時間"
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "働く時間はわずかに短い"
+  },
+  {
+   "id": "C0214",
+   "speaker": "listener",
+   "narration": "長く働いて稼いでるわけじゃないんだ。",
+   "image": "寄り：麻衣が、拍子抜けした顔で手のひらを上に向ける。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0215",
+   "speaker": "narrator",
+   "narration": "時間でないなら、年収の差はどこで生まれるのか。手がかりは、昼の新人の先生です。",
+   "image": "見上げ：昼前の校舎の窓辺で、主役が授業を終えて廊下に出て、職員室の方を見ている。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0301",
+   "chapter": "昼12時半 新人の先生の弁当",
+   "speaker": "narrator",
+   "narration": "昼12時半。職員室の隅で、20代前半の新人の先生が、弁当を急いで食べています。",
+   "image": "寄り：職員室の端の机で、新人の先生が箸を持ったまま、片手で小テストの束をめくっている。紙の字は読めない。",
+   "chars": [
+    "shinjin"
+   ]
+  },
+  {
+   "id": "C0302",
+   "speaker": "listener",
+   "narration": "昼休みまで、テストの束と一緒なんだ。",
+   "image": "寄り：麻衣が、会社の自席でおにぎりを持ったまま、パソコンを見て苦笑いする。画面の字は見えない向き。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0303",
+   "speaker": "narrator",
+   "narration": "新人のうちから、教壇に立てば、生徒の前では一人前の先生です。",
+   "image": "引き：教室の教壇で、新人の先生が生徒たちの前に立ち、声を張って説明している。生徒は後ろ姿。",
+   "chars": [
+    "shinjin"
+   ]
+  },
+  {
+   "id": "C0304",
+   "speaker": "narrator",
+   "narration": "では、この新人の年収は、働く人全体の平均より上か、下か。",
+   "chart": {
+    "kind": "quiz",
+    "question": "20代前半の年収は、働く人全体の平均より？",
+    "choices": [
+     "上",
+     "下"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C0305",
+   "speaker": "listener",
+   "narration": "平均より稼ぐ仕事なんだし、上でしょ。",
+   "image": "寄り：麻衣が、胸を張って親指を立てる。",
+   "chars": [
+    "mai"
+   ],
+   "tts_text": "平均より稼ぐ仕事なんだし、うえでしょ。"
+  },
+  {
+   "id": "C0306",
+   "speaker": "narrator",
+   "narration": "約362万円です。働く人全体の平均には、遠く届きません。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "年収_万円",
+    "marks": [
+     "20～24歳"
+    ]
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "20代前半 約362万円"
+  },
+  {
+   "id": "C0307",
+   "speaker": "listener",
+   "narration": "平均より上の仕事で、入口はそんなに下？",
+   "image": "寄り：麻衣が、口をあんぐり開けて固まる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0308",
+   "speaker": "narrator",
+   "narration": "働く人全体の平均より、ずっと下の所から、高校の先生は始まります。",
+   "image": "寄り：新人の先生が、職員室の机で給与明細を両手で持ち、小さくため息をつく。紙の字は読めない。",
+   "chars": [
+    "shinjin"
+   ],
+   "wow": true,
+   "label": "入口は平均のずっと下"
+  },
+  {
+   "id": "C0309",
+   "speaker": "listener",
+   "narration": "その入口で、続ける気になれるのかな。",
+   "same_as": "C0307"
+  },
+  {
+   "id": "C0310",
+   "speaker": "narrator",
+   "narration": "新人の机の引き出しには、生徒の名前を覚えるための座席表が入っています。",
+   "image": "見下ろし：新人の先生が、机の引き出しから四角い枠だけの座席表を出し、指でなぞっている。紙の字は読めない。",
+   "chars": [
+    "shinjin"
+   ]
+  },
+  {
+   "id": "C0311",
+   "speaker": "listener",
+   "narration": "クラス全員の名前、私なら覚えきれない。",
+   "image": "寄り：麻衣が、頭を抱えて首を振る。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0312",
+   "speaker": "narrator",
+   "narration": "入口は平均の下。なのに全体では平均を越える。坂のどこかで、ぐっと上がるはずです。",
+   "image": "引き：昼休みの廊下で、新人の先生と茂がすれ違い、茂が軽く会釈を返している。",
+   "chars": [
+    "shinjin",
+    "shigeru"
+   ]
+  },
+  {
+   "id": "C0313",
+   "speaker": "listener",
+   "narration": "その坂、どこで平均を越えるの？",
+   "same_as": "C0311"
+  },
+  {
+   "id": "C0314",
+   "speaker": "narrator",
+   "narration": "自分の仕事の年収が、ほかの職業と比べてどのあたりか。一覧表で確かめられます。概要欄のLINEからどうぞ。",
+   "chart": {
+    "kind": "tokuten"
+   },
+   "anim": "card",
+   "line": true,
+   "label": "主な職業の一覧表"
+  },
+  {
+   "id": "C0315",
+   "speaker": "narrator",
+   "narration": "坂の途中が見えるのは、放課後の体育館です。",
+   "image": "見上げ：放課後、主役がジャージの上着をはおって、体育館へ続く渡り廊下を歩いていく。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0401",
+   "chapter": "午後3時半 体育館の顧問",
+   "speaker": "narrator",
+   "narration": "午後3時半。授業を終えた先生が、ジャージに着替えて体育館に立っています。",
+   "real": "school gymnasium basketball court Japan",
+   "real_src": {
+    "題": "File:Bilateral youth basketball exchange at Camp Zama continues with day of scrimmages (9524827).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Bilateral_youth_basketball_exchange_at_Camp_Zama_continues_with_day_of_scrimmages_%289524827%29.jpg/1920px-Bilateral_youth_basketball_exchange_at_Camp_Zama_continues_with_day_of_scrimmages_%289524827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Bilateral_youth_basketball_exchange_at_Camp_Zama_continues_with_day_of_scrimmages_(9524827).jpg",
+    "検索語": "school gymnasium basketball court Japan",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C0402",
+   "speaker": "listener",
+   "narration": "部活の顧問も、先生がやるしかないんでしょ？",
+   "image": "寄り：麻衣が、学生時代のジャージ姿を思い出すように笑う。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0403",
+   "speaker": "narrator",
+   "narration": "実は、先生ではない部活動指導員を置き、顧問を任せることもできます。",
+   "image": "寄り：健二が、ジャージ姿で笛を首にかけ、体育館で部員に手本を見せている。部員は後ろ姿。",
+   "chars": [
+    "kenji"
+   ],
+   "wow": true,
+   "label": "顧問は先生でなくてもいい"
+  },
+  {
+   "id": "C0404",
+   "speaker": "listener",
+   "narration": "外の人が顧問って、初めて聞いた。",
+   "same_as": "C0402"
+  },
+  {
+   "id": "C0405",
+   "speaker": "narrator",
+   "narration": "校長が命じれば、部活動指導員が顧問になり、技術の指導を受け持てる決まりです。",
+   "same_as": "C0403"
+  },
+  {
+   "id": "C0406",
+   "speaker": "narrator",
+   "narration": "この学校の体育館で笛を首にかけているのは、平均的な先生です。",
+   "image": "見下ろし：体育館の隅で、主役が笛を首にかけ、ボードを抱えて部員の動きを目で追っている。ボードの字は読めない。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0407",
+   "speaker": "listener",
+   "narration": "ジャージのまま、職員会議に出たりして。",
+   "image": "寄り：麻衣が、口元を押さえて笑いをこらえる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0408",
+   "speaker": "narrator",
+   "narration": "よくある話です。着替える間もなく、ジャージで会議の席に着く先生もいます。",
+   "same_as": "C0406",
+   "tts_text": "よくある話です。着替えるまもなく、ジャージで会議の席に着く先生もいます。"
+  },
+  {
+   "id": "C0409",
+   "speaker": "narrator",
+   "narration": "では、坂の途中の30代前半は、年収で働く人全体の平均に届いているのか。",
+   "chart": {
+    "kind": "quiz",
+    "question": "30代前半の年収は、働く人全体の平均に？",
+    "choices": [
+     "まだ届かない",
+     "ほぼ並ぶ"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C0410",
+   "speaker": "listener",
+   "narration": "30代なら、もう軽く越えてるでしょ。",
+   "same_as": "C0404"
+  },
+  {
+   "id": "C0411",
+   "speaker": "narrator",
+   "narration": "ほぼ同じ所です。30代前半で、やっと平均に並びます。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "年収_万円",
+    "marks": [
+     "20～24歳",
+     "25～29歳",
+     "30～34歳"
+    ]
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "30代前半で平均に並ぶ"
+  },
+  {
+   "id": "C0412",
+   "speaker": "listener",
+   "narration": "そこまで来て、やっと人並みなの？",
+   "image": "寄り：麻衣が、がっくりと肩を落とす。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0413",
+   "speaker": "narrator",
+   "narration": "それでも全体では、平均を約121万円も上回る。なら、その先で坂が急になるはずです。",
+   "image": "見上げ：夕方の体育館の高い窓から光が差し、主役が笛を外して窓を見上げている。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0414",
+   "speaker": "listener",
+   "narration": "急な坂、40代の先生の机にあったりして。",
+   "same_as": "C0412"
+  },
+  {
+   "id": "C0501",
+   "chapter": "夕方5時 40代の先生の採点",
+   "speaker": "narrator",
+   "narration": "夕方5時。平均的な先生は40代で、職員室で小テストの束に赤ペンを走らせています。",
+   "image": "寄り：夕方の職員室で、主役が眼鏡を押し上げ、小テストの束に赤ペンで丸をつけている。紙の字は読めない。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0502",
+   "speaker": "listener",
+   "narration": "40代なら、もう給料のてっぺん？",
+   "image": "寄り：麻衣が、上司の席の方をちらりと見る。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0503",
+   "speaker": "narrator",
+   "narration": "まだ上り坂の途中です。40代前半で平均をはっきり越えて、なお上がります。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "年収_万円",
+    "marks": [
+     "30～34歳",
+     "35～39歳",
+     "40～44歳"
+    ]
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "40代でも上り坂"
+  },
+  {
+   "id": "C0504",
+   "speaker": "listener",
+   "narration": "40代でまだ上がるの、うらやましい。",
+   "same_as": "C0502"
+  },
+  {
+   "id": "C0505",
+   "speaker": "narrator",
+   "narration": "採点の手を止めて、先生は隣の席の新人に、授業のプリントの作り方を教えます。",
+   "image": "引き：職員室で、主役が隣の席の新人の先生にプリントを指さして説明し、新人がメモを取っている。紙の字は読めない。",
+   "chars": [
+    "hero",
+    "shinjin"
+   ]
+  },
+  {
+   "id": "C0506",
+   "speaker": "listener",
+   "narration": "教える側に回ると、仕事が倍に増えるやつ。",
+   "image": "寄り：麻衣が、後輩に呼び止められて書類を抱えたまま苦笑いする。",
+   "chars": [
+    "mai"
+   ],
+   "tts_text": "教えるがわに回ると、仕事が倍に増えるやつ。"
+  },
+  {
+   "id": "C0507",
+   "speaker": "narrator",
+   "narration": "1時間あたりの値段も、働く人全体の平均より上です。働く時間はほぼ同じなので、差は年収の差のぶんです。",
+   "chart": {
+    "kind": "vs_national",
+    "items": [
+     "時給に直した額"
+    ],
+    "highlight": "時給に直した額"
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "1時間の値段も平均より上"
+  },
+  {
+   "id": "C0508",
+   "speaker": "listener",
+   "narration": "同じ時間で、値段だけ高いってこと？",
+   "same_as": "C0506"
+  },
+  {
+   "id": "C0509",
+   "speaker": "narrator",
+   "narration": "そうなります。その値段を押し上げているのは、上の年代の先生たちです。",
+   "image": "見下ろし：夕方の職員室を上から見ると、奥の机に茂、手前に主役と新人の先生が座っている。",
+   "chars": [
+    "shigeru",
+    "hero"
+   ]
+  },
+  {
+   "id": "C0510",
+   "speaker": "narrator",
+   "narration": "職員室の奥では、白髪の先輩が、まだ帰らずに学年の名簿をめくっています。",
+   "same_as": "C0101",
+   "tts_text": "職員室の奥では、しらがの先輩が、まだ帰らずに学年の名簿をめくっています。"
+  },
+  {
+   "id": "C0511",
+   "speaker": "listener",
+   "narration": "あの先輩、いったいいくらもらってるの？",
+   "image": "寄り：麻衣が、書類の陰から奥の席をそっとのぞく。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0512",
+   "speaker": "narrator",
+   "narration": "このチャンネルでは、仕事や会社を、統計の数字で見ています。次の回も見たい方は、チャンネル登録をお願いします。",
+   "image": "引き：夕方の駅前を、仕事帰りの人たちが行き交う。その中に麻衣。",
+   "chars": [
+    "mai"
+   ],
+   "subscribe": true,
+   "label": "チャンネル登録",
+   "tts_text": "このチャンネルでは、仕事や会社を、統計の数字で見ています。次の回も見たいかたは、チャンネル登録をお願いします。"
+  },
+  {
+   "id": "C0513",
+   "speaker": "narrator",
+   "narration": "先輩の年収を解く鍵は、同じ学校で積み重ねた年数です。",
+   "same_as": "C0103"
+  },
+  {
+   "id": "C0601",
+   "chapter": "夜7時 いちばん長く勤めた机",
+   "speaker": "narrator",
+   "narration": "夜7時。職員室に残る先生を年齢で分けると、勤めた年数の長さの順が見えてきます。",
+   "image": "引き：夜の職員室に、明かりのついた机がまばらに残り、奥に茂、手前に主役が座っている。",
+   "chars": [
+    "shigeru",
+    "hero"
+   ]
+  },
+  {
+   "id": "C0602",
+   "speaker": "narrator",
+   "narration": "同じ職場に勤めた年数がいちばん長いのは、何歳ごろの先生だと思いますか。",
+   "chart": {
+    "kind": "quiz",
+    "question": "勤めた年数がいちばん長い年齢は？",
+    "choices": [
+     "50代後半",
+     "60代前半"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C0603",
+   "speaker": "listener",
+   "narration": "いちばん年上の、60代でしょ。",
+   "image": "寄り：麻衣が、迷わず手を挙げて答える。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0604",
+   "speaker": "narrator",
+   "narration": "50代後半です。60代前半より、50代後半の先生の方が、長く勤めています。",
+   "image": "寄り：茂が、夜の机で古い出席簿の束を指でそろえている。紙の字は読めない。",
+   "chars": [
+    "shigeru"
+   ],
+   "wow": true,
+   "label": "年数の山は50代後半",
+   "tts_text": "50代後半です。60代前半より、50代後半の先生のほうが、長く勤めています。"
+  },
+  {
+   "id": "C0605",
+   "speaker": "listener",
+   "narration": "60代の方が短いって、どういうこと？",
+   "image": "寄り：麻衣が、首をかしげて眉を寄せる。",
+   "chars": [
+    "mai"
+   ],
+   "tts_text": "60代のほうが短いって、どういうこと？"
+  },
+  {
+   "id": "C0606",
+   "speaker": "narrator",
+   "narration": "60代に入ると、勤めた年数はかえって短くなります。50代後半が、長さのてっぺんです。",
+   "same_as": "C0604",
+   "wow": true,
+   "label": "60代はかえって短い"
+  },
+  {
+   "id": "C0607",
+   "speaker": "narrator",
+   "narration": "先輩の机の引き出しには、昔の卒業アルバムが何冊も重ねてあります。",
+   "image": "見下ろし：茂が開けた机の引き出しに、表紙を下にした厚いアルバムが何冊も重なっている。字は見えない。",
+   "chars": [
+    "shigeru"
+   ]
+  },
+  {
+   "id": "C0608",
+   "speaker": "listener",
+   "narration": "卒業生の顔、全部覚えてそう。",
+   "same_as": "C0605"
+  },
+  {
+   "id": "C0609",
+   "speaker": "narrator",
+   "narration": "勤めた年数の山は50代後半。では、年収の山も同じ所にあるのか。",
+   "same_as": "C0601"
+  },
+  {
+   "id": "C0610",
+   "speaker": "listener",
+   "narration": "年数の山と給料の山、重なってたら面白い。",
+   "image": "寄り：麻衣が、両手の人さし指を重ねて、わくわくした顔をする。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0611",
+   "speaker": "narrator",
+   "narration": "その前に、60代の先生の机をのぞくと、坂の向こう側が見えます。",
+   "image": "引き：夜の職員室の窓際の席で、60代の先生が老眼鏡をかけ、机の上を片付け始めている。",
+   "chars": [
+    "rokujuu"
+   ]
+  },
+  {
+   "id": "C0701",
+   "chapter": "夜8時 60代の先生の帰り支度",
+   "speaker": "narrator",
+   "narration": "夜8時。60代前半の先生が、ゆっくりと机の上を片付けています。",
+   "image": "寄り：60代の先生が、机の上の教科書を1冊ずつ鞄に入れている。表紙の字は見えない向き。",
+   "chars": [
+    "rokujuu"
+   ]
+  },
+  {
+   "id": "C0702",
+   "speaker": "listener",
+   "narration": "60代なら、給料もいちばん上ですよね。",
+   "same_as": "C0603",
+   "tts_text": "60代なら、給料もいちばんうえですよね。"
+  },
+  {
+   "id": "C0703",
+   "speaker": "narrator",
+   "narration": "下がります。60代前半の年収は、約736万円。山から、はっきり下りた所です。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "年収_万円",
+    "marks": [
+     "60～64歳"
+    ]
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "60代前半 約736万円"
+  },
+  {
+   "id": "C0704",
+   "speaker": "listener",
+   "narration": "その先は、下り坂一直線？",
+   "image": "寄り：麻衣が、青ざめて口元に手を当てる。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0705",
+   "speaker": "narrator",
+   "narration": "下り坂です。60代後半になると、働く先生の数もぐっと減ります。",
+   "image": "引き：夜の校舎の昇降口を、60代の先生が鞄を手に1人で出ていく。",
+   "chars": [
+    "rokujuu"
+   ],
+   "wow": true,
+   "label": "60代後半は人も減る"
+  },
+  {
+   "id": "C0706",
+   "speaker": "listener",
+   "narration": "定年の先は、さみしい坂だな。",
+   "same_as": "C0704"
+  },
+  {
+   "id": "C0707",
+   "speaker": "narrator",
+   "narration": "机に残った湯のみを洗って、先生は電気のスイッチに手を伸ばします。",
+   "image": "見下ろし：夜の給湯室で、60代の女性教員が湯のみを洗い、ふきんで拭いている。",
+   "chars": [
+    "rokujuu"
+   ]
+  },
+  {
+   "id": "C0708",
+   "speaker": "narrator",
+   "narration": "では、下り坂の先の60代後半は、働く人全体の平均より、上か下か。",
+   "chart": {
+    "kind": "quiz",
+    "question": "60代後半の年収は、働く人全体の平均より？",
+    "choices": [
+     "上",
+     "下"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C0709",
+   "speaker": "listener",
+   "narration": "さすがにもう、平均の下でしょ。",
+   "image": "寄り：麻衣が、腕を組んで首を横に振る。",
+   "chars": [
+    "mai"
+   ],
+   "tts_text": "さすがにもう、平均のしたでしょ。"
+  },
+  {
+   "id": "C0710",
+   "speaker": "narrator",
+   "narration": "決め手は、下り始める前の山が、どれだけ高かったかです。",
+   "image": "見上げ：夜の校舎を、主役が校門の前で振り返って見上げている。職員室の窓に明かりが1つ。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0711",
+   "speaker": "listener",
+   "narration": "山の高さが、60代後半まで効くの？",
+   "same_as": "C0709"
+  },
+  {
+   "id": "C0801",
+   "chapter": "答え 給料の山は、なぜ定年の手前にあるのか",
+   "speaker": "narrator",
+   "narration": "では、高校の先生の年収がいちばん高いのは、何歳か。",
+   "chart": {
+    "kind": "quiz",
+    "question": "年収がいちばん高い年齢は？",
+    "choices": [
+     "50代前半",
+     "50代後半"
+    ]
+   },
+   "anim": "card"
+  },
+  {
+   "id": "C0802",
+   "speaker": "listener",
+   "narration": "年数の山と同じなら、50代後半？",
+   "image": "寄り：麻衣が、息をのんで画面に顔を近づける。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0803",
+   "speaker": "narrator",
+   "narration": "50代後半です。年収は約864万円。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "年収_万円",
+    "marks": [
+     "20～24歳",
+     "40～44歳",
+     "55～59歳"
+    ]
+   },
+   "anim": "card",
+   "peak": true,
+   "strong": true,
+   "wow": true,
+   "label": "50代後半 約864万円"
+  },
+  {
+   "id": "C0803b",
+   "speaker": "listener",
+   "narration": "入口から、どこまで上ってるの！",
+   "same_as": "C0802"
+  },
+  {
+   "id": "C0804",
+   "speaker": "narrator",
+   "narration": "入口の約362万円から、一度も下がらずに上り続けた先の山です。",
+   "image": "寄り：夜の職員室で、主役が右肩上がりの線だけが描かれたグラフの紙を両手で握りしめ、目を見開き口を大きく開けて驚いている。額に冷や汗。背景は暗く色が濃く、顔と手にだけ強い光。顔は画面の高さの4割以上で真ん中の高さ、上下2割をあけ、顔は右寄りで左と下に空き。紙の字は読めない。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true,
+   "label": "一度も下がらない坂"
+  },
+  {
+   "id": "C0805",
+   "speaker": "listener",
+   "narration": "定年の手前まで、ずっと上り坂？",
+   "same_as": "C0006"
+  },
+  {
+   "id": "C0806",
+   "speaker": "narrator",
+   "narration": "そうです。年収の山と、勤めた年数の山が、同じ50代後半で重なっています。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "年収_万円",
+    "marks": [
+     "45～49歳",
+     "50～54歳",
+     "55～59歳",
+     "60～64歳"
+    ]
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "2つの山が重なる"
+  },
+  {
+   "id": "C0807",
+   "speaker": "narrator",
+   "narration": "答えです。高校の先生の年収は、同じ学校に長く勤めるほど上がる形でした。",
+   "image": "引き：朝の職員室で、茂と主役が並んで立ち、新人の先生の話を聞いて笑い合っている。",
+   "chars": [
+    "shigeru",
+    "hero"
+   ],
+   "payoff": true,
+   "wow": true,
+   "label": "長く勤めるほど上がる"
+  },
+  {
+   "id": "C0808",
+   "speaker": "listener",
+   "narration": "だから定年の手前に、山が来るんだ。",
+   "same_as": "C0805"
+  },
+  {
+   "id": "C0809",
+   "speaker": "narrator",
+   "narration": "しかも山が高いので、下り始めても、すぐには平均の下に落ちません。",
+   "same_as": "C0807"
+  },
+  {
+   "id": "C0810",
+   "speaker": "narrator",
+   "narration": "60代後半でも、年収は約565万円。働く人全体の平均を、まだ上回ります。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "年収_万円",
+    "marks": [
+     "55～59歳",
+     "60～64歳",
+     "65～69歳"
+    ]
+   },
+   "anim": "card",
+   "wow": true,
+   "label": "60代後半でも平均超え"
+  },
+  {
+   "id": "C0811",
+   "speaker": "listener",
+   "narration": "下り坂の途中でも、まだ平均の上！",
+   "same_as": "C0802"
+  },
+  {
+   "id": "C0812",
+   "speaker": "narrator",
+   "narration": "入口の安さを長い上り坂で取り返し、下り坂でも平均の上に残る形です。",
+   "same_as": "C0804"
+  },
+  {
+   "id": "C0813",
+   "speaker": "narrator",
+   "narration": "判定です。1つの学校に長く勤めたい人には、割に合う仕事。20代で稼ぎたい人には、入口が低すぎます。",
+   "image": "見上げ：夕暮れの教室の教壇で、主役がチョークを置き、口元をきゅっと結んで前を見る。",
+   "chars": [
+    "hero"
+   ],
+   "wow": true,
+   "label": "長く勤める人の仕事"
+  },
+  {
+   "id": "C0814",
+   "speaker": "listener",
+   "narration": "私の会社だと、山はもっと手前かも。",
+   "image": "見下ろし：麻衣が、自分の給与明細を2枚並べて見比べ、眉を寄せている。紙の字は読めない。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0901",
+   "chapter": "まとめ あなたの給料の山は、何歳か",
+   "speaker": "narrator",
+   "narration": "あなたの給料の山がいつ来るかは、50代後半という物差しで測れます。",
+   "chart": {
+    "kind": "age_line",
+    "measure": "年収_万円",
+    "marks": [
+     "20～24歳",
+     "55～59歳"
+    ]
+   },
+   "anim": "card",
+   "label": "物差しは50代後半"
+  },
+  {
+   "id": "C0902",
+   "speaker": "narrator",
+   "narration": "職場の50代後半の先輩が、40代の先輩より多くもらっているか。思い浮かべてください。",
+   "image": "引き：夕方のオフィスで、麻衣が自分の席から、奥に並ぶ先輩たちの席を見渡している。先輩たちの顔は小さく誰とも分からない。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0903",
+   "speaker": "listener",
+   "narration": "うちの50代、役職が外れて下がってた。",
+   "image": "寄り：麻衣が、気まずそうに頬をかく。",
+   "chars": [
+    "mai"
+   ]
+  },
+  {
+   "id": "C0904",
+   "speaker": "narrator",
+   "narration": "それなら、あなたの職場の山は、高校の先生より手前にあります。",
+   "same_as": "C0814"
+  },
+  {
+   "id": "C0905",
+   "speaker": "listener",
+   "narration": "山が早い職場なら、20代で稼ぐ作戦か。",
+   "same_as": "C0903"
+  },
+  {
+   "id": "C0906",
+   "speaker": "narrator",
+   "narration": "あなたの職場では、給料のてっぺんは何歳でしたか。コメントで教えてください。",
+   "image": "引き：夜の住宅街を、主役が家の明かりに向かって歩いていく。",
+   "chars": [
+    "hero"
+   ]
+  },
+  {
+   "id": "C0907",
+   "speaker": "narrator",
+   "narration": "次の給与明細が届いたら、職場でいちばん長く勤めた先輩の年齢を思い出してください。",
+   "image": "目線：自分の部屋の机の上に置かれた給与明細と電卓。人は描かない。紙の字は読めない。"
+  }
+ ]
+}
