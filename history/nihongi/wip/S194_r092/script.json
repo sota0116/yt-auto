@@ -1,0 +1,324 @@
+{
+ "format": "short",
+ "title": "もしもパン職人が、日本初の国産パンを焼いた1842年の窯に立ったら。ふわふわはかびて、歯も立たぬ固いパンだけ残る #もしも #日本史 #幕末",
+ "promise": "日本で初めてパンを試作したとされる江川英龍の兵糧パンが、なぜ石のように固く作られたか（かびさせず、持ち歩ける兵糧にするため）が分かる。",
+ "desc": "あなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※今のパン職人が1842年の江川英龍の屋敷でパンを焼き、そのパンがかびる話は作り話です。伊豆韮山の代官・江川英龍（坦庵）が、アヘン戦争で清が敗れた知らせのあと、兵糧として水分の少ない固いパンを試作し「パン祖」と呼ばれること、その作り方（小麦粉と米麹の酒種・厚さ約1センチ・かまどで水分を飛ばす）、4月12日が「パンの日」の由来とされることは、史実をもとにしています（和歌山大学 湯崎真梨子「かんぱん パンと反射炉」、静岡県立中央図書館「江川坦庵」、現代ビジネス、日本食糧新聞）。\n※4月12日は、天保13年のこと。当時は今と違う暦（旧暦）で、月日は当時の暦です。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "日本史",
+  "幕末",
+  "江川英龍",
+  "パンの日",
+  "兵糧パン",
+  "雑学"
+ ],
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯と夕日の暖かい色。縦長で1枚の絵に1つの場面（コマ割り・上下2分割にしない・枠を付けない）。大事な物は画面の縦30〜65%・真ん中。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "banner": [
+  "アナザー日本紀",
+  "職人も歯が立たぬ"
+ ],
+ "fiction": true,
+ "world_rules": [
+  "足すルールは1つだけ：今のパン職人が1842年（天保13年）の伊豆韮山、江川英龍の屋敷へ行き、その窯でパンを焼く（時代ワープ）。英龍がアヘン戦争の知らせから兵糧を考えたこと、兵糧パンの作り方は史実どおり",
+  "職人は今のふわふわのパンの焼き方は知っているが、英龍の兵糧パンの作り方は知らない。n07・n08 の作り方は、語り手が言う（職人は屋敷で見て覚えるだけで、口に出さない）",
+  "英龍と屋敷の者は、職人が今の時代から来たことを知らない。英龍が知るのは、職人のパンを兵糧箱に詰めて数日後にかびたこと（n05 で箱を開けて目で見る）だけ。セリフ n06『これでは、戦に持って行けぬ。』はその箱を見て言う",
+  "ふわふわのパンが数日でかびる・職人の歯が止まる・兵糧箱で固いパンだけが傷まず残るのは作り話の世界の出来事で、語り手が言う",
+  "現実へ戻るのは、オチのあとの n12『実際は』と、それに続く n13（パンの日の由来）の1か所だけ"
+ ],
+ "world_terms": [
+  "職人",
+  "ふわふわ",
+  "かび",
+  "兵糧箱",
+  "固",
+  "歯",
+  "戦に"
+ ],
+ "voices": {
+  "egawa": 11
+ },
+ "characters": {
+  "egawa": {
+   "name": "江川英龍（41歳・伊豆韮山の代官）",
+   "desc_en": "Egawa Hidetatsu, a Japanese magistrate in his early forties: long face, large round dark eyes, long straight nose, deep lines from the nose to the corners of a firm down-turned mouth, shaved pate with a small neat chonmage topknot, plain dark brown kimono with a pale under-collar and a dark grey hakama."
+  },
+  "baker": {
+   "name": "今のパン職人（30代）",
+   "desc_en": "A modern Japanese bakery chef in his thirties: short black hair, friendly round face, plain white chef jacket, plain white baker's cap and a beige apron, with no marks, letters or logos anywhere."
+  }
+ },
+ "competitor_note": "TTP：題材・つかみの型・題の型｜題材＝今の人が昔の食卓・台所に入る『食の時代ワープ』（手順書 §2 の伸びた回 S110 寿司・競合メモ『伸びている題材』2 の nvPSwMjE6_0 の、今の暮らしとの違いを1人の目で見せる形）。つかみの型＝0秒で主題と意外な結果を言い切る（競合メモ bqoui7YZiF8・VrOgdCSLK5w の0秒主題→6秒意外な事実を1文に寄せた）。題の型＝仮定の後ろで結末を言い切る（競合メモ『タイトルの部品』rAXlroVFEgI・089yfq1vli4・nNaXKFuTW7Y）。見せ場＝今の武器（ふわふわのパン）が過去で逆さになる（指摘ナレッジ S116）。競合に無い見せ方：谷 n05（かびた箱）と山 n11（傷まない固いパンの箱）を同じ蔵・同じ棚・同じ箱の構図で頼み、箱の中身の違いだけで逆転を見せる。英龍の絵は、開いて見た本物の自画像（n03）と同じ顔と茶の着物で頼む",
+ "facts": [
+  "和歌山大学 湯崎真梨子「みんな『食べて』大きくなった213 かんぱん パンと反射炉」（熊野新聞 2025-08-23。和歌山大学食農総合研究教育センターの掲載 PDF） https://www.wakayama-u.ac.jp/food-agri/news/2025111000075/file_contents/file_20251110115113_1.pdf （PDF の本文で確認）：「英龍は反射炉を作ったが日本で最初に国産パンを作り、『パン祖』と呼ばれている。」「英龍が研究したのは兵糧パン。軍隊が携行するのに保存性が高く腹持ちもよい携帯食、乾パンの国産化を目指したのである。」台本 n01・n11 の根拠",
+  "同じ PDF の本文：「シンプルで保存性の高いものは次のようである。『うどん粉（小麦粉）とまんじゅうの元（米麹）』を使うものとして、小麦粉…160目（600グラム）、醴5勺（90ミリリットル）、水適量。」「直径6センチ余り、厚さ約1センチほどに成形し、温かい場所で一晩寝かせ発酵させ、鉄鍋に油を引いて焼く。さらに水分を減じた兵糧食とするために内部が熱したかまどに入れ、時間をかけて水分を飛ばす重ね焼きの工程が考えられている。」「醴は米麹を使っておこした酒種酵母菌のことで日本古来の酵母。」台本 n07（小麦粉と米麹の酒種）・n08（一晩寝かせて焼き、かまどで水分を飛ばすと伝わる）・n09（厚さ約1センチ）の根拠。PDF は『史料や論考などによると』『考えられている』と書くので、台本は『と伝わる』にした",
+  "同じ PDF の本文：軍用乾パンは「腐敗を防ぐために水分を極力抑えて作っている」。台本 n11（固いパンだけが傷まず残る）を、作り話の世界の結果として言う根拠（傷まず残ること自体は作り話の場面）",
+  "静岡県立中央図書館『江川坦庵 ～スライド本文・補足説明～』 https://www.tosyokan.pref.shizuoka.jp/data/open/cnt/3/1649/1/3-2.pdf （PDF の本文で確認）：「江川英龍(1801～1855) 通称 太郎左衛門 号 坦庵」「1835（天保６）年に代官となり」「1840（天保 11）年のアヘン戦争における清国がイギリスに敗北したという情報がもたらされると」「坦庵は早速正式に秋帆に入門し、高島流砲術を皆伝される。」「坦庵は自らの屋敷（現在の江川邸）を家塾として開放し」。台本 n02（伊豆韮山の代官の屋敷）・n03（アヘン戦争で清が負けた知らせ）の根拠。1842年の英龍は1801年生まれなので41歳",
+  "現代ビジネス https://gendai.media/articles/-/63895 （本文で確認）：「日本で初めてパンが作られたのは1842年の4月12日だといわれています。」「伊豆韮山の代官であり、軍学者でもあった江川英龍（えがわ・ひでたつ）は、長崎のオランダ屋敷で製パン技術を覚えた人物からパンの製法を学び、自宅に作った窯で、この日、はじめてパンを焼きました。」「この日を記念して、全日本パン協同組合連合会が、1983年にパンの日を制定しました。」台本 n12（長崎のオランダ屋敷で覚えた人に習ったという）・n13 の根拠",
+  "日本食糧新聞 https://news.nissyoku.co.jp/today/597499 （本文で確認）：「毎月12日はパンの日。1842年４月12日に、日本で初めて本格的なパンの製造が始まったことに由来する。」「記録上日本人として初めてパンの試作を行ったとされているのが伊豆韮山代官江川太郎左右衛門であり、1842年に兵糧食としてのパンを製造している。」neta の note のとおり『日本へのパン伝来』ではなく『日本人として初めて試作』の意味で、台本と題は和歌山大学 PDF の『日本で最初に国産パンを作り』に合わせて『日本初の国産パン』と言い、史実の側は n13 で『パンの日の由来とされる』とだけ言う",
+  "Forbes JAPAN https://forbesjapan.com/articles/detail/46914 （本文の要約で確認）：1842年4月12日、長崎のオランダ屋敷で料理方を務めた人物を自宅に呼び、パン焼釜で兵糧パンを焼いた。当時のパンは水分のほとんどない堅パン。炊事の煙は居場所を知らせる危険があった。パンの日の制定はこの記事では1982年・パン食普及協議会とあり、現代ビジネス（1983年・全日本パン協同組合連合会）と食い違うので、台本では制定の年と団体を言わない。煙の話は一般の記事1本だけなので台本に入れなかった",
+  "neta.json の fact_main を本文と1文ずつ照らした：『1842年（天保13年）4月12日』は現代ビジネス・日本食糧新聞・Forbes が『1842年4月12日』と書く。『伊豆韮山代官の江川英龍』は静岡県立中央図書館・日本食糧新聞。『アヘン戦争を見て兵糧の備えとして』は、アヘン戦争の知らせは静岡県立中央図書館、背景としてのアヘン戦争と兵糧は Forbes・日本食糧新聞（兵糧食としてのパン）。『自宅の窯で』は現代ビジネス（自宅に作った窯）。『水分の少ない堅パン』は Forbes・和歌山大学 PDF（水分を飛ばす）。『パンの日の由来』は現代ビジネス・日本食糧新聞。本文に無い言い方は無かった。ただし『英龍がアヘン戦争を見て』と英龍本人が理由を書いた記録は読めた本文に無いので、台本 n03 は『知らせを聞き、兵糧を考えた』と流れで言うだけにした",
+  "日付の断り（改善ログ 2026-12-18 S193 の『次』）：出どころは『1842年4月12日』と、西暦の年に月日を付けて書く。1842年は天保13年で、当時の日本は旧暦なので、4月12日は当時の暦の月日として扱い（出どころの中に新暦か旧暦かの断りは無い）、概要欄に『月日は当時の暦です』と書いた。台本の声では年（1842年）と月日（4月12日）を別のカット（n02・n13）で言い、1つの文で西暦の年と月日を混ぜない",
+  "n03 の本物の画像：Wikimedia Commons『File:Autoportrait of EGAWA Hidetatsu.jpg』（江川英龍の自画像）。幅1500×2078px・Public domain を Commons の API で確かめた。画像を開いて目で見た：淡い黄土色の地に、左を向いた男の胸から上。大きな丸い黒目、長くまっすぐな鼻、鼻から口の端へ深いしわ、への字に結んだ口、月代をそり小さな髷、こげ茶の着物に淡い色の襟。この形を characters の egawa と、作り話の n02・n06・n08・n10 の絵に入れた",
+  "今のパン職人が1842年の英龍の屋敷でふわふわのパンを焼くこと、そのパンが兵糧箱で数日でかびること、セリフ『これでは、戦に持って行けぬ。』、職人の歯が止まること、蔵の兵糧箱で固いパンだけが傷まず残ることは作り話"
+ ],
+ "cuts": [
+  {
+   "id": "n01",
+   "hook": "日本初の\nパン窯へ",
+   "narration": "パン職人が幕末で焼けば、ふわふわはかび固パンだけ残る。",
+   "tts_text": "パンしょくにんが、ばくまつで、やけば、ふわふわは、かび、かたパンだけ、のこる。",
+   "highlight": [
+    "固パン"
+   ],
+   "image_en": "Inside the earthen-floored kitchen of an old Japanese samurai residence lit by the orange glow of a brick bread oven, the modern bakery chef bites hard into a small flat round brown biscuit-like bread with both hands, his eyes bulging and his teeth stopped, while Egawa Hidetatsu stands beside him with arms folded and a calm face; the chef's face and the bread in the middle of the frame, wide space above, nothing written anywhere.",
+   "shots": [
+    "n01",
+    "n01@face",
+    "n01@close"
+   ],
+   "chars": [
+    "baker",
+    "egawa"
+   ],
+   "anim": "kling",
+   "image": "Inside the earthen-floored kitchen of an old Japanese samurai residence lit by the orange glow of a brick bread oven, the modern bakery chef bites hard into a small flat round brown biscuit-like bread with both hands, his eyes bulging and his teeth stopped, while Egawa Hidetatsu stands beside him with arms folded and a calm face; the chef's face and the bread in the middle of the frame, wide space above, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n02",
+   "narration": "1842年、伊豆韮山の代官、江川英龍の屋敷。",
+   "tts_text": "せんはっぴゃくよんじゅうにねん、いずにらやまの、だいかん、えがわひでたつの、やしき。",
+   "highlight": [
+    "江川英龍"
+   ],
+   "image_en": "Morning in front of a large old Japanese residence with a huge thatched roof and a wide earthen-floored entrance hall, green hills of Izu behind; Egawa Hidetatsu stands at the entrance and looks with surprise at the modern bakery chef, who stands in the yard holding a cloth bag of flour; both in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n02",
+    "n02@left",
+    "n02@right"
+   ],
+   "chars": [
+    "egawa",
+    "baker"
+   ],
+   "image": "Morning in front of a large old Japanese residence with a huge thatched roof and a wide earthen-floored entrance hall, green hills of Izu behind; Egawa Hidetatsu stands at the entrance and looks with surprise at the modern bakery chef, who stands in the yard holding a cloth bag of flour; both in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n03",
+   "narration": "アヘン戦争で清が負けたと聞き、兵糧を考えた。",
+   "tts_text": "アヘンせんそうで、しんが、まけたと、きき、ひょうろうを、かんがえた。",
+   "highlight": [
+    "アヘン戦争"
+   ],
+   "real": "https://commons.wikimedia.org/wiki/File:Autoportrait_of_EGAWA_Hidetatsu.jpg",
+   "image_en": "An old hand-painted Japanese portrait on pale yellow-ochre paper: the chest and head of a man turned to the left, large round dark eyes, long straight nose, deep lines from the nose to a down-turned mouth, shaved pate with a small topknot, dark brown kimono with a pale collar; nothing written anywhere.",
+   "shots": [
+    "n03",
+    "n03@close"
+   ],
+   "chars": [],
+   "real_src": {
+    "題": "File:Autoportrait of EGAWA Hidetatsu.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Autoportrait_of_EGAWA_Hidetatsu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Autoportrait_of_EGAWA_Hidetatsu.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Autoportrait_of_EGAWA_Hidetatsu.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "n04",
+   "narration": "職人は自慢の、ふわふわのパンを焼いてみせる。",
+   "tts_text": "しょくにんは、じまんの、ふわふわの、パンを、やいてみせる。",
+   "highlight": [
+    "ふわふわ"
+   ],
+   "image_en": "In the same earthen-floored kitchen lit by a brick bread oven, the modern bakery chef proudly pulls out a tall golden fluffy loaf on a wooden peel, steam rising, while servants of the residence in plain kimono lean in with wide happy eyes; the fluffy loaf in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n04",
+    "n04@close"
+   ],
+   "chars": [
+    "baker"
+   ],
+   "image": "In the same earthen-floored kitchen lit by a brick bread oven, the modern bakery chef proudly pulls out a tall golden fluffy loaf on a wooden peel, steam rising, while servants of the residence in plain kimono lean in with wide happy eyes; the fluffy loaf in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n05",
+   "narration": "兵糧箱に詰めて数日。開けると青いかびだらけ。",
+   "tts_text": "ひょうろうばこに、つめて、すうじつ。あけると、あおい、かびだらけ。",
+   "highlight": [
+    "かびだらけ"
+   ],
+   "image_en": "A dim wooden storehouse of a samurai residence, light coming from an open door on the left: on a plain wooden shelf in the middle sits an opened plain wooden provisions box full of soft loaves covered in blue-green mold; Egawa Hidetatsu holds the lid and stares down with a grim face, the modern bakery chef behind him pale and open-mouthed; the moldy box in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n05",
+    "n05@close",
+    "n05@face"
+   ],
+   "chars": [
+    "egawa",
+    "baker"
+   ],
+   "image": "A dim wooden storehouse of a samurai residence, light coming from an open door on the left: on a plain wooden shelf in the middle sits an opened plain wooden provisions box full of soft loaves covered in blue-green mold; Egawa Hidetatsu holds the lid and stares down with a grim face, the modern bakery chef behind him pale and open-mouthed; the moldy box in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n06",
+   "narration": "これでは、戦に持って行けぬ。",
+   "voice": "egawa",
+   "tts_text": "これでは、いくさに、もっていけぬ。",
+   "image_en": "Close-up of Egawa Hidetatsu in the dim storehouse, his large round eyes narrowed and his down-turned mouth set hard, lifting one moldy soft loaf between two fingers; his face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n06",
+    "n06@face"
+   ],
+   "chars": [
+    "egawa"
+   ],
+   "image": "Close-up of Egawa Hidetatsu in the dim storehouse, his large round eyes narrowed and his down-turned mouth set hard, lifting one moldy soft loaf between two fingers; his face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n07",
+   "narration": "英龍の作り方は、小麦粉と米麹の酒種。",
+   "tts_text": "ひでたつの、つくりかたは、こむぎこと、こめこうじの、さかだね。",
+   "highlight": [
+    "米麹の酒種"
+   ],
+   "image_en": "On a low wooden board in the kitchen, hands knead a ball of plain wheat dough beside a small earthen bowl of white rice koji and a wooden scoop of flour, the modern bakery chef watching closely from behind with a serious face; the dough in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n07",
+    "n07@close"
+   ],
+   "chars": [
+    "baker"
+   ],
+   "image": "On a low wooden board in the kitchen, hands knead a ball of plain wheat dough beside a small earthen bowl of white rice koji and a wooden scoop of flour, the modern bakery chef watching closely from behind with a serious face; the dough in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n08",
+   "narration": "一晩寝かせて焼き、かまどで水分を飛ばすと伝わる。",
+   "tts_text": "ひとばん、ねかせて、やき、かまどで、すいぶんを、とばすと、つたわる。",
+   "highlight": [
+    "水分を飛ばす"
+   ],
+   "image_en": "Night in the earthen-floored kitchen: small flat round breads lie in rows on an oiled black iron pan, and Egawa Hidetatsu slides them into the glowing mouth of a clay kitchen hearth with a long wooden paddle, faint heat haze rising; the round breads in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n08",
+    "n08@close"
+   ],
+   "chars": [
+    "egawa"
+   ],
+   "image": "Night in the earthen-floored kitchen: small flat round breads lie in rows on an oiled black iron pan, and Egawa Hidetatsu slides them into the glowing mouth of a clay kitchen hearth with a long wooden paddle, faint heat haze rising; the round breads in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n09",
+   "narration": "厚さは約1センチ。",
+   "tts_text": "あつさは、やく、いっセンチ。",
+   "highlight": [
+    "約1センチ"
+   ],
+   "image_en": "Low close view of a single small flat round brown bread, hard and dry like a pale stone, standing on its edge between a modern baker's fingertips on a wooden board, warm lantern light; the bread in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n09",
+    "n09@close"
+   ],
+   "chars": [],
+   "image": "Low close view of a single small flat round brown bread, hard and dry like a pale stone, standing on its edge between a modern baker's fingertips on a wooden board, warm lantern light; the bread in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n10",
+   "narration": "焼き上がった1枚に、職人の歯が止まった。",
+   "tts_text": "やきあがった、いちまいに、しょくにんの、はが、とまった。",
+   "highlight": [
+    "歯が止まった"
+   ],
+   "image_en": "Close-up of the modern bakery chef biting down on a small flat round brown bread with all his strength, eyes bulging and sweat on his forehead, the bread not breaking at all; behind him Egawa Hidetatsu nods slowly with a faint satisfied smile; the chef's face and the bread in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n10",
+    "n10@face",
+    "n10@close"
+   ],
+   "chars": [
+    "baker",
+    "egawa"
+   ],
+   "anim": "kling",
+   "peak": true,
+   "image": "Close-up of the modern bakery chef biting down on a small flat round brown bread with all his strength, eyes bulging and sweat on his forehead, the bread not breaking at all; behind him Egawa Hidetatsu nods slowly with a faint satisfied smile; the chef's face and the bread in the middle of the frame, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n11",
+   "narration": "蔵の兵糧箱で、固いパンだけが傷まず残る。",
+   "tts_text": "くらの、ひょうろうばこで、かたい、パンだけが、いたまず、のこる。",
+   "highlight": [
+    "固いパンだけ"
+   ],
+   "image_en": "The same dim wooden storehouse with light from an open door on the left and the same plain wooden shelf: the same opened plain wooden provisions box is now packed with neat rows of small flat round dry brown breads, clean and unchanged, while the modern bakery chef kneels before it with wide astonished eyes; the box in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n11",
+    "n11@close"
+   ],
+   "chars": [
+    "baker"
+   ],
+   "image": "The same dim wooden storehouse with light from an open door on the left and the same plain wooden shelf: the same opened plain wooden provisions box is now packed with neat rows of small flat round dry brown breads, clean and unchanged, while the modern bakery chef kneels before it with wide astonished eyes; the box in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n12",
+   "narration": "実際は、長崎のオランダ屋敷で覚えた人に習ったという。",
+   "tts_text": "じっさいは、ながさきの、オランダやしきで、おぼえた、ひとに、ならったという。",
+   "highlight": [
+    "オランダ屋敷"
+   ],
+   "image_en": "In the same earthen-floored kitchen lit by the brick bread oven, a plain Edo-period cook in a dark blue work kimono with a white headband shows a small flat round bread to Egawa Hidetatsu, who listens closely; both faces in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n12",
+    "n12@close"
+   ],
+   "chars": [
+    "egawa"
+   ],
+   "image": "In the same earthen-floored kitchen lit by the brick bread oven, a plain Edo-period cook in a dark blue work kimono with a white headband shows a small flat round bread to Egawa Hidetatsu, who listens closely; both faces in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n13",
+   "narration": "その4月12日が、今のパンの日の由来とされる。",
+   "tts_text": "その、しがつじゅうににちが、いまの、パンのひの、ゆらいと、される。",
+   "highlight": [
+    "パンの日"
+   ],
+   "image_en": "Spring morning on the wooden veranda of the large thatched residence, small flat round brown breads stacked on a plain wooden tray in warm sunlight, cherry petals drifting; the tray in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n13",
+    "n13@close"
+   ],
+   "chars": [],
+   "image": "Spring morning on the wooden veranda of the large thatched residence, small flat round brown breads stacked on a plain wooden tray in warm sunlight, cherry petals drifting; the tray in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n14",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えて。",
+   "image_en": "Dusk in the earthen-floored kitchen: the modern bakery chef sits on the step soaking a small flat round brown bread in a cup of hot tea and smiling wryly, the brick bread oven glowing behind him; his face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n14"
+   ],
+   "chars": [
+    "baker"
+   ],
+   "image": "Dusk in the earthen-floored kitchen: the modern bakery chef sits on the step soaking a small flat round brown bread in a cup of hot tea and smiling wryly, the brick bread oven glowing behind him; his face in the middle of the frame, nothing written anywhere."
+  }
+ ],
+ "bgm": null,
+ "characters_dir": "../../characters",
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "tempo": 1.35,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}
