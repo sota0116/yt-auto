@@ -1,0 +1,1129 @@
+{
+ "週次の決定": {
+  "W20261130-nihongi-1": "入れた",
+  "W20261214-nihongi-1": "入れない"
+ },
+ "format": "long",
+ "distort": "分かれ道",
+ "era": "江戸",
+ "title": "もしも江戸幕府が鎖国しなかったら｜出島はポルトガル人の島のままだった【もしも歴史】",
+ "promise": "出島がもともとポルトガル人のために造られた島だったこと、1639年にポルトガル船を禁じるまでの長崎（開港・銀・島原の一揆）と、禁じなかったら長崎の港と出島がどう変わったかが、1本で分かる",
+ "desc": "もしも1639年、江戸幕府がポルトガル船の来航を禁じなかったら。出島は、オランダではなくポルトガル人の島のままだった。\n変えたのは「ポルトガル船を禁じなかった」1点だけ。出島がもともとポルトガル人のために造られた島だったこと、長崎の銀と生糸、島原の一揆、そして禁じなかった後の長崎の港を、年の順に追います。「鎖国」という言葉が生まれた年も出てきます。\n\nあなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※ポルトガル船の来航を禁じなかったことから先は作り話です。それより前は史実をもとにしています。家光が禁令を出さない場面、長崎奉行の願い、1640年にマカオの船が出島で商いをする場面、オランダが平戸に残る場面、1647年の長崎の港で大砲を向け合う場面と舟橋で分ける場面、長崎の町のパン屋、2つの未来は作り話です。長崎の開港・イエズス会への寄進・出島の完成・島原と天草の一揆・ポルトガル船の禁止・1640年のマカオの船・1641年のオランダ商館の移転・1647年の長崎の警備・唐船と唐人屋敷・「鎖国」という言葉の始まりは、長崎市・国立国会図書館・観光庁・文化庁・島根県などの資料をもとにしています（人数などには諸説あります）。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "もしも歴史",
+  "歴史IF",
+  "日本史",
+  "江戸時代",
+  "鎖国",
+  "出島",
+  "徳川家光",
+  "長崎",
+  "南蛮貿易",
+  "ポルトガル"
+ ],
+ "thumb": {
+  "top": "もしも鎖国しなかったら",
+  "big": "出島にオランダ人ゼロ",
+  "hl_top": "しなかったら",
+  "hl_big": "ゼロ",
+  "bg": "A04"
+ },
+ "thumb_note": "週次の決定 W20261130-nihongi-1：背景は家光1人の胸から上（A04）。顔は画面の高さの35%以上・顔の中心は縦30〜65%・上下2割をあけ、背景は暗くぼかし、字は目と口にかけない。見る理由：隠れた答えを知りたい｜鎖国しなかった世界では、出島がオランダ人ではなくポルトガル人の島のまま残ると分かる｜返すカット C08・E05・E06・E09｜元にした伸びた回 Bj-RZHBg_dA・nvPSwMjE6_0（競合メモの期待と欲求の行）",
+ "futures": {
+  "良い": "1700年、長崎で訳された西洋の医学書が、江戸の医者に届く。",
+  "悪い": "宣教師をめぐる争いから、長崎の港がマカオのような外国の町に変わる。"
+ },
+ "competitor_note": "TTP：章の並び（危機→決断→外の力→結末をコメントで問う）は Bj-RZHBg_dA、題の型「もしも〜｜結末を言い切る」は rAXlroVFEgI・089yfq1vli4 と手順書 §7、締めの『どっちの日本』は Bj-RZHBg_dA の『どう見ていたと思うか』の問いと同じ向き。見せ方の違い：出島（扇の形の島と石橋1本）を同じ丘からの構図で A01・C05・D11・F11・G01・I03・I05 の7カットに置き、港に浮かぶ船と旗と明かりの違いだけで世界線の変化を見せる",
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯や夕日の暖かい色。表情は大げさに。横長の画面で1枚の絵に1つの場面（コマ割り・枠を付けない）。人物は真ん中より少し右。有名なアニメ・漫画・ゲームの絵柄に似せない。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "bgm": null,
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "characters_dir": "../../characters",
+ "characters": {
+  "iemitsu": {
+   "name": "徳川家光（30代）",
+   "desc_en": "Tokugawa Iemitsu, the third Japanese shogun in his mid-thirties: long oval face, heavy-lidded stern eyes, thin moustache and a small tuft of beard on the chin, neat chonmage topknot, formal black montsuki haori with small white triple-hollyhock crests over dark grey hakama."
+  },
+  "bugyo": {
+   "name": "長崎奉行（50代・作り話の役）",
+   "desc_en": "A Nagasaki magistrate in his fifties: square weathered face, thick grey eyebrows, deep frown lines, grey chonmage topknot, formal dark green kamishimo over a brown kimono, a folded fan in his hand."
+  },
+  "capitao": {
+   "name": "ポルトガルの船長（40代・作り話の役）",
+   "desc_en": "A Portuguese ship captain in his forties: tanned face, black curly hair and a full black beard, dark brown eyes, wide-brimmed black hat, black doublet with a white ruffled collar, baggy dark breeches, a short sword at the hip."
+  },
+  "oranda": {
+   "name": "オランダの船長（40代・作り話の役）",
+   "desc_en": "A Dutch ship captain in his forties: pale ruddy face, sharp blue eyes, light brown hair to the shoulders, pointed blond moustache and small beard, tall black felt hat, black coat with a wide flat white collar, a brass spyglass in his hand."
+  }
+ },
+ "voices": {
+  "iemitsu": 11,
+  "bugyo": 53
+ },
+ "fiction": true,
+ "world_rules": [
+  "変えたのは、1639年に江戸幕府がポルトガル船の来航を禁じなかった1点だけ",
+  "1639年の禁令より前（1571年の長崎の開港、1580年のイエズス会への寄進、1588年の没収、1614年の宣教師の追放、1634年の出島の着工と眼鏡橋、1635年の日本人の海外渡航の禁止、1636年の出島の完成、1637年の島原と天草の一揆）は史実どおり。キリスト教の禁止も、この世界でそのまま続く",
+  "1639年から先（家光が禁令を出さない場面、長崎奉行の願い、1640年にマカオの船が出島で商いをする、オランダが平戸に残る、1647年の大砲のにらみ合いと舟橋、銀が早く足りなくなる、長崎のパン屋、2つの未来）は作り話",
+  "語り手が背景として言う、1640年のマカオの船の処刑、1641年のマラッカとオランダ商館の出島への移転、1647年の長崎の警備、1688年の唐船194隻、1689年の唐人屋敷、1715年の新令、1801年の『鎖国論』、1842年の兵糧パン、1999年のマカオの返還は史実",
+  "家光・長崎奉行・2人の船長は、本当の歴史で先に起きることを知らない。本当の歴史と比べて言うのは語り手だけ",
+  "「鎖国」という言葉は1801年に生まれたので、人物のセリフでは使わない（使うのは語り手だけ）"
+ ],
+ "world_terms": [
+  "本当の歴史",
+  "この世界",
+  "鎖国",
+  "作り話",
+  "禁",
+  "知"
+ ],
+ "facts": [
+  "長崎の年表（長崎市『長崎の歴史』年表 https://www.city.nagasaki.lg.jp/syokai/750000/757000/p007003.html の本文で確認）：1570年 長崎開港協定成立／1571年 ポルトガル船初めての入港、町建て始まる（6か町）／1580年（天正8年4月）大村純忠、長崎6か町と茂木をイエズス会に寄進／1588年 豊臣秀吉、イエズス会知行所を没収し公領とする／1634年 眼鏡橋完成・出島埋築着工（5月）／1635年 日本人の海外渡航と帰国を禁止／1636年（寛永13年5月10日）出島完成、ポルトガル人を収容し市中雑居を禁止／1639年（寛永16年7月5日）ポルトガル船の日本渡航を禁止／1641年（寛永18年6月18日）平戸のオランダ商館を出島に移す／1688年 入港唐船194、史上最高記録／1689年 唐人屋敷完成／1715年 長崎貿易新令を発布し、輸入を制限。月日は当時の暦なので、台本では年だけを言う",
+  "出島：1634〜1636年に造られた人工の島で、ポルトガル商人を隔離し、入港船の人員と積荷を検査する場所。1614年に幕府が宣教師の追放を命じた後、ポルトガルとの交易は続けたいが、宣教師や宗教の品が入るのを恐れたための策。1637年の島原の乱を幕府は宗教の一揆とみなし、1639年にポルトガル船を禁じて出島は空になった。建物に出資しポルトガル貿易に頼っていた長崎の商人が打撃を受けた。1641年、オランダ商館の平戸からの移転を認めた（宗教より交易を優先したため受け入れられた）。輸出は銀、のちに銅と磁器。出どころ：観光庁 多言語解説文データベース『出島和蘭商館跡』https://www.mlit.go.jp/tagengo-db/R2-00456.html（本文の要約で確認）",
+  "出島の大きさと平戸：寛永13年（1636）に造られた出島にポルトガル人が隔離され、寛永16年（1639）に追放・来航禁止。寛永17年（1640）平戸の商館は破却を命じられ、翌年オランダ商館は空いた出島へ移転。出島は3,969坪（1万5000平方メートル余）で、本土とは1つの石橋のみでつながる。出どころ：国立国会図書館『日蘭交流の歴史を歩く』第1部 https://www.ndl.go.jp/nichiran/s1/s1_2.html（本文で確認）",
+  "銀：17世紀前半に日本から輸出された銀は、世界で産出する銀の3分の1を占め、その多くが石見銀だったといわれる。出どころ：島根県『石見銀山遺跡』https://www.pref.shimane.lg.jp/life/bunka/bunkazai/shiseki/shisekidesu/shiseki10.html（本文で確認）。用語集では3分の1〜4分の1と幅があるので、台本は「といわれる」。のちに日本の銀の生産が衰え、銀の輸出が止まった（nippon.com 荒野泰典『「四つの口」と長崎貿易』https://www.nippon.com/ja/features/c00104/ の本文の要約）",
+  "四つの口と「鎖国」の言葉：近世日本には海外への窓口が長崎・対馬・薩摩・松前の4か所あった。「鎖国」という和製漢語は志筑忠雄が『鎖国論』（1801年）で作った。長崎は1571年にポルトガル船の寄港地として開かれ、1639年にポルトガルと断交。1685年以降、唐船は100隻を超えることもあった。出どころ：nippon.com 荒野泰典（立教大学名誉教授）『「四つの口」と長崎貿易』（本文の要約で確認）。原著がケンペル『日本誌』の附録で、志筑は元オランダ通詞だったことは、京都府の高校の教材 PDF とお茶の水女子大学の論文 PDF の検索の抜粋で確認",
+  "1640年のマカオの船：1639年の決定を覆すため、マカオから使節の船が長崎へ来たが、乗組員74人のうち61人が処刑されたとされる（57人とする資料もある）。出どころ：文化庁 文化遺産オンライン『正保四年長崎警備の図』の解説 https://online.bunka.go.jp/heritages/detail/225129（74名のうち61名）、英語版 Wikipedia『1640 Macau embassy to Nagasaki』。台本は「61人が処刑されたとされる」",
+  "1647年（正保4年）の長崎の警備：処刑への報復に備えて、1641年に福岡藩、1642年に佐賀藩が長崎警備を命じられた。正保4年にポルトガル船が来航した時、停泊する2隻を多数の早船が囲み、脱出を防ぐ臨時の舟橋が架けられ、熊本・柳川・小倉・唐津などの藩も動員されたとされる（絵図は後世の作で数字は他の資料と合わない）。出どころ：文化遺産オンライン『正保四年長崎警備の図』の解説（本文の要約で確認）。台本では「大名の船と舟橋で囲まれた」までにし、兵や船の数は言わない",
+  "マラッカ：1641年1月14日、オランダ東インド会社がポルトガルからマラッカを奪った（1511年からのポルトガルの支配が終わる）。出どころ：EBSCO Research Starters『Capture of Malacca』と英語版 Wikipedia の検索の抜粋。公的な日本語の出どころは見つけられていない",
+  "島原の一揆とオランダ船：幕府軍がオランダの商船から砲艦と大砲の提供を受けたと、観光庁の多言語解説の PDF にある（検索の抜粋）。台本では「加わったといわれる」",
+  "言葉：パン（ポルトガル語 pão）、カステラ（pão de Castela から）はポルトガル語由来とされる（一般の解説と Wiktionary の検索の抜粋）。台本では「といわれる」。ランドセルはオランダ語の ransel（背負いかばん）に由来し、最初の記録は高野長英訳『三兵答古知幾』（1850年）とされる（東洋経済オンライン・政府広報オンライン『ランドセル』の検索の抜粋）。台本では「といわれる」",
+  "パン：1842年4月12日、韮山の代官 江川太郎左衛門（英龍）が兵糧のパンを焼いたとされ、パン祖と呼ばれる（Forbes JAPAN の記事と静岡県立中央図書館の PDF の検索の抜粋）。台本では「といわれる」",
+  "マカオ：ポルトガルは1557年ごろ明から居留を認められた（成立の形には異論）。1999年12月20日に中国へ返還。出どころ：外務省『マカオ基礎データ』https://www.mofa.go.jp/mofaj/area/macao/data.html（検索の抜粋）",
+  "家光：江戸幕府の3代将軍、家康の孫（一般の事典の範囲）。没年齢・生年は台本で言わない",
+  "本物の画像（Commons の API で幅と許可を確認）：B01 Nanban-Screens-by-Kano-Naizen-c1600.png（9500px・PD）／B06 Iwami Silver Mine Ryugenji Tunnel 001.jpg（3264px・CC BY-SA 4.0）／B11 Nanban Byobu Folding Screen Carrack Portuguese Traders in Nagasaki by Kano Domi.jpg（15284px・PD）／C10 Shimabara-Battle-Map-c17th-century.png（3195px・PD）／C13 Remains of Hara castle as seen from the sea.JPG（2407px・CC BY-SA 3.0）／D03 Iemitsu Tokugawa.jpg（2240px・PD）／E09 View of Dejima in Nagasaki Bay Folding Screen by Kawahara Keiga c1836.jpg（5000px・CC BY-SA 4.0）／G02 Nagasaki Harbour (c1833-6), by Kawahara Keiga.jpg（7393px・PD）／I07 Macao, The Harbour and Praya Grande.jpg（2774px・PD）",
+  "同じ構図（改善ログの『次』は絵がまだ無い回なので、L119 と同じく分かれ道の回に置き換え）：出島（扇の形の島・白壁の蔵・石橋1本）を同じ丘からの構図の文で A01・C05・D11・F11・G01・I03・I05 の7カットに書き、港の船・旗・明かり・橋の上の人の違いだけで世界線の変化を見せる。数字は1カットに1つで、label も声と同じ数字だけ",
+  "使わない：「ありがとう」がポルトガル語由来という俗説、天ぷらの語源（説が分かれる）、家光の年齢、島原の一揆の人数、出島の今の復元の細かい年（今回の出どころで確かめていない）"
+ ],
+ "cuts": [
+  {
+   "id": "A01",
+   "narration": "もしも鎖国しなかったら、出島は、ポルトガル人の島のままだった。オランダ人は、1人も入れない。",
+   "tts_text": "もしもさこくしなかったら、でじまは、ポルトガル人の島のままだった。オランダ人は、1人も入れない。",
+   "image_en": "Seen from a green hillside above Nagasaki Bay: the small fan-shaped artificial island of Dejima lined with white-walled storehouses under dark tiled roofs, joined to the town shore by one short stone bridge, calm water and green hills around the bay; at dawn, one large Portuguese carrack with plain white sails anchored beside the island. No people in the foreground. Cold blue-green dim light falling from above, like dawn mist.",
+   "image": "Dejima from the hillside at dawn, a Portuguese carrack beside it",
+   "chars": [],
+   "anim": "kling",
+   "label": "鎖国しなかったら",
+   "strong": true,
+   "motion": true
+  },
+  {
+   "id": "A02",
+   "narration": "1639年、将軍・徳川家光はポルトガル船を禁じ、西洋の船はオランダだけになった。それが本当の歴史だ。",
+   "tts_text": "1639年、将軍、とくがわいえみつはポルトガル船を禁じ、西洋の船はオランダだけになった。それが本当の歴史だ。",
+   "image_en": "A large Portuguese carrack with plain white sails slowly leaving Nagasaki Bay through morning mist, small Japanese boats and silent townspeople on the shore watching it go. Cold blue-green dim light falling from above, like dawn mist.",
+   "image": "A Portuguese carrack leaving Nagasaki Bay in the mist",
+   "chars": [],
+   "anim": "kling",
+   "label": "1639年",
+   "motion": true
+  },
+  {
+   "id": "A04",
+   "narration": "変えるのは1つだけ。ポルトガル船の来航を、禁じなかった。",
+   "image_en": "Chest-up close portrait of Tokugawa Iemitsu, his face large and filling over a third of the picture height, centered vertically, eyes wide and fierce, lips pressed, one hand pushing a folded blank order paper away; dark blurred hall behind him; empty space above his head and below his chest. Cold blue-green dim light falling from above, like dawn mist. Place the main person slightly right of center.",
+   "image": "Chest-up close portrait of Iemitsu pushing an order away",
+   "chars": [
+    "iemitsu"
+   ],
+   "label": "変えるのは1つだけ",
+   "strong": true
+  },
+  {
+   "id": "A05",
+   "narration": "ポルトガル船を禁じる前までは本当の歴史。そこから先が作り話です。",
+   "same_as": "A01",
+   "chars": []
+  },
+  {
+   "id": "A06",
+   "narration": "では、出島に入れなかったオランダ人は、長崎の港で何を始めるのか。",
+   "tts_text": "では、でじまに入れなかったオランダ人は、長崎の港で何を始めるのか。",
+   "same_as": "A04",
+   "label": "出島に入れないオランダ人は、長崎の港で何を始める？",
+   "chars": []
+  },
+  {
+   "id": "B01",
+   "narration": "長崎が港になったのは、1571年。",
+   "image_en": "Nanban folding screen by Kano Naizen showing a Portuguese ship arriving at a Japanese port.",
+   "chars": [],
+   "chapter": "南蛮船の港",
+   "label": "1571年",
+   "real": "https://commons.wikimedia.org/wiki/File:Nanban-Screens-by-Kano-Naizen-c1600.png",
+   "real_src": {
+    "題": "File:Nanban-Screens-by-Kano-Naizen-c1600.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Nanban-Screens-by-Kano-Naizen-c1600.png/1920px-Nanban-Screens-by-Kano-Naizen-c1600.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Nanban-Screens-by-Kano-Naizen-c1600.png",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Nanban-Screens-by-Kano-Naizen-c1600.png",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "B02",
+   "narration": "ポルトガル船が初めて入り、岬の上に6つの町が作られ始めた。",
+   "image_en": "A narrow green cape above a quiet bay with a few new streets of fresh wooden houses being built, carpenters on roofs, a Portuguese carrack anchored offshore, morning light.",
+   "image": "New wooden streets being built on a cape above the bay",
+   "chars": [],
+   "label": "6つの町"
+  },
+  {
+   "id": "B04",
+   "narration": "船が運んで来たのは、中国の生糸だった。",
+   "tts_text": "船が運んで来たのは、中国のきいとだった。",
+   "image_en": "Japanese porters carrying large bales of glossy raw silk down a gangplank from a Portuguese carrack onto a wooden pier, a Portuguese merchant in a wide hat watching, bright day.",
+   "image": "Porters unloading bales of raw silk from a carrack",
+   "chars": [],
+   "label": "生糸"
+  },
+  {
+   "id": "B05",
+   "narration": "帰りの船に積んだのは、日本の銀。",
+   "image_en": "Close view of wooden chests packed with rough grey silver bars being lowered into the hold of a ship by ropes, lantern light.",
+   "image": "Chests of silver bars lowered into a ship's hold",
+   "chars": [],
+   "label": "銀"
+  },
+  {
+   "id": "B05b",
+   "narration": "日本の銀は、中国に渡って、お金として使われた。",
+   "image_en": "Chinese merchants in a bustling Ming-dynasty market weighing lumps of silver on hand scales to pay for goods, busy stalls around them.",
+   "image": "Chinese merchants weighing silver in a market",
+   "chars": []
+  },
+  {
+   "id": "B06",
+   "narration": "江戸の初め、日本から出た銀は、世界の銀の3分の1を占めたといわれる。",
+   "image_en": "Old narrow mining tunnel of the Iwami silver mine.",
+   "chars": [],
+   "label": "3分の1",
+   "strong": true,
+   "real": "https://commons.wikimedia.org/wiki/File:Iwami_Silver_Mine_Ryugenji_Tunnel_001.jpg",
+   "real_src": {
+    "題": "File:Iwami Silver Mine Ryugenji Tunnel 001.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Iwami_Silver_Mine_Ryugenji_Tunnel_001.jpg/1920px-Iwami_Silver_Mine_Ryugenji_Tunnel_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Iwami_Silver_Mine_Ryugenji_Tunnel_001.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Iwami_Silver_Mine_Ryugenji_Tunnel_001.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "B07",
+   "narration": "その多くが、石見銀山の銀だった。",
+   "tts_text": "その多くが、いわみぎんざんの銀だった。",
+   "image_en": "Edo-period miners with small oil lamps chipping silver ore inside a narrow rock tunnel on a forested mountain, sweat on their faces.",
+   "image": "Miners with oil lamps in a narrow silver mine tunnel",
+   "chars": [],
+   "label": "石見銀山"
+  },
+  {
+   "id": "B08",
+   "narration": "船と一緒に、言葉も入ってきた。パンやカステラも、そうだといわれる。",
+   "image_en": "A Portuguese baker in an apron pulling round loaves of bread from a brick oven while curious Japanese children in kimono peek through the doorway, warm light.",
+   "image": "A Portuguese baker and curious Japanese children",
+   "chars": []
+  },
+  {
+   "id": "B09",
+   "narration": "1580年には、大名の大村純忠が、長崎をイエズス会に寄進している。",
+   "tts_text": "1580年には、大名のおおむらすみただが、長崎をイエズス会にきしんしている。",
+   "image_en": "A Japanese Christian lord in his late forties in formal dark kamishimo handing a rolled blank deed to a European Jesuit priest in a black robe, in a plain wooden hall. Faded old-memory colors. Place the main person slightly right of center.",
+   "image": "A Japanese lord handing a deed to a Jesuit priest",
+   "chars": [],
+   "label": "1580年"
+  },
+  {
+   "id": "B10",
+   "narration": "長崎は、宣教師の会の土地になったのだ。",
+   "same_as": "B09",
+   "chars": []
+  },
+  {
+   "id": "B11",
+   "narration": "1588年、豊臣秀吉がその土地を取り上げ、自分の領地にした。",
+   "image_en": "Stern samurai officials posting a blank notice board at the gate of a church compound on a cape, Jesuit priests and townspeople watching. Faded old-memory colors.",
+   "image": "Samurai officials taking over a church compound",
+   "chars": [],
+   "label": "1588年",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "B12",
+   "narration": "ここで問題です。鎖国という言葉は、いつ生まれたでしょう。",
+   "tts_text": "ここで問題です。さこくという言葉は、いつ生まれたでしょう。",
+   "image_en": "Close-up of an old closed Japanese book with a blank cover on a low wooden desk beside a brush and ink stone, lantern light, no writing.",
+   "image": "An old closed book with a blank cover on a desk",
+   "chars": [],
+   "label": "問題",
+   "tease": true
+  },
+  {
+   "id": "B13",
+   "narration": "屏風には、港に上がる南蛮人と、見物の人だかりが描かれている。",
+   "tts_text": "びょうぶには、港に上がるなんばんじんと、見物の人だかりが描かれている。",
+   "image_en": "Nanban folding screen showing a Portuguese carrack and Portuguese traders in Nagasaki.",
+   "chars": [],
+   "real": "https://commons.wikimedia.org/wiki/File:Nanban_Byobu_Folding_Screen_Carrack_Portuguese_Traders_in_Nagasaki_by_Kano_Domi.jpg",
+   "real_src": {
+    "題": "File:Nanban Byobu Folding Screen Carrack Portuguese Traders in Nagasaki by Kano Domi.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Nanban_Byobu_Folding_Screen_Carrack_Portuguese_Traders_in_Nagasaki_by_Kano_Domi.jpg/1920px-Nanban_Byobu_Folding_Screen_Carrack_Portuguese_Traders_in_Nagasaki_by_Kano_Domi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Nanban_Byobu_Folding_Screen_Carrack_Portuguese_Traders_in_Nagasaki_by_Kano_Domi.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Nanban_Byobu_Folding_Screen_Carrack_Portuguese_Traders_in_Nagasaki_by_Kano_Domi.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C01",
+   "narration": "1614年、幕府は宣教師を国の外へ追い出した。",
+   "image_en": "European missionaries in black robes boarding a small ship at a pier under the watch of armed samurai, a few Japanese believers kneeling on the shore, grey sky.",
+   "image": "Missionaries boarding a ship under samurai guard",
+   "chars": [],
+   "chapter": "出島ができるまで",
+   "label": "1614年"
+  },
+  {
+   "id": "C02",
+   "narration": "それでも、ポルトガルとの商いはやめたくない。生糸と銀は、大きなもうけだ。",
+   "tts_text": "それでも、ポルトガルとの商いはやめたくない。きいとと銀は、大きなもうけだ。",
+   "image_en": "A busy Nagasaki warehouse filled with silk bales and silver chests, Japanese merchants counting on abacuses with eager faces.",
+   "image": "Merchants counting in a warehouse of silk and silver",
+   "chars": []
+  },
+  {
+   "id": "C02b",
+   "narration": "1635年には、日本人が海の外へ出ることも、帰ることも禁じられた。",
+   "image_en": "Large Japanese ocean-going trading ships with plain sails tied up idle at a quiet harbor, ropes slack, sailors sitting on the pier with nothing to do. Faded old-memory colors.",
+   "image": "Idle Japanese ocean ships tied up at a quiet harbor",
+   "chars": [],
+   "label": "1635年"
+  },
+  {
+   "id": "C03",
+   "narration": "そこで1634年、長崎の海を埋め立てて、島を造り始めた。",
+   "image_en": "Hundreds of workers piling stones and earth into the shallow water off Nagasaki, building the curved stone wall of a new island, wooden scaffolding, bright day.",
+   "image": "Workers piling stones to build a new island in the bay",
+   "chars": [],
+   "label": "1634年",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "C04",
+   "narration": "同じ年、長崎の川には、石造りの眼鏡橋もできている。",
+   "tts_text": "同じ年、長崎の川には、石造りのめがねばしもできている。",
+   "image_en": "A new double-arched stone bridge over a small river in Nagasaki, its two arches reflected in the water like a pair of spectacles, townspeople crossing it, willow trees.",
+   "image": "A double-arched stone bridge reflected in the river",
+   "chars": [],
+   "label": "眼鏡橋"
+  },
+  {
+   "id": "C05",
+   "narration": "1636年、扇の形の島ができあがる。出島だ。",
+   "tts_text": "1636年、扇の形の島ができあがる。でじまだ。",
+   "image_en": "Seen from a green hillside above Nagasaki Bay: the small fan-shaped artificial island of Dejima lined with white-walled storehouses under dark tiled roofs, joined to the town shore by one short stone bridge, calm water and green hills around the bay; bright clear day, the island new and empty, no ships yet.",
+   "image": "Dejima from the hillside, new and empty on a clear day",
+   "chars": [],
+   "label": "1636年"
+  },
+  {
+   "id": "C06",
+   "narration": "広さは、1万5000平方メートルあまり。",
+   "image_en": "Close view along the curved stone seawall of a small artificial island, rows of white-walled storehouses packed tightly behind it, a narrow street between them.",
+   "image": "The curved seawall and packed storehouses of a small island",
+   "chars": [],
+   "label": "1万5000㎡"
+  },
+  {
+   "id": "C07",
+   "narration": "町とつながるのは、石の橋1本だけ。",
+   "image_en": "A single short stone bridge with a guarded wooden gate leading from the town to a small walled island, two samurai guards at the gate, calm water below.",
+   "image": "One short stone bridge and a guarded gate to the island",
+   "chars": [],
+   "label": "石橋1本"
+  },
+  {
+   "id": "C08",
+   "narration": "この島に入れられたのは、ポルトガル人だった。",
+   "image_en": "Portuguese merchants in wide black hats and ruffled collars walking across a short stone bridge into a small walled island under the eyes of Japanese guards, some looking back unhappily.",
+   "image": "Portuguese merchants crossing the stone bridge into the island",
+   "chars": [],
+   "label": "ポルトガル人",
+   "strong": true
+  },
+  {
+   "id": "C08b",
+   "narration": "ポルトガル人は町に住むことを禁じられ、この島から出られなくなった。",
+   "image_en": "Portuguese merchants looking out over the closed island gate toward the town across the water, Japanese guards with spears blocking the stone bridge, evening light.",
+   "image": "Portuguese merchants behind the closed island gate",
+   "chars": []
+  },
+  {
+   "id": "C09",
+   "narration": "島の建物にお金を出したのは、長崎の商人たちだ。",
+   "image_en": "Wealthy Nagasaki merchants in fine haori proudly watching carpenters finish a white-walled storehouse on the island, one holding a heavy purse.",
+   "image": "Nagasaki merchants watching their storehouse being finished",
+   "chars": []
+  },
+  {
+   "id": "C10",
+   "narration": "その翌年、島原と天草で、大きな一揆が起きる。",
+   "tts_text": "その翌年、しまばらとあまくさで、大きないっきが起きる。",
+   "image_en": "Old 17th-century map of the Shimabara rebellion around Hara castle.",
+   "chars": [],
+   "label": "島原・天草",
+   "real": "https://commons.wikimedia.org/wiki/File:Shimabara-Battle-Map-c17th-century.png",
+   "real_src": {
+    "題": "File:Shimabara-Battle-Map-c17th-century.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Shimabara-Battle-Map-c17th-century.png/1920px-Shimabara-Battle-Map-c17th-century.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Shimabara-Battle-Map-c17th-century.png",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Shimabara-Battle-Map-c17th-century.png",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C11",
+   "narration": "幕府は、これをキリスト教の一揆とみた。",
+   "tts_text": "幕府は、これをキリスト教のいっきとみた。",
+   "image_en": "Shogunate generals in armor studying a map in a camp tent at night, their faces grim, a captured plain wooden cross lying on the table.",
+   "image": "Shogunate generals studying a map in a camp tent",
+   "chars": []
+  },
+  {
+   "id": "C12",
+   "narration": "原城を攻める幕府の側には、オランダの船も加わったといわれる。",
+   "tts_text": "はらじょうを攻める幕府の側には、オランダの船も加わったといわれる。",
+   "image_en": "A Dutch sailing ship offshore firing a cannon toward a clifftop castle ruin by the sea, smoke drifting, seen from far away. No blood.",
+   "image": "A Dutch ship offshore firing toward a clifftop castle",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "C13",
+   "narration": "原城の跡は、今も海の上の崖に残っている。",
+   "tts_text": "はらじょうの跡は、今も海の上の崖に残っている。",
+   "image_en": "Remains of Hara castle seen from the sea.",
+   "chars": [],
+   "real": "https://commons.wikimedia.org/wiki/File:Remains_of_Hara_castle_as_seen_from_the_sea.JPG",
+   "real_src": {
+    "題": "File:Remains of Hara castle as seen from the sea.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Remains_of_Hara_castle_as_seen_from_the_sea.JPG/1920px-Remains_of_Hara_castle_as_seen_from_the_sea.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Remains_of_Hara_castle_as_seen_from_the_sea.JPG",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Remains_of_Hara_castle_as_seen_from_the_sea.JPG",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "D01",
+   "narration": "1639年、江戸城。家光の前に、命令書が置かれていた。",
+   "tts_text": "1639年、江戸城。いえみつの前に、命令書が置かれていた。",
+   "image_en": "Tokugawa Iemitsu seated on a raised dais in a large Edo castle audience hall, senior ministers bowing low in rows, a folded blank order paper on a lacquer stand in front of him, afternoon light through paper screens. Place the main person slightly right of center.",
+   "image": "Iemitsu on the dais with ministers bowing",
+   "chars": [
+    "iemitsu"
+   ],
+   "chapter": "家光の決断",
+   "label": "1639年",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "D02",
+   "narration": "ポルトガル船の来航を禁じる。宣教師を連れてくるからだ。",
+   "image_en": "Close-up of Tokugawa Iemitsu unfolding the blank order paper with both hands, his eyes narrowed in thought. Place the main person slightly right of center.",
+   "image": "Iemitsu unfolding the blank order paper",
+   "chars": [
+    "iemitsu"
+   ]
+  },
+  {
+   "id": "D03",
+   "narration": "家光は、家康の孫。江戸幕府の3代将軍だ。",
+   "tts_text": "いえみつは、いえやすの孫。江戸幕府の3代将軍だ。",
+   "image_en": "Old portrait painting of Tokugawa Iemitsu.",
+   "chars": [],
+   "label": "3代将軍",
+   "real": "https://commons.wikimedia.org/wiki/File:Iemitsu_Tokugawa.jpg",
+   "real_src": {
+    "題": "File:Iemitsu Tokugawa.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Iemitsu_Tokugawa.jpg/1920px-Iemitsu_Tokugawa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Iemitsu_Tokugawa.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Iemitsu_Tokugawa.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "D04",
+   "narration": "そこへ、長崎奉行が、長崎の商人の願いを持って来ていた。",
+   "tts_text": "そこへ、長崎ぶぎょうが、長崎の商人の願いを持って来ていた。",
+   "image_en": "The Nagasaki magistrate kneeling low before the shogun's dais in an Edo castle hall, holding up a thick bundle of blank petitions with both hands. Place the main person slightly right of center.",
+   "image": "The Nagasaki magistrate kneeling with petitions",
+   "chars": [
+    "bugyo"
+   ]
+  },
+  {
+   "id": "D05",
+   "narration": "出島の蔵は、ポルトガルの生糸で埋まっております。",
+   "tts_text": "でじまの蔵は、ポルトガルのきいとで埋まっております。",
+   "same_as": "D04",
+   "voice": "bugyo",
+   "chars": []
+  },
+  {
+   "id": "D06",
+   "narration": "船が来なくなれば、長崎の町は干上がります、と。",
+   "image_en": "A Nagasaki street of shuttered shops and empty warehouses, merchants sitting idle on their doorsteps with worried faces, dry dusty road. Faded old-memory colors.",
+   "image": "Shuttered shops and idle merchants in Nagasaki",
+   "chars": []
+  },
+  {
+   "id": "D06b",
+   "narration": "家光が恐れたのは、島原のような一揆が、また起きることだ。",
+   "tts_text": "いえみつが恐れたのは、しまばらのようないっきが、また起きることだ。",
+   "image_en": "Tokugawa Iemitsu staring hard at a large painted map of Kyushu spread on the tatami, lantern light, his jaw tight. No writing on the map. Place the main person slightly right of center.",
+   "image": "Iemitsu staring at a painted map of Kyushu",
+   "chars": [
+    "iemitsu"
+   ]
+  },
+  {
+   "id": "D07",
+   "narration": "家光は、しばらく黙って、命令書を閉じた。",
+   "tts_text": "いえみつは、しばらく黙って、命令書を閉じた。",
+   "image_en": "Tokugawa Iemitsu slowly folding the blank order paper closed and laying it face down on the lacquer stand, ministers raising their heads in surprise. Place the main person slightly right of center.",
+   "image": "Iemitsu folding the order closed, ministers surprised",
+   "chars": [
+    "iemitsu"
+   ]
+  },
+  {
+   "id": "D08",
+   "narration": "宣教師は、1人も上げるな。荷は、出島で全部あらためよ。",
+   "tts_text": "せんきょうしは、ひとりも上げるな。荷は、でじまで全部あらためよ。",
+   "same_as": "D07",
+   "voice": "iemitsu",
+   "chars": []
+  },
+  {
+   "id": "D09",
+   "narration": "この世界では、ポルトガル船の来航は禁じられなかった。",
+   "image_en": "A Japanese messenger on horseback galloping out of a castle gate onto a highway with a lacquered message box on his back, dust flying, bright day.",
+   "image": "A messenger galloping out of the castle gate",
+   "chars": [],
+   "label": "禁じなかった",
+   "strong": true
+  },
+  {
+   "id": "D10",
+   "narration": "出島の門で人と荷を全部調べ、宣教師が見つかった船は2度と入れない。",
+   "tts_text": "でじまの門で人と荷を全部調べ、せんきょうしが見つかった船は2度と入れない。",
+   "image_en": "Japanese inspectors at the gate of the island opening every wooden chest, Portuguese sailors standing in a line with arms raised while officials pat down their clothes.",
+   "image": "Inspectors opening every chest at the island gate",
+   "chars": []
+  },
+  {
+   "id": "D11",
+   "narration": "1640年の夏。マカオの船は、いつもどおり出島に着いた。",
+   "tts_text": "1640年の夏。マカオの船は、いつもどおりでじまに着いた。",
+   "image_en": "Seen from a green hillside above Nagasaki Bay: the small fan-shaped artificial island of Dejima lined with white-walled storehouses under dark tiled roofs, joined to the town shore by one short stone bridge, calm water and green hills around the bay; summer afternoon, one large Portuguese carrack with plain white sails anchored beside the island, small boats carrying cargo to it; the Portuguese captain on its deck. Place the main person slightly right of center.",
+   "image": "Dejima from the hillside in summer, the carrack anchored",
+   "chars": [
+    "capitao"
+   ],
+   "label": "1640年"
+  },
+  {
+   "id": "D12",
+   "narration": "本当の歴史では、この年に来たマカオの船の61人が、長崎で処刑されたとされる。",
+   "tts_text": "本当の歴史では、この年に来たマカオの船の、61人が、長崎で処刑されたとされる。",
+   "image_en": "A ship burning alone at night in a dark bay, seen from far away on the hills, quiet town lights on the shore, no people visible. Faded old-memory colors.",
+   "image": "A ship burning alone at night in a dark bay",
+   "chars": [],
+   "label": "61人"
+  },
+  {
+   "id": "E01",
+   "narration": "そのころ、オランダの商館は、長崎の北の平戸にあった。",
+   "tts_text": "そのころ、オランダのしょうかんは、長崎の北のひらどにあった。",
+   "image_en": "A Dutch trading house of white stone with a tiled roof on the waterfront of the small port of Hirado, a Dutch ship anchored in the narrow green harbor, morning.",
+   "image": "The Dutch trading house on the Hirado waterfront",
+   "chars": [],
+   "chapter": "平戸に残ったオランダ",
+   "label": "平戸"
+  },
+  {
+   "id": "E02",
+   "narration": "オランダは、ポルトガルの商売がたきだ。",
+   "image_en": "A Dutch merchant and a Portuguese merchant glaring at each other across a pile of silk bales on a pier, both gripping their account books.",
+   "image": "Dutch and Portuguese merchants glaring at each other",
+   "chars": []
+  },
+  {
+   "id": "E03",
+   "narration": "1641年、オランダはアジアの港町マラッカを、ポルトガルから奪っている。",
+   "image_en": "Dutch soldiers storming a stone bastion of a tropical port fortress, Portuguese defenders retreating, palm trees and smoke, far view. Faded old-memory colors.",
+   "image": "Dutch soldiers storming a tropical port fortress",
+   "chars": [],
+   "label": "1641年",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "E03b",
+   "narration": "ポルトガルが、130年持ち続けた港だった。",
+   "image_en": "A plain flag without symbols being lowered from a stone fortress tower in a tropical port at sunset, defeated soldiers watching. Faded old-memory colors.",
+   "image": "A plain flag lowered from a tropical fortress",
+   "chars": [],
+   "label": "130年"
+  },
+  {
+   "id": "E04",
+   "narration": "アジアの海で、2つの国の船は戦っていた。",
+   "image_en": "A Dutch ship and a Portuguese carrack exchanging cannon fire on a stormy sea, plain sails, smoke, seen from a distance.",
+   "image": "A Dutch ship and a Portuguese carrack exchanging fire",
+   "chars": []
+  },
+  {
+   "id": "E05",
+   "narration": "この世界の出島には、ポルトガル人がいる。オランダが入る場所は無い。",
+   "tts_text": "この世界のでじまには、ポルトガル人がいる。オランダが入る場所は無い。",
+   "image_en": "The Portuguese captain standing at the island gate at the end of the short stone bridge, arms folded, smiling proudly, Portuguese sailors carrying chests behind him. Place the main person slightly right of center.",
+   "image": "The Portuguese captain proudly at the island gate",
+   "chars": [
+    "capitao"
+   ]
+  },
+  {
+   "id": "E06",
+   "narration": "オランダの船は、平戸の港に残った。",
+   "tts_text": "オランダの船は、ひらどの港に残った。",
+   "image_en": "A Dutch ship riding at anchor in the narrow harbor of Hirado at dusk, Dutch sailors idle on deck, green hills around.",
+   "image": "A Dutch ship at anchor in Hirado at dusk",
+   "chars": []
+  },
+  {
+   "id": "E07",
+   "narration": "長崎の沖を通るたび、オランダの船長は、出島をにらんだ。",
+   "tts_text": "長崎の沖を通るたび、オランダの船長は、でじまをにらんだ。",
+   "image_en": "The Dutch captain on the deck of his ship looking through a brass spyglass toward a distant small island in a bay, his face hard and jealous. Place the main person slightly right of center.",
+   "image": "The Dutch captain glaring through a spyglass",
+   "chars": [
+    "oranda"
+   ]
+  },
+  {
+   "id": "E08",
+   "narration": "長崎と平戸。2つの港に、2つの国の船が分かれて入る日本になった。",
+   "tts_text": "長崎とひらど。2つの港に、2つの国の船が分かれて入る日本になった。",
+   "image_en": "A wide view of the western coast of Kyushu from high above at sunset: a Portuguese carrack entering one bay and a Dutch ship entering another bay to the north, green islands between them.",
+   "image": "Two ships entering two different bays on the Kyushu coast",
+   "chars": []
+  },
+  {
+   "id": "E09",
+   "narration": "本当の歴史では1641年、オランダ商館は、空いた出島へ移された。",
+   "tts_text": "本当の歴史では1641年、オランダしょうかんは、空いたでじまへ移された。",
+   "image_en": "Folding screen by Kawahara Keiga showing Dejima in Nagasaki Bay with the Dutch trading post.",
+   "chars": [],
+   "label": "1641年",
+   "real": "https://commons.wikimedia.org/wiki/File:View_of_Dejima_in_Nagasaki_Bay_Folding_Screen_by_Kawahara_Keiga_c1836.jpg",
+   "real_src": {
+    "題": "File:View of Dejima in Nagasaki Bay Folding Screen by Kawahara Keiga c1836.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/View_of_Dejima_in_Nagasaki_Bay_Folding_Screen_by_Kawahara_Keiga_c1836.jpg/1920px-View_of_Dejima_in_Nagasaki_Bay_Folding_Screen_by_Kawahara_Keiga_c1836.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:View_of_Dejima_in_Nagasaki_Bay_Folding_Screen_by_Kawahara_Keiga_c1836.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:View_of_Dejima_in_Nagasaki_Bay_Folding_Screen_by_Kawahara_Keiga_c1836.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "F01",
+   "narration": "1647年の夏。長崎の港に、ポルトガルの大きな船が入った。",
+   "image_en": "A huge Portuguese carrack with plain white sails gliding into Nagasaki Bay in summer, townspeople waving from the shore, small boats rowing out to meet it.",
+   "image": "A huge Portuguese carrack gliding into Nagasaki Bay",
+   "chars": [],
+   "chapter": "港のにらみ合い",
+   "label": "1647年"
+  },
+  {
+   "id": "F02",
+   "narration": "その後ろから、オランダの船も入ってきた。",
+   "image_en": "A Dutch ship with plain sails entering the same bay behind the carrack, its gun ports open, townspeople on the shore pointing anxiously.",
+   "image": "A Dutch ship entering the bay with gun ports open",
+   "chars": []
+  },
+  {
+   "id": "F03",
+   "narration": "オランダの船長は、大砲の口を、ポルトガル船に向けさせた。",
+   "image_en": "The Dutch captain on deck pointing his spyglass like a sword toward a Portuguese carrack across the water, sailors rolling a cannon to the rail. Place the main person slightly right of center.",
+   "image": "The Dutch captain ordering cannons toward the carrack",
+   "chars": [
+    "oranda"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "F04",
+   "narration": "ポルトガルの船長も、甲板に大砲を並べる。",
+   "image_en": "The Portuguese captain shouting orders on the deck of his carrack as sailors line up cannons along the rail, aiming across the bay. Place the main person slightly right of center.",
+   "image": "The Portuguese captain lining up cannons on deck",
+   "chars": [
+    "capitao"
+   ]
+  },
+  {
+   "id": "F05",
+   "narration": "日本の港の中で、外国の船どうしが撃ち合うかもしれない。",
+   "image_en": "Two foreign ships facing each other in the middle of Nagasaki Bay with cannons run out, lit matches smoking, tense still water between them, dark clouds gathering.",
+   "image": "Two foreign ships facing each other with cannons out",
+   "chars": []
+  },
+  {
+   "id": "F05b",
+   "narration": "1発でも町に落ちれば、坂の上まで火が回る。",
+   "image_en": "Close view of crowded wooden houses with board roofs climbing a steep hillside above the harbor, a cannon muzzle in the foreground pointing toward them, dark clouds.",
+   "image": "Wooden houses on the slope, a cannon muzzle in front",
+   "chars": []
+  },
+  {
+   "id": "F06",
+   "narration": "長崎の町の人は、荷物を背負って、坂の上へ逃げ始めた。",
+   "image_en": "Panicked Nagasaki townspeople carrying bundles and children running up steep stone-paved slopes away from the harbor, the two ships visible below. No blood.",
+   "image": "Townspeople fleeing up the slopes with bundles",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "F07",
+   "narration": "ここで戦が始まれば、幕府は、両方の国を追い出すしかない。",
+   "tts_text": "ここでいくさが始まれば、幕府は、両方の国を追い出すしかない。",
+   "image_en": "Tokugawa Iemitsu in Edo castle reading an urgent report by lantern light, his face dark with anger, a fist clenched on his knee. Place the main person slightly right of center.",
+   "image": "Iemitsu reading an urgent report, angry",
+   "chars": [
+    "iemitsu"
+   ]
+  },
+  {
+   "id": "F08",
+   "narration": "長崎奉行は、九州の大名たちに、船を出させた。",
+   "tts_text": "長崎ぶぎょうは、九州の大名たちに、船を出させた。",
+   "image_en": "The Nagasaki magistrate standing on a hill above the bay pointing with his folded fan, samurai of many domains running down to their boats behind him. Place the main person slightly right of center.",
+   "image": "The magistrate pointing with his fan, samurai running to boats",
+   "chars": [
+    "bugyo"
+   ]
+  },
+  {
+   "id": "F09",
+   "narration": "何百もの小舟が港を埋め、岸には大名の陣幕がずらりと並ぶ。",
+   "image_en": "Hundreds of small Japanese rowing boats with plain curtains filling Nagasaki Bay, samurai rowing hard, seen from above.",
+   "image": "Hundreds of small boats filling the bay",
+   "chars": []
+  },
+  {
+   "id": "F10",
+   "narration": "小舟をつなぎ、港の真ん中に、1本の舟橋を架けた。",
+   "tts_text": "小舟をつなぎ、港の真ん中に、1本のふなばしを架けた。",
+   "image_en": "Samurai tying small boats side by side with thick ropes and laying planks across them, a long floating bridge growing across the middle of the bay.",
+   "image": "Samurai tying boats together into a floating bridge",
+   "chars": []
+  },
+  {
+   "id": "F11",
+   "narration": "舟橋は、2つの国の船の間を、まっすぐ分けた。",
+   "tts_text": "ふなばしは、2つの国の船の間を、まっすぐ分けた。",
+   "image_en": "Seen from a green hillside above Nagasaki Bay: the small fan-shaped artificial island of Dejima lined with white-walled storehouses under dark tiled roofs, joined to the town shore by one short stone bridge, calm water and green hills around the bay; a long floating bridge of tied small boats with plain curtains stretching straight across the whole bay, the Portuguese carrack on the left side and the Dutch ship on the right side, golden evening light.",
+   "image": "Dejima from the hillside; a floating bridge splits the two ships",
+   "chars": [],
+   "anim": "kling",
+   "peak": true,
+   "label": "舟橋で分けた",
+   "strong": true,
+   "highlight": [
+    "まっすぐ分けた"
+   ],
+   "motion": true
+  },
+  {
+   "id": "F12",
+   "narration": "この港で撃てば、どちらの国も、二度と来られぬ。",
+   "image_en": "Close-up of the Nagasaki magistrate standing at the middle of the floating bridge, facing both ships, his face stern, fan raised high. Place the main person slightly right of center.",
+   "image": "The magistrate on the floating bridge, fan raised",
+   "chars": [
+    "bugyo"
+   ],
+   "voice": "bugyo"
+  },
+  {
+   "id": "F13",
+   "narration": "大砲の口が、1つずつ下を向いた。",
+   "image_en": "Sailors on both foreign ships lowering and pulling back their cannons one by one, the captains watching, the floating bridge between them, evening calm returning.",
+   "image": "Sailors lowering their cannons one by one",
+   "chars": []
+  },
+  {
+   "id": "F13b",
+   "narration": "2人の船長は、舟橋の上で、奉行の前に並ばされた。",
+   "tts_text": "2人の船長は、ふなばしの上で、ぶぎょうの前に並ばされた。",
+   "image_en": "The Portuguese captain and the Dutch captain standing stiffly side by side on the floating bridge of boats before the Nagasaki magistrate, both taking off their hats, the two ships behind them. Place the main person slightly right of center.",
+   "image": "The two captains lined up before the magistrate on the floating bridge",
+   "chars": [
+    "bugyo",
+    "capitao",
+    "oranda"
+   ]
+  },
+  {
+   "id": "F14",
+   "narration": "坂の上の町の人が、荷物を下ろして、港を見下ろした。",
+   "image_en": "Nagasaki townspeople on the steep slope setting down their bundles and smiling with relief, children pointing at the floating bridge in the golden bay below.",
+   "image": "Townspeople setting down bundles, relieved",
+   "chars": []
+  },
+  {
+   "id": "F15",
+   "narration": "本当の歴史でも、この年に来たポルトガル船は、大名の船と舟橋で囲まれた。",
+   "tts_text": "本当の歴史でも、この年に来たポルトガル船は、大名の船とふなばしで囲まれた。",
+   "image_en": "Two Portuguese ships surrounded by countless small Japanese boats and a temporary floating bridge in Nagasaki Bay, samurai camp curtains along the shore. Faded old-memory colors.",
+   "image": "Portuguese ships surrounded by boats and a floating bridge",
+   "chars": []
+  },
+  {
+   "id": "G01",
+   "narration": "それから数十年。長崎の港は、にぎわい続けた。",
+   "image_en": "Seen from a green hillside above Nagasaki Bay: the small fan-shaped artificial island of Dejima lined with white-walled storehouses under dark tiled roofs, joined to the town shore by one short stone bridge, calm water and green hills around the bay; bright morning, the bay crowded with many Chinese junks with red sails, a Portuguese carrack beside Dejima and a Dutch ship farther out.",
+   "image": "Dejima from the hillside, the bay crowded with ships",
+   "chars": [],
+   "chapter": "銀の山の行く先",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "G02",
+   "narration": "1688年、長崎に入った中国の船は、いちばん多い年になった。",
+   "image_en": "Painting of Nagasaki harbour with the Dutch and Chinese trading posts by Kawahara Keiga.",
+   "chars": [],
+   "label": "1688年",
+   "real": "https://commons.wikimedia.org/wiki/File:Nagasaki_Harbour_(c1833-6),_by_Kawahara_Keiga.jpg",
+   "real_src": {
+    "題": "File:Nagasaki Harbour (c1833-6), by Kawahara Keiga.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Nagasaki_Harbour_%28c1833-6%29%2C_by_Kawahara_Keiga.jpg/1920px-Nagasaki_Harbour_%28c1833-6%29%2C_by_Kawahara_Keiga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Nagasaki_Harbour_(c1833-6),_by_Kawahara_Keiga.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Nagasaki_Harbour_(c1833-6),_by_Kawahara_Keiga.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "G03",
+   "narration": "その数、194隻。",
+   "image_en": "Dozens of Chinese junks with red and brown sails anchored side by side in Nagasaki Bay, sailors unloading cargo into small boats.",
+   "image": "Dozens of Chinese junks anchored in the bay",
+   "chars": [],
+   "label": "194隻",
+   "strong": true
+  },
+  {
+   "id": "G04",
+   "narration": "次の年には、中国の商人を住まわせる唐人屋敷もできた。",
+   "tts_text": "次の年には、中国の商人を住まわせる、とうじんやしきもできた。",
+   "image_en": "A walled compound of Chinese-style houses with curved roofs on a hillside above the bay, Chinese merchants walking inside the gate.",
+   "image": "A walled compound of Chinese-style houses",
+   "chars": [],
+   "label": "唐人屋敷"
+  },
+  {
+   "id": "G05",
+   "narration": "この世界では、そこにポルトガルとオランダの船も加わる。",
+   "image_en": "A Portuguese carrack and a Dutch ship anchored on opposite sides of a crowded harbor full of Chinese junks, the floating-bridge boats lined in between.",
+   "image": "Portuguese and Dutch ships on opposite sides of the harbor",
+   "chars": []
+  },
+  {
+   "id": "G06",
+   "narration": "どの国の船も、帰りに日本の銀を積んでいく。",
+   "image_en": "Chests of silver bars being carried onto Chinese, Portuguese and Dutch ships at the same busy pier, officials counting them with worried faces.",
+   "image": "Silver chests carried onto ships of three nations",
+   "chars": []
+  },
+  {
+   "id": "G07",
+   "narration": "銀は、掘れば掘るほど、山から減っていく。",
+   "image_en": "Exhausted miners in a deep dark mine tunnel finding only bare rock, one holding up an empty basket, a single oil lamp flickering.",
+   "image": "Exhausted miners finding only bare rock",
+   "chars": []
+  },
+  {
+   "id": "G08",
+   "narration": "この世界では、3つの国に払う分、銀は早く足りなくなった。",
+   "image_en": "Tokugawa shogunate officials staring at an almost empty treasury storehouse with only a few silver bars left on the floor, dust in the light. Faded old-memory colors.",
+   "image": "Officials staring at an almost empty treasury",
+   "chars": [],
+   "label": "銀が足りない",
+   "strong": true
+  },
+  {
+   "id": "G09",
+   "narration": "1715年、幕府は長崎の商いの量に、上限をかけている。",
+   "image_en": "A shogunate official reading out a new order with a blank scroll to Nagasaki merchants and foreign traders kneeling in a courtyard. Faded old-memory colors.",
+   "image": "An official reading out a new trade order in Nagasaki",
+   "chars": [],
+   "label": "1715年"
+  },
+  {
+   "id": "G10",
+   "narration": "銀の代わりに、船に積まれたのは、銅と焼き物だった。",
+   "image_en": "Porters loading wooden crates of copper bars and straw-wrapped blue-and-white porcelain jars onto a Portuguese carrack at a pier, bright day.",
+   "image": "Copper bars and porcelain loaded onto a carrack",
+   "chars": []
+  },
+  {
+   "id": "G11",
+   "narration": "長崎の坂では、ポルトガル人の焼くパンのにおいが、毎朝流れた。",
+   "image_en": "A steep stone-paved slope in Nagasaki at sunrise, smoke rising from a small bakery with a brick oven, round loaves on a wooden board at the open front, warm golden light.",
+   "image": "A small bakery on a steep Nagasaki slope at sunrise",
+   "chars": []
+  },
+  {
+   "id": "G12",
+   "narration": "店の前には、町の子どもが並んだ。",
+   "image_en": "Japanese children in kimono lining up happily in front of the small bakery, a Portuguese baker handing out warm round bread, steam rising.",
+   "image": "Children lining up at the bakery",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "G13",
+   "narration": "本当の歴史では、日本で兵糧のパンが焼かれたのは、1842年といわれる。",
+   "tts_text": "本当の歴史では、日本でひょうろうのパンが焼かれたのは、1842年といわれる。",
+   "image_en": "A Japanese local magistrate in plain kamishimo tasting a hard round biscuit-like bread beside a small brick oven, retainers watching. Faded old-memory colors. Place the main person slightly right of center.",
+   "image": "A magistrate tasting hard round bread by a brick oven",
+   "chars": [],
+   "label": "1842年"
+  },
+  {
+   "id": "H01",
+   "narration": "では、今の日本に残る違いは、何か。",
+   "image_en": "A modern Japanese city street in daylight with old stone walls and a restored white-walled storehouse among modern buildings, people walking. No signs, no writing.",
+   "image": "A modern street with an old white-walled storehouse",
+   "chars": [],
+   "chapter": "今の日本に残る違い"
+  },
+  {
+   "id": "H02",
+   "narration": "本当の出島で暮らしたのは、200年あまり、オランダ人だった。",
+   "tts_text": "本当のでじまで暮らしたのは、200年あまり、オランダ人だった。",
+   "image_en": "Dutch merchants in tall hats and long coats strolling along the narrow street of the small walled island, white storehouses on both sides. Faded old-memory colors.",
+   "image": "Dutch merchants strolling on the small island",
+   "chars": [],
+   "label": "200年あまり"
+  },
+  {
+   "id": "H04",
+   "narration": "だから日本語には、オランダから来た言葉が残る。ランドセルもその1つといわれる。",
+   "image_en": "Close-up of a plain square leather backpack and an old canvas soldier's knapsack placed side by side on a wooden bench, warm light. No writing, no logos.",
+   "image": "A leather school backpack beside an old soldier's knapsack",
+   "chars": [],
+   "label": "ランドセル"
+  },
+  {
+   "id": "H04b",
+   "narration": "コーヒーも、オランダ語から来た言葉だといわれる。",
+   "image_en": "A small cup of dark coffee and a few roasted beans on a lacquer tray beside an old clay pipe, warm lantern light. No writing.",
+   "image": "A cup of coffee and roasted beans on a lacquer tray",
+   "chars": []
+  },
+  {
+   "id": "H05",
+   "narration": "この世界の小学生は、ちがう名前のかばんを背負っていたかもしれない。",
+   "image_en": "Japanese elementary school children walking to school along a quiet street in the morning, each carrying a plain square leather backpack, seen from behind. No writing, no signs.",
+   "image": "Children walking to school with square backpacks",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "H06",
+   "narration": "問題の答えです。鎖国という言葉が生まれたのは、1801年。",
+   "tts_text": "問題の答えです。さこくという言葉が生まれたのは、1801年。",
+   "same_as": "B12",
+   "label": "1801年",
+   "strong": true,
+   "payoff": true,
+   "chars": []
+  },
+  {
+   "id": "H07",
+   "narration": "長崎の元通詞、志筑忠雄が、ドイツ人ケンペルの本を訳した時の題だ。",
+   "tts_text": "長崎のもとつうじ、しづきただおが、ドイツ人ケンペルの本を訳した時の題だ。",
+   "image_en": "A Japanese scholar in his forties in a plain grey kimono translating a thick European book by lamplight at a low desk, writing with a brush, stacks of papers around him. Place the main person slightly right of center.",
+   "image": "A scholar translating a thick European book by lamplight",
+   "chars": [],
+   "label": "志筑忠雄"
+  },
+  {
+   "id": "H08",
+   "narration": "ポルトガル船を禁じてから、160年あまり後のことだ。",
+   "same_as": "H07",
+   "label": "160年あまり",
+   "chars": []
+  },
+  {
+   "id": "H09",
+   "narration": "そのころも、長崎のほか、対馬・薩摩・松前で、外との行き来は続いていた。",
+   "tts_text": "そのころも、長崎のほか、つしま、さつま、まつまえで、外との行き来は続いていた。",
+   "image_en": "A wide painted map-like view of the Japanese islands from high above at sunset, small ships sailing out from four harbors at the far north, the southwest islands and the western sea. No writing, no labels.",
+   "image": "The Japanese islands from above, ships at four harbors",
+   "chars": [],
+   "label": "4つの口"
+  },
+  {
+   "id": "H10",
+   "narration": "この世界の長崎の坂には、今も、ポルトガル人の古い蔵が並んでいる。",
+   "image_en": "A steep stone-paved slope in modern Nagasaki lined with old white-walled storehouses with dark tiled roofs and arched wooden doors in a southern European style, tourists walking up, evening light. No signs, no writing.",
+   "image": "Old Portuguese-style storehouses on a Nagasaki slope today",
+   "chars": []
+  },
+  {
+   "id": "H10b",
+   "narration": "カステラは、今も長崎の名物として売られている。",
+   "image_en": "A golden rectangular sponge cake with a dark brown top cut into thick slices on a wooden board, a green tea cup beside it, soft light. No writing, no packaging.",
+   "image": "Slices of golden sponge cake on a wooden board",
+   "chars": []
+  },
+  {
+   "id": "I01",
+   "narration": "この世界の日本は、この先どうなったのか。道は2つ、考えられる。",
+   "image_en": "Tokugawa Iemitsu standing on the stone wall of Edo castle at dusk, looking far to the southwest, the wind moving his sleeves. Place the main person slightly right of center.",
+   "image": "Iemitsu on the castle wall at dusk looking southwest",
+   "chars": [
+    "iemitsu"
+   ],
+   "chapter": "どっちの日本"
+  },
+  {
+   "id": "I03",
+   "narration": "良い未来。1700年、長崎で訳された西洋の医学書が、江戸の医者に届く。",
+   "image_en": "Seen from a green hillside above Nagasaki Bay: the small fan-shaped artificial island of Dejima lined with white-walled storehouses under dark tiled roofs, joined to the town shore by one short stone bridge, calm water and green hills around the bay; festive spring morning, Japanese doctors and interpreters crossing the stone bridge carrying bundles of books, a Portuguese carrack and a Dutch ship anchored peacefully side by side.",
+   "image": "Dejima from the hillside; doctors crossing with books",
+   "chars": [],
+   "anim": "kling",
+   "label": "良い未来",
+   "strong": true,
+   "motion": true
+  },
+  {
+   "id": "I04",
+   "narration": "南蛮と紅毛、2つの学問を学んだ医者が、町に増えていく日本だ。",
+   "tts_text": "なんばんとこうもう、2つの学問を学んだ医者が、町に増えていく日本だ。",
+   "image_en": "A Japanese doctor in a plain dark haori examining a child patient in a town clinic, an open European anatomy book with blank pages and glass bottles on the shelf, the mother watching gratefully. Place the main person slightly right of center.",
+   "image": "A Japanese doctor examining a child in a town clinic",
+   "chars": []
+  },
+  {
+   "id": "I04b",
+   "narration": "出島の石橋を、毎朝、本を抱えた通詞が渡っていく。",
+   "tts_text": "でじまの石橋を、毎朝、本を抱えたつうじが渡っていく。",
+   "same_as": "I03",
+   "chars": []
+  },
+  {
+   "id": "I05",
+   "narration": "悪い未来。宣教師をめぐる争いから、長崎の港が外国の町に変わる。",
+   "image_en": "Seen from a green hillside above Nagasaki Bay: the small fan-shaped artificial island of Dejima lined with white-walled storehouses under dark tiled roofs, joined to the town shore by one short stone bridge, calm water and green hills around the bay; at grey dusk, new European stone fort walls with cannons built on Dejima and the shore, foreign soldiers guarding the stone bridge, plain foreign flags without symbols, Japanese townspeople kept back.",
+   "image": "Dejima from the hillside; foreign forts and soldiers",
+   "chars": [],
+   "anim": "kling",
+   "label": "悪い未来",
+   "strong": true,
+   "motion": true
+  },
+  {
+   "id": "I06",
+   "narration": "1580年に一度、宣教師の会の土地になった長崎は、マカオのような町になる。",
+   "image_en": "A Japanese harbor town with European-style churches and stone houses on the hills, foreign officials walking the streets while Japanese porters carry their loads, grey sky.",
+   "image": "A Japanese harbor town turned into a European-style colony",
+   "chars": [],
+   "label": "1580年"
+  },
+  {
+   "id": "I06b",
+   "narration": "長崎の人が港に入るにも、外国の役人の許しが要る日本だ。",
+   "same_as": "I05",
+   "chars": []
+  },
+  {
+   "id": "I07",
+   "narration": "そのマカオが、ポルトガルから中国に返されたのは、1999年だ。",
+   "image_en": "Old painting of Macao harbour and the Praya Grande.",
+   "chars": [],
+   "label": "1999年",
+   "real": "https://commons.wikimedia.org/wiki/File:Macao,_The_Harbour_and_Praya_Grande.jpg",
+   "real_src": {
+    "題": "File:Macao, The Harbour and Praya Grande.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Macao%2C_The_Harbour_and_Praya_Grande.jpg/1920px-Macao%2C_The_Harbour_and_Praya_Grande.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Macao,_The_Harbour_and_Praya_Grande.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Macao,_The_Harbour_and_Praya_Grande.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "I08",
+   "narration": "あなたは、どっちの日本になったと思いますか。",
+   "image_en": "Tokugawa Iemitsu seen from behind standing at the edge of the Edo castle wall at sunset, one road ahead lit by warm lanterns, the other fading into grey smoke in the distance. Place the main person slightly right of center.",
+   "image": "Iemitsu from behind at sunset, two roads ahead",
+   "chars": [
+    "iemitsu"
+   ]
+  },
+  {
+   "id": "I09",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えてください。",
+   "same_as": "F11",
+   "chars": []
+  },
+  {
+   "id": "I10",
+   "narration": "ここまで見てくださって、ありがとうございます。このチャンネルでは、毎回1つだけ歴史を変えてみています。よければ、チャンネル登録で応援してください。",
+   "same_as": "A04",
+   "label": "チャンネル登録",
+   "chars": []
+  },
+  {
+   "id": "I11",
+   "narration": "それでは、また次の世界線で。",
+   "same_as": "A01",
+   "chars": []
+  }
+ ],
+ "tempo": 1.15,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}

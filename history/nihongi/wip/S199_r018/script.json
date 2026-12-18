@@ -1,0 +1,345 @@
+{
+ "format": "short",
+ "title": "もしも社長秘書が、秀吉の妻ねねとして大坂城で1日過ごしたら。西ノ丸の引き継ぎに、家康が深々と頭を下げる #もしも #日本史 #戦国時代",
+ "promise": "秀吉が関白になった1585年に、妻ねねが『北政所』と呼ばれるようになり、1599年9月26日に大坂城の西ノ丸を出て京へ移ったあと、家康が西ノ丸に入って天守まで築いたと分かる。",
+ "desc": "あなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※今の社長秘書がねねとして1日を過ごすこと、朝の大広間で家臣の妻たちが並ぶ場面、手帳と鍵と帳面の引き継ぎ、家康が頭を下げる場面とセリフは作り話です。1585年に秀吉が関白になり、ねねが『北政所』と呼ばれたこと、1598年の秀吉の死の時にねねが大坂城の西ノ丸にいたと伝わること、1599年の春に武将どうしの争いを収めたと伝わること、1599年9月26日に西ノ丸を出て京へ移り、そのあと家康が西ノ丸に入り天守を築いたことは、史実をもとにしています（serai.jp、和樂web、文春オンライン、PRESIDENT Online）。月日は当時の暦です。\n※絵：大坂夏の陣図屏風（大阪城天守閣蔵）の天守の部分、高台院湖月心公像（模写・東京大学史料編纂所）。どちらも Wikimedia Commons・パブリックドメイン。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "日本史",
+  "戦国時代",
+  "北政所",
+  "ねね",
+  "大坂城",
+  "徳川家康",
+  "雑学"
+ ],
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯と夕日の暖かい色。縦長で1枚の絵に1つの場面（コマ割り・上下2分割にしない・枠を付けない）。大事な物は画面の縦30〜65%・真ん中。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "banner": [
+  "アナザー日本紀",
+  "家康が頭を下げた"
+ ],
+ "fiction": true,
+ "world_rules": [
+  "足すルールは1つだけ：今の社長秘書が、1599年9月26日（当時の暦）の1日だけ、大坂城西ノ丸の北政所ねねになる（時代ワープ）",
+  "秘書は今の手帳の使い方と仕事の段取りを知っている。セリフは言わない。n01・n07・n11 の『秘書』は語り手が言う呼び名で、城の人はこの言葉を知らない",
+  "家臣の妻たちと家康は、ねねの中身が今の秘書だとは知らない。家康が知るのは、渡された鍵と帳面がそろっていることだけ",
+  "家康のセリフは n13 の1つだけで、掛け合いはしない。家康は引き継ぎのそろい方に驚くだけで、ねねの中身にも先の歴史にも触れない",
+  "1585年の関白と北政所の呼び名・1598年の秀吉の死の時に西ノ丸にいたこと（伝わる）・1599年春の争いの仲裁（伝わる）・この日に西ノ丸を家康に明け渡すことは、語り手が言う史実。朝の大広間の妻たち・手帳・鍵と帳面の引き継ぎ・家康が頭を下げることは作り話",
+  "現実へ戻るのは、オチのあとの n14 の『実際は』の1文だけ"
+ ],
+ "world_terms": [
+  "秘書",
+  "手帳",
+  "引き継ぎ",
+  "鍵",
+  "帳面",
+  "北政所",
+  "ねね",
+  "家康"
+ ],
+ "voices": {
+  "ieyasu": 100
+ },
+ "characters": {
+  "nene": {
+   "name": "北政所ねね（50歳ほど・中身は今の社長秘書。見た目は作り話）",
+   "desc_en": "Kita-no-Mandokoro Nene, a Japanese noblewoman of the Toyotomi household about fifty: calm intelligent oval face, bright attentive eyes, thin painted eyebrows, long black hair tied low at the back and flowing down her back, layered silk kosode in deep purple with gold paulownia patterns over a white inner collar."
+  }
+ },
+ "competitor_note": "TTP：題材・章の並び・つかみの型・題の型｜題材＝競合メモ『伸びている題材』1 の天下人の隣にいた女性を本人の側から年の順にたどる回（Bj-RZHBg_dA 1日31,959・12.4倍、prVUFrPJ4cU）と、5 の女性の一生を本人の側から追う回（rAXlroVFEgI 1日8,205）、型は『もしも〜の1日』（真夜中のもしも y7ELNcSonJA 200年前の日本人の1日、もしも、あの日の日本に bxWVobSKgh0 花魁の1日 19,879回）。章の並び＝年の順（1585→1598→1599春→1599年9月26日）で本人の側からたどる（Bj-RZHBg_dA）。つかみの型＝0秒で結末を言い切る（VrOgdCSLK5w・jn3_VdOCRZA）。題の型＝仮定の後ろで結果を言い切る（PRsbOJ2b0Hw）。行く人は『現代人』でぼかさず社長秘書にし（指摘ナレッジ S115）、見せ場は秘書の段取りと引き継ぎが、城を明け渡す側を頭を下げられる側に逆さにする所にした（S116）。競合に無い見せ方：朝の大広間 n06 と夕方の大広間 n12 を同じ『下座から上段を見る』構図で頼み、並ぶ人が妻たちか家康か・光が朝か夕日かの違いだけで1日の始まりと終わりを見せる",
+ "facts": [
+  "serai.jp『北政所（寧々）とはどんな人物か』 https://serai.jp/hobby/1149985 （本文で確認）：『秀吉が関白に就任すると、寧々は「北政所」と称されます』（1585年・天正13年）、『従三位、のちに従一位へと昇り』。台本 n03 の根拠",
+  "同じ serai.jp の本文：慶長3年（1598年）に秀吉が没したとき、寧々は『大坂城西ノ丸にいました』。慶長4年（1599年）に『徳川家康に西ノ丸を明け渡し、京都三本木へ移住』。台本 n05・n09 の根拠（n05 は neta.json と同じく『伝わる』で言う）。同じ本文に、家臣やその妻たちとの関係を調整する役割もあったとある（n06 の妻たちの場面の下地。場面そのものは作り話）",
+  "和樂web https://intojapanwaraku.com/rock/culture-rock/227106/ （本文で確認）：秀吉が武士として初めて関白になり、寧々は北政所の称号を与えられ、『同年、大坂城へと移り住みました』。秀吉は『慶長3（1598）年、62歳で』亡くなった。台本 n02・n03・n04 の根拠。なお同じ記事は『慶長4（1599）年、秀頼と茶々に大坂城を明け渡します』と書き、serai の『家康に西ノ丸』と言い方が違う。台本は日付と家康の入城まで書く文春の記事と serai に合わせ、明け渡しの理由（追い出されたか自分から譲ったか）は言わない",
+  "文春オンライン https://bunshun.jp/denshiban/articles/b12549 （本文で確認）：『まず9月26日、大坂城西の丸にいた秀吉の正室、北政所が京都に移り、その後に、家康が入城します。家康は伏見から兵を呼び寄せ、さらには西の丸に天守閣も築きました。』台本 n02 の日付と n09・n14 の根拠",
+  "PRESIDENT Online https://president.jp/articles/-/106585 （本文で確認）：慶長4年（1599年）9月の北政所の大坂城退去と家康の大坂入城は、淀殿に反発した北政所が家康と組んだ結果と長く解釈されてきたが、一次史料に基づく検証を欠くと書く。同じ記事に、慶長4年閏3月の石田三成襲撃事件で北政所が両派の仲裁者として調停し、公家の山科言経が日記にそれを記したとある。台本 n08 の根拠（『伝わる』で言う）。台本は退去の理由を言わない",
+  "月日：慶長4年9月26日は当時の暦（旧暦）の月日で、西暦の年と並べて『1599年9月26日』と言う。概要欄に『月日は当時の暦です』と書いた。閏3月は旧暦の春に当たるので n08 は『この春』と言う",
+  "neta.json の fact_main を出どころの本文と1文ずつ照らした：『1585年（天正13年）に関白』『北政所の称号』は serai・和樂web にある。『1598年の秀吉の死のときは大坂城の西ノ丸にいた』は serai にあり、和樂webには西ノ丸の記述が無い（台本は『伝わる』で言う）。本文に無い言い方は0件",
+  "n02 の本物の画像：Wikimedia Commons『File:Osaka Castle Keep tower of 「A figure of camp screen of the Osaka summer」 002.jpg』（大坂夏の陣図屏風の天守の部分・大阪城天守閣蔵・パブリックドメイン）。n03：『File:Kodai-In ectype.jpg』（高台院湖月心公像の模写・1910年・東京大学史料編纂所・パブリックドメイン）。どちらも説明ページで出どころと権利を確かめた（絵そのものは開いて見られていないので、image_en は一般的な形で書いた）",
+  "結婚の年・子の有無は neta.json の note のとおり使わない",
+  "今の社長秘書がねねになること、朝の大広間に家臣の妻たちが並ぶ場面、手帳と鍵と帳面の引き継ぎ、家康が大広間で頭を下げることとそのセリフは作り話"
+ ],
+ "cuts": [
+  {
+   "id": "n01",
+   "hook": "秘書が\n北政所",
+   "narration": "社長秘書が北政所ねねになれば、家康が頭を下げる。",
+   "tts_text": "しゃちょうひしょが、きたのまんどころ、ねねに、なれば、いえやすが、あたまを、さげる。",
+   "highlight": [
+    "家康が頭を下げる"
+   ],
+   "image_en": "Inside the grand hall of Osaka Castle at sunset, with gold sliding doors painted with pine trees and a coffered ceiling: Tokugawa Ieyasu kneels and bows deeply on the tatami, while Nene stands on the raised dais holding a small closed black modern notebook and a bundle of large iron keys, looking down at him with a calm, confident smile; the two figures in the middle of the frame, wide space above, nothing written anywhere.",
+   "shots": [
+    "n01",
+    "n01@face",
+    "n01@close"
+   ],
+   "chars": [
+    "nene",
+    "ieyasu"
+   ],
+   "anim": "kling",
+   "image": "Inside the grand hall of Osaka Castle at sunset, with gold sliding doors painted with pine trees and a coffered ceiling: Tokugawa Ieyasu kneels and bows deeply on the tatami, while Nene stands on the raised dais holding a small closed black modern notebook and a bundle of large iron keys, looking down at him with a calm, confident smile; the two figures in the middle of the frame, wide space above, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n02",
+   "narration": "行き先は1599年9月26日、大坂城西ノ丸。",
+   "tts_text": "いきさきは、せんごひゃくきゅうじゅうきゅうねん、くがつ、にじゅうろくにち。おおさかじょう、にしのまる。",
+   "highlight": [
+    "大坂城西ノ丸"
+   ],
+   "real": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_Keep_tower_of_「A_figure_of_camp_screen_of_the_Osaka_summer」_002.jpg",
+   "image_en": "An old Japanese folding-screen painting in gold leaf: the tall black-and-gold keep of Osaka Castle rising above stone walls among drifting golden clouds; no writing anywhere.",
+   "shots": [
+    "n02",
+    "n02@close"
+   ],
+   "chars": [],
+   "real_src": {
+    "題": "File:Osaka Castle Keep tower of 「A figure of camp screen of the Osaka summer」 002.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Osaka_Castle_Keep_tower_of_%E3%80%8CA_figure_of_camp_screen_of_the_Osaka_summer%E3%80%8D_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_Keep_tower_of_%E3%80%8CA_figure_of_camp_screen_of_the_Osaka_summer%E3%80%8D_002.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_Keep_tower_of_「A_figure_of_camp_screen_of_the_Osaka_summer」_002.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "n03",
+   "narration": "1585年、秀吉が関白に。ねねは北政所に。",
+   "tts_text": "せんごひゃくはちじゅうごねん、ひでよしが、かんぱくに。ねねは、きたのまんどころに。",
+   "highlight": [
+    "北政所"
+   ],
+   "real": "https://commons.wikimedia.org/wiki/File:Kodai-In_ectype.jpg",
+   "image_en": "An old Japanese hanging-scroll portrait of a dignified noblewoman seated formally on a tatami dais, wearing a white hood and dark layered robes, hands folded, painted in soft old colors; no writing anywhere.",
+   "shots": [
+    "n03",
+    "n03@close"
+   ],
+   "chars": [],
+   "real_src": {
+    "題": "File:Kodai-In ectype.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Kodai-In_ectype.jpg/1920px-Kodai-In_ectype.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Kodai-In_ectype.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Kodai-In_ectype.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "n04",
+   "narration": "1598年、天下人の秀吉が亡くなる。",
+   "tts_text": "せんごひゃくきゅうじゅうはちねん、てんかびとの、ひでよしが、なくなる。",
+   "highlight": [
+    "亡くなる"
+   ],
+   "image_en": "Nene kneels alone in a vast dim castle hall in pale morning light, bowing her head before an empty silk cushion on which a folded golden jinbaori surcoat lies, her hands pressed together, tears in her eyes; her face and the folded golden coat in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n04",
+    "n04@face"
+   ],
+   "chars": [
+    "nene"
+   ],
+   "image": "Nene kneels alone in a vast dim castle hall in pale morning light, bowing her head before an empty silk cushion on which a folded golden jinbaori surcoat lies, her hands pressed together, tears in her eyes; her face and the folded golden coat in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n05",
+   "narration": "その時ねねは西ノ丸にいたと伝わる。",
+   "tts_text": "そのとき、ねねは、にしのまるに、いたと、つたわる。",
+   "highlight": [
+    "西ノ丸"
+   ],
+   "image_en": "The West Bailey palace of Osaka Castle seen from across the moat: low elegant palace buildings with dark tiled roofs inside high stone walls, the great black-and-gold keep rising behind, autumn maple trees; Nene stands small on a wooden veranda looking out; the palace in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n05",
+    "n05@right"
+   ],
+   "chars": [
+    "nene"
+   ],
+   "image": "The West Bailey palace of Osaka Castle seen from across the moat: low elegant palace buildings with dark tiled roofs inside high stone walls, the great black-and-gold keep rising behind, autumn maple trees; Nene stands small on a wooden veranda looking out; the palace in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n06",
+   "narration": "朝の大広間に、家臣の妻が並ぶ。",
+   "tts_text": "あさの、おおひろまに、かしんの、つまが、ならぶ。",
+   "highlight": [
+    "大広間"
+   ],
+   "image_en": "Wide view from the lower end of the grand hall of Osaka Castle, with gold sliding doors painted with pine trees and a coffered ceiling, in cool clear morning light from the side: Nene sits on the raised dais at the far end, and two long rows of samurai wives in colorful kosode kneel on the tatami facing her and bow; the dais and Nene in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n06",
+    "n06@close"
+   ],
+   "chars": [
+    "nene"
+   ],
+   "image": "Wide view from the lower end of the grand hall of Osaka Castle, with gold sliding doors painted with pine trees and a coffered ceiling, in cool clear morning light from the side: Nene sits on the raised dais at the far end, and two long rows of samurai wives in colorful kosode kneel on the tatami facing her and bow; the dais and Nene in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n07",
+   "narration": "秘書は手帳を手に、段取りよくさばく。",
+   "tts_text": "ひしょは、てちょうを、てに、だんどりよく、さばく。",
+   "highlight": [
+    "段取り"
+   ],
+   "image_en": "Close view of Nene on the dais holding a small black modern notebook open on her knee with its pages turned away from the viewer, a pen in her hand, glancing up with a sharp, confident smile at the kneeling samurai wives who look up at her in surprise; her face and the notebook in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n07",
+    "n07@face"
+   ],
+   "chars": [
+    "nene"
+   ],
+   "image": "Close view of Nene on the dais holding a small black modern notebook open on her knee with its pages turned away from the viewer, a pen in her hand, glancing up with a sharp, confident smile at the kneeling samurai wives who look up at her in surprise; her face and the notebook in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n08",
+   "narration": "この春、ねねは武将の争いを収めたと伝わる。",
+   "tts_text": "このはる、ねねは、ぶしょうの、あらそいを、おさめたと、つたわる。",
+   "highlight": [
+    "争いを収めた"
+   ],
+   "image_en": "In a castle courtyard under spring blossoms, Nene stands calmly between two groups of angry armored samurai generals gripping their sword hilts, raising one open palm toward each side; the generals freeze and lower their eyes; Nene's calm face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n08",
+    "n08@face"
+   ],
+   "chars": [
+    "nene"
+   ],
+   "image": "In a castle courtyard under spring blossoms, Nene stands calmly between two groups of angry armored samurai generals gripping their sword hilts, raising one open palm toward each side; the generals freeze and lower their eyes; Nene's calm face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n09",
+   "narration": "この日、西ノ丸を家康に明け渡す。",
+   "tts_text": "このひ、にしのまるを、いえやすに、あけわたす。",
+   "highlight": [
+    "明け渡す"
+   ],
+   "image_en": "At the great wooden gate of the West Bailey of Osaka Castle, Tokugawa Ieyasu arrives with a line of retainers in dark armor and plain banners with no marks; Nene watches from the veranda above with a tight, serious face; Ieyasu and the gate in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n09",
+    "n09@close"
+   ],
+   "chars": [
+    "nene",
+    "ieyasu"
+   ],
+   "image": "At the great wooden gate of the West Bailey of Osaka Castle, Tokugawa Ieyasu arrives with a line of retainers in dark armor and plain banners with no marks; Nene watches from the veranda above with a tight, serious face; Ieyasu and the gate in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n10",
+   "narration": "秀吉と暮らした城を、去る日だ。",
+   "tts_text": "ひでよしと、くらした、しろを、さるひだ。",
+   "highlight": [
+    "去る日"
+   ],
+   "image_en": "Late afternoon in an emptying reception room of the West Bailey: servants carry lacquered chests out through the open sliding doors, and Nene stands alone with one hand on a wooden pillar, looking at the bare room with sad, wet eyes in golden slanting light; her face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n10",
+    "n10@face"
+   ],
+   "chars": [
+    "nene"
+   ],
+   "image": "Late afternoon in an emptying reception room of the West Bailey: servants carry lacquered chests out through the open sliding doors, and Nene stands alone with one hand on a wooden pillar, looking at the bare room with sad, wet eyes in golden slanting light; her face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n11",
+   "narration": "秘書は鍵と帳面をそろえ、引き継ぎを仕上げる。",
+   "tts_text": "ひしょは、かぎと、ちょうめんを、そろえ、ひきつぎを、しあげる。",
+   "highlight": [
+    "引き継ぎ"
+   ],
+   "image_en": "Nene kneels at a low lacquered table neatly lining up bundles of large iron keys with plain blank wooden tags and tall stacks of closed bound ledgers, her small black modern notebook closed beside them, a determined, focused face; the table and her hands in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n11",
+    "n11@close"
+   ],
+   "chars": [
+    "nene"
+   ],
+   "image": "Nene kneels at a low lacquered table neatly lining up bundles of large iron keys with plain blank wooden tags and tall stacks of closed bound ledgers, her small black modern notebook closed beside them, a determined, focused face; the table and her hands in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n12",
+   "narration": "夕方の大広間、家康が深々と頭を下げた。",
+   "tts_text": "ゆうがたの、おおひろま、いえやすが、ふかぶかと、あたまを、さげた。",
+   "highlight": [
+    "頭を下げた"
+   ],
+   "image_en": "The same wide view from the lower end of the same grand hall of Osaka Castle, with the same gold sliding doors painted with pine trees and coffered ceiling, now in deep orange sunset light: Nene sits on the raised dais at the far end, and in front of her Tokugawa Ieyasu bows deeply with his forehead near the tatami, his retainers bowing in rows behind him, a tray of iron keys and closed ledgers between them; Nene and the bowing Ieyasu in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n12",
+    "n12@face",
+    "n12@close"
+   ],
+   "chars": [
+    "nene",
+    "ieyasu"
+   ],
+   "anim": "kling",
+   "peak": true,
+   "image": "The same wide view from the lower end of the same grand hall of Osaka Castle, with the same gold sliding doors painted with pine trees and coffered ceiling, now in deep orange sunset light: Nene sits on the raised dais at the far end, and in front of her Tokugawa Ieyasu bows deeply with his forehead near the tatami, his retainers bowing in rows behind him, a tray of iron keys and closed ledgers between them; Nene and the bowing Ieyasu in the middle of the frame, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n13",
+   "narration": "これほどの引き継ぎ、見たことがない。",
+   "voice": "ieyasu",
+   "tts_text": "これほどの、ひきつぎ、みたことが、ない。",
+   "image_en": "Close view of Tokugawa Ieyasu raising his head from a bow with wide, astonished and admiring eyes, holding a bundle of large iron keys in both hands, sunset light on his face; his face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n13",
+    "n13@close"
+   ],
+   "chars": [
+    "ieyasu"
+   ],
+   "image": "Close view of Tokugawa Ieyasu raising his head from a bow with wide, astonished and admiring eyes, holding a bundle of large iron keys in both hands, sunset light on his face; his face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n14",
+   "narration": "実際は、ねねが京へ移り、家康が西ノ丸に天守を築いた。",
+   "tts_text": "じっさいは、ねねが、きょうへ、うつり、いえやすが、にしのまるに、てんしゅを、きずいた。",
+   "highlight": [
+    "天守"
+   ],
+   "image_en": "The West Bailey of Osaka Castle with a new tall castle keep under construction inside the stone walls, wooden scaffolding and many workers hauling timber, while far away on the road a small palanquin procession heads off toward distant hills; faded old-memory colors, the new keep in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n14",
+    "n14@close"
+   ],
+   "chars": [],
+   "image": "The West Bailey of Osaka Castle with a new tall castle keep under construction inside the stone walls, wooden scaffolding and many workers hauling timber, while far away on the road a small palanquin procession heads off toward distant hills; faded old-memory colors, the new keep in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n15",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えて。",
+   "image_en": "Nene walks out through the great gate of Osaka Castle at dusk toward the road to Kyoto, glancing back over her shoulder with a calm, satisfied smile, her small black modern notebook closed in her hand; nothing written anywhere.",
+   "shots": [
+    "n15"
+   ],
+   "chars": [
+    "nene"
+   ],
+   "image": "Nene walks out through the great gate of Osaka Castle at dusk toward the road to Kyoto, glancing back over her shoulder with a calm, satisfied smile, her small black modern notebook closed in her hand; nothing written anywhere."
+  }
+ ],
+ "bgm": null,
+ "characters_dir": "../../characters",
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "tempo": 1.35,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}
