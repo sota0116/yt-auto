@@ -2065,5 +2065,29 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-18",
+  "回": "S196_r043",
+  "カット": "n04",
+  "題": "https://dl.ndl.go.jp/api/iiif/2592394/R0000044/pct:50,4,43,82/1200,/0/default.jpg",
+  "url": "https://dl.ndl.go.jp/api/iiif/2592394/R0000044/pct:50,4,43,82/1200,/0/default.jpg",
+  "説明ページ": "https://dl.ndl.go.jp/api/iiif/2592394/R0000044/pct:50,4,43,82/1200,/0/default.jpg",
+  "検索語": "https://dl.ndl.go.jp/api/iiif/2592394/R0000044/pct:50,4,43,82/1200,/0/default.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-18",
+  "回": "S197_r046",
+  "カット": "n14",
+  "題": "File:NDL-DC 1303320-Utagawa Hiroshige-名所江戸百景 びくにはし雪中-crd.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/NDL-DC_1303320-Utagawa_Hiroshige-%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E3%81%B3%E3%81%8F%E3%81%AB%E3%81%AF%E3%81%97%E9%9B%AA%E4%B8%AD-crd.jpg/1920px-NDL-DC_1303320-Utagawa_Hiroshige-%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E3%81%B3%E3%81%8F%E3%81%AB%E3%81%AF%E3%81%97%E9%9B%AA%E4%B8%AD-crd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:NDL-DC_1303320-Utagawa_Hiroshige-%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E3%81%B3%E3%81%8F%E3%81%AB%E3%81%AF%E3%81%97%E9%9B%AA%E4%B8%AD-crd.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:NDL-DC_1303320-Utagawa_Hiroshige-名所江戸百景_びくにはし雪中-crd.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]
