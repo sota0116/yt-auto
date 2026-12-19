@@ -2341,5 +2341,29 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-20",
+  "回": "S205_r095",
+  "カット": "n13",
+  "題": "File:Akamon.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Akamon.jpg/1920px-Akamon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Akamon.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Akamon.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-20",
+  "回": "S206_r099",
+  "カット": "n02",
+  "題": "File:Hiroshige01 nihonbashi.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Hiroshige01_nihonbashi.jpg/1920px-Hiroshige01_nihonbashi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Hiroshige01_nihonbashi.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Hiroshige01_nihonbashi.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]
