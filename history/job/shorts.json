@@ -1441,5 +1441,35 @@
   "ok": true,
   "why": "",
   "made_at": "2026-12-18T09:33:35+09:00"
+ },
+ {
+  "work": "20261219_0856_k0",
+  "topic_id": "kigyo_sonpo",
+  "kind": "kigyo",
+  "measure": "企業_損保",
+  "title": "もし東京海上日動に就職したら｜何歳でいくらになる？ #年収 #就活 #損保",
+  "hook": "どこに\n入る？",
+  "banner": null,
+  "編集の版": 2,
+  "言い方の版": 1,
+  "bgm": "job_short_bgm_03_lofi.m4a",
+  "ok": true,
+  "why": "",
+  "made_at": "2026-12-19T09:25:53+09:00"
+ },
+ {
+  "work": "20261219_0925_r1",
+  "topic_id": "routine_バス運転手",
+  "kind": "routine",
+  "measure": "1日_乗り物",
+  "title": "バス運転手の1日｜客を乗せる前に息を吹く、朝5時半から夕方5時半 #年収 #仕事",
+  "hook": "乗せる前の\n息の検査",
+  "banner": null,
+  "編集の版": 2,
+  "言い方の版": 1,
+  "bgm": "job_short_bgm_03_lofi.m4a",
+  "ok": true,
+  "why": "",
+  "made_at": "2026-12-19T09:40:36+09:00"
  }
 ]
