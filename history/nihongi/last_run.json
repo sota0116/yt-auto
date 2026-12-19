@@ -1,8 +1,13 @@
 {
  "ch": "nihongi",
- "started": "2026-12-19T03:27:50+09:00",
- "made": [],
- "stopped": "upload で止まりました（終了コード 1）：【止まりました】説明文に PR の文字があります（手順書 §10）（short）／絵ゲートの不合格が残りました（images\\_gate.json）（long）",
+ "started": "2026-12-19T06:05:55+09:00",
+ "made": [
+  "S200_r089",
+  "S201_r087",
+  "S202_r091",
+  "L121_long_s139"
+ ],
+ "stopped": null,
  "在庫": {
   "short": 8,
   "long": 1
@@ -11,6 +16,10 @@
   "short": 3,
   "long": 1
  },
- "ended": "2026-12-19T03:29:38+09:00",
+ "飛ばした回": [
+  "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/S199_r018",
+  "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/L120_w009"
+ ],
+ "ended": "2026-12-19T09:48:38+09:00",
  "今月の制作費_円": 0.0
 }
