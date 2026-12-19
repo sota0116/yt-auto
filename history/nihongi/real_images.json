@@ -2365,5 +2365,17 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-20",
+  "回": "S207_r006",
+  "カット": "n02",
+  "題": "File:NDL-DC 1307846-Tsukioka Yoshitoshi-松竹梅湯嶋掛額-cmb.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/NDL-DC_1307846-Tsukioka_Yoshitoshi-%E6%9D%BE%E7%AB%B9%E6%A2%85%E6%B9%AF%E5%B6%8B%E6%8E%9B%E9%A1%8D-cmb.jpg/1920px-NDL-DC_1307846-Tsukioka_Yoshitoshi-%E6%9D%BE%E7%AB%B9%E6%A2%85%E6%B9%AF%E5%B6%8B%E6%8E%9B%E9%A1%8D-cmb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:NDL-DC_1307846-Tsukioka_Yoshitoshi-%E6%9D%BE%E7%AB%B9%E6%A2%85%E6%B9%AF%E5%B6%8B%E6%8E%9B%E9%A1%8D-cmb.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:NDL-DC_1307846-Tsukioka_Yoshitoshi-%E6%9D%BE%E7%AB%B9%E6%A2%85%E6%B9%AF%E5%B6%8B%E6%8E%9B%E9%A1%8D-cmb.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]
