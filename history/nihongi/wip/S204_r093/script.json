@@ -1,0 +1,318 @@
+{
+ "format": "short",
+ "title": "もしも旗本の頭に借金が見えたら。定信の棄捐令の日、江戸じゅうの数字が一斉に0両 #もしも #日本史 #江戸時代",
+ "promise": "1789年、松平定信の棄捐令で、旗本・御家人が札差から借りた約120万両が帳消しになったことが分かる",
+ "desc": "あなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※旗本・御家人の頭の上に札差への借金の額が見える話と、その数字が一斉に0になる場面は作り話です。札差が浅草蔵前で旗本の米を金に換え、その米を形に金を貸したこと、1789年（寛政元年）に老中・松平定信が棄捐令を出し、天明4年（1784年）より前の札差からの借金を帳消しにしたこと、その額が約120万両とされることは史実をもとにしています。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "日本史",
+  "江戸時代",
+  "棄捐令",
+  "松平定信",
+  "札差",
+  "寛政の改革",
+  "雑学"
+ ],
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯と夕日の暖かい色。縦長で1枚の絵に1つの場面（コマ割り・上下2分割にしない・枠を付けない）。大事な物は画面の縦30〜65%・真ん中。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "banner": [
+  "アナザー日本紀",
+  "旗本全員が0両に"
+ ],
+ "bgm": null,
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "characters_dir": "../../characters",
+ "competitor_note": "借りた物：題材の見せ方（江戸の暮らしの素朴な疑問を、名の無い1人の目でたどる。nvPSwMjE6_0・uP2wgmJfrEU）、つかみの型（0秒で結論を先に言う。Ia0g-DfIgc8・rAXlroVFEgI・VrOgdCSLK5w）、題の後ろ半分で結果を言い切る形（rAXlroVFEgI・nNaXKFuTW7Y）、手順書 §2 の見える化（光秀だけ99%）の型。競合に無い見せ方：蔵前の同じ川岸の店先を n08（頭の上に大きな暗い赤の光）・n11（光が消える）・n13（札差だけ青ざめる）の3カットで同じ構図にし、光の有無だけで谷から山を見せる。開いて見た広重『浅草川首尾の松御厩河岸』（n05）の形を、作り話の川岸の絵にもそろえる",
+ "fiction": true,
+ "world_rules": [
+  "足すルールは1つだけ：旗本・御家人の頭の上に、札差から借りている金の額が光って出る（作り話）。絵では数字を描かず、光の大きさと色で見せる",
+  "頭の上の額は、ほかの人には見えるが、本人には自分の頭の上は見えない。旗本は自分がいくら借りたかを帳面で知っているだけ",
+  "札差・町人・役人の頭の上には何も出ない。札差は旗本の頭の上の額を見られる",
+  "額を数字で言うのは語り手だけ。人物は頭の上の数字を口にしない",
+  "松平定信が棄捐令を出したのは、札差の届け出（史実）による。定信が頭の上の数字を見て決めたとは言わない",
+  "棄捐令で消えるのは天明4年（1784年）より前の借金（史実）。額が0になるのは作り話の見せ方"
+ ],
+ "world_terms": [
+  "頭",
+  "数字",
+  "額",
+  "0両",
+  "光",
+  "見え"
+ ],
+ "voices": {},
+ "characters": {
+  "hatamoto": {
+   "name": "若い旗本（30前後・作り話・名は言わない）",
+   "desc_en": "A young Edo-period hatamoto samurai about thirty: thin tired face with hollow cheeks, worried eyebrows, shaved pate with a neat topknot, a faded dark green kimono with a worn grey hakama, two swords at his waist."
+  },
+  "fudasashi": {
+   "name": "蔵前の札差（50前後・作り話・名は言わない）",
+   "desc_en": "A wealthy Edo-period rice broker and moneylender about fifty: plump round face, small sharp eyes, shaved pate with a glossy topknot, a luxurious black silk haori lined with bright red silk over a dark brown striped kimono, a gold tobacco pipe in his hand."
+  }
+ },
+ "facts": [
+  "札差は浅草蔵前付近にいた商人で、旗本・御家人に代わって幕府の米蔵から蔵米を受け取り、売って金に換える代行をした。手数料は米100俵につき金3分。蔵米を担保に武士へ金を貸し、利息などで大きな利益を得た。1724年（享保9年）に109人の株仲間が公認された。安永〜天明（1772〜89年）ごろが最盛期で、豪奢な「蔵前風」の風俗も生まれた。出どころ：コトバンク「札差」（日本大百科全書ほか） https://kotobank.jp/word/札差-70024",
+  "1789年（寛政元年）9月、老中・松平定信らが棄捐令を出した。1784年（天明4年）以前の借金は元金・利子とも破棄され、天明5年からの分は年6%の年賦返済に、新しい貸付の利率は18%から12%に下げられた。出どころ：コトバンク「棄捐令」（日本大百科全書・世界大百科事典・山川 日本史小辞典） https://kotobank.jp/word/棄捐令-51111 、ウィキペディア「棄捐令」 https://ja.wikipedia.org/wiki/棄捐令 （札差への申渡しは寛政元年9月16日、北町奉行所）",
+  "札差88人から届け出のあった額の合計は金118万7808両3歩（96人のうち8人が答申に応じず、正確な総額は不明）。世界大百科事典は「118万両余」。出どころ：ウィキペディア「棄捐令」・コトバンク「棄捐令」。neta.json の注のとおり、台本は「およそ120万両といわれる」と幅で言う",
+  "棄捐令のあと、札差は大きな損を受け、旗本・御家人に金を貸さなくなった（貸し渋り）。幕府は猿屋町会所を設け、経営が苦しい札差に低利で貸し付けた。出どころ：コトバンク「棄捐令」（旺文社日本史事典・世界大百科事典）、ウィキペディア「棄捐令」。台本には入れていない（オチのあとを下がる話で終えないため）",
+  "首尾の松は、浅草御蔵の四番堀と五番堀の間の隅田川岸にあり、川の上へ枝を張り出した松で、船頭や客の目印だったとされる。出どころ：国土交通省 観光庁 多言語解説文データベース「首尾の松」 https://www.mlit.go.jp/tagengo-db/R1-01378.html 、nippon.com「浅草川首尾の松御厩河岸」 https://www.nippon.com/ja/guide-to-japan/gu004045/",
+  "本物の画像 n05：Wikimedia Commons「Asakusagawa shubi no matsu oumayagashi LCCN2009631873.jpg」（歌川広重『名所江戸百景 浅草川首尾の松御厩河岸』1857年・5702×8400・パブリックドメイン・米国議会図書館）。台本を書く前に開いて目で見た形：星の散る濃い紺の夜空、左上から川の上へ張り出す黒い松の枝、左の緑の竹の簾、手前に屋根のある木の屋形舟（緑の簾）、青い川に小舟がいくつも浮かび、向こう岸に低い町並み。この形を作り話の川岸の n04・n08・n11・n13 の image_en にも書いた",
+  "neta.json の fact_main を本文と1文ずつ照らした：①「1789年（寛政元年）、老中の松平定信が棄捐令を出し」はコトバンクとウィキペディアの本文と合う。②「天明4年（1784年）以前の札差からの旗本・御家人の借金を帳消し」は日本大百科全書の「1784年（天明4）以前は元金・利子とも破棄」と合う。③「札差88人の届け出額の合計は約118万両」はウィキペディアの「札差88人から届け出のあった額の合計で、金118万7808両3歩」と合う。本文に無い言い方は0件",
+  "作り話：旗本・御家人の頭の上に札差への借金の額が見えること、棄捐令の日にその数字が一斉に0になること、若い旗本と札差の人物は作り話"
+ ],
+ "cuts": [
+  {
+   "id": "n01",
+   "hook": "旗本の\n借金額",
+   "narration": "旗本の頭に借金が見えたら、1789年、全員0両になる。",
+   "highlight": [
+    "全員0両"
+   ],
+   "image_en": "Evening on a riverside lane in Edo: a long line of samurai in faded kimono stand shoulder to shoulder, and above each head floats a large dull red glowing blank light; in the middle, the young hatamoto stares up in shock as all the red lights above the line begin to fade at once. Heads and lights in the middle of the frame with wide space above, nothing written anywhere.",
+   "shots": [
+    "n01",
+    "n01@face"
+   ],
+   "chars": [
+    "hatamoto"
+   ],
+   "anim": "kling",
+   "tts_text": "はたもとの頭に借金が見えたら、せんななひゃくはちじゅうきゅうねん、全員ゼロりょうになる。",
+   "image": "Evening on a riverside lane in Edo: a long line of samurai in faded kimono stand shoulder to shoulder, and above each head floats a large dull red glowing blank light; in the middle, the young hatamoto stares up in shock as all the red lights above the line begin to fade at once. Heads and lights in the middle of the frame with wide space above, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n02",
+   "narration": "頭の上には、札差から借りた金の額が光る。",
+   "highlight": [
+    "借りた金の額"
+   ],
+   "image_en": "Close view of the young hatamoto walking along an Edo street, a large dull red glowing blank light floating above his head, while townspeople behind him glance up at it and whisper; he cannot see it himself and looks straight ahead. His face and the light in the middle of the frame with wide space above.",
+   "shots": [
+    "n02",
+    "n02@face"
+   ],
+   "chars": [
+    "hatamoto"
+   ],
+   "tts_text": "頭の上には、ふださしから借りた金の額が光る。",
+   "image": "Close view of the young hatamoto walking along an Edo street, a large dull red glowing blank light floating above his head, while townspeople behind him glance up at it and whisper; he cannot see it himself and looks straight ahead. His face and the light in the middle of the frame with wide space above."
+  },
+  {
+   "id": "n03",
+   "narration": "札差は浅草蔵前で、旗本の米を金に換える商人。",
+   "highlight": [
+    "浅草蔵前"
+   ],
+   "image_en": "Inside a large Edo rice broker's shop near the shogun's rice granaries: porters carry straw rice bales in from the river, and the rice broker sits on a raised wooden floor counting gold coins with a pleased smile; nothing floats above his head. Plain unmarked bales and blank shop curtains.",
+   "shots": [
+    "n03",
+    "n03@close"
+   ],
+   "chars": [
+    "fudasashi"
+   ],
+   "tts_text": "ふださしは、あさくさくらまえで、はたもとの米を金に換える商人。",
+   "image": "Inside a large Edo rice broker's shop near the shogun's rice granaries: porters carry straw rice bales in from the river, and the rice broker sits on a raised wooden floor counting gold coins with a pleased smile; nothing floats above his head. Plain unmarked bales and blank shop curtains."
+  },
+  {
+   "id": "n04",
+   "narration": "その米を形に、高い利子で金も貸した。",
+   "highlight": [
+    "高い利子"
+   ],
+   "image_en": "Night at the rice broker's shop on the Kuramae riverbank, a big black pine branch reaching out over the blue river behind; the rice broker slides a small stack of gold coins across the floor to the young hatamoto, who bows low with his hands on the floor, a dull red glowing blank light swelling above his bowed head. Both faces in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n04",
+    "n04@right"
+   ],
+   "chars": [
+    "fudasashi",
+    "hatamoto"
+   ],
+   "image": "Night at the rice broker's shop on the Kuramae riverbank, a big black pine branch reaching out over the blue river behind; the rice broker slides a small stack of gold coins across the floor to the young hatamoto, who bows low with his hands on the floor, a dull red glowing blank light swelling above his bowed head. Both faces in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n05",
+   "narration": "広重が描いた蔵前の川岸、首尾の松。",
+   "highlight": [
+    "首尾の松"
+   ],
+   "real": "https://commons.wikimedia.org/wiki/File:Asakusagawa_shubi_no_matsu_oumayagashi_LCCN2009631873.jpg",
+   "image_en": "Edo woodblock print style night scene of the Sumida River at Kuramae: a deep navy sky full of small stars, a black pine branch spreading from the upper left over the water, a green bamboo blind at the left, a roofed wooden pleasure boat in front, small boats on the blue river and a low line of town on the far bank. No writing.",
+   "shots": [
+    "n05",
+    "n05@close"
+   ],
+   "chars": [],
+   "tts_text": "ひろしげが描いた、くらまえの川岸、しゅびのまつ。",
+   "real_src": {
+    "題": "File:Asakusagawa shubi no matsu oumayagashi LCCN2009631873.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Asakusagawa_shubi_no_matsu_oumayagashi_LCCN2009631873.jpg/1920px-Asakusagawa_shubi_no_matsu_oumayagashi_LCCN2009631873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Asakusagawa_shubi_no_matsu_oumayagashi_LCCN2009631873.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Asakusagawa_shubi_no_matsu_oumayagashi_LCCN2009631873.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "n06",
+   "narration": "札差は店を大きくし、蔵前風と呼ばれる派手な暮らし。",
+   "highlight": [
+    "蔵前風"
+   ],
+   "image_en": "A lavish Edo banquet room lit by many lanterns: the rice broker in his red-lined black silk haori laughs with a wide open mouth, holding up a sake cup, surrounded by trays of fine food and musicians with shamisen. His face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n06",
+    "n06@face"
+   ],
+   "chars": [
+    "fudasashi"
+   ],
+   "tts_text": "ふださしは店を大きくし、くらまえふうと呼ばれる派手な暮らし。",
+   "image": "A lavish Edo banquet room lit by many lanterns: the rice broker in his red-lined black silk haori laughs with a wide open mouth, holding up a sake cup, surrounded by trays of fine food and musicians with shamisen. His face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n07",
+   "narration": "利子は年18%。頭の数字は止まらない。",
+   "highlight": [
+    "年18%"
+   ],
+   "image_en": "Close view of the young hatamoto sitting alone in a bare dim room at night, holding an empty purse upside down with nothing falling out, his eyes red and exhausted; above his head the dull red glowing blank light has grown as big as a temple bell. His face and the light in the middle of the frame with wide space above.",
+   "shots": [
+    "n07",
+    "n07@face"
+   ],
+   "chars": [
+    "hatamoto"
+   ],
+   "tts_text": "利子は、ねん、じゅうはちパーセント。頭の数字は止まらない。",
+   "image": "Close view of the young hatamoto sitting alone in a bare dim room at night, holding an empty purse upside down with nothing falling out, his eyes red and exhausted; above his head the dull red glowing blank light has grown as big as a temple bell. His face and the light in the middle of the frame with wide space above."
+  },
+  {
+   "id": "n08",
+   "narration": "蔵前の店先には、赤く光る頭の行列。",
+   "highlight": [
+    "行列"
+   ],
+   "image_en": "Grey evening at the rice broker's shopfront on the Kuramae riverbank, a big black pine branch spreading over the blue river behind and small boats on the water: a long line of thin samurai with bowed heads waits at the shop, each with a huge dull red glowing blank light above his head, the young hatamoto at the front; the rice broker looks down at them from the doorway with a cold smile. Seen from the river side, heads and lights in the middle of the frame with wide space above, nothing written anywhere.",
+   "shots": [
+    "n08",
+    "n08@close"
+   ],
+   "chars": [
+    "hatamoto",
+    "fudasashi"
+   ],
+   "tts_text": "くらまえの店先には、赤く光る頭の行列。",
+   "image": "Grey evening at the rice broker's shopfront on the Kuramae riverbank, a big black pine branch spreading over the blue river behind and small boats on the water: a long line of thin samurai with bowed heads waits at the shop, each with a huge dull red glowing blank light above his head, the young hatamoto at the front; the rice broker looks down at them from the doorway with a cold smile. Seen from the river side, heads and lights in the middle of the frame with wide space above, nothing written anywhere."
+  },
+  {
+   "id": "n09",
+   "narration": "1789年、老中・松平定信が棄捐令を出す。",
+   "highlight": [
+    "棄捐令"
+   ],
+   "image_en": "In a stern hall of Edo Castle, Matsudaira Sadanobu, a serious lean shogunate senior councilor about thirty with a narrow calm face, neat topknot and formal pale grey kamishimo, holds out a folded blank document to an official kneeling before him; nothing floats above anyone's head. His face in the middle of the frame, the document shows no writing.",
+   "shots": [
+    "n09",
+    "n09@close"
+   ],
+   "chars": [],
+   "tts_text": "せんななひゃくはちじゅうきゅうねん、ろうじゅう、まつだいらさだのぶが、きえんれいを出す。",
+   "image": "In a stern hall of Edo Castle, Matsudaira Sadanobu, a serious lean shogunate senior councilor about thirty with a narrow calm face, neat topknot and formal pale grey kamishimo, holds out a folded blank document to an official kneeling before him; nothing floats above anyone's head. His face in the middle of the frame, the document shows no writing."
+  },
+  {
+   "id": "n10",
+   "narration": "天明4年より前の借金は、元も利子も帳消し。",
+   "highlight": [
+    "帳消し"
+   ],
+   "image_en": "At the Edo city magistrate's office, a row of rice brokers in rich black haori kneel on white gravel while an official on the veranda reads from a blank scroll; the rice broker in front lifts his head with wide disbelieving eyes. Faces in the middle of the frame, the scroll shows no writing.",
+   "shots": [
+    "n10",
+    "n10@face"
+   ],
+   "chars": [
+    "fudasashi"
+   ],
+   "tts_text": "てんめいよねんより前の借金は、もとも利子も、ちょうけし。",
+   "image": "At the Edo city magistrate's office, a row of rice brokers in rich black haori kneel on white gravel while an official on the veranda reads from a blank scroll; the rice broker in front lifts his head with wide disbelieving eyes. Faces in the middle of the frame, the scroll shows no writing."
+  },
+  {
+   "id": "n11",
+   "narration": "その日、江戸じゅうの旗本の頭が、一斉に0両。",
+   "highlight": [
+    "一斉に0両"
+   ],
+   "image_en": "Bright golden morning at the same rice broker's shopfront on the Kuramae riverbank, the same big black pine branch over the blue river and small boats behind: the same long line of samurai now stands up straight, and every red light above their heads has vanished into thin sparks drifting away; the young hatamoto at the front turns to stare at the empty air above the heads of the men beside him with a huge stunned grin. Seen from the river side, faces in the middle of the frame with wide space above, nothing written anywhere.",
+   "shots": [
+    "n11",
+    "n11@face"
+   ],
+   "chars": [
+    "hatamoto"
+   ],
+   "anim": "kling",
+   "peak": true,
+   "tts_text": "その日、江戸じゅうの、はたもとの頭が、いっせいに、ゼロりょう。",
+   "image": "Bright golden morning at the same rice broker's shopfront on the Kuramae riverbank, the same big black pine branch over the blue river and small boats behind: the same long line of samurai now stands up straight, and every red light above their heads has vanished into thin sparks drifting away; the young hatamoto at the front turns to stare at the empty air above the heads of the men beside him with a huge stunned grin. Seen from the river side, faces in the middle of the frame with wide space above, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n12",
+   "narration": "消えた額は、およそ120万両といわれる。",
+   "highlight": [
+    "120万両"
+   ],
+   "image_en": "Inside the rice broker's storehouse, tall stacks of plain wooden money chests stand in rows, and they crumble into drifting dust in the lantern light while the rice broker reaches out with both hands too late. His face and the chests in the middle of the frame, no writing on the chests.",
+   "shots": [
+    "n12",
+    "n12@close"
+   ],
+   "chars": [
+    "fudasashi"
+   ],
+   "tts_text": "消えた額は、およそ、ひゃくにじゅうまんりょうといわれる。",
+   "image": "Inside the rice broker's storehouse, tall stacks of plain wooden money chests stand in rows, and they crumble into drifting dust in the lantern light while the rice broker reaches out with both hands too late. His face and the chests in the middle of the frame, no writing on the chests."
+  },
+  {
+   "id": "n13",
+   "narration": "0の頭が並ぶ店先で、札差だけが青ざめた。",
+   "highlight": [
+    "札差だけ"
+   ],
+   "image_en": "Golden morning at the same rice broker's shopfront on the Kuramae riverbank, the same big black pine branch over the blue river behind: the line of samurai cheer and toss their hats with no lights above their heads, while the rice broker in his red-lined black silk haori stands frozen in the doorway with a pale bluish face, his gold pipe falling from his hand. His face in the middle of the frame with wide space above, nothing written anywhere.",
+   "shots": [
+    "n13",
+    "n13@face"
+   ],
+   "chars": [
+    "fudasashi",
+    "hatamoto"
+   ],
+   "tts_text": "ゼロの頭が並ぶ店先で、ふださしだけが青ざめた。",
+   "image": "Golden morning at the same rice broker's shopfront on the Kuramae riverbank, the same big black pine branch over the blue river behind: the line of samurai cheer and toss their hats with no lights above their heads, while the rice broker in his red-lined black silk haori stands frozen in the doorway with a pale bluish face, his gold pipe falling from his hand. His face in the middle of the frame with wide space above, nothing written anywhere."
+  },
+  {
+   "id": "n14",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えて。",
+   "image_en": "Dusk on the Kuramae riverbank under the big black pine branch: the young hatamoto sits on the stone embankment with a relaxed smile, nothing floating above his head, watching small boats glide on the blue river under the first stars.",
+   "shots": [
+    "n14"
+   ],
+   "chars": [
+    "hatamoto"
+   ],
+   "image": "Dusk on the Kuramae riverbank under the big black pine branch: the young hatamoto sits on the stone embankment with a relaxed smile, nothing floating above his head, watching small boats glide on the blue river under the first stars."
+  }
+ ],
+ "tempo": 1.35,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}

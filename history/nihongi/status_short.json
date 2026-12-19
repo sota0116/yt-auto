@@ -1,1 +1,18 @@
-{}
+{
+ "work": "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/S204_r093",
+ "done": [
+  "pick",
+  "write",
+  "gate_script",
+  "voice",
+  "images",
+  "motion",
+  "gate_images",
+  "build"
+ ],
+ "started": "2026-12-20T01:28:09+09:00",
+ "tries": 1,
+ "code": "0eec95202859",
+ "stage": "gate_video",
+ "updated": "2026-12-20T02:12:56+09:00"
+}

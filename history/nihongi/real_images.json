@@ -2317,5 +2317,29 @@
   "源": "url",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-20",
+  "回": "S203_r074",
+  "カット": "n09",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Takemikazuchi-pins-Namazu-with-Kaname-ishi-spirit-stone-1855.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Takemikazuchi-pins-Namazu-with-Kaname-ishi-spirit-stone-1855.png",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Takemikazuchi-pins-Namazu-with-Kaname-ishi-spirit-stone-1855.png",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Takemikazuchi-pins-Namazu-with-Kaname-ishi-spirit-stone-1855.png",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-20",
+  "回": "S204_r093",
+  "カット": "n05",
+  "題": "File:Asakusagawa shubi no matsu oumayagashi LCCN2009631873.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Asakusagawa_shubi_no_matsu_oumayagashi_LCCN2009631873.jpg/1920px-Asakusagawa_shubi_no_matsu_oumayagashi_LCCN2009631873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Asakusagawa_shubi_no_matsu_oumayagashi_LCCN2009631873.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Asakusagawa_shubi_no_matsu_oumayagashi_LCCN2009631873.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]
