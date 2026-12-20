@@ -286,5 +286,29 @@
   "源": "openverse",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-21",
+  "回": "042_a4_467537b0",
+  "カット": "C0305",
+  "題": "File:Nagoya City Bus Nakagawa Garage 20160729.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Nagoya_City_Bus_Nakagawa_Garage_20160729.jpg/1920px-Nagoya_City_Bus_Nakagawa_Garage_20160729.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Nagoya_City_Bus_Nakagawa_Garage_20160729.jpg",
+  "検索語": "city bus depot garage Japan",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-21",
+  "回": "042_a4_467537b0",
+  "カット": "C0603",
+  "題": "620 Barracks and Quarters. Binder #1, 1 Jan 51 thru 31 Dec 51",
+  "url": "https://www.dl.ndl.go.jp/api/iiif/14672146/R0000001/full/1920,/0/default.jpg",
+  "説明ページ": "http://dl.ndl.go.jp/info:ndljp/pid/14672146",
+  "検索語": "hospital rehabilitation room parallel bars",
+  "源": "japan_search",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]
