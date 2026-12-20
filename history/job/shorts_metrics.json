@@ -1740,7 +1740,16 @@
   "編集の版": 2,
   "言い方の版": 2,
   "bgm": "job_short_bgm_03_lofi.m4a",
-  "取った日": "2026-12-14T18:13:22+09:00"
+  "取った日": "2026-12-20T08:35:50+09:00",
+  "7d": {
+   "views": 539,
+   "averageViewPercentage": 62.13000000000001,
+   "averageViewDuration": 21,
+   "subscribersGained": 0,
+   "likes": 4,
+   "再生の出どころ": "公開の数字",
+   "score": 334.9
+  }
  },
  "20261214_1818_0": {
   "48h": {
@@ -1791,5 +1800,55 @@
   "言い方の版": 2,
   "bgm": "job_short_bgm_02_drive.m4a",
   "取った日": "2026-12-18T08:56:05+09:00"
+ },
+ "20261216_0010_0": {
+  "48h": {
+   "views": 150,
+   "averageViewPercentage": 50.11,
+   "averageViewDuration": 13,
+   "subscribersGained": 0,
+   "likes": 0,
+   "再生の出どころ": "公開の数字",
+   "score": 75.2
+  },
+  "video_id": "4gFaUIaYW38",
+  "title": "ホール係の残業は、訪問介護員の約2.2倍 #年収 #仕事",
+  "topic_id": "duel_ホール係（飲食物給仕）_訪問介護員（ヘルパー）_残業",
+  "kind": "duel",
+  "measure": "残業",
+  "hook": "ホール係の\n残業は倍",
+  "banner": [
+   "月13時間",
+   "ホール係の残業"
+  ],
+  "編集の版": 2,
+  "言い方の版": 2,
+  "bgm": "job_short_bgm_02_drive.m4a",
+  "取った日": "2026-12-20T08:35:50+09:00"
+ },
+ "20261216_0012_1": {
+  "48h": {
+   "views": 1145,
+   "averageViewPercentage": 52.52,
+   "averageViewDuration": 18,
+   "subscribersGained": 0,
+   "likes": 0,
+   "再生の出どころ": "公開の数字",
+   "score": 601.4
+  },
+  "video_id": "95Zg2Bl49gc",
+  "title": "会社員の仕事で、同じ会社に一番長くいるのは？ #年収 #仕事 #会社員",
+  "topic_id": "rank_会社員_勤続_hi",
+  "kind": "rank",
+  "measure": "勤続",
+  "hook": "同じ会社\n何年？",
+  "banner": [
+   "勤続が長い順",
+   "会社員の仕事10"
+  ],
+  "編集の版": 2,
+  "言い方の版": 2,
+  "bgm": "job_short_bgm_02_drive.m4a",
+  "取った日": "2026-12-20T08:35:50+09:00"
  }
 }

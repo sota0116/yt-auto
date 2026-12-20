@@ -1471,5 +1471,35 @@
   "ok": true,
   "why": "",
   "made_at": "2026-12-19T09:40:36+09:00"
+ },
+ {
+  "work": "20261220_0835_k0",
+  "topic_id": "kigyo_ninki_nitori",
+  "kind": "kigyo",
+  "measure": "企業_就活人気",
+  "title": "もしニトリに就職したら｜何歳でいくらになる？ #年収 #就活 #小売",
+  "hook": "どこに\n入る？",
+  "banner": null,
+  "編集の版": 2,
+  "言い方の版": 1,
+  "bgm": "job_short_bgm_01_tense.m4a",
+  "ok": true,
+  "why": "",
+  "made_at": "2026-12-20T09:06:23+09:00"
+ },
+ {
+  "work": "20261220_0906_r1",
+  "topic_id": "routine_保育士",
+  "kind": "routine",
+  "measure": "1日_医療・福祉",
+  "title": "保育士の1日｜子が眠る昼に息を確かめる、朝7時から夕方4時 #年収 #仕事",
+  "hook": "眠る子の\n息を数える",
+  "banner": null,
+  "編集の版": 2,
+  "言い方の版": 1,
+  "bgm": "job_short_bgm_01_tense.m4a",
+  "ok": true,
+  "why": "",
+  "made_at": "2026-12-20T09:21:21+09:00"
  }
 ]
