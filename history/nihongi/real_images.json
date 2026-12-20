@@ -2485,5 +2485,17 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-21",
+  "回": "S209_r101",
+  "カット": "n02",
+  "題": "https://dl.ndl.go.jp/api/iiif/2592411/R0000013/pct:47,6,41,76/1200,/0/default.jpg",
+  "url": "https://dl.ndl.go.jp/api/iiif/2592411/R0000013/pct:47,6,41,76/1200,/0/default.jpg",
+  "説明ページ": "https://dl.ndl.go.jp/api/iiif/2592411/R0000013/pct:47,6,41,76/1200,/0/default.jpg",
+  "検索語": "https://dl.ndl.go.jp/api/iiif/2592411/R0000013/pct:47,6,41,76/1200,/0/default.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]
