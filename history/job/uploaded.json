@@ -1035,7 +1035,7 @@
   "seconds": 507,
   "title_now": "【士業の謎】公認会計士・税理士は、なぜ平均より短く働いて年収が約265万円高いのか",
   "synthetic_on": null,
-  "views_now": 267,
+  "views_now": 379,
   "published": true,
   "published_at": "2026-12-18T19:00:22+09:00"
  },
@@ -1056,12 +1056,14 @@
    "あなたの時給はケアマネージャーより上？ 現場で5年働いてやっと試験を受けられる仕事"
   ],
   "comment": "ケアマネージャーを含む、主な職業の年収と労働時間の一覧表を、LINEで無料で受け取れます。\nhttps://utage-system.com/line/open/m1FcpYY2zwWA?mtid=obkoW3UnzT4f",
-  "privacy_now": "private",
-  "publish_at": "2026-12-20T10:00:00Z",
+  "privacy_now": "public",
+  "publish_at": null,
   "seconds": 514,
   "title_now": "【介護の明暗】ケアマネージャーは、なぜヘルパーより短く働いて年収が上なのか",
   "synthetic_on": null,
-  "views_now": 0
+  "views_now": 0,
+  "published": true,
+  "published_at": "2026-12-20T19:00:23+09:00"
  },
  {
   "work": "034_a4_d6326174",
@@ -1153,7 +1155,7 @@
   ],
   "comment": "電車の運転士を含む、主な職業の年収と労働時間の一覧表を、LINEで無料で受け取れます。\nhttps://utage-system.com/line/open/m1FcpYY2zwWA?mtid=obkoW3UnzT4f",
   "privacy_now": "private",
-  "publish_at": null,
+  "publish_at": "2026-12-28T19:00:00+09:00",
   "seconds": 522,
   "title_now": "【運転席の謎】電車の運転士、同じ線路を走るのにベテランと若手で年収が約396万円違う理由",
   "synthetic_on": null,
