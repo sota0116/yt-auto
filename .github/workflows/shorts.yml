@@ -5,8 +5,9 @@
 # ・PAUSED が 1 の間は作らない（数字を取るのは続ける）
 name: shorts
 on:
-  schedule:
-    - cron: "47 20 * * *"   # 毎日 05:47 JST
+  # 2026-12-21 job を英語 Engineering Cutaways へ改装済みのため定時停止
+  # schedule:
+  #   - cron: "47 20 * * *"   # 毎日 05:47 JST
   workflow_dispatch:
     inputs:
       n:
