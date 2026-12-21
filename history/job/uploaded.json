@@ -1035,7 +1035,7 @@
   "seconds": 507,
   "title_now": "【士業の謎】公認会計士・税理士は、なぜ平均より短く働いて年収が約265万円高いのか",
   "synthetic_on": null,
-  "views_now": 379,
+  "views_now": 589,
   "published": true,
   "published_at": "2026-12-18T19:00:22+09:00"
  },
@@ -1061,7 +1061,7 @@
   "seconds": 514,
   "title_now": "【介護の明暗】ケアマネージャーは、なぜヘルパーより短く働いて年収が上なのか",
   "synthetic_on": null,
-  "views_now": 0,
+  "views_now": 6,
   "published": true,
   "published_at": "2026-12-20T19:00:23+09:00"
  },
@@ -1155,7 +1155,7 @@
   ],
   "comment": "電車の運転士を含む、主な職業の年収と労働時間の一覧表を、LINEで無料で受け取れます。\nhttps://utage-system.com/line/open/m1FcpYY2zwWA?mtid=obkoW3UnzT4f",
   "privacy_now": "private",
-  "publish_at": "2026-12-28T19:00:00+09:00",
+  "publish_at": "2026-12-28T10:00:00Z",
   "seconds": 522,
   "title_now": "【運転席の謎】電車の運転士、同じ線路を走るのにベテランと若手で年収が約396万円違う理由",
   "synthetic_on": null,
@@ -1225,6 +1225,12 @@
    "バス運転手の年収は約453万円。それでも1時間の値段は介護職員より安い理由",
    "あなたの1時間はバス運転手より上？ 年収で上に立つ仕事を、時給に直したら"
   ],
-  "comment": "バス運転手を含む、主な職業の年収と労働時間の一覧表を、LINEで無料で受け取れます。\nhttps://utage-system.com/line/open/m1FcpYY2zwWA?mtid=obkoW3UnzT4f"
+  "comment": "バス運転手を含む、主な職業の年収と労働時間の一覧表を、LINEで無料で受け取れます。\nhttps://utage-system.com/line/open/m1FcpYY2zwWA?mtid=obkoW3UnzT4f",
+  "privacy_now": "private",
+  "publish_at": null,
+  "seconds": 526,
+  "title_now": "【給与逆転】バス運転手と理学療法士、年収はほぼ同じ。1時間の値段にした結果",
+  "synthetic_on": null,
+  "views_now": 0
  }
 ]
