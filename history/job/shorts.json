@@ -1501,5 +1501,35 @@
   "ok": true,
   "why": "",
   "made_at": "2026-12-20T09:21:21+09:00"
+ },
+ {
+  "work": "20261221_0853_k0",
+  "topic_id": "kigyo_ninki_ajinomoto",
+  "kind": "kigyo",
+  "measure": "企業_就活人気",
+  "title": "もし味の素に就職したら｜惣菜屋の店主が戻る日 #年収 #就活 #食品メーカー",
+  "hook": "どこに\n入る？",
+  "banner": null,
+  "編集の版": 2,
+  "言い方の版": 1,
+  "bgm": "job_short_bgm_03_lofi.m4a",
+  "ok": true,
+  "why": "",
+  "made_at": "2026-12-21T09:17:15+09:00"
+ },
+ {
+  "work": "20261221_0917_r1",
+  "topic_id": "routine_歯科衛生士",
+  "kind": "routine",
+  "measure": "1日_医療・福祉",
+  "title": "歯科衛生士の1日｜昼食は午後1時半、朝9時40分から夜7時 #年収 #仕事",
+  "hook": "他人の口が\n職場",
+  "banner": null,
+  "編集の版": 2,
+  "言い方の版": 1,
+  "bgm": "job_short_bgm_01_tense.m4a",
+  "ok": true,
+  "why": "",
+  "made_at": "2026-12-21T09:33:57+09:00"
  }
 ]
