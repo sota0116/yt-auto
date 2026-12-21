@@ -36,7 +36,7 @@ jobs:
       STOCK_PHASE: ${{ vars.STOCK_PHASE }}
       AXIS_TYPES: ${{ vars.AXIS_TYPES }}
       PUBLISH_TIME: ${{ vars.PUBLISH_TIME }}
-      CHANNELS: job nihongi okinu   # spi は 2026-11-11 から外した（チャンネルを作り変え中。古い動画の予約と新しい制作を止める）。 okinu（金運おきぬ）は 2026-10-29 に足した（kinds。手で上げた uploaded.json は読むだけ）。 nihongi（アナザー日本紀）は 2026-10-30 から毎日の制作に入れた（ショート1日2本＋横動画2日に1本の枠の予約は watch.py の schedule_tomorrow_kinds）。spi（千年こよみ）は 2026-10-28 から見るだけ、2026-10-29 から毎日の制作に入れたので予約もする（公開日は pub_plan.json の pub_date を守る）
+      CHANNELS: nihongi   # spi は 2026-11-11 から外した（チャンネルを作り変え中。古い動画の予約と新しい制作を止める）。 okinu（金運おきぬ）は 2026-10-29 に足した（kinds。手で上げた uploaded.json は読むだけ）。 nihongi（アナザー日本紀）は 2026-10-30 から毎日の制作に入れた（ショート1日2本＋横動画2日に1本の枠の予約は watch.py の schedule_tomorrow_kinds）。spi（千年こよみ）は 2026-10-28 から見るだけ、2026-10-29 から毎日の制作に入れたので予約もする（公開日は pub_plan.json の pub_date を守る）
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
