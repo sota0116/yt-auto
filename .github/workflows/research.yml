@@ -37,7 +37,7 @@ concurrency:
 
 env:   # 2026-12-08：下の check と research の両方で使うので、ジョブの中からここへ上げた
   TZ: Asia/Tokyo
-  CHANNELS: ${{ inputs.channels || 'job spi nihongi okinu' }}   # 2026-12-13 job 再開、urashiten 停止
+  CHANNELS: ${{ inputs.channels || 'spi nihongi okinu' }}   # 2026-12-13 job 再開、urashiten 停止
 
 jobs:
   # 2026-12-08：定時の予備を足したので、先に「今日の分が全チャンネル済んでいるか」だけを見る。済んでいれば research を丸ごと飛ばす
@@ -114,8 +114,8 @@ jobs:
           force=""; [ "${{ github.event_name }}" = "workflow_dispatch" ] && force="--force"
           for ch in $CHANNELS; do python -X utf8 pipeline/research.py "$ch" $force || bad=1; done
           exit $bad
-      - name: 学ぶ（仕事ch。うちの回の数字から、次の回で試すことを1つ決める。learn_job.py）
-        if: always()
+      - name: 学ぶ（仕事ch。改装済みのため停止）
+        if: false
         env:
           GH_TOKEN: ${{ github.token }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ env.CLAUDE_PICK == 'sub' && secrets.CLAUDE_CODE_OAUTH_TOKEN_SUB || secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -124,8 +124,8 @@ jobs:
         run: |
           [ -f "history/job/学び/$(date +%F).md" ] && { echo "今日の学びは書いてあるので飛ばします"; exit 0; }
           python -X utf8 pipeline/learn_job.py job
-      - name: 仕事ch のネタ帳を足す（今日選べる行が6行を切ったら、統計の職業から。refill_job_neta.py）
-        if: always()
+      - name: 仕事ch のネタ帳を足す（改装済みのため停止）
+        if: false
         env:
           GH_TOKEN: ${{ github.token }}
         run: python -X utf8 pipeline/refill_job_neta.py
