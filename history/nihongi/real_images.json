@@ -2497,5 +2497,17 @@
   "源": "url",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-22",
+  "回": "S210_r107",
+  "カット": "n07",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/e/ef/2024-10-26_Kanazawa_Castle%2C_Ishikawa-mon.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/2024-10-26_Kanazawa_Castle%2C_Ishikawa-mon.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/e/ef/2024-10-26_Kanazawa_Castle%2C_Ishikawa-mon.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/e/ef/2024-10-26_Kanazawa_Castle%2C_Ishikawa-mon.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]

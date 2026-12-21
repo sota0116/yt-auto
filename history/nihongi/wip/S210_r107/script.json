@@ -1,0 +1,364 @@
+{
+ "format": "short",
+ "title": "もしも江戸城で大名の「石高」が見えたら。島津も伊達も小さく見え、加賀の前田だけ札がはみ出す #もしも #日本史 #江戸時代",
+ "promise": "江戸の大名で百万石をこえたのは加賀の前田だけで、2位の島津（70万石台）・3位の伊達（約62万石）とどれだけ差があったかが分かる。",
+ "desc": "あなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※大名の頭の上に石高が札で見えること、江戸城の廊下で前田家の当主が札を隠そうとする場面は作り話です。加賀藩（前田家）の石高がおよそ102万石で、徳川幕府を別にすれば全国の大名でいちばん大きかったこと、島津家は77万石・伊達家は62万石とされること（明治1〜2年の石高。島津家は時期により72万石余ともされる）、1石がだいたい1人が1年に食べる米の量だったこと、前田家が富を幕府の脅威と見られないよう気を配り、加賀友禅や金箔などの工芸を育てたことは、史実をもとにしています（石川県立図書館『レファレンス通信』No.25、nippon.com、観光庁 多言語解説文データベース）。\n※金沢城の写真：Alexey Komarov / Wikimedia Commons（CC BY 4.0）。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "日本史",
+  "江戸時代",
+  "加賀百万石",
+  "前田家",
+  "石高",
+  "大名",
+  "雑学"
+ ],
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯と夕日の暖かい色。縦長で1枚の絵に1つの場面（コマ割り・上下2分割にしない・枠を付けない）。大事な物は画面の縦30〜65%・真ん中。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "banner": [
+  "アナザー日本紀",
+  "前田の札だけはみ出す"
+ ],
+ "bgm": null,
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "characters_dir": "../../characters",
+ "characters": {
+  "maeda": {
+   "name": "加賀の殿様・前田家の当主（40代・作り話の場面）",
+   "desc_en": "The lord of Kaga, a dignified Japanese daimyo about forty-five: broad calm face, thick eyebrows, neat chonmage topknot, formal pale grey-green kamishimo over a dark kimono with a small white plum-blossom crest."
+  },
+  "shimazu": {
+   "name": "薩摩の殿様・島津家の当主（50代・作り話の場面）",
+   "desc_en": "The lord of Satsuma, a sturdy Japanese daimyo about fifty: square sunburnt face, heavy brows, chonmage topknot, formal black kamishimo over a dark kimono with a small white cross-in-a-circle crest."
+  },
+  "date": {
+   "name": "仙台の殿様・伊達家の当主（30代・作り話の場面）",
+   "desc_en": "The lord of Sendai, a lean Japanese daimyo about thirty-five: sharp narrow face, thin moustache, chonmage topknot, formal deep navy kamishimo over a dark kimono."
+  }
+ },
+ "fiction": true,
+ "world_rules": [
+  "江戸城に来た大名の頭の上に、その家の石高（幕府が認めた表高）が、光る札で浮かぶ。城の中の人は誰でも、ほかの人の札を見られる。札の大きさは石高に比べて大きい。",
+  "自分の頭の上の札は、自分では見えない。前田は、老中たちの目が自分の頭の上に集まったことで、自分の札が大きいと知る（n13 は見えないまま袖で頭の上をおおう）。102万石の数は語り手が見る人に知らせる数字。",
+  "札は石高を見せるだけで、石高も家の格も変えない。札の数（島津は70万石台・伊達は約62万石・前田は102万石）は資料の値。",
+  "前田家が富を幕府の脅威と見られないよう気を配ったことは史実（n11 は背景として語り手が言う）。老中が札を見る場面、前田が札を隠そうとする場面、廊下でいちばん目立つ場面は作り話。",
+  "現実へ戻るのは n15 の「実際は」の1回だけ。"
+ ],
+ "world_terms": [
+  "札",
+  "頭",
+  "見え",
+  "万石",
+  "隠"
+ ],
+ "voices": {},
+ "competitor_note": "TTP：題材とネタ（大名家を1つの物差しで並べ、1つの家だけ飛び抜ける。石高の上位3家＝加賀・薩摩・仙台）を競合メモ『伸びている題材』3の 6-vtQfM22uI・VrOgdCSLK5w・bqoui7YZiF8（歴史じっくり紀行の徳川の大名家の並べ方）から借り、メモの『見える化の札1つで1人に絞る形でだけ』に合わせた。題の型は §3 の「もしも〜。〜、〇〇だけ〜」（S001 裏切り確率の型）。並びは bqoui7YZiF8 の『意外な事実（石高）→順に山場』。見せ方で足した物：同じ江戸城の廊下の構図（n01・n04・n12・n14）で札の大きさだけで差と逆転を見せ、本物の金沢城の写真と同じ形（白い壁・灰色の瓦・黒白の菱の格子の腰壁・暗い石垣）を n16 の絵にも書く。文・言い回しは写していない",
+ "facts": [
+  "石川県立図書館『レファレンス通信』No.25「加賀藩の歴史入門」（2015年8月）https://www.library.pref.ishikawa.lg.jp/file/3077.pdf （PDF の本文で確認。WebFetch で保存し Read で読んだ）：『大名がどのくらい領地をもっているかは…玄米の量（石高）であらわされました。この石高が加賀藩の場合およそ１０２万石であったことから、俗に「加賀百万石」と言われたのです。大名としての格や義務、幕府における役職なども石高によって決まりましたが、加賀藩の石高は徳川幕府を別にすれば全国の大名の中で最も大きなものでした。これに次ぐ鹿児島の島津家は７７万石、仙台の伊達家は６２万石とされています。（『丸善単位の辞典』p513 より、明治1～2年の石高）』。台本 n02・n05・n06・n08・n09 の根拠",
+  "同じ PDF：『米1石はだいたい1人が1年に食べる量で、金に換算すると約1両になりました』。台本 n03 の根拠。n10 の『百万人ほどが1年食べる米』は、102万石×（1石＝だいたい1人の1年分）の計算で、本文にそのままの文は無い",
+  "同じ PDF：『幕府に認められた加賀藩の石高は１０２万石でしたが、実際には１３５万石ほどの収穫があったとされています。公称の「１０２万石」を表高、実際の「１３５万石」を内高といいます』。札に出るのは表高と決めた（world_rules の1行目）。内高は字数のため声では言わない",
+  "nippon.com「江戸時代の大名石高ランキング（前編1～5位）：トップはやっぱり100万石のあの藩」2023年5月22日 https://www.nippon.com/ja/japan-data/h01683/ （本文で確認）：表高で1位 前田（加賀藩）102.5万石、2位 島津（薩摩藩）72.9万石、3位 伊達（仙台藩）62.6万石。表高で100万石をこえたのは加賀藩だけ。島津は石川県立図書館の77万石（明治初め）と時期で分かれるので、声は『70万石をこえる』と、どちらにも合う言い方にした。伊達の内高は100万石をこえていたという話もあるが、札は表高なので使わない",
+  "観光庁 多言語解説文データベース「武士、文化と芸術：前田家の権力と富」https://www.mlit.go.jp/tagengo-db/common/001554439.pdf （PDF の本文で確認）：『前田家は、彼らの富が将軍統治への脅威とみなされぬように、細心の注意を払っていた。そのため、故意に所有する多くの資源を文化的な発展のために充てるよう指示していた』『前田家からの支援と投資のおかげで、加賀友禅と加賀友禅の製品、そして金箔を使用した製品といった、石川県の最も有名な工芸が発展した』。台本 n11・n15・n16 の根拠。言い切らず n15 は『という』",
+  "neta.json の fact_main を本文と1文ずつ照らした：『表高は102万石』は石川県立図書館（およそ102万石）と nippon.com（102.5万石）にある。『100万石を超えた大名は加賀藩だけ』は nippon.com の表高の順位と、石川県立図書館の『徳川幕府を別にすれば全国の大名の中で最も大きな』にある。『島津家が約72〜77万石』は nippon.com 72.9万石と石川県立図書館 77万石の幅。『伊達家が約62万石』は両方にある。本文に無い言い方は0件",
+  "本物の画像 n07：Wikimedia Commons『File:2024-10-26 Kanazawa Castle, Ishikawa-mon.jpg』（Alexey Komarov・CC BY 4.0・4968×3312）https://commons.wikimedia.org/wiki/File:2024-10-26_Kanazawa_Castle,_Ishikawa-mon.jpg 。台本の前に縮小版を開いて目で見た形（白い漆喰の壁・灰色がかった白い瓦の反った屋根の2層の櫓・腰壁の黒と白の菱の格子・下の暗い石垣・青空）を、上がる史実の n16（加賀友禅を干す金沢城の櫓の前）の image_en に書いた（n08 は江戸城の廊下なので書かない）",
+  "同じ構図：n01・n04・n12・n14 は、同じ江戸城の長い廊下を正面の奥へ向けて見る構図（左に金の松の襖・右に白い障子・磨いた黒い板の床・両側に裃の大名が並ぶ）。札の大きさと色だけで、ふつうの大名（手のひらほどの淡い白）・島津と伊達（胴ほどの金）・前田（肩幅より広く、画面の上の端からはみ出す強い金）の差を見せる。いちばん深い谷 n12（暗い廊下・老中の目が前田へ）と山 n14（明るい廊下・全員が前田の札を見上げる）は同じ構図で、明かりと目線だけで落差を見せる",
+  "大名の頭の上に石高が札で見えること、老中が札を見る場面、前田が袖で札を隠そうとする場面は作り話"
+ ],
+ "cuts": [
+  {
+   "id": "n01",
+   "hook": "百万石が\n見えたら",
+   "narration": "もしも石高が頭に見えたら、前田は富を隠せない。",
+   "tts_text": "もしもこくだかが頭に見えたら、まえだはとみを隠せない。",
+   "highlight": [
+    "富を隠せない"
+   ],
+   "image_en": "A long Edo Castle corridor seen straight down its length: gold-leaf pine tree sliding doors on the left, white paper shoji on the right, a polished dark wooden floor, lords in formal kamishimo kneeling in two lines. Above each head floats a small pale white blank wooden tag, but above Maeda walking down the middle rises an enormous blank tag glowing strong gold, wider than his shoulders, running off the top of the picture; the kneeling lords stare up with wide eyes. Heads and tag bases around the middle of the frame, wide space above.",
+   "shots": [
+    "n01",
+    "n01@face"
+   ],
+   "chars": [
+    "maeda"
+   ],
+   "anim": "kling",
+   "image": "A long Edo Castle corridor seen straight down its length: gold-leaf pine tree sliding doors on the left, white paper shoji on the right, a polished dark wooden floor, lords in formal kamishimo kneeling in two lines. Above each head floats a small pale white blank wooden tag, but above Maeda walking down the middle rises an enormous blank tag glowing strong gold, wider than his shoulders, running off the top of the picture; the kneeling lords stare up with wide eyes. Heads and tag bases around the middle of the frame, wide space above.",
+   "motion": true
+  },
+  {
+   "id": "n02",
+   "narration": "江戸の大名の格は、石高で決まった。",
+   "tts_text": "江戸の大名のかくは、こくだかで決まった。",
+   "highlight": [
+    "石高"
+   ],
+   "image_en": "Inside an Edo-period rice storehouse, endless rows of straw rice bales stacked up to the dark rafters, a samurai official in plain kamishimo walking between them with a lantern, warm lantern light.",
+   "shots": [
+    "n02",
+    "n02@close"
+   ],
+   "chars": [],
+   "image": "Inside an Edo-period rice storehouse, endless rows of straw rice bales stacked up to the dark rafters, a samurai official in plain kamishimo walking between them with a lantern, warm lantern light."
+  },
+  {
+   "id": "n03",
+   "narration": "1石は、だいたい1人が1年に食べる米。",
+   "tts_text": "いっこくは、だいたいひとりがいちねんに食べる米。",
+   "highlight": [
+    "1人が1年"
+   ],
+   "image_en": "An Edo townsman family of four at a low table in a row house eats bowls of rice, and beside them stand two plump straw rice bales; warm evening lantern light, contented faces.",
+   "shots": [
+    "n03",
+    "n03@close"
+   ],
+   "chars": [],
+   "image": "An Edo townsman family of four at a low table in a row house eats bowls of rice, and beside them stand two plump straw rice bales; warm evening lantern light, contented faces."
+  },
+  {
+   "id": "n04",
+   "narration": "江戸城で、大名の頭に札が浮かぶ。",
+   "tts_text": "江戸城で、大名の頭にふだが浮かぶ。",
+   "highlight": [
+    "札"
+   ],
+   "image_en": "A long Edo Castle corridor seen straight down its length: gold-leaf pine tree sliding doors on the left, white paper shoji on the right, a polished dark wooden floor, lords in formal kamishimo kneeling in two lines. Above every head floats a small pale white blank wooden tag about the size of a palm, glowing softly; the lords glance at one another's tags in surprise. Heads and tags around the middle of the frame, wide space above.",
+   "shots": [
+    "n04",
+    "n04@face"
+   ],
+   "chars": [],
+   "image": "A long Edo Castle corridor seen straight down its length: gold-leaf pine tree sliding doors on the left, white paper shoji on the right, a polished dark wooden floor, lords in formal kamishimo kneeling in two lines. Above every head floats a small pale white blank wooden tag about the size of a palm, glowing softly; the lords glance at one another's tags in surprise. Heads and tags around the middle of the frame, wide space above."
+  },
+  {
+   "id": "n05",
+   "narration": "薩摩の島津は、70万石をこえる。",
+   "tts_text": "さつまのしまづは、70まんごくをこえる。",
+   "highlight": [
+    "70万石"
+   ],
+   "image_en": "Shimazu kneels proudly in the Edo Castle corridor, chest out; above his head floats a big blank wooden tag glowing gold, as large as his whole torso, and the lords beside him with small pale tags look up at it. Head and tag around the middle of the frame, wide space above.",
+   "shots": [
+    "n05",
+    "n05@face"
+   ],
+   "chars": [
+    "shimazu"
+   ],
+   "image": "Shimazu kneels proudly in the Edo Castle corridor, chest out; above his head floats a big blank wooden tag glowing gold, as large as his whole torso, and the lords beside him with small pale tags look up at it. Head and tag around the middle of the frame, wide space above."
+  },
+  {
+   "id": "n06",
+   "narration": "仙台の伊達は、約62万石。",
+   "tts_text": "せんだいのだては、やく62まんごく。",
+   "highlight": [
+    "62万石"
+   ],
+   "image_en": "Date kneels in the Edo Castle corridor with a sharp confident smile; above his head floats a big blank wooden tag glowing gold, almost as large as his torso and a little smaller than the one beside him. Head and tag around the middle of the frame, wide space above.",
+   "shots": [
+    "n06",
+    "n06@face"
+   ],
+   "chars": [
+    "date"
+   ],
+   "image": "Date kneels in the Edo Castle corridor with a sharp confident smile; above his head floats a big blank wooden tag glowing gold, almost as large as his torso and a little smaller than the one beside him. Head and tag around the middle of the frame, wide space above."
+  },
+  {
+   "id": "n07",
+   "narration": "次は、金沢城の主、加賀の前田。",
+   "tts_text": "次は、かなざわじょうのあるじ、かがのまえだ。",
+   "highlight": [
+    "加賀の前田"
+   ],
+   "image_en": "Kanazawa Castle gate under a blue sky: a two-story white plaster turret with curved grey-white tiled roofs, lower walls with a black-and-white diamond lattice pattern, rising above a high dark stone wall, pine trees at the side.",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/e/ef/2024-10-26_Kanazawa_Castle%2C_Ishikawa-mon.jpg",
+   "shots": [
+    "n07",
+    "n07@close"
+   ],
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/e/ef/2024-10-26_Kanazawa_Castle%2C_Ishikawa-mon.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/2024-10-26_Kanazawa_Castle%2C_Ishikawa-mon.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/e/ef/2024-10-26_Kanazawa_Castle%2C_Ishikawa-mon.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/e/ef/2024-10-26_Kanazawa_Castle%2C_Ishikawa-mon.jpg",
+    "源": "url",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "n08",
+   "narration": "その頭に、102万石。",
+   "tts_text": "その頭に、102まんごく。",
+   "highlight": [
+    "102万石"
+   ],
+   "image_en": "Low angle view of Maeda stepping into the Edo Castle corridor; above his head rises an enormous blank wooden tag glowing strong gold, wider than his shoulders and running off the top of the picture, lighting the gold pine doors; a small white plum-blossom crest on his kamishimo. Head and tag base around the middle of the frame.",
+   "shots": [
+    "n08",
+    "n08@face"
+   ],
+   "chars": [
+    "maeda"
+   ],
+   "image": "Low angle view of Maeda stepping into the Edo Castle corridor; above his head rises an enormous blank wooden tag glowing strong gold, wider than his shoulders and running off the top of the picture, lighting the gold pine doors; a small white plum-blossom crest on his kamishimo. Head and tag base around the middle of the frame."
+  },
+  {
+   "id": "n09",
+   "narration": "百万石をこえる大名は、加賀だけだ。",
+   "tts_text": "ひゃくまんごくをこえる大名は、かがだけだ。",
+   "highlight": [
+    "加賀だけ"
+   ],
+   "image_en": "Shimazu and Date kneel side by side in the Edo Castle corridor, their big gold tags above their heads now looking small, both craning their necks up at a gigantic gold glow coming from beyond the top of the picture, mouths open. Heads and tags around the middle of the frame.",
+   "shots": [
+    "n09",
+    "n09@close"
+   ],
+   "chars": [
+    "shimazu",
+    "date"
+   ],
+   "image": "Shimazu and Date kneel side by side in the Edo Castle corridor, their big gold tags above their heads now looking small, both craning their necks up at a gigantic gold glow coming from beyond the top of the picture, mouths open. Heads and tags around the middle of the frame."
+  },
+  {
+   "id": "n10",
+   "narration": "百万人ほどが1年食べる米だ。",
+   "tts_text": "ひゃくまんにんほどがいちねん食べる米だ。",
+   "highlight": [
+    "百万人"
+   ],
+   "image_en": "A vast sea of straw rice bales stretching to the horizon across golden autumn rice fields in Kaga, under a sunset sky, a tiny figure of a farmer standing among them for scale.",
+   "shots": [
+    "n10",
+    "n10@close"
+   ],
+   "chars": [],
+   "image": "A vast sea of straw rice bales stretching to the horizon across golden autumn rice fields in Kaga, under a sunset sky, a tiny figure of a farmer standing among them for scale."
+  },
+  {
+   "id": "n11",
+   "narration": "前田家は、富が幕府の脅威に見えぬよう気を配った。",
+   "tts_text": "まえだけは、とみがばくふのきょういに見えぬよう気を配った。",
+   "highlight": [
+    "脅威"
+   ],
+   "image_en": "Maeda sits alone in a quiet room of his Edo residence at night by a single lantern, hands folded, eyes lowered thoughtfully, the sliding doors behind him plain and modest. Face around the middle of the frame.",
+   "shots": [
+    "n11",
+    "n11@face"
+   ],
+   "chars": [
+    "maeda"
+   ],
+   "image": "Maeda sits alone in a quiet room of his Edo residence at night by a single lantern, hands folded, eyes lowered thoughtfully, the sliding doors behind him plain and modest. Face around the middle of the frame."
+  },
+  {
+   "id": "n12",
+   "narration": "その札に、老中の目が集まる。",
+   "tts_text": "そのふだに、ろうじゅうの目が集まる。",
+   "highlight": [
+    "老中"
+   ],
+   "image_en": "The same long Edo Castle corridor seen straight down its length, now dim and shadowed: gold-leaf pine tree sliding doors on the left, white paper shoji on the right, lords kneeling in two lines with small pale tags. At the far end, three stern elderly senior councilors in black kamishimo stand and glare narrowly toward Maeda in the middle, whose enormous gold tag runs off the top of the picture. Heads and tag base around the middle of the frame.",
+   "shots": [
+    "n12",
+    "n12@face"
+   ],
+   "chars": [
+    "maeda"
+   ],
+   "image": "The same long Edo Castle corridor seen straight down its length, now dim and shadowed: gold-leaf pine tree sliding doors on the left, white paper shoji on the right, lords kneeling in two lines with small pale tags. At the far end, three stern elderly senior councilors in black kamishimo stand and glare narrowly toward Maeda in the middle, whose enormous gold tag runs off the top of the picture. Heads and tag base around the middle of the frame."
+  },
+  {
+   "id": "n13",
+   "narration": "前田は身を縮め、袖で頭の上をおおう。",
+   "tts_text": "まえだは身を縮め、そでで頭の上をおおう。",
+   "highlight": [
+    "袖"
+   ],
+   "image_en": "Close view of Maeda hunched low on the corridor floor, cold sweat on his face, raising one wide kamishimo sleeve over his head as if to hide something, while the huge gold glow above him spills far past the sleeve. Face and sleeve around the middle of the frame.",
+   "shots": [
+    "n13",
+    "n13@face"
+   ],
+   "chars": [
+    "maeda"
+   ],
+   "image": "Close view of Maeda hunched low on the corridor floor, cold sweat on his face, raising one wide kamishimo sleeve over his head as if to hide something, while the huge gold glow above him spills far past the sleeve. Face and sleeve around the middle of the frame."
+  },
+  {
+   "id": "n14",
+   "narration": "目立たぬはずの前田が、いちばん目立った。",
+   "tts_text": "目立たぬはずのまえだが、いちばん目立った。",
+   "highlight": [
+    "いちばん目立った"
+   ],
+   "image_en": "The same long Edo Castle corridor seen straight down its length, now flooded with bright gold light: gold-leaf pine tree sliding doors on the left, white paper shoji on the right. Maeda bows low in the middle, but above him a gigantic blank tag blazing gold shoots off the top of the picture; every lord in both lines, Shimazu and Date included with their smaller tags, and the three senior councilors at the far end all look straight up at it with jaws dropped. Heads and tag base around the middle of the frame.",
+   "shots": [
+    "n14",
+    "n14@face"
+   ],
+   "chars": [
+    "maeda",
+    "shimazu",
+    "date"
+   ],
+   "anim": "kling",
+   "peak": true,
+   "image": "The same long Edo Castle corridor seen straight down its length, now flooded with bright gold light: gold-leaf pine tree sliding doors on the left, white paper shoji on the right. Maeda bows low in the middle, but above him a gigantic blank tag blazing gold shoots off the top of the picture; every lord in both lines, Shimazu and Date included with their smaller tags, and the three senior councilors at the far end all look straight up at it with jaws dropped. Heads and tag base around the middle of the frame.",
+   "motion": true
+  },
+  {
+   "id": "n15",
+   "narration": "実際は、富を工芸や文化に回したという。",
+   "tts_text": "実際は、とみをこうげいや文化に回したという。",
+   "highlight": [
+    "工芸"
+   ],
+   "image_en": "A craftsman's workshop in Kanazawa: an artisan carefully lays a paper-thin sheet of gold leaf with bamboo tweezers, another dyes a long silk cloth with bright flower patterns; soft window light. Faded old-memory colors.",
+   "shots": [
+    "n15",
+    "n15@close"
+   ],
+   "chars": [],
+   "image": "A craftsman's workshop in Kanazawa: an artisan carefully lays a paper-thin sheet of gold leaf with bamboo tweezers, another dyes a long silk cloth with bright flower patterns; soft window light. Faded old-memory colors."
+  },
+  {
+   "id": "n16",
+   "narration": "加賀友禅や金箔は、そうして育った。",
+   "tts_text": "かがゆうぜんやきんぱくは、そうして育った。",
+   "highlight": [
+    "加賀友禅",
+    "金箔"
+   ],
+   "image_en": "Long silk cloths dyed with vivid flower patterns hang drying beside a white plaster castle turret with curved grey-white tiled roofs and a black-and-white diamond lattice wall above a dark stone wall, gold leaf sheets glittering on a tray in the foreground, bright morning.",
+   "shots": [
+    "n16",
+    "n16@close"
+   ],
+   "chars": [],
+   "image": "Long silk cloths dyed with vivid flower patterns hang drying beside a white plaster castle turret with curved grey-white tiled roofs and a black-and-white diamond lattice wall above a dark stone wall, gold leaf sheets glittering on a tray in the foreground, bright morning."
+  },
+  {
+   "id": "n17",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えて。",
+   "image_en": "Maeda stands on a castle veranda at sunset, smiling quietly at the viewer, the enormous gold glow above his head rising into the orange sky beyond the top of the picture.",
+   "shots": [
+    "n17"
+   ],
+   "chars": [
+    "maeda"
+   ],
+   "image": "Maeda stands on a castle veranda at sunset, smiling quietly at the viewer, the enormous gold glow above his head rising into the orange sky beyond the top of the picture."
+  }
+ ],
+ "tempo": 1.35,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}
