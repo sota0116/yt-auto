@@ -1,16 +1,12 @@
 {
- "work": "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/S210_r107",
+ "work": "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/S211_r017",
  "done": [
   "pick",
-  "write",
-  "gate_script",
-  "voice",
-  "images",
-  "motion"
+  "write"
  ],
- "started": "2026-12-22T03:14:21+09:00",
- "tries": 3,
+ "started": "2026-12-22T08:33:05+09:00",
+ "tries": 1,
  "code": "0eec95202859",
- "stage": "gate_images",
- "updated": "2026-12-22T03:34:16+09:00"
+ "stage": "gate_script",
+ "gate_fails": 1
 }
