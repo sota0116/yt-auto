@@ -117,11 +117,29 @@ def next_no(prefix):
     return (max(nums) if nums else 100) + 1
 
 
+RETRY_MAX = 4  # 公開する日が決まっている行（publish_from）を、点検で落ちた後に作り直す回数の上限（最初の1回を入れて4回まで）
+
+
+def wip_list():
+    """作業フォルダの neta.json の id の並び（同じ行を作り直した分は重ねて入る）"""
+    return [jload(os.path.join(VDIR, d, "neta.json"), {}).get("id") for d in (os.listdir(VDIR) if os.path.isdir(VDIR) else [])]
+
+
+def retry_ids(wip=None):
+    """作り直してよい行の id：公開する日が決まっている行（publish_from）で、出来上がって（produced.json）も上がって（uploaded.json）もいない物。
+    2026-12-22 本人「そばの回が点検で落ちたら自動で作り直すようにして」：台本ゲート2回・失敗3回・72時間で飛ばした回は作業フォルダが残り、
+    その行は「使っている行」のままで二度と選ばれなかった。作り途中の回がある間は選び役が呼ばれないので、ここへ来るのは飛ばした後だけ。
+    作業フォルダが RETRY_MAX 個たまったら、あきらめる（作る窓 season_until を過ぎても選ばれない）"""
+    wip = wip_list() if wip is None else wip
+    done = {p.get("neta_id") for p in jload(os.path.join(HIST, "produced.json"), [])} | {e.get("neta_id") for e in ustore.load(CH)}
+    return {r["id"] for r in book().get("rows", []) if r.get("publish_from") and r["id"] not in done and 0 < wip.count(r["id"]) < RETRY_MAX}
+
+
 def used_ids():
-    """作業フォルダの neta.json と produced.json に入っている行の id（使っている行）"""
-    wip_ids = {jload(os.path.join(VDIR, d, "neta.json"), {}).get("id") for d in (os.listdir(VDIR) if os.path.isdir(VDIR) else [])}
+    """作業フォルダの neta.json と produced.json に入っている行の id（使っている行）。作り直してよい行（retry_ids）は外す"""
+    wip = wip_list()
     prod_ids = {p.get("neta_id") for p in jload(os.path.join(HIST, "produced.json"), [])}
-    return wip_ids | prod_ids
+    return (set(wip) - retry_ids(wip)) | prod_ids
 
 
 def season_state(r, today):
@@ -190,7 +208,8 @@ def pick_short(today):
     kind_ = "主力のずらし方" if is_main(r["distort"]) else f"主力以外のずらし方（直近7本で主力以外は{sub7}本）"
     if season_state(r, today) == "in":
         pub = f"・{r['publish_from']}〜{r.get('publish_until') or r['publish_from']} に公開" if r.get("publish_from") else ""
-        return r, no, f"季節の行（{r.get('season_from')}〜{r.get('season_until')} に作る{pub}）を先に。前のショートは {last.get('no')}：{last.get('distort')}"
+        again = f"。点検で落ちた回の作り直し（{wip_list().count(r['id']) + 1}回目）" if r["id"] in retry_ids() else ""
+        return r, no, f"季節の行（{r.get('season_from')}〜{r.get('season_until')} に作る{pub}）を先に。前のショートは {last.get('no')}：{last.get('distort')}{again}"
     return r, no, f"{kind_}「{r['distort']}」で、時代の配分でいちばん足りない時代（{r.get('era')}）を先に。前のショート（{last.get('no')}：{last.get('distort')}）と違う"
 
 
