@@ -2521,5 +2521,17 @@
   "源": "url",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-22",
+  "回": "S212_r055",
+  "カット": "n09",
+  "題": "File:Hiroshige-53-Stations-Hoeido-37-Akasaka-MFA-01.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Hiroshige-53-Stations-Hoeido-37-Akasaka-MFA-01.jpg/1920px-Hiroshige-53-Stations-Hoeido-37-Akasaka-MFA-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Hiroshige-53-Stations-Hoeido-37-Akasaka-MFA-01.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Hiroshige-53-Stations-Hoeido-37-Akasaka-MFA-01.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]
