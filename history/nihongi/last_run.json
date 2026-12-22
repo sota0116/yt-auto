@@ -1,8 +1,8 @@
 {
  "ch": "nihongi",
- "started": "2026-12-22T12:54:38+09:00",
+ "started": "2026-12-22T14:36:33+09:00",
  "made": [
-  "S212_r055"
+  "S213_n031"
  ],
  "stopped": null,
  "在庫": {
@@ -13,9 +13,6 @@
   "short": 1,
   "long": 0
  },
- "飛ばした回": [
-  "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/S211_r017"
- ],
- "ended": "2026-12-22T14:30:53+09:00",
+ "ended": "2026-12-22T16:30:47+09:00",
  "今月の制作費_円": 0.0
 }
