@@ -297,6 +297,36 @@ def schedule_tomorrow(ch, up, dry, tom=None):
     return f"{e['work']} を {at.strftime('%m/%d %H:%M')} に予約しました{warn}"
 
 
+HOLD_RELEASE = datetime.timedelta(hours=14)  # 取っておいた枠は、公開の14時間前（前の日の 18:07 の実行）になっても回が無ければ、ほかの在庫に返す
+
+
+def win_days(x):
+    """公開の窓（publish_from〜publish_until）の日の並び。窓が無い・読めない時は空"""
+    try:
+        lo = datetime.date.fromisoformat(x["publish_from"])
+        hi = datetime.date.fromisoformat(x.get("publish_until") or x["publish_from"])
+    except (KeyError, TypeError, ValueError):
+        return []
+    return [lo + datetime.timedelta(days=i) for i in range(max(0, min((hi - lo).days, 13)) + 1)]
+
+
+def held_slots(ch, live, skip=()):
+    """公開する日が決まっているネタ（ネタ帳.json の rows の publish_from〜publish_until）のために取っておく枠 {"2026-12-30T07:00": "N031"}。
+    2026-12-22 本人「年越しそばの回が大晦日に間に合うようにして」：見張りは7日先まで在庫を詰めるので、取っておかないと窓の日の枠が先に埋まる。
+    その回がもう予約・公開されていれば取らない（skip はこの実行で予約した分）。公開まで HOLD_RELEASE を切った枠は返す"""
+    out = {}
+    for r in jload(os.path.join(ROOT, "channels", ch, "ネタ帳.json"), {}).get("rows") or []:
+        if not r.get("publish_from") or r.get("id") in skip:
+            continue
+        if any(e.get("neta_id") == r["id"] and (e.get("publish_at") or e.get("published")) for e in live):
+            continue
+        for d in win_days(r):
+            at = day_slots.at_of(d, r.get("publish_time") or "07:00")
+            if at - now() > HOLD_RELEASE:
+                out.setdefault(at.strftime("%Y-%m-%dT%H:%M"), r["id"])
+    return out
+
+
 def schedule_tomorrow_kinds(ch, up, dry, tom=None):
     """種類ごとのチャンネル：明日の公開の枠のうち、予約が入っていない枠に、種類ごとの在庫から1本ずつ予約する。
     ・枠：kinds.<種類>.slots（日本時間 "18:00" の並び）。ショートは在庫が extra_min_stock 本以上たまっている日だけ extra_slot（昼）も使う
@@ -312,6 +342,7 @@ def schedule_tomorrow_kinds(ch, up, dry, tom=None):
     rows = day_slots.booked(ch) if ch in day_slots.PLAN else None
     new_ats = []  # この実行で入れた予約（記録への書き込みは後なので、間をあける判定に足す）
     out = []
+    dry_done = set()  # --dry で「予約する」と出した、公開の窓つきの回（取っておく枠の判定に使う）
     for kind, kc in ks.items():
         if kc.get("start_date") and tom.isoformat() < kc["start_date"]:
             out.append(f"{kind}：{kc['start_date']} より前なので入れない")
@@ -327,6 +358,44 @@ def schedule_tomorrow_kinds(ch, up, dry, tom=None):
         pool = [e for e in live if ustore.kind_of(e) == kind and not e.get("published") and not e.get("publish_at")
                 and e.get("privacy_now") == "private"]
         pool.sort(key=lambda e: e.get("uploaded_at", ""))
+
+        def put(e, at):
+            if dry:
+                out.append(f"（--dry）{e['work']} を {at.isoformat()} に予約する")
+                dry_done.add(e.get("neta_id"))
+            else:
+                st = {"privacyStatus": "private", "publishAt": at.isoformat(), "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True,
+                      "embeddable": True, "publicStatsViewable": True}  # 送らないと予約の時にオフに戻る（2026-10-28 002 で起きた）
+                api(ch, "PUT", f"{API}/videos?part=status", {"id": e["video_id"], "status": st}, timeout=60)
+                day_slots.remember(ch, e["video_id"], at, kind == "long")
+                e["publish_at"] = at.isoformat()
+                out.append(f"{e['work']} を {at.strftime('%m/%d %H:%M')} に予約しました")
+            taken.add(at.strftime("%Y-%m-%dT%H:%M"))
+            new_ats.append((at, kind == "long"))
+
+        hold = {}
+        if kind == "short" and rows is not None:
+            # 公開する日が決まっている回（記録の publish_from〜publish_until。upload_nihongi_auto.py がネタ帳から写す）：窓の日までは予約しない。
+            # 窓の日は、取っておいた枠 → その日のほかの枠 → 窓の最後の日だけ 6〜21時の毎時、の順に、間（6時間・横と3時間）があく最初の時刻へ入れる。
+            # 窓を過ぎても入れられなかった回は、ふつうの在庫に戻る（2026-12-22）
+            wait = [e for e in pool if win_days(e) and tom <= win_days(e)[-1]]
+            pool = [e for e in pool if e not in wait]
+            for e in wait:
+                days_ = win_days(e)
+                if tom not in days_:
+                    continue
+                hms = [e.get("publish_time") or "07:00"] + day_slots.short_times(ch, tom, rows=rows)
+                if tom == days_[-1]:
+                    hms += [f"{h:02d}:00" for h in range(6, 22)]
+                for x in dict.fromkeys(hms):
+                    at = day_slots.at_of(tom, x)
+                    if f"{tom.isoformat()}T{x}" not in taken and at - now() > datetime.timedelta(hours=1) \
+                            and day_slots.gap_ok(ch, at, extra=new_ats, rows=rows):
+                        put(e, at)
+                        break
+                else:
+                    out.append(f"{kind}：{e['work']}（公開の窓 {days_[0]}〜{days_[-1]}）は {tom} に入れられる時刻が無い")
+            hold = held_slots(ch, live, skip=dry_done)
         slots = list(kc.get("slots") or [prof(ch, "publish_time", "PUBLISH_TIME", "19:00")])
         extra = kc.get("extra_slot")
         if kind == "short" and rows is not None:
@@ -334,7 +403,11 @@ def schedule_tomorrow_kinds(ch, up, dry, tom=None):
             slots = day_slots.short_times(ch, tom, rows=rows)
             extra = day_slots.PLAN[ch].get("extra_on" if day_slots.long_day(ch, tom, rows) else "extra_off")
         free = [x for x in slots if f"{tom.isoformat()}T{x}" not in taken]
-        if extra and extra not in free and f"{tom.isoformat()}T{extra}" not in taken \
+        kept = [x for x in free if f"{tom.isoformat()}T{x}" in hold]
+        if kept:
+            out.append(f"{kind}：{tom} {'・'.join(kept)} は {'・'.join(hold[f'{tom.isoformat()}T{x}'] for x in kept)} の回のために取っておく")
+            free = [x for x in free if x not in kept]
+        if extra and extra not in free and f"{tom.isoformat()}T{extra}" not in taken and f"{tom.isoformat()}T{extra}" not in hold \
                 and len(pool) - len(free) >= int(kc.get("extra_min_stock") or 99):
             free.insert(0, extra)  # 在庫があふれそうな日だけ、枠を1つ足す
         if kind == "long" and free:  # 横は同じ日に1本まで（2026-12-02）。手で上げた分・もう片方の機械の分（YouTube）も数える
@@ -369,18 +442,7 @@ def schedule_tomorrow_kinds(ch, up, dry, tom=None):
                 pool.insert(0, e)
                 out.append(f"{kind}：{x} は、いま入れた予約と近すぎるので入れない")
                 continue
-            if dry:
-                out.append(f"（--dry）{e['work']} を {at.isoformat()} に予約する")
-                new_ats.append((at, kind == "long"))
-                continue
-            st = {"privacyStatus": "private", "publishAt": at.isoformat(), "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True,
-                  "embeddable": True, "publicStatsViewable": True}  # 送らないと予約の時にオフに戻る（2026-10-28 002 で起きた）
-            api(ch, "PUT", f"{API}/videos?part=status", {"id": e["video_id"], "status": st}, timeout=60)
-            day_slots.remember(ch, e["video_id"], at, kind == "long")
-            e["publish_at"] = at.isoformat()
-            taken.add(at.strftime("%Y-%m-%dT%H:%M"))
-            new_ats.append((at, kind == "long"))
-            out.append(f"{e['work']} を {at.strftime('%m/%d %H:%M')} に予約しました")
+            put(e, at)
     return "／".join(out) or None
 
 

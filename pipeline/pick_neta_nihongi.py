@@ -163,7 +163,9 @@ def pick_short(today):
         if season_state(r, today) == "out":
             skipped[r["id"]] = "季節の行で、今日は窓の外"
             continue
-        if r["distort"] == last.get("distort"):
+        # 公開する日が決まっている季節の行（publish_from）は、前と同じずらし方でも見送らない（公開は窓の日まで待つので、並びでは続かない。2026-12-22）
+        due = season_state(r, today) == "in" and bool(r.get("publish_from"))
+        if r["distort"] == last.get("distort") and not due:
             skipped[r["id"]] = "前のショートと同じずらし方"
             continue
         if any(same_fact(r.get("fact_main"), f) for f in used_facts(past)):
@@ -174,7 +176,9 @@ def pick_short(today):
         sub = 0 if is_main(r["distort"]) else (1 if sub7 >= 1 else 0)
         idx = rows.index(r) if r in rows else len(rows) + unused.index(r)
         # 季節の行で窓の中なら、ほかの並べ方より先に選ぶ（2026-12-22）
-        cands.append((0 if season_state(r, today) == "in" else 1, sub, -round(deficit, 3), last4.count(r["distort"]), idx, r))
+        # その中では、公開の窓つきの行を先に、公開の締め切り（publish_until。無ければ season_until）の近い順（2026-12-22 本人「年越しそばの回が大晦日に間に合うようにして」）
+        sea = (0, 0 if due else 1, r.get("publish_until") or r.get("season_until") or "9999") if season_state(r, today) == "in" else (1, 1, "")
+        cands.append((sea, sub, -round(deficit, 3), last4.count(r["distort"]), idx, r))
     if not cands:
         log(json.dumps({"選ばなかった行": skipped}, ensure_ascii=False))
         # ネタ切れは「待ち」（終了コード 76。pick_neta.py と同じ。2026-11-17）
@@ -185,7 +189,8 @@ def pick_short(today):
     no = f"S{next_no('S')}"
     kind_ = "主力のずらし方" if is_main(r["distort"]) else f"主力以外のずらし方（直近7本で主力以外は{sub7}本）"
     if season_state(r, today) == "in":
-        return r, no, f"季節の行（{r.get('season_from')}〜{r.get('season_until')} に作る）を先に。前のショート（{last.get('no')}：{last.get('distort')}）と違う"
+        pub = f"・{r['publish_from']}〜{r.get('publish_until') or r['publish_from']} に公開" if r.get("publish_from") else ""
+        return r, no, f"季節の行（{r.get('season_from')}〜{r.get('season_until')} に作る{pub}）を先に。前のショートは {last.get('no')}：{last.get('distort')}"
     return r, no, f"{kind_}「{r['distort']}」で、時代の配分でいちばん足りない時代（{r.get('era')}）を先に。前のショート（{last.get('no')}：{last.get('distort')}）と違う"
 
 

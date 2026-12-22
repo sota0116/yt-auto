@@ -105,6 +105,16 @@ def main():
     rec = {"work": name, "video_id": vid, "title": title, "kind": kind, "format": kind, "video": os.path.basename(video), "privacy": a.privacy,
            "uploaded_at": datetime.datetime.now(JST).isoformat(timespec="seconds"), "missing": False,
            "type": s.get("type"), "titles": s.get("titles", [title]), "comment": ""}
+    # 公開する日が決まっている回（ネタ帳の publish_from〜publish_until）は、記録に写す。見張り（watch.py）がその日まで予約を待つ（2026-12-22）
+    try:
+        neta = json.load(open(os.path.join(work, "neta.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        neta = {}
+    if neta.get("id"):
+        rec["neta_id"] = neta["id"]
+    for k in ("publish_from", "publish_until", "publish_time"):
+        if neta.get(k):
+            rec[k] = neta[k]
     if kind == "long":
         try:
             api(ch, "POST", f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}", open(thumb, "rb").read(),
