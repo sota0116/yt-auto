@@ -2545,5 +2545,89 @@
   "源": "url",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-23",
+  "回": "S214_n030",
+  "カット": "n14",
+  "題": "https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/upimage/big/069.jpg",
+  "url": "https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/upimage/big/069.jpg",
+  "説明ページ": "https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/upimage/big/069.jpg",
+  "検索語": "https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/upimage/big/069.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-23",
+  "回": "L123_n026",
+  "カット": "B03",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Ryounkaku-beforedestruction-pond.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Ryounkaku-beforedestruction-pond.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Ryounkaku-beforedestruction-pond.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Ryounkaku-beforedestruction-pond.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-23",
+  "回": "L123_n026",
+  "カット": "B05",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Refreshment_stall_in_Tokyo._Before_1902.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Refreshment_stall_in_Tokyo._Before_1902.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Refreshment_stall_in_Tokyo._Before_1902.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Refreshment_stall_in_Tokyo._Before_1902.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-23",
+  "回": "L123_n026",
+  "カット": "E07",
+  "題": "Pros. Doc. No. 709: 58 enlarged photographs of Japanese victories in Southeast Asia",
+  "url": "https://www.dl.ndl.go.jp/api/iiif/12920468/R0000001/full/1920,/0/default.jpg",
+  "説明ページ": "http://dl.ndl.go.jp/info:ndljp/pid/12920468",
+  "検索語": "1918 rice riots Japan photograph",
+  "源": "japan_search",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-23",
+  "回": "L123_n026",
+  "カット": "G05",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/5/53/NDL-DC_762376_0040_0022crd-TeikokuGekijo.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/NDL-DC_762376_0040_0022crd-TeikokuGekijo.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/5/53/NDL-DC_762376_0040_0022crd-TeikokuGekijo.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/5/53/NDL-DC_762376_0040_0022crd-TeikokuGekijo.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-23",
+  "回": "L123_n026",
+  "カット": "G06",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/9/90/Foyer_du_th%C3%A9%C3%A2tre_imp%C3%A9rial_%28Teikoku_Gekijo%2C_ou_Teigeki%29_-_A55474.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Foyer_du_th%C3%A9%C3%A2tre_imp%C3%A9rial_%28Teikoku_Gekijo%2C_ou_Teigeki%29_-_A55474.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/9/90/Foyer_du_th%C3%A9%C3%A2tre_imp%C3%A9rial_%28Teikoku_Gekijo%2C_ou_Teigeki%29_-_A55474.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/9/90/Foyer_du_th%C3%A9%C3%A2tre_imp%C3%A9rial_%28Teikoku_Gekijo%2C_ou_Teigeki%29_-_A55474.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-23",
+  "回": "L123_n026",
+  "カット": "I01",
+  "題": "Pros. Doc. No. 1463: Fundamental Measures To Be Taken in Occupied Territories of South Seas in Greater East Asia War",
+  "url": "https://www.dl.ndl.go.jp/api/iiif/12921299/R0000001/full/1920,/0/default.jpg",
+  "説明ページ": "http://dl.ndl.go.jp/info:ndljp/pid/12921299",
+  "検索語": "Ryounkaku Great Kanto earthquake 1923",
+  "源": "japan_search",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]

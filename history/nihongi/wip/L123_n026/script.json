@@ -1,0 +1,1131 @@
+{
+ "週次の決定": {
+  "W20261214-nihongi-1": "入れない",
+  "W20261221-nihongi-1": "入れた"
+ },
+ "format": "long",
+ "distort": "時代ワープ",
+ "era": "その他",
+ "title": "もしも今の会社員が大正時代の洋食屋で全部頼んだら｜10銭のカレーにカツがのった【もしも歴史】",
+ "promise": "大正の洋食屋の看板だったライスカレーとカツレツ（1皿10銭）とコロッケが、どんな料理で、いくらで、どう家庭へ広がって今の食卓と同じ3品になったのか。1918年に浅草の屋台でカレーにカツがのった話と一緒に、1本で分かる",
+ "desc": "今の会社員が、1918年の浅草の屋台で、人気の品を全部頼んだら。品書きはカレーとカツレツの2つ、どちらも1皿10銭。払えるのが1皿分だけになった会社員は、カツレツにカレーをかけてもらう。\n大正のライスカレーの呼び名、カツレツが庶民に広がった時代、帝国劇場で歌われた《コロッケの唄》、1927年の中村屋の80銭のカリーと町の10銭のカレー、そして今の初任給で直した値段まで、年の順に追います。\n\nあなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※今の会社員が大正の東京に来て、河野金太郎の屋台で全部頼み、皿洗いをして、カツレツにカレーをかけてもらう場面、帝国劇場で《コロッケの唄》を聞く場面、1926年の下宿の食卓の場面、2つの未来は作り話です。カツカレーの元になった皿を頼んだ客は、本当の歴史では名前が分かっていません。\n河野金太郎の屋台（1918年・カレーとカツレツ各10銭・客の注文から生まれた河金どんぶり）、ライスカレーの呼び名、カツレツととんかつ、《コロッケの唄》（1920年5月の帝国劇場）、米騒動、凌雲閣、即席カレーとホームカレー、中村屋の純印度式カリー（1927年・80銭）、大正末の初任給は、事典（20世紀日本人名事典・日本国語大辞典・世界大百科事典・日本大百科全書・ブリタニカ国際大百科事典）、ハウス食品の「カレーの日本史」、国立国会図書館のレファレンス協同データベースなどをもとにしています（値段と年には諸説あります）。今のお金に直した値は、大正末の初任給と今の初任給（厚生労働省 賃金構造基本統計調査・2025年）の割合で計算した目安です。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "もしも歴史",
+  "歴史IF",
+  "日本史",
+  "大正時代",
+  "洋食",
+  "カレーライス",
+  "カツカレー",
+  "とんかつ",
+  "コロッケ",
+  "タイムスリップ"
+ ],
+ "thumb": {
+  "top": "大正の洋食屋で全部頼んだら",
+  "big": "カツカレーが生まれた",
+  "hl_top": "全部頼んだら",
+  "hl_big": "カツカレー",
+  "bg": "F09"
+ },
+ "thumb_note": "週次の決定 W20261221-nihongi-1：背景は F09（明るい昼の大正の浅草の屋台と凌雲閣が一目で分かる絵。黒つぶし・ぼかしにしない）。会社員は困りごとの物＝10銭で頼んだ1皿（カツをのせたカレーの皿）を両手で持ち、スプーンを入れる動作。正面の立ち絵にしない。上段は語の途中で切らず1行。顔は縦30〜65%、上下2割をあける。見る理由：隠れた答えを知りたい｜大正の洋食屋の人気の品を全部頼むと何が出てきて、いくらで、どうしてカレーにカツがのったのかが分かる｜返すカット F09（1皿10銭のカツカレー）・H17〜H22（今のお金に直した値段）｜元にした伸びた回 y7ELNcSonJA（200年前の日本人の1日を再現・92万回）・競合メモの期待と欲求の行（5枚中5枚が隠れた答えを知りたい）",
+ "futures": {
+  "良い": "1930年、浅草の洋食屋の品書きに、カツをのせたカレーが10銭台で並ぶ。",
+  "悪い": "1930年、カツをのせたカレーは下宿の食卓だけに残り、町の品書きには1つも載らない。"
+ },
+ "competitor_note": "TTP：題材（大正の庶民の食事を再現して今と比べる）は neta の 歴史再現めし「大正時代の庶民は何を食べていた？1週間分の朝食」（16万回）、つかみの型（今の人が昔へ行って体験する）と章を時間の順に並べる型は y7ELNcSonJA（200年前の日本人の1日を再現・92万回）と nvPSwMjE6_0（時刻の順の章）、題の型「もしも〜｜結末を言い切る」は rAXlroVFEgI・089yfq1vli4 と手順書 §7。見せ方の違い：本物の写真3枚（凌雲閣の絵葉書・浅草六区の屋台・1935年の中村屋）を開いて見た形を、作り話の同じ構図のカットに書いた。屋台の正面の構図を A01・B06・E09・F09 の4カットにそろえ、明かりと人と皿の違いだけで谷（E09）から山（F09）を見せる。値段は1カットに数を1つにして、大正末の初任給と同じ時期の値段で今のお金に直した",
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯や夕日の暖かい色。表情は大げさに。横長の画面で1枚の絵に1つの場面（コマ割り・枠を付けない）。人物は真ん中より少し右。有名なアニメ・漫画・ゲームの絵柄に似せない。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "bgm": null,
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "characters_dir": "../../characters",
+ "characters": {
+  "kaishain": {
+   "name": "今の会社員（30歳前後・作り話の役）",
+   "desc_en": "A modern Japanese office worker about thirty: short neat black hair parted on the side, round friendly face with full cheeks, thick dark eyebrows, white long-sleeved dress shirt with the sleeves rolled up, loosened plain navy tie, charcoal grey suit trousers, black leather shoes; no logos, letters or badges anywhere."
+  },
+  "kinta": {
+   "name": "河野金太郎（23歳・1918年の屋台の主人）",
+   "desc_en": "Kono Kintaro, a young Japanese street cook about twenty-three in 1918: lean sharp face, short cropped black hair, thick straight eyebrows, quick bright eyes, a white tenugui towel tied around his head, white cook's jacket with rolled sleeves, white apron over dark trousers, wooden geta."
+  }
+ },
+ "fiction": true,
+ "world_rules": [
+  "変えたのは1つだけ：今の会社員が1人、1918年夏の浅草の河野金太郎の屋台に来て、人気の品を全部頼む（作り話）",
+  "会社員が持っているのは、今のお金と、今の食べ物の知識だけ。大正の銭は持っていない",
+  "金太郎も大正の人も、会社員が未来から来たことを知らない。カツカレー・三大洋食という言葉を知っているのは、会社員と語り手だけ（金太郎は口にしない）",
+  "会社員は1918年から大正の終わりまで東京で暮らす（作り話）。会社員が出る場面のほかの年・人・店・値段・歌・出来事は本当の歴史",
+  "本当の歴史では、カレーにカツをのせる皿を頼んだのは名前の分からない客。この世界では、その客が会社員"
+ ],
+ "world_terms": [
+  "カツカレー",
+  "三大洋食",
+  "令和",
+  "未来",
+  "知って",
+  "今の"
+ ],
+ "voices": {
+  "kaishain": 11,
+  "kinta": 12
+ },
+ "facts": [
+  "河野金太郎：1895年4月15日 東京・浅草生まれ、1973年7月23日没。浅草六区の洋食屋「石村」で修業、1918年（大正7）に独立して屋台店を開店。メニューはカレーとカツレツで、ともに10銭。ある客が「カツレツライスにカレーをかけてくれ」と注文し、それをメニューに加えて「河金どんぶり」として売り出した。カツカレーの元祖とされる。出どころ：20世紀日本人名事典（日外アソシエーツ）「河野金太郎」 https://kotobank.jp/word/%E6%B2%B3%E9%87%8E%E9%87%91%E5%A4%AA%E9%83%8E-1642935 。屋台の場所は事典の本文に無いので、台本では『浅草の料理人の屋台』と言い、屋台の正確な場所は言わない。客の名前は本文に無い（台本の『客の名前は事典に書かれていない』の根拠）。カツカレーの元祖を名乗る店はほかにもある（一般の記事）ので『元祖とされる』で言う",
+  "neta.json の fact_main を本文と1文ずつ照らした：①『大正のころ、カレーライス・とんかつ・コロッケが家庭にも広まり』→ カツレツは『大正，昭和とうけつがれ』庶民の最も好む洋食（世界大百科事典 改訂新版「カツレツ」）、コロッケは1920年以後に最もポピュラーな洋食の一つになり『ハイカラな家庭料理としての位置を確立』（世界大百科事典 旧版「コロッケ」）、カレーは1914年に家庭向けの即席カレー粉が通信販売された（ハウス食品）。大正のころの呼び名は『とんかつ』より『カツレツ』『ライスカレー』が多いので、台本はその呼び名で言う。②『のちに三大洋食と呼ばれた』→ 公的な出どころの本文には無く、一般の記事（PRESIDENT Online 阿古真理氏 https://president.jp/articles/-/73628 、ナゾロジー）にだけある。台本は『呼ばれたといわれる』で言い、呼び名がいつ生まれたかは『はっきりしない』と言う（neta の要調査1：読めた出どころでは分からなかった）",
+  "《コロッケの唄》：1920年（大正9）5月、帝国劇場の女優劇10周年の記念興行の演目、益田太郎冠者作の笑劇《ドッチャダンネ》の中で、益田作詞の《コロッケの唄》が歌われ、たちまち巷にあふれた。コロッケが町の洋食屋に見られるようになったのは明治30年代。出どころ：世界大百科事典（旧版）「コロッケ」 https://kotobank.jp/word/%E3%80%8A%E3%82%B3%E3%83%AD%E3%83%83%E3%82%B1%E3%81%AE%E5%94%84%E3%80%8B-1321197 。国立国会図書館レファレンス協同データベース（id 1000107397）も『大正9年の流行歌』とする。neta の要調査2『1917年・カフェーの夜』は、NDL の目録では曲が外国曲『カフェーの夜』からとあるだけで、1917年の上演は読めた公的な出どころで確かめられなかった。台本は事典の1920年5月で言う",
+  "ライスカレーの呼び名：明治・大正時代は料理書・新聞・雑誌で『ライスカレー』の形が多く、『カレーライス』が一般化するのは太平洋戦争後。『カレーライス』の初出の例は細井和喜蔵『女工哀史』（1925年）『カレーライス、カツレツ、肉フライなど』。出どころ：精選版 日本国語大辞典（語誌・初出の実例） https://kotobank.jp/word/%E3%81%8B%E3%82%8C%E3%83%BC%E3%82%89%E3%81%84%E3%81%99-3179568 。カレーは明治時代にイギリス経由で伝わった（講談社 世界の料理がわかる辞典・同じページ）。1872年刊の『西洋料理指南』『西洋料理通』（世界大百科事典 改訂新版「カツレツ」に2冊の刊行。カレーの作り方が2冊に載ることは PRESIDENT Online の記事。台本は『とされる』）",
+  "カツレツ：日本大百科全書『カツレツはこの調理法を日本風に変化させたもので、明治時代に登場』。世界大百科事典（改訂新版）『日本式発音のカツレツが日本人の食生活に顔を出しはじめたのは明治30年代』（国産ウースターソースの市販と洋食屋の工夫）、『庶民の最も好む洋食となって大正，昭和とうけつがれ』、豚肉のカツレツは『せん切りキャベツを付けあわせとする〈とんかつ〉へとさらに日本化』。ブリタニカ国際大百科事典 小項目事典『庶民の間に広がったのは第1次世界大戦後の好況時代以後』。出どころ：https://kotobank.jp/word/%E3%81%8B%E3%81%A4%E3%82%8C%E3%81%A4-3147461 。『トンカツ』の初出の実例は高村光太郎『道程』（1914年）の詩「夏の夜の食慾」（精選版 日本国語大辞典 https://kotobank.jp/word/%E8%B1%9A%E3%81%8B%E3%81%A4-3215278 ）。詩の中の一文は気味の悪い言い方なので台本では引かない",
+  "カレーの値段と家庭：1914年、東京・日本橋の岡本商店が粉末の『ロンドン土産即席カレー』を缶入りで発売、15人分30銭。町の食堂のライスカレーは5〜7銭。婦人雑誌『婦人之友』の通信販売で紹介された。1926年、浦上商店（大阪）が『ホームカレー』の製造・販売を始めた。1927年、新宿中村屋の『純印度式カリー』は80銭で、町のカレーは10〜12銭。出どころ：ハウス食品『カレーの日本史 大正・昭和初期』 https://housefoods.jp/data/curryhouse/know/j_history03.html 。中村屋の喫茶部の開店は1927年6月12日（一般の記事 san-tatsu.jp）。1914年の5〜7銭と1918年の屋台の10銭は年が違うので、台本では並べて比べない",
+  "大正末の収入：大卒のサラリーマンの初任給（月給）50〜60円、米価は1升50銭（『もういちど読む山川日本近代史』p.188。国立国会図書館レファレンス協同データベース id 1000151788 https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000151788 ）。今の初任給：2025年の新規学卒者の所定内給与 大学卒 男性264,900円・女性259,700円（厚生労働省 賃金構造基本統計調査。労働政策研究・研修機構 https://www.jil.go.jp/kokunai/blt/backnumber/2026/12/tokushu_02.html ）→ 台本は『およそ26万円』",
+  "今のお金に直す計算（同じ時期でそろえた：初任給は大正末、カレーの値は1927年。前の回 S184 で時期がずれていた所を直した）：町のカレー 10〜12銭 ÷ 初任給 50〜60円 = 月給の約400分の1（12銭÷50円＝1/417）から600分の1（10銭÷60円）。26万円÷600＝約430円、26万円÷417＝約620円 → 台本『430円から620円ほど』。中村屋 80銭 ÷ 50〜60円 ＝ 1/62.5〜1/75 → 26万円÷75＝約3470円、26万円÷62.5＝4160円 → 台本『3500円から4200円ほど』。中村屋は町のカレーの 80÷12＝6.7倍〜80÷10＝8倍 → 台本『7倍から8倍』。どれも計算の目安で、物の値段の換算ではないと概要欄に書いた",
+  "米騒動：1918年7月23日、富山県下新川郡魚津町で起きた事件が始まり。米価は1917年ごろから上がり、騒動は約50日に及び全国に広がった。出どころ：日本大百科全書「米騒動」 https://kotobank.jp/word/%E7%B1%B3%E9%A8%92%E5%8B%95-66267",
+  "凌雲閣：浅草公園にあった煉瓦造の12階建て。1890年（明治23）建設。1923年の関東大震災で半壊（世界大百科事典『浅草』では8階部分から折れた）。出どころ：コトバンク「凌雲閣」（デジタル大辞泉・日本大百科全書） https://kotobank.jp/word/%E5%87%8C%E9%9B%B2%E9%96%A3-659093 。台本は『大きく壊れた』と言う",
+  "帝国劇場：1911年3月、丸の内に開場した日本で最初の本格的な洋式劇場。関東大震災で焼け、建て直された。出どころ：日本大百科全書・世界大百科事典「帝国劇場」 https://kotobank.jp/word/%E5%B8%9D%E5%9B%BD%E5%8A%87%E5%A0%B4-100028 。1926年のロビーの写真は建て直し後",
+  "本物の画像（台本の前に Commons の API で幅と許可を確かめ、開いて見た）：B03 凌雲閣の絵葉書（1923年以前・PD・1589px）＝見た形『赤れんがの八角の高い塔、縦に並ぶアーチ窓、上にとがった屋根と小さな見晴らし台、手前に柳の池と丸屋根の洋館』→ A01・B02・B06・E09・F09 の image_en に同じ文で書いた。B05 浅草六区の屋台（1902年以前・PD・1936px）＝『細長いのぼりが何本も斜めに立ち、着物や中折れ帽の人が歩く、奥に同じ塔』→ B04・B06 に書いた。G06 帝劇のロビー（1926年・オートクローム・CC BY-SA 4.0・2560px）、G05 帝劇の外観（NDL『日本写真帖』・PD・833px）、H13 新宿中村屋（1935年・PD・1600px）＝『2階建ての瓦屋根の店、軒に吊った角行灯、自転車、カンカン帽の人、飾りのある街灯』→ H12 に書いた。H24 今の中村屋のインドカリー（CC BY-SA 3.0・2592px）。E07 米騒動と I02 震災後の凌雲閣は検索語（Commons の検索が混んでいて幅を確かめられなかった。取れない時は image_en の絵）",
+  "使わない：コロッケが1917年に25銭で豚カツより高かったという値（Wikipedia だけで出どころが読めない）、須田町食堂の8銭（出どころが読めない）、煉瓦亭の千切りキャベツ発祥の話（店の伝え話だけ）、河金の屋台の正確な場所"
+ ],
+ "cuts": [
+  {
+   "id": "A01",
+   "narration": "今の会社員が大正の洋食屋で全部頼んだら、カツカレーの最初の客になった。",
+   "image_en": "Cool blue-green misty dawn light falling from above onto a small wooden yatai food stall seen straight from the front at eye level: a short plain dark-blue noren curtain with no writing, a narrow wooden counter with two round stools, a big iron pot and a deep frying pan on a charcoal stove behind it, unlit paper lanterns under the little roof, and beyond the low tiled rooftops a tall octagonal red-brick tower with vertical rows of arched windows and a pointed roof with small lookout balconies. No people.",
+   "label": "カツカレーの最初の客",
+   "strong": true,
+   "chars": [],
+   "anim": "kling",
+   "image": "Cool blue-green misty dawn light falling from above onto a small wooden yatai food stall seen straight from the front at eye level: a short plain dark-blue noren curtain with no writing, a narrow wooden counter with two round stools, a big iron pot and a deep frying pan on a charcoal stove behind it, unlit paper lanterns under the little roof, and beyond the low tiled rooftops a tall octagonal red-brick tower with vertical rows of arched windows and a pointed roof with small lookout balconies. No people.",
+   "motion": true
+  },
+  {
+   "id": "A02",
+   "narration": "1918年、浅草。屋台の品書きはカレーとカツレツ。のちに三大洋食と呼ばれたといわれる2品だ。",
+   "image_en": "Close view in cool blue-green dawn light of a wooden stall counter: a steaming iron pot of yellow curry and a deep pan of frying oil on a charcoal stove, two empty white enamel plates waiting. No people, no writing.",
+   "label": "1918年 浅草",
+   "chars": [],
+   "anim": "kling",
+   "tts_text": "1918年、浅草。屋台のしながきはカレーとカツレツ。のちにさんだいようしょくと呼ばれたといわれる2品だ。",
+   "image": "Close view in cool blue-green dawn light of a wooden stall counter: a steaming iron pot of yellow curry and a deep pan of frying oil on a charcoal stove, two empty white enamel plates waiting. No people, no writing.",
+   "motion": true
+  },
+  {
+   "id": "A04",
+   "narration": "その前に、会社員が1人。",
+   "image_en": "Close-up of the modern office worker's face in cool blue-green misty dawn light from above, eyes wide with astonishment, mouth half open, the blurred wooden stall behind him. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "image": "Close-up of the modern office worker's face in cool blue-green misty dawn light from above, eyes wide with astonishment, mouth half open, the blurred wooden stall behind him. Place the main person slightly right of center."
+  },
+  {
+   "id": "A05",
+   "narration": "足すルールは1つだけ。今の会社員が、大正の洋食屋で人気の品を全部頼む。",
+   "same_as": "A04",
+   "label": "全部頼む",
+   "chars": []
+  },
+  {
+   "id": "A06",
+   "narration": "会社員のほかは、本当の歴史です。",
+   "image_en": "Close-up of the modern office worker, in cool blue-green dawn light, leaning toward the stall and sniffing the steam with a hungry curious grin, his hand on his empty stomach. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "image": "Close-up of the modern office worker, in cool blue-green dawn light, leaning toward the stall and sniffing the steam with a hungry curious grin, his hand on his empty stomach. Place the main person slightly right of center."
+  },
+  {
+   "id": "A07",
+   "narration": "では、会社員はこの屋台で何を食べるのか。",
+   "same_as": "A06",
+   "label": "会社員はこの屋台で何を食べるのか",
+   "chars": []
+  },
+  {
+   "id": "B01",
+   "narration": "1918年の夏の朝。会社員が目を開けると、そこは浅草の公園だった。",
+   "chapter": "1918年の浅草",
+   "label": "1918年 夏",
+   "image_en": "The modern office worker waking up on a wooden bench beside a pond with weeping willows in cool blue-green morning mist, confused, people in kimono and straw boater hats walking past. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "image": "The modern office worker waking up on a wooden bench beside a pond with weeping willows in cool blue-green morning mist, confused, people in kimono and straw boater hats walking past. Place the main person slightly right of center."
+  },
+  {
+   "id": "B02",
+   "narration": "池の向こうに、赤れんがの高い塔がそびえている。",
+   "image_en": "Morning over a calm pond with weeping willows; beyond it a tall octagonal red-brick tower with vertical rows of arched windows and a pointed roof with small lookout balconies, next to a white Western-style building with small domes. No people in front.",
+   "chars": [],
+   "anim": "kling",
+   "image": "Morning over a calm pond with weeping willows; beyond it a tall octagonal red-brick tower with vertical rows of arched windows and a pointed roof with small lookout balconies, next to a white Western-style building with small domes. No people in front.",
+   "motion": true
+  },
+  {
+   "id": "B03",
+   "narration": "凌雲閣。浅草十二階と呼ばれた、12階建てのれんがの塔だ。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Ryounkaku-beforedestruction-pond.jpg",
+   "image_en": "Old sepia postcard view of a tall octagonal brick tower beside a pond with willows in Asakusa, early twentieth century.",
+   "label": "凌雲閣",
+   "tts_text": "りょううんかく。あさくさじゅうにかいと呼ばれた、12階建てのれんがの塔だ。",
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Ryounkaku-beforedestruction-pond.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Ryounkaku-beforedestruction-pond.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Ryounkaku-beforedestruction-pond.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Ryounkaku-beforedestruction-pond.jpg",
+    "源": "url",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "B04",
+   "narration": "塔のふもとの浅草六区には、芝居や見世物の小屋がずらりと並んでいた。",
+   "image_en": "A busy entertainment street in Taisho-era Asakusa: wooden show theaters with many tall narrow plain cloth banners leaning on poles, crowds in kimono and felt hats, the tall octagonal brick tower beyond. No writing on banners.",
+   "chars": [],
+   "tts_text": "塔のふもとのあさくさろっくには、芝居や見世物の小屋がずらりと並んでいた。",
+   "image": "A busy entertainment street in Taisho-era Asakusa: wooden show theaters with many tall narrow plain cloth banners leaning on poles, crowds in kimono and felt hats, the tall octagonal brick tower beyond. No writing on banners."
+  },
+  {
+   "id": "B05",
+   "narration": "これは1902年より前に写された浅草六区。のぼりの奥に、同じ塔が見える。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Refreshment_stall_in_Tokyo._Before_1902.jpg",
+   "image_en": "Old black-and-white photo of an Asakusa street with tall banners and a brick tower behind.",
+   "label": "浅草六区",
+   "tts_text": "これは1902年より前に写されたあさくさろっく。のぼりの奥に、同じ塔が見える。",
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Refreshment_stall_in_Tokyo._Before_1902.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Refreshment_stall_in_Tokyo._Before_1902.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Refreshment_stall_in_Tokyo._Before_1902.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Refreshment_stall_in_Tokyo._Before_1902.jpg",
+    "源": "url",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "B06",
+   "narration": "その人ごみの外れに、1軒の屋台が出ていた。",
+   "image_en": "Bright noon: a small wooden yatai food stall seen straight from the front at eye level: a short plain dark-blue noren curtain with no writing, a narrow wooden counter with two round stools, a big iron pot and a deep frying pan on a charcoal stove behind it, paper lanterns under the little roof, and beyond the low tiled rooftops a tall octagonal red-brick tower with vertical rows of arched windows and a pointed roof with small lookout balconies; a few tall plain banners lean at the edge of the street. No people at the counter.",
+   "chars": [],
+   "image": "Bright noon: a small wooden yatai food stall seen straight from the front at eye level: a short plain dark-blue noren curtain with no writing, a narrow wooden counter with two round stools, a big iron pot and a deep frying pan on a charcoal stove behind it, paper lanterns under the little roof, and beyond the low tiled rooftops a tall octagonal red-brick tower with vertical rows of arched windows and a pointed roof with small lookout balconies; a few tall plain banners lean at the edge of the street. No people at the counter."
+  },
+  {
+   "id": "B07",
+   "narration": "屋台の主人は、23歳の河野金太郎。浅草の洋食屋で修業した料理人だ。",
+   "image_en": "Kono Kintaro, the young street cook, standing proudly behind the wooden stall counter with a long pair of cooking chopsticks, steam rising from the iron pot. Place the main person slightly right of center.",
+   "label": "河野金太郎",
+   "chars": [
+    "kinta"
+   ],
+   "tts_text": "屋台の主人は、23歳のこうのきんたろう。浅草の洋食屋で修業した料理人だ。",
+   "image": "Kono Kintaro, the young street cook, standing proudly behind the wooden stall counter with a long pair of cooking chopsticks, steam rising from the iron pot. Place the main person slightly right of center."
+  },
+  {
+   "id": "B08",
+   "narration": "この年に独立して、屋台を開いたばかりだった。",
+   "image_en": "Kono Kintaro, the young street cook, tying the plain new dark-blue noren curtain onto his small wooden stall in the morning, smiling with pride. Place the main person slightly right of center.",
+   "label": "1918年 独立",
+   "chars": [
+    "kinta"
+   ],
+   "image": "Kono Kintaro, the young street cook, tying the plain new dark-blue noren curtain onto his small wooden stall in the morning, smiling with pride. Place the main person slightly right of center."
+  },
+  {
+   "id": "B09",
+   "narration": "品書きは、カレーとカツレツ。どちらも1皿10銭。",
+   "image_en": "Close-up of two plates side by side on a wooden stall counter: rice with yellow curry sauce, and a golden fried pork cutlet with dark sauce, steam rising. No writing.",
+   "label": "どちらも10銭",
+   "strong": true,
+   "chars": [],
+   "tts_text": "しながきは、カレーとカツレツ。どちらも1皿じっせん。",
+   "image": "Close-up of two plates side by side on a wooden stall counter: rice with yellow curry sauce, and a golden fried pork cutlet with dark sauce, steam rising. No writing."
+  },
+  {
+   "id": "B10",
+   "narration": "全部ください。カレーもカツレツも、全部。",
+   "image_en": "The modern office worker sitting on a round stool at the wooden stall counter, raising one hand eagerly to order, Kono Kintaro the street cook behind the counter. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain",
+    "kinta"
+   ],
+   "voice": "kaishain",
+   "image": "The modern office worker sitting on a round stool at the wooden stall counter, raising one hand eagerly to order, Kono Kintaro the street cook behind the counter. Place the main person slightly right of center."
+  },
+  {
+   "id": "B11",
+   "narration": "へい。2皿で20銭だよ。",
+   "image_en": "Kono Kintaro, the young street cook, grinning and holding up two fingers behind the stall counter. Place the main person slightly right of center.",
+   "chars": [
+    "kinta"
+   ],
+   "voice": "kinta",
+   "tts_text": "へい。ふたさらで、にじっせんだよ。",
+   "image": "Kono Kintaro, the young street cook, grinning and holding up two fingers behind the stall counter. Place the main person slightly right of center."
+  },
+  {
+   "id": "C01",
+   "narration": "先に出てきたのは、カレーだった。",
+   "chapter": "1皿目 ライスカレー",
+   "image_en": "Kono Kintaro, the young street cook, ladling thick yellow curry from the iron pot over a mound of white rice on an enamel plate, steam swirling in warm light. Place the main person slightly right of center.",
+   "chars": [
+    "kinta"
+   ],
+   "anim": "kling",
+   "image": "Kono Kintaro, the young street cook, ladling thick yellow curry from the iron pot over a mound of white rice on an enamel plate, steam swirling in warm light. Place the main person slightly right of center.",
+   "motion": true
+  },
+  {
+   "id": "C02",
+   "narration": "このころの呼び名は、ライスカレー。",
+   "image_en": "Close-up of a plate of Japanese rice curry on a wooden counter: white rice on one side, thick yellow-brown curry with small pieces of meat and onion, a metal spoon beside it. No writing.",
+   "label": "ライスカレー",
+   "chars": [],
+   "image": "Close-up of a plate of Japanese rice curry on a wooden counter: white rice on one side, thick yellow-brown curry with small pieces of meat and onion, a metal spoon beside it. No writing."
+  },
+  {
+   "id": "C03",
+   "narration": "辞書によれば、明治と大正は、ライスカレーと書く方が多かった。カレーライスの呼び名が広まるのは、太平洋戦争の後だ。",
+   "image_en": "Old Taisho-era newspapers and a cookbook lying open on a wooden table beside a plate of rice curry, the printed pages blurred and unreadable, warm lamp light.",
+   "label": "広まるのは戦後",
+   "chars": [],
+   "image": "Old Taisho-era newspapers and a cookbook lying open on a wooden table beside a plate of rice curry, the printed pages blurred and unreadable, warm lamp light."
+  },
+  {
+   "id": "C05",
+   "narration": "カレーは明治の時代に、イギリスを通って日本へ来たとされる。",
+   "image_en": "A Meiji-era Western-style dining room: a Japanese gentleman in a frock coat and a lady in kimono tasting curry served by a waiter, a British sailing ship visible through the window. Faded old-memory colors.",
+   "chars": [],
+   "image": "A Meiji-era Western-style dining room: a Japanese gentleman in a frock coat and a lady in kimono tasting curry served by a waiter, a British sailing ship visible through the window. Faded old-memory colors."
+  },
+  {
+   "id": "C06",
+   "narration": "1872年には、もう料理の本に作り方が載っていたとされる。",
+   "image_en": "An old Japanese woodblock-printed cookbook from the 1870s lying open on a desk with blank pages and simple drawings of pots and a curry dish, brush and ink beside it. Faded old-memory colors. No readable writing.",
+   "label": "1872年",
+   "chars": [],
+   "image": "An old Japanese woodblock-printed cookbook from the 1870s lying open on a desk with blank pages and simple drawings of pots and a curry dish, brush and ink beside it. Faded old-memory colors. No readable writing."
+  },
+  {
+   "id": "C07",
+   "narration": "会社員はスプーンを入れた。黄色いルウが、とろりと重い。",
+   "image_en": "The modern office worker scooping rice curry with a metal spoon at the stall counter, thick yellow sauce dripping, eyes shining. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "image": "The modern office worker scooping rice curry with a metal spoon at the stall counter, thick yellow sauce dripping, eyes shining. Place the main person slightly right of center."
+  },
+  {
+   "id": "C08",
+   "narration": "うまい。ちゃんと、カレーの味がする。",
+   "image_en": "Close-up of the modern office worker chewing with his eyes closed in bliss, spoon in hand, warm stall lantern light on his face. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "voice": "kaishain",
+   "image": "Close-up of the modern office worker chewing with his eyes closed in bliss, spoon in hand, warm stall lantern light on his face. Place the main person slightly right of center."
+  },
+  {
+   "id": "C09",
+   "narration": "100年後の皿と並べても、見た目はほとんど変わらない。",
+   "image_en": "Two plates of rice curry placed side by side at exactly the same size on one wooden table: on the left a Taisho-era white enamel plate with yellow curry and a metal spoon in warm lantern light, on the right a modern white ceramic plate of curry rice with a modern spoon. No people, no writing.",
+   "chars": [],
+   "image": "Two plates of rice curry placed side by side at exactly the same size on one wooden table: on the left a Taisho-era white enamel plate with yellow curry and a metal spoon in warm lantern light, on the right a modern white ceramic plate of curry rice with a modern spoon. No people, no writing."
+  },
+  {
+   "id": "C10",
+   "narration": "そのとき、屋台の奥で、油のはねる音がした。",
+   "image_en": "Close-up of a deep iron pan of bubbling oil on a charcoal stove, a breaded cutlet sizzling and splashing, sparks of light.",
+   "chars": [],
+   "anim": "kling",
+   "image": "Close-up of a deep iron pan of bubbling oil on a charcoal stove, a breaded cutlet sizzling and splashing, sparks of light.",
+   "motion": true
+  },
+  {
+   "id": "D01",
+   "narration": "金太郎が、油の鍋から、きつね色の肉を引き上げた。",
+   "chapter": "2皿目 カツレツ",
+   "image_en": "Kono Kintaro, the young street cook, lifting a golden fried pork cutlet out of the bubbling oil with long chopsticks, oil dripping, proud grin. Place the main person slightly right of center.",
+   "chars": [
+    "kinta"
+   ],
+   "anim": "kling",
+   "image": "Kono Kintaro, the young street cook, lifting a golden fried pork cutlet out of the bubbling oil with long chopsticks, oil dripping, proud grin. Place the main person slightly right of center.",
+   "motion": true
+  },
+  {
+   "id": "D02",
+   "narration": "カツレツ。西洋の料理を、明治の日本で作り変えたものだ。",
+   "image_en": "Close-up of a golden breaded pork cutlet sliced into strips on a white enamel plate, steam rising, dark sauce in a small jug beside it. No writing.",
+   "label": "カツレツ",
+   "chars": [],
+   "image": "Close-up of a golden breaded pork cutlet sliced into strips on a white enamel plate, steam rising, dark sauce in a small jug beside it. No writing."
+  },
+  {
+   "id": "D03",
+   "narration": "日本式のカツレツが町に出始めたのは、明治30年代とされる。",
+   "image_en": "A Meiji-era Western restaurant in Tokyo with wooden tables and white tablecloths, a cook in a white jacket serving cutlets to customers in kimono and suits. Faded old-memory colors.",
+   "label": "明治30年代",
+   "chars": [],
+   "image": "A Meiji-era Western restaurant in Tokyo with wooden tables and white tablecloths, a cook in a white jacket serving cutlets to customers in kimono and suits. Faded old-memory colors."
+  },
+  {
+   "id": "D04",
+   "narration": "広まった訳の1つは、国産のウスターソースが売られたことだという。",
+   "image_en": "Close-up of a hand pouring dark Worcestershire-style sauce from a plain unlabeled glass bottle over a golden cutlet. No writing on the bottle.",
+   "chars": [],
+   "image": "Close-up of a hand pouring dark Worcestershire-style sauce from a plain unlabeled glass bottle over a golden cutlet. No writing on the bottle."
+  },
+  {
+   "id": "D05",
+   "narration": "そして庶民に広がるのは、第一次世界大戦のあとの好景気からとされる。",
+   "image_en": "A lively Taisho-era Tokyo street around 1918: factory workers, clerks in suits and straw boater hats, women in kimono crowding into a small Western-style eatery with steam coming out. No writing on signs.",
+   "label": "大戦のあとの好景気",
+   "chars": [],
+   "image": "A lively Taisho-era Tokyo street around 1918: factory workers, clerks in suits and straw boater hats, women in kimono crowding into a small Western-style eatery with steam coming out. No writing on signs."
+  },
+  {
+   "id": "D06",
+   "narration": "会社員は、ソースのかかったカツレツを、大きくかじった。",
+   "image_en": "The modern office worker biting into a sauce-covered pork cutlet held with chopsticks at the stall counter, crumbs flying, delighted face. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "image": "The modern office worker biting into a sauce-covered pork cutlet held with chopsticks at the stall counter, crumbs flying, delighted face. Place the main person slightly right of center."
+  },
+  {
+   "id": "D07",
+   "narration": "豚のカツレツは、のちに千切りキャベツを添えた、とんかつへ変わっていく。",
+   "image_en": "Two plates side by side at exactly the same size: on the left a Taisho-era pork cutlet alone on a white enamel plate, on the right a modern tonkatsu with a big heap of finely shredded cabbage. No people, no writing.",
+   "chars": [],
+   "image": "Two plates side by side at exactly the same size: on the left a Taisho-era pork cutlet alone on a white enamel plate, on the right a modern tonkatsu with a big heap of finely shredded cabbage. No people, no writing."
+  },
+  {
+   "id": "D08",
+   "narration": "ここで問題です。トンカツという言葉。辞書が、いちばん古い例に挙げるのは何でしょう。",
+   "image_en": "A thick old Japanese dictionary lying open on a wooden desk under a lamp, the pages blurred, a golden pork cutlet on a small plate beside it. No readable writing.",
+   "label": "問題",
+   "strong": true,
+   "tease": true,
+   "chars": [],
+   "image": "A thick old Japanese dictionary lying open on a wooden desk under a lamp, the pages blurred, a golden pork cutlet on a small plate beside it. No readable writing."
+  },
+  {
+   "id": "D09",
+   "narration": "ヒントは、料理の本でも、店の品書きでもない。",
+   "same_as": "D08",
+   "tts_text": "ヒントは、料理の本でも、店のしながきでもない。",
+   "chars": []
+  },
+  {
+   "id": "D10",
+   "narration": "2皿を食べ終えた会社員は、ポケットから財布を出した。",
+   "image_en": "The modern office worker leaning back on the stool with two empty enamel plates in front of him, satisfied, pulling a black leather wallet from his trouser pocket. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "image": "The modern office worker leaning back on the stool with two empty enamel plates in front of him, satisfied, pulling a black leather wallet from his trouser pocket. Place the main person slightly right of center."
+  },
+  {
+   "id": "E01",
+   "narration": "会社員がカウンターに置いたのは、百円玉が2枚。",
+   "chapter": "銭が無い",
+   "image_en": "Extreme close-up of two shiny modern silver coins placed on a worn wooden stall counter next to two empty enamel plates, a young cook's hand pausing above them. The coin faces are not readable.",
+   "label": "百円玉",
+   "chars": [],
+   "image": "Extreme close-up of two shiny modern silver coins placed on a worn wooden stall counter next to two empty enamel plates, a young cook's hand pausing above them. The coin faces are not readable."
+  },
+  {
+   "id": "E02",
+   "narration": "なんだい、こりゃ。見たことのない銭だな。",
+   "image_en": "Kono Kintaro, the young street cook, holding a small shiny silver coin up to the light between two fingers, frowning in suspicion. Place the main person slightly right of center.",
+   "chars": [
+    "kinta"
+   ],
+   "voice": "kinta",
+   "tts_text": "なんだい、こりゃ。見たことのないぜにだな。",
+   "image": "Kono Kintaro, the young street cook, holding a small shiny silver coin up to the light between two fingers, frowning in suspicion. Place the main person slightly right of center."
+  },
+  {
+   "id": "E03",
+   "narration": "財布のお札もカードも、大正の屋台では1枚も使えない。",
+   "image_en": "Close-up of the modern office worker's hands frantically pulling out plastic cards and folded banknotes from a black wallet over the wooden counter, the faces of the cards and notes turned away and unreadable. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "image": "Close-up of the modern office worker's hands frantically pulling out plastic cards and folded banknotes from a black wallet over the wooden counter, the faces of the cards and notes turned away and unreadable. Place the main person slightly right of center."
+  },
+  {
+   "id": "E04",
+   "narration": "会社員の顔から、血の気が引いた。",
+   "image_en": "Close-up of the modern office worker, face turning pale, cold sweat, eyes wide in panic, gripping an empty wallet. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "anim": "kling",
+   "image": "Close-up of the modern office worker, face turning pale, cold sweat, eyes wide in panic, gripping an empty wallet. Place the main person slightly right of center.",
+   "motion": true
+  },
+  {
+   "id": "E05",
+   "narration": "この夏は、町の空気も重かった。米の値が、どんどん上がっていたのだ。",
+   "image_en": "A Taisho-era rice shop front with townspeople in kimono crowding anxiously around wooden rice measuring boxes and straw rice bags, worried faces, summer heat. No writing.",
+   "chars": [],
+   "image": "A Taisho-era rice shop front with townspeople in kimono crowding anxiously around wooden rice measuring boxes and straw rice bags, worried faces, summer heat. No writing."
+  },
+  {
+   "id": "E06",
+   "narration": "1918年7月23日。富山県の魚津の町で、米をめぐる騒ぎが起きる。",
+   "image_en": "A fishing town harbor in Toyama in summer 1918: fishermen's wives in work kimono gathering at the waterfront near a rice storehouse, determined faces. Faded old-memory colors.",
+   "label": "1918年7月23日",
+   "chars": [],
+   "tts_text": "1918年7月23日。富山県のうおづの町で、米をめぐる騒ぎが起きる。",
+   "image": "A fishing town harbor in Toyama in summer 1918: fishermen's wives in work kimono gathering at the waterfront near a rice storehouse, determined faces. Faded old-memory colors."
+  },
+  {
+   "id": "E07",
+   "narration": "騒ぎは全国に広がり、米騒動と呼ばれた。",
+   "real": "1918 rice riots Japan photograph",
+   "image_en": "Crowds of Taisho-era townspeople gathered in a street in front of a shuttered rice dealer's warehouse, tense mood, no violence, no blood. Faded old-memory colors.",
+   "label": "米騒動",
+   "chars": [],
+   "real_src": {
+    "題": "Pros. Doc. No. 709: 58 enlarged photographs of Japanese victories in Southeast Asia",
+    "url": "https://www.dl.ndl.go.jp/api/iiif/12920468/R0000001/full/1920,/0/default.jpg",
+    "説明ページ": "http://dl.ndl.go.jp/info:ndljp/pid/12920468",
+    "検索語": "1918 rice riots Japan photograph",
+    "源": "japan_search",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "E08",
+   "narration": "金太郎は言った。払えないなら、皿を洗ってもらおうか。",
+   "image_en": "Kono Kintaro, the young street cook, folding his arms and nodding toward a wooden tub full of dirty plates behind the stall. Place the main person slightly right of center.",
+   "chars": [
+    "kinta"
+   ],
+   "image": "Kono Kintaro, the young street cook, folding his arms and nodding toward a wooden tub full of dirty plates behind the stall. Place the main person slightly right of center."
+  },
+  {
+   "id": "E09",
+   "narration": "洗い終えたのは夜ふけ。屋台の明かりも、ほとんど消えていた。",
+   "image_en": "Late night: a small wooden yatai food stall seen straight from the front at eye level: a short plain dark-blue noren curtain with no writing, a narrow wooden counter with two empty round stools, a big iron pot and a deep frying pan on a cold charcoal stove behind it, only one dim paper lantern still lit under the little roof, and beyond the low tiled rooftops a tall octagonal red-brick tower with vertical rows of arched windows and a pointed roof with small lookout balconies, dark against the night sky. The modern office worker crouches alone beside the stall washing plates in a wooden tub, exhausted. Place the main person slightly right of center.",
+   "label": "夜ふけ",
+   "chars": [
+    "kaishain"
+   ],
+   "image": "Late night: a small wooden yatai food stall seen straight from the front at eye level: a short plain dark-blue noren curtain with no writing, a narrow wooden counter with two empty round stools, a big iron pot and a deep frying pan on a cold charcoal stove behind it, only one dim paper lantern still lit under the little roof, and beyond the low tiled rooftops a tall octagonal red-brick tower with vertical rows of arched windows and a pointed roof with small lookout balconies, dark against the night sky. The modern office worker crouches alone beside the stall washing plates in a wooden tub, exhausted. Place the main person slightly right of center."
+  },
+  {
+   "id": "E10",
+   "narration": "2皿分は、これで帳消しだ。おまけに、10銭やるよ。",
+   "image_en": "Kono Kintaro, the young street cook, pressing one small old copper-colored coin into the modern office worker's wet hand under a single dim lantern at night. Place the main person slightly right of center.",
+   "chars": [
+    "kinta",
+    "kaishain"
+   ],
+   "voice": "kinta",
+   "tts_text": "ふたさらぶんは、これで帳消しだ。おまけに、じっせんやるよ。",
+   "image": "Kono Kintaro, the young street cook, pressing one small old copper-colored coin into the modern office worker's wet hand under a single dim lantern at night. Place the main person slightly right of center."
+  },
+  {
+   "id": "E11",
+   "narration": "次の日の昼。会社員の手には、10銭が1枚だけ。",
+   "image_en": "Close-up of the modern office worker's open palm holding one small old coin, his tired face looking down at it, stomach growling. Place the main person slightly right of center.",
+   "label": "10銭が1枚",
+   "chars": [
+    "kaishain"
+   ],
+   "tts_text": "次の日の昼。会社員の手には、じっせんが1枚だけ。",
+   "image": "Close-up of the modern office worker's open palm holding one small old coin, his tired face looking down at it, stomach growling. Place the main person slightly right of center."
+  },
+  {
+   "id": "F01",
+   "narration": "頼めるのは、カレーかカツレツの、どちらか1皿。",
+   "chapter": "カレーにカツを",
+   "image_en": "The modern office worker standing in front of the small wooden stall at noon, looking back and forth between the iron curry pot and the frying pan, agonizing. Place the main person slightly right of center.",
+   "label": "どちらか1皿",
+   "chars": [
+    "kaishain"
+   ],
+   "image": "The modern office worker standing in front of the small wooden stall at noon, looking back and forth between the iron curry pot and the frying pan, agonizing. Place the main person slightly right of center."
+  },
+  {
+   "id": "F02",
+   "narration": "でも、全部食べたい。会社員は、思い切って言った。",
+   "image_en": "Close-up of the modern office worker clenching his fist with a sudden bright idea on his face, the stall lanterns behind him. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "image": "Close-up of the modern office worker clenching his fist with a sudden bright idea on his face, the stall lanterns behind him. Place the main person slightly right of center."
+  },
+  {
+   "id": "F03",
+   "narration": "カツレツをごはんにのせて、上からカレーをかけてください。",
+   "image_en": "The modern office worker leaning over the stall counter, gesturing with both hands as if stacking one thing on top of another, earnest face, Kono Kintaro the street cook listening. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain",
+    "kinta"
+   ],
+   "voice": "kaishain",
+   "image": "The modern office worker leaning over the stall counter, gesturing with both hands as if stacking one thing on top of another, earnest face, Kono Kintaro the street cook listening. Place the main person slightly right of center."
+  },
+  {
+   "id": "F04",
+   "narration": "金太郎は手を止めて、会社員の顔をじっと見た。",
+   "image_en": "Close-up of Kono Kintaro, the young street cook, freezing with chopsticks in midair, staring hard, one eyebrow raised. Place the main person slightly right of center.",
+   "chars": [
+    "kinta"
+   ],
+   "image": "Close-up of Kono Kintaro, the young street cook, freezing with chopsticks in midair, staring hard, one eyebrow raised. Place the main person slightly right of center."
+  },
+  {
+   "id": "F05",
+   "narration": "カレーとカツを、1皿に？ おもしれえ。やってみよう。",
+   "image_en": "Kono Kintaro, the young street cook, breaking into a wide grin and rolling up his sleeves behind the stall counter. Place the main person slightly right of center.",
+   "chars": [
+    "kinta"
+   ],
+   "voice": "kinta",
+   "image": "Kono Kintaro, the young street cook, breaking into a wide grin and rolling up his sleeves behind the stall counter. Place the main person slightly right of center."
+  },
+  {
+   "id": "F06",
+   "narration": "揚げたてのカツレツが、ごはんの上にのる。その上から、黄色いカレー。",
+   "image_en": "Close-up of hands placing a sliced golden fried cutlet on a mound of white rice on an enamel plate and pouring thick yellow curry over it from a ladle, steam bursting up. No writing.",
+   "chars": [],
+   "anim": "kling",
+   "image": "Close-up of hands placing a sliced golden fried cutlet on a mound of white rice on an enamel plate and pouring thick yellow curry over it from a ladle, steam bursting up. No writing.",
+   "motion": true
+  },
+  {
+   "id": "F07",
+   "narration": "今の言葉でいえば、カツカレーだ。",
+   "image_en": "Close-up of a finished plate of Japanese curry rice topped with a sliced golden pork cutlet on a white enamel plate on a wooden counter, steam rising in warm light. No writing.",
+   "label": "カツカレー",
+   "chars": [],
+   "image": "Close-up of a finished plate of Japanese curry rice topped with a sliced golden pork cutlet on a white enamel plate on a wooden counter, steam rising in warm light. No writing."
+  },
+  {
+   "id": "F08",
+   "narration": "会社員はひと口食べて、目をつぶった。",
+   "image_en": "Close-up of the modern office worker eating a spoonful of curry with cutlet, eyes closed, tears of joy at the corners. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "image": "Close-up of the modern office worker eating a spoonful of curry with cutlet, eyes closed, tears of joy at the corners. Place the main person slightly right of center."
+  },
+  {
+   "id": "F09",
+   "narration": "大正の屋台に、1皿10銭のカツカレーができた。",
+   "image_en": "Bright sunny noon: a small wooden yatai food stall seen straight from the front at eye level: a short plain dark-blue noren curtain with no writing, a narrow wooden counter with two round stools, a big iron pot and a deep frying pan on a charcoal stove behind it, every paper lantern lit under the little roof, and beyond the low tiled rooftops a tall octagonal red-brick tower with vertical rows of arched windows and a pointed roof with small lookout balconies against a clear sky. The modern office worker sits at the counter holding a plate of curry rice topped with a golden cutlet in both hands, digging in with a spoon, while Kono Kintaro the street cook grins behind the counter and curious townspeople in kimono and straw boater hats crowd around to look. Place the main person slightly right of center.",
+   "label": "1皿10銭のカツカレー",
+   "strong": true,
+   "highlight": [
+    "カツカレー"
+   ],
+   "peak": true,
+   "anim": "kling",
+   "chars": [
+    "kaishain",
+    "kinta"
+   ],
+   "tts_text": "大正の屋台に、1皿じっせんのカツカレーができた。",
+   "image": "Bright sunny noon: a small wooden yatai food stall seen straight from the front at eye level: a short plain dark-blue noren curtain with no writing, a narrow wooden counter with two round stools, a big iron pot and a deep frying pan on a charcoal stove behind it, every paper lantern lit under the little roof, and beyond the low tiled rooftops a tall octagonal red-brick tower with vertical rows of arched windows and a pointed roof with small lookout balconies against a clear sky. The modern office worker sits at the counter holding a plate of curry rice topped with a golden cutlet in both hands, digging in with a spoon, while Kono Kintaro the street cook grins behind the counter and curious townspeople in kimono and straw boater hats crowd around to look. Place the main person slightly right of center.",
+   "motion": true
+  },
+  {
+   "id": "F10",
+   "narration": "うわさを聞いた客が、同じ皿を頼み始めた。",
+   "image_en": "Townspeople in kimono and straw boater hats lining up in front of the small wooden stall at noon, pointing at a plate of curry with cutlet, Kono Kintaro the street cook busily serving. Place the main person slightly right of center.",
+   "chars": [
+    "kinta"
+   ],
+   "image": "Townspeople in kimono and straw boater hats lining up in front of the small wooden stall at noon, pointing at a plate of curry with cutlet, Kono Kintaro the street cook busily serving. Place the main person slightly right of center."
+  },
+  {
+   "id": "F11",
+   "narration": "金太郎は、この皿に名前をつけた。河金どんぶり。",
+   "image_en": "Kono Kintaro, the young street cook, holding up a deep bowl of rice topped with cutlet and curry with a proud grin, lantern light. Place the main person slightly right of center.",
+   "label": "河金どんぶり",
+   "chars": [
+    "kinta"
+   ],
+   "tts_text": "金太郎は、この皿に名前をつけた。かわきんどんぶり。",
+   "image": "Kono Kintaro, the young street cook, holding up a deep bowl of rice topped with cutlet and curry with a proud grin, lantern light. Place the main person slightly right of center."
+  },
+  {
+   "id": "F12",
+   "narration": "本当の歴史でも、この屋台で、客の一言からこの皿が生まれたとされる。客の名前は、事典には書かれていない。",
+   "image_en": "An unknown customer seen only from behind, wearing a Taisho-era kimono and straw boater hat, sitting at a small wooden stall counter in warm evening light, a bowl of curry and cutlet in front of him. Faded old-memory colors.",
+   "label": "カツカレーの元祖とされる皿",
+   "chars": [],
+   "image": "An unknown customer seen only from behind, wearing a Taisho-era kimono and straw boater hat, sitting at a small wooden stall counter in warm evening light, a bowl of curry and cutlet in front of him. Faded old-memory colors."
+  },
+  {
+   "id": "G01",
+   "narration": "会社員は、そのまま大正の東京で、暮らし始めた。",
+   "chapter": "3品目 コロッケの唄",
+   "image_en": "The modern office worker, now wearing a plain Taisho-era kimono over his white shirt, walking down a Tokyo street lined with brick buildings and electric poles, looking around with curiosity. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "image": "The modern office worker, now wearing a plain Taisho-era kimono over his white shirt, walking down a Tokyo street lined with brick buildings and electric poles, looking around with curiosity. Place the main person slightly right of center."
+  },
+  {
+   "id": "G02",
+   "narration": "残る3品目は、コロッケ。浅草の屋台には、無かった品だ。",
+   "image_en": "Close-up of three golden oval croquettes on a white enamel plate with a little sauce, warm light. No writing.",
+   "label": "コロッケ",
+   "chars": [],
+   "image": "Close-up of three golden oval croquettes on a white enamel plate with a little sauce, warm light. No writing."
+  },
+  {
+   "id": "G03",
+   "narration": "コロッケが町の洋食屋に出始めたのは、明治30年代とされる。",
+   "image_en": "A small Meiji-era Western-style eatery in Tokyo, a cook in white frying croquettes while customers in kimono wait at wooden tables. Faded old-memory colors.",
+   "chars": [],
+   "image": "A small Meiji-era Western-style eatery in Tokyo, a cook in white frying croquettes while customers in kimono wait at wooden tables. Faded old-memory colors."
+  },
+  {
+   "id": "G04",
+   "narration": "1920年5月。会社員は、丸の内の帝国劇場にいた。",
+   "image_en": "The modern office worker in a plain kimono standing in a crowd of well-dressed Taisho-era theatergoers in kimono and Western suits in front of a large white Western-style theater building at dusk. Place the main person slightly right of center.",
+   "label": "1920年5月",
+   "chars": [
+    "kaishain"
+   ],
+   "image": "The modern office worker in a plain kimono standing in a crowd of well-dressed Taisho-era theatergoers in kimono and Western suits in front of a large white Western-style theater building at dusk. Place the main person slightly right of center."
+  },
+  {
+   "id": "G05",
+   "narration": "帝国劇場は1911年に開いた、日本で最初の本格的な洋式の劇場だ。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/5/53/NDL-DC_762376_0040_0022crd-TeikokuGekijo.jpg",
+   "image_en": "Old photograph of a large white Western-style theater building in Marunouchi, Tokyo, early twentieth century.",
+   "label": "帝国劇場",
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/5/53/NDL-DC_762376_0040_0022crd-TeikokuGekijo.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/NDL-DC_762376_0040_0022crd-TeikokuGekijo.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/5/53/NDL-DC_762376_0040_0022crd-TeikokuGekijo.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/5/53/NDL-DC_762376_0040_0022crd-TeikokuGekijo.jpg",
+    "源": "url",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "G06",
+   "narration": "これは震災のあと建て直された、1926年の帝劇のロビー。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/9/90/Foyer_du_th%C3%A9%C3%A2tre_imp%C3%A9rial_%28Teikoku_Gekijo%2C_ou_Teigeki%29_-_A55474.jpg",
+   "image_en": "An elegant Western-style theater foyer with crystal chandeliers, round upholstered blue sofas with potted palms, and sunlight through tall curtains.",
+   "label": "1926年 帝劇",
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/9/90/Foyer_du_th%C3%A9%C3%A2tre_imp%C3%A9rial_%28Teikoku_Gekijo%2C_ou_Teigeki%29_-_A55474.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Foyer_du_th%C3%A9%C3%A2tre_imp%C3%A9rial_%28Teikoku_Gekijo%2C_ou_Teigeki%29_-_A55474.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/9/90/Foyer_du_th%C3%A9%C3%A2tre_imp%C3%A9rial_%28Teikoku_Gekijo%2C_ou_Teigeki%29_-_A55474.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/9/90/Foyer_du_th%C3%A9%C3%A2tre_imp%C3%A9rial_%28Teikoku_Gekijo%2C_ou_Teigeki%29_-_A55474.jpg",
+    "源": "url",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "G07",
+   "narration": "この月、女優の芝居が始まって10年を祝う、記念の興行があった。",
+   "image_en": "A grand Taisho-era theater auditorium full of seated audience, the red curtain rising, actresses in kimono appearing on stage under bright lights.",
+   "chars": [],
+   "image": "A grand Taisho-era theater auditorium full of seated audience, the red curtain rising, actresses in kimono appearing on stage under bright lights."
+  },
+  {
+   "id": "G08",
+   "narration": "その笑い劇の中で歌われたのが、コロッケの唄だ。",
+   "image_en": "On a Taisho-era theater stage, a comic actor and actress in kimono singing cheerfully with exaggerated gestures, holding a plate of croquettes, the audience laughing. No writing.",
+   "label": "コロッケの唄",
+   "strong": true,
+   "chars": [],
+   "anim": "kling",
+   "image": "On a Taisho-era theater stage, a comic actor and actress in kimono singing cheerfully with exaggerated gestures, holding a plate of croquettes, the audience laughing. No writing.",
+   "motion": true
+  },
+  {
+   "id": "G09",
+   "narration": "作詞は益田太郎冠者。歌は、たちまち町じゅうにあふれたという。",
+   "image_en": "Taisho-era Tokyo townspeople, clerks and schoolgirls, humming and singing happily together on a street corner. No writing.",
+   "chars": [],
+   "tts_text": "作詞はますだたろうかじゃ。歌は、たちまち町じゅうにあふれたという。",
+   "image": "Taisho-era Tokyo townspeople, clerks and schoolgirls, humming and singing happily together on a street corner. No writing."
+  },
+  {
+   "id": "G10",
+   "narration": "コロッケが、いちばん身近な洋食の1つになるのは、1920年のあとだとされる。",
+   "image_en": "A Taisho-era family table: a mother in kimono serving golden croquettes to her children at a low round chabudai table, electric light, everyone smiling. Place the main person slightly right of center.",
+   "chars": [],
+   "image": "A Taisho-era family table: a mother in kimono serving golden croquettes to her children at a low round chabudai table, electric light, everyone smiling. Place the main person slightly right of center."
+  },
+  {
+   "id": "G11",
+   "narration": "劇場を出た人たちが、口ずさみながら、夜の丸の内を歩いていく。",
+   "image_en": "Night in Marunouchi: theatergoers in kimono and suits walking home under street lamps, the modern office worker among them humming with a happy face. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "image": "Night in Marunouchi: theatergoers in kimono and suits walking home under street lamps, the modern office worker among them humming with a happy face. Place the main person slightly right of center."
+  },
+  {
+   "id": "H01",
+   "narration": "では、トンカツという言葉。辞書がいちばん古い例に挙げるのは何か。",
+   "chapter": "家で作る洋食と値段",
+   "image_en": "A Taisho-era writer's study at night: a wooden desk with a fountain pen, a thin poetry book lying closed, a lamp glowing. No readable writing.",
+   "chars": [],
+   "image": "A Taisho-era writer's study at night: a wooden desk with a fountain pen, a thin poetry book lying closed, a lamp glowing. No readable writing."
+  },
+  {
+   "id": "H02",
+   "narration": "答えは詩です。1914年、高村光太郎の詩集、道程。",
+   "image_en": "A young Taisho-era poet in a dark kimono sitting at a desk writing with a fountain pen by lamplight, thoughtful face. Faded old-memory colors.",
+   "label": "詩集 道程",
+   "strong": true,
+   "payoff": true,
+   "chars": [],
+   "tts_text": "答えは詩です。1914年、たかむらこうたろうの詩集、どうてい。",
+   "image": "A young Taisho-era poet in a dark kimono sitting at a desk writing with a fountain pen by lamplight, thoughtful face. Faded old-memory colors."
+  },
+  {
+   "id": "H03",
+   "narration": "夏の夜の食欲という詩に、トンカツのにおいが出てくる。",
+   "same_as": "H02",
+   "chars": []
+  },
+  {
+   "id": "H04",
+   "narration": "カレーライスの呼び名も、辞書の古い例は1925年の女工哀史。",
+   "image_en": "A Taisho-era textile mill with rows of spinning machines and young women workers in plain kimono and aprons at work. Faded old-memory colors.",
+   "label": "1925年 女工哀史",
+   "chars": [],
+   "tts_text": "カレーライスの呼び名も、辞書の古い例は1925年のじょこうあいし。",
+   "image": "A Taisho-era textile mill with rows of spinning machines and young women workers in plain kimono and aprons at work. Faded old-memory colors."
+  },
+  {
+   "id": "H05",
+   "narration": "その本に、カレーライス、カツレツと、洋食の名が並んでいる。",
+   "image_en": "A Taisho-era factory cafeteria: women workers in plain kimono sitting at long wooden tables eating plates of curry rice and cutlets. Faded old-memory colors.",
+   "chars": [],
+   "image": "A Taisho-era factory cafeteria: women workers in plain kimono sitting at long wooden tables eating plates of curry rice and cutlets. Faded old-memory colors."
+  },
+  {
+   "id": "H06",
+   "narration": "家でも、カレーは作られ始めていた。",
+   "image_en": "A Taisho-era kitchen with a wooden counter and a kamado stove, a young housewife in kimono and white apron stirring a pot of curry, steam rising. Place the main person slightly right of center.",
+   "chars": [],
+   "anim": "kling",
+   "image": "A Taisho-era kitchen with a wooden counter and a kamado stove, a young housewife in kimono and white apron stirring a pot of curry, steam rising. Place the main person slightly right of center.",
+   "motion": true
+  },
+  {
+   "id": "H07",
+   "narration": "1914年には、東京の店が、粉の即席カレーを缶に入れて売り出している。",
+   "image_en": "Close-up of a small plain unlabeled tin can of curry powder opened on a kitchen table, a measuring spoon of yellow powder beside it. No writing.",
+   "label": "1914年",
+   "chars": [],
+   "image": "Close-up of a small plain unlabeled tin can of curry powder opened on a kitchen table, a measuring spoon of yellow powder beside it. No writing."
+  },
+  {
+   "id": "H08",
+   "narration": "値段は15人分で30銭。婦人雑誌の通信販売でも売られたという。",
+   "image_en": "A Taisho-era housewife in kimono reading a women's magazine at home and filling in a mail-order form with a pen, the pages unreadable. Place the main person slightly right of center.",
+   "label": "15人分30銭",
+   "chars": [],
+   "tts_text": "値段は15人分で、さんじっせん。婦人雑誌の通信販売でも売られたという。",
+   "image": "A Taisho-era housewife in kimono reading a women's magazine at home and filling in a mail-order form with a pen, the pages unreadable. Place the main person slightly right of center."
+  },
+  {
+   "id": "H09",
+   "narration": "1926年には、大阪の店が、ホームカレーという名の品を売り出した。",
+   "image_en": "A small Taisho-era Osaka shop with wooden shelves of plain unlabeled boxes and tins of curry powder, a shopkeeper handing a package to a housewife. No writing.",
+   "label": "1926年",
+   "chars": [],
+   "image": "A small Taisho-era Osaka shop with wooden shelves of plain unlabeled boxes and tins of curry powder, a shopkeeper handing a package to a housewife. No writing."
+  },
+  {
+   "id": "H10",
+   "narration": "そして1927年。新宿の中村屋が、純印度式カリーを出した。",
+   "image_en": "A refined dining room in Shinjuku in 1927 with white tablecloths, a waiter in white carrying a plate of dark spicy Indian-style chicken curry with rice. Place the main person slightly right of center.",
+   "label": "1927年 中村屋",
+   "chars": [],
+   "image": "A refined dining room in Shinjuku in 1927 with white tablecloths, a waiter in white carrying a plate of dark spicy Indian-style chicken curry with rice. Place the main person slightly right of center."
+  },
+  {
+   "id": "H11",
+   "narration": "中村屋のカリーは、1皿80銭。",
+   "image_en": "Close-up of a plate of dark brown Indian-style chicken curry with whole spices and white rice on a white china plate with a silver spoon. No writing.",
+   "label": "80銭",
+   "strong": true,
+   "chars": [],
+   "tts_text": "中村屋のカリーは、1皿はちじっせん。",
+   "image": "Close-up of a plate of dark brown Indian-style chicken curry with whole spices and white rice on a white china plate with a silver spoon. No writing."
+  },
+  {
+   "id": "H12",
+   "narration": "会社員は、その店先を見上げた。瓦屋根の2階建てに、角行灯が下がっている。",
+   "image_en": "The modern office worker in a plain kimono looking up at a two-story shop with tiled roofs and a big square paper lantern hanging from the eaves, bicycles parked in front, people in straw boater hats walking past an ornate street lamp. No writing on the lantern. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "image": "The modern office worker in a plain kimono looking up at a two-story shop with tiled roofs and a big square paper lantern hanging from the eaves, bicycles parked in front, people in straw boater hats walking past an ornate street lamp. No writing on the lantern. Place the main person slightly right of center."
+  },
+  {
+   "id": "H13",
+   "narration": "これは1935年に写された、新宿中村屋の店先。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Shinjuku_Nakamuraya_in_1935.jpg",
+   "image_en": "Old black-and-white photograph of a two-story tiled-roof shop front in Shinjuku with a hanging lantern and bicycles.",
+   "label": "1935年 中村屋",
+   "chars": [],
+   "image": "Old black-and-white photograph of a two-story tiled-roof shop front in Shinjuku with a hanging lantern and bicycles."
+  },
+  {
+   "id": "H14",
+   "narration": "このころ、町の洋食屋のカレーは、10銭から12銭。",
+   "image_en": "A small busy Taisho-era neighborhood Western-style eatery, a waiter setting plates of yellow curry rice in front of clerks and workers at plain wooden tables. Place the main person slightly right of center.",
+   "label": "10〜12銭",
+   "chars": [],
+   "tts_text": "このころ、町の洋食屋のカレーは、じっせんから、じゅうにせん。",
+   "image": "A small busy Taisho-era neighborhood Western-style eatery, a waiter setting plates of yellow curry rice in front of clerks and workers at plain wooden tables. Place the main person slightly right of center."
+  },
+  {
+   "id": "H15",
+   "narration": "中村屋のカリーは、町のカレーの7倍から8倍の値段だった。",
+   "image_en": "Two plates side by side at exactly the same size on one table: on the left a simple yellow curry rice on a white enamel plate, on the right a dark spicy Indian-style curry on a fine white china plate with a silver spoon. No people, no writing.",
+   "label": "7〜8倍",
+   "chars": [],
+   "image": "Two plates side by side at exactly the same size on one table: on the left a simple yellow curry rice on a white enamel plate, on the right a dark spicy Indian-style curry on a fine white china plate with a silver spoon. No people, no writing."
+  },
+  {
+   "id": "H16",
+   "narration": "では、町のカレーは、大正の人にとって高かったのか。",
+   "image_en": "The modern office worker in a plain kimono sitting at a wooden table with a plate of curry, holding a few old coins in his palm, thinking hard. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "image": "The modern office worker in a plain kimono sitting at a wooden table with a plate of curry, holding a few old coins in his palm, thinking hard. Place the main person slightly right of center."
+  },
+  {
+   "id": "H17",
+   "narration": "大正の終わり、大学を出た会社員の初任給は、月に50円から60円。",
+   "image_en": "A Taisho-era office with wooden desks, young clerks in suits receiving pay envelopes from a manager, smiling. No writing on envelopes.",
+   "label": "月50〜60円",
+   "chars": [],
+   "image": "A Taisho-era office with wooden desks, young clerks in suits receiving pay envelopes from a manager, smiling. No writing on envelopes."
+  },
+  {
+   "id": "H18",
+   "narration": "町のカレー1皿は、その月給の400分の1から600分の1。",
+   "image_en": "A single small plate of curry rice on a big empty wooden office desk next to a closed pay envelope, warm afternoon light. No writing.",
+   "label": "400〜600分の1",
+   "chars": [],
+   "image": "A single small plate of curry rice on a big empty wooden office desk next to a closed pay envelope, warm afternoon light. No writing."
+  },
+  {
+   "id": "H19",
+   "narration": "今の大学卒の初任給は、およそ26万円。",
+   "image_en": "A modern Japanese office with rows of desks and computers turned away from view, young employees in suits, bright daylight. No readable screens.",
+   "label": "約26万円",
+   "chars": [],
+   "image": "A modern Japanese office with rows of desks and computers turned away from view, young employees in suits, bright daylight. No readable screens."
+  },
+  {
+   "id": "H20",
+   "narration": "同じ割合で直すと、町のカレーは430円から620円ほど。",
+   "image_en": "The modern office worker grinning in surprise, holding a plate of Taisho-era yellow curry rice in one hand, warm light. Place the main person slightly right of center.",
+   "label": "約430〜620円",
+   "chars": [
+    "kaishain"
+   ],
+   "anim": "kling",
+   "image": "The modern office worker grinning in surprise, holding a plate of Taisho-era yellow curry rice in one hand, warm light. Place the main person slightly right of center.",
+   "motion": true
+  },
+  {
+   "id": "H22",
+   "narration": "一方で、中村屋のカリーは、今なら3500円から4200円ほど。",
+   "same_as": "H11",
+   "label": "約3500〜4200円",
+   "chars": []
+  },
+  {
+   "id": "H24",
+   "narration": "中村屋のカリーは、今も同じ名前で出されている。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/1/1f/%E6%96%B0%E5%AE%BF%E4%B8%AD%E6%9D%91%E5%B1%8B%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%89%E3%82%AB%E3%83%AA%E3%83%BC.jpg",
+   "image_en": "Photograph of a plate of Indian-style chicken curry with rice served at a restaurant.",
+   "chars": [],
+   "image": "Photograph of a plate of Indian-style chicken curry with rice served at a restaurant."
+  },
+  {
+   "id": "I01",
+   "narration": "1923年9月、関東大震災。浅草の凌雲閣も、大きく壊れた。",
+   "chapter": "大正の食卓",
+   "real": "Ryounkaku Great Kanto earthquake 1923",
+   "image_en": "The tall octagonal red-brick tower of Asakusa broken off halfway, its upper floors gone, smoke and dust over the ruined district under a grey sky, no people, no blood. Faded old-memory colors.",
+   "label": "1923年9月",
+   "chars": [],
+   "tts_text": "1923年9月、関東大震災。浅草のりょううんかくも、大きく壊れた。",
+   "real_src": {
+    "題": "Pros. Doc. No. 1463: Fundamental Measures To Be Taken in Occupied Territories of South Seas in Greater East Asia War",
+    "url": "https://www.dl.ndl.go.jp/api/iiif/12921299/R0000001/full/1920,/0/default.jpg",
+    "説明ページ": "http://dl.ndl.go.jp/info:ndljp/pid/12921299",
+    "検索語": "Ryounkaku Great Kanto earthquake 1923",
+    "源": "japan_search",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "I02",
+   "narration": "それでも町は建て直され、洋食屋も、また火を入れた。",
+   "image_en": "A rebuilt Tokyo street in the mid-1920s with new wooden and concrete shops, a small Western-style eatery reopening with steam coming from its kitchen, townspeople returning. No writing on signs.",
+   "chars": [],
+   "anim": "kling",
+   "image": "A rebuilt Tokyo street in the mid-1920s with new wooden and concrete shops, a small Western-style eatery reopening with steam coming from its kitchen, townspeople returning. No writing on signs.",
+   "motion": true
+  },
+  {
+   "id": "I03",
+   "narration": "1926年の暮れ。大正が終わる年だ。",
+   "image_en": "Winter evening in a Tokyo boarding house: snow on the tiled roofs outside, warm electric light glowing through the paper sliding doors.",
+   "label": "1926年 暮れ",
+   "chars": [],
+   "image": "Winter evening in a Tokyo boarding house: snow on the tiled roofs outside, warm electric light glowing through the paper sliding doors."
+  },
+  {
+   "id": "I04",
+   "narration": "会社員の下宿の食卓に、大家のおかみさんが、皿を並べた。",
+   "image_en": "A Taisho-era boarding house room: a kind middle-aged landlady in kimono and apron setting dishes on a low round chabudai table, the modern office worker in a plain kimono sitting and watching with wide eyes. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "image": "A Taisho-era boarding house room: a kind middle-aged landlady in kimono and apron setting dishes on a low round chabudai table, the modern office worker in a plain kimono sitting and watching with wide eyes. Place the main person slightly right of center."
+  },
+  {
+   "id": "I05",
+   "narration": "カレー、カツ、そしてコロッケ。",
+   "image_en": "Close-up of a low round chabudai table under warm electric light: a plate of curry rice topped with a golden cutlet, a plate of sliced pork cutlet, and a plate of golden croquettes, with chopsticks and a teapot. No writing.",
+   "label": "カレー・カツ・コロッケ",
+   "strong": true,
+   "chars": [],
+   "image": "Close-up of a low round chabudai table under warm electric light: a plate of curry rice topped with a golden cutlet, a plate of sliced pork cutlet, and a plate of golden croquettes, with chopsticks and a teapot. No writing."
+  },
+  {
+   "id": "I06",
+   "narration": "大正のころに家庭にも広まり、のちに三大洋食と呼ばれたといわれる3品だ。",
+   "same_as": "I05",
+   "tts_text": "大正のころに家庭にも広まり、のちにさんだいようしょくと呼ばれたといわれる3品だ。",
+   "chars": []
+  },
+  {
+   "id": "I07",
+   "narration": "その呼び名がいつ生まれたのかは、はっきりしない。",
+   "image_en": "The modern office worker in a plain kimono kneeling at the chabudai table, picking up a croquette with chopsticks and studying it with a curious smile. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "image": "The modern office worker in a plain kimono kneeling at the chabudai table, picking up a croquette with chopsticks and studying it with a curious smile. Place the main person slightly right of center."
+  },
+  {
+   "id": "I08",
+   "narration": "令和の家の食卓と、同じだ。",
+   "image_en": "Close-up of the modern office worker with moist shining eyes and a soft smile in warm electric light. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "voice": "kaishain",
+   "image": "Close-up of the modern office worker with moist shining eyes and a soft smile in warm electric light. Place the main person slightly right of center."
+  },
+  {
+   "id": "I09",
+   "narration": "100年前の食卓と、今の食卓。並ぶ皿は、ほとんど同じだ。",
+   "image_en": "Two dining tables placed side by side at exactly the same size in one picture: on the left a Taisho-era low round chabudai under a warm electric bulb with curry rice topped with cutlet, sliced pork cutlet and croquettes on white enamel plates; on the right a modern Japanese dining table under bright LED light with the same three dishes on modern plates and a heap of shredded cabbage. No people, no writing.",
+   "chars": [],
+   "anim": "kling",
+   "image": "Two dining tables placed side by side at exactly the same size in one picture: on the left a Taisho-era low round chabudai under a warm electric bulb with curry rice topped with cutlet, sliced pork cutlet and croquettes on white enamel plates; on the right a modern Japanese dining table under bright LED light with the same three dishes on modern plates and a heap of shredded cabbage. No people, no writing.",
+   "motion": true
+  },
+  {
+   "id": "I10",
+   "narration": "ただ、この世界では、大正の家の皿のカレーにも、もうカツがのっていた。",
+   "same_as": "I05",
+   "chars": []
+  },
+  {
+   "id": "J01",
+   "narration": "会社員が頼んだ1皿は、このあとどうなったのか。",
+   "chapter": "2つの未来",
+   "image_en": "The modern office worker standing at dusk in front of the small wooden stall seen from the front, the tall octagonal brick tower gone from the skyline, lanterns lit, looking thoughtful. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "image": "The modern office worker standing at dusk in front of the small wooden stall seen from the front, the tall octagonal brick tower gone from the skyline, lanterns lit, looking thoughtful. Place the main person slightly right of center."
+  },
+  {
+   "id": "J02",
+   "narration": "良い未来。1930年、浅草の洋食屋の品書きに、カツをのせたカレーが並ぶ。",
+   "image_en": "A bustling early-Showa Asakusa Western-style eatery at night, customers in suits and kimono happily eating curry topped with cutlets, a busy cook in white serving more plates. No writing.",
+   "label": "良い未来",
+   "chars": [],
+   "tts_text": "良い未来。1930年、浅草の洋食屋のしながきに、カツをのせたカレーが並ぶ。",
+   "image": "A bustling early-Showa Asakusa Western-style eatery at night, customers in suits and kimono happily eating curry topped with cutlets, a busy cook in white serving more plates. No writing."
+  },
+  {
+   "id": "J03",
+   "narration": "悪い未来。カツをのせたカレーは下宿の食卓だけに残り、町の品書きには載らない。",
+   "image_en": "A quiet empty boarding house room at night, a single plate of curry with cutlet left on a low chabudai table under one dim bulb, while outside the window a street eatery serves only plain curry. No writing.",
+   "label": "悪い未来",
+   "chars": [],
+   "tts_text": "悪い未来。カツをのせたカレーは下宿の食卓だけに残り、町のしながきには載らない。",
+   "image": "A quiet empty boarding house room at night, a single plate of curry with cutlet left on a low chabudai table under one dim bulb, while outside the window a street eatery serves only plain curry. No writing."
+  },
+  {
+   "id": "J04",
+   "narration": "あなたは、どっちの世界になったと思いますか。",
+   "image_en": "The modern office worker sitting alone at the stall counter at sunset with an empty curry plate, turning to look at the viewer with a questioning smile. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain"
+   ],
+   "image": "The modern office worker sitting alone at the stall counter at sunset with an empty curry plate, turning to look at the viewer with a questioning smile. Place the main person slightly right of center."
+  },
+  {
+   "id": "J05",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えてください。",
+   "image_en": "The modern office worker and Kono Kintaro the street cook sitting side by side on stools at the small wooden stall at sunset, each holding a plate of curry with cutlet, laughing. Place the main person slightly right of center.",
+   "chars": [
+    "kaishain",
+    "kinta"
+   ],
+   "anim": "kling",
+   "image": "The modern office worker and Kono Kintaro the street cook sitting side by side on stools at the small wooden stall at sunset, each holding a plate of curry with cutlet, laughing. Place the main person slightly right of center.",
+   "motion": true
+  },
+  {
+   "id": "J06",
+   "narration": "ここまで見てくださって、ありがとうございます。このチャンネルでは、毎回1つだけ歴史を変えてみています。よければ、チャンネル登録で応援してください。",
+   "same_as": "F09",
+   "label": "チャンネル登録",
+   "chars": []
+  },
+  {
+   "id": "J07",
+   "narration": "それでは、また次の世界線で。",
+   "same_as": "J05",
+   "chars": []
+  }
+ ],
+ "tempo": 1.15,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}
