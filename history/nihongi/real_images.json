@@ -2629,5 +2629,17 @@
   "源": "japan_search",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-23",
+  "回": "S215_r026",
+  "カット": "n15",
+  "題": "File:Distant view of restored town of Ichijodani.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Distant_view_of_restored_town_of_Ichijodani.jpg/1920px-Distant_view_of_restored_town_of_Ichijodani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Distant_view_of_restored_town_of_Ichijodani.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Distant_view_of_restored_town_of_Ichijodani.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]

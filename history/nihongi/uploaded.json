@@ -2546,5 +2546,41 @@
   "publish_from": "2027-01-01",
   "publish_until": "2027-01-02",
   "publish_time": "07:00"
+ },
+ {
+  "work": "S215_r026",
+  "video_id": "mKPY9LFJV_Y",
+  "title": "もしも信長が焼く前の一乗谷で暮らしたら。町の人は夜のうちに山へ逃げ、燃えたのは空っぽの町 #もしも #日本史 #戦国時代",
+  "kind": "short",
+  "format": "short",
+  "video": "short.mp4",
+  "privacy": "private",
+  "uploaded_at": "2026-12-23T07:23:06+09:00",
+  "missing": false,
+  "type": null,
+  "titles": [
+   "もしも信長が焼く前の一乗谷で暮らしたら。町の人は夜のうちに山へ逃げ、燃えたのは空っぽの町 #もしも #日本史 #戦国時代"
+  ],
+  "comment": "",
+  "neta_id": "R026"
+ },
+ {
+  "work": "L123_n026",
+  "video_id": "iNTdfaBTp34",
+  "title": "もしも今の会社員が大正時代の洋食屋で全部頼んだら｜10銭のカレーにカツがのった【もしも歴史】",
+  "kind": "long",
+  "format": "long",
+  "video": "long.mp4",
+  "privacy": "private",
+  "uploaded_at": "2026-12-23T08:18:20+09:00",
+  "missing": false,
+  "type": null,
+  "titles": [
+   "もしも今の会社員が大正時代の洋食屋で全部頼んだら｜10銭のカレーにカツがのった【もしも歴史】"
+  ],
+  "comment": "",
+  "neta_id": "N026",
+  "thumb_set": true,
+  "thumb": "thumb_a.jpg"
  }
 ]
