@@ -2509,5 +2509,17 @@
   "源": "url",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-22",
+  "回": "S211_r017",
+  "カット": "n03",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Buitenlandse_schepen_in_de_haven_van_Nagasaki%2C_RP-P-1956-461.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Buitenlandse_schepen_in_de_haven_van_Nagasaki%2C_RP-P-1956-461.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Buitenlandse_schepen_in_de_haven_van_Nagasaki%2C_RP-P-1956-461.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Buitenlandse_schepen_in_de_haven_van_Nagasaki%2C_RP-P-1956-461.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]

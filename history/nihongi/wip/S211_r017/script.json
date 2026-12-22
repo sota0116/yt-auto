@@ -1,0 +1,306 @@
+{
+ "format": "short",
+ "title": "もしも解体新書の元の本が、年1度の船の日しか開けなかったら。杉田玄白が長崎の港の列に並ぶ #もしも #日本史 #江戸時代",
+ "promise": "オランダ船が年に1回しか来なかった江戸で、杉田玄白たちが1771年の腑分けから1774年の『解体新書』まで、どこで蘭書を訳したかが分かる。",
+ "desc": "あなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※オランダの本（蘭書）が、年に1度、船の荷が開く日に長崎の港の前でしか開けないという決まり、港の前の蘭学者の列、港で訳を始める場面は作り話です。1641年にオランダ商館が平戸から長崎の出島へ移されたこと、オランダ船の入港が年1回に統制されていたこと、1771年に前野良沢・杉田玄白・中川淳庵が江戸で腑分けを見て『ターヘル・アナトミア』の翻訳を始め、1774年に『解体新書』が刊行されたこと、長崎の通詞の中に蘭書を読み訳す人がいたことは、史実をもとにしています（国立国会図書館『江戸時代の日蘭交流』）。\n※長崎港の版画：Rijksmuseum（RP-P-1956-461）/ Wikimedia Commons（CC0）。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "日本史",
+  "江戸時代",
+  "解体新書",
+  "杉田玄白",
+  "出島",
+  "蘭学",
+  "雑学"
+ ],
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯と夕日の暖かい色。縦長で1枚の絵に1つの場面（コマ割り・上下2分割にしない・枠を付けない）。大事な物は画面の縦30〜65%・真ん中。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "banner": [
+  "アナザー日本紀",
+  "玄白が港の列に並ぶ"
+ ],
+ "bgm": null,
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "characters_dir": "../../characters",
+ "characters": {
+  "tsuji": {
+   "name": "長崎のオランダ通詞（50代・作り話の場面）",
+   "desc_en": "A Nagasaki Dutch interpreter about fifty-five: grey chonmage topknot, calm round face, small reading spectacles on his nose, plain brown haori over a pale blue kimono."
+  }
+ },
+ "fiction": true,
+ "world_rules": [
+  "決まりは1つ：オランダの本（蘭書）は、年に1度、オランダ船の荷が開く日に、長崎の港の前でだけ開く。ほかの日・ほかの場所では表紙が開かない。日本中の人がこの決まりを知っている。",
+  "玄白は決まりを知っている。n08「開け、開いてくれ。」は、開かないと分かっていても本に向けて言ってしまう独り言で、決まりを変えられると思っているのではない。",
+  "本の中の図と言葉は、荷が開く日に港の前で本を開いた人だけが見られる。江戸の腑分けの場（n05〜n07）では、玄白たちは本の図を見られない。",
+  "通詞は長崎に住み、荷が開く日に港の前で蘭書を読む（長崎の通詞に蘭書を読み訳す人がいたのは史実。港の前で待つ場面は作り話）。",
+  "出島への移転（1641年）・船の入港が年1回・1771年の腑分け・1774年の解体新書の刊行は史実。開かない表紙・港の前の列・港で訳を始める場面は作り話。現実へ戻るのは n14 の「実際は」の1回だけ。"
+ ],
+ "world_terms": [
+  "開",
+  "蘭書",
+  "本",
+  "荷",
+  "列"
+ ],
+ "voices": {
+  "genpaku": 11
+ },
+ "competitor_note": "TTP：題材（鎖国の窓口・出島と、江戸の学者の素朴な困りごと）・題の型（§3「もしも〜。〜、〇〇が〜する」の目に浮かぶ結果）・つかみの型（結果の言い切り）・章の並び（nvPSwMjE6_0 の『前提（便所の無い部屋）→手間→順番待ちの列→仕組み』を『前提（船は年1回）→開かない本→1年待ち→港の列』に置き換えた）｜競合メモ nvPSwMjE6_0（1日15,762・58.5倍）・uP2wgmJfrEU（順番と困りごと）・見本 S010（制限の回）。見せ方で足した物：本物の長崎版画（n03）と同じ形（青灰の山に囲まれた湾・赤白青の旗の三本マストの船・船を引く小舟の列）を、谷 n09（船の無い冬の湾）と山 n11・n13（船の着いた朝の湾）に同じ構図で書き、船の有無と明かりだけで谷から山への落差を見せる。文・言い回しは写していない",
+ "facts": [
+  "国立国会図書館『江戸時代の日蘭交流』第1部 https://www.ndl.go.jp/nichiran/s1/s1_2.html （本文で確認）：『翌年4月（1641.5）オランダ商館は、ポルトガル人がいなくなった出島への移転を命じられた。』『オランダ船の入港は年1回、貿易品の品目や数量、価格等にも厳重な統制があった。』。台本 n02・n03 の根拠。船の隻数の細かい数は neta.json のとおり使わない",
+  "国立国会図書館『江戸時代の日蘭交流』年表 https://www.ndl.go.jp/nichiran/chronology.html （本文で確認）：1641年（寛永18）『平戸オランダ商館を長崎出島に移す。』、1771年（明和8）『前野良沢、杉田玄白、中川淳庵、江戸千住小塚原にて腑分け（解剖）を見る。「ターヘル・アナトミア」の翻訳を開始。』、1774年（安永3）『『解体新書』翻訳刊行』。台本 n05・n14 の根拠。腑分けの日付（3月4日）は千葉大学の論文（opac.ll.chiba-u.jp/da/curator/900047130/84-1-7.pdf の検索の抜粋）にあるが、声では言わない",
+  "国立国会図書館『江戸時代の日蘭交流』解体新書の解説 https://www.ndl.go.jp/nichiran/data/R/042/042-001r.html （本文で確認）：原書はクルムスの解剖書のオランダ語訳（1734年）で、日本では『ターヘル・アナトミア』と呼ばれる。翻訳は1771年から1774年にかけて行われ、苦心は玄白の『蘭学事始』に詳しい。台本 n06 の根拠。腑分けの場に玄白たちがこの本を持って行ったのは『蘭学事始』の回想による話なので、n06 は『持っていたと伝わる』と言う",
+  "国立国会図書館『江戸時代の日蘭交流』第2部 https://www.ndl.go.jp/nichiran/s2/s2_2.html （本文で確認）：『長崎の通詞は貿易交渉が主任務であるが、そのなかには医学、物理学などの学術を修得し、日本人に教えたり、蘭書を読解、翻訳著述する者も現れた。』、前野良沢は『明和6年（1769）、青木昆陽についてオランダ語を学び、翌年長崎に遊学してオランダ通詞からもオランダ語を学ぶ。』。台本 n12 の根拠（通詞が港の前で待つ場面は作り話）",
+  "neta.json の fact_main を本文と1文ずつ照らした：『1641年（寛永18年）、平戸にあったオランダ商館が幕府の命令で長崎の出島へ移され』は第1部と年表にある（『幕府の命令』は第1部の『移転を命じられた』）。『オランダ船の入港は年1回に厳しく統制されていた』は第1部の『入港は年1回…厳重な統制があった』。本文に無い言い方は0件。S153 と同じ1641年の史実なので、この回では背景（n02）に置き、『へえ』の主役は年1回の船と1771年の腑分け・1774年の解体新書にした",
+  "本物の画像 n03：Wikimedia Commons『File:Buitenlandse schepen in de haven van Nagasaki, RP-P-1956-461.jpg』（Rijksmuseum・CC0・6122×4462・長崎の文錦堂の版画・1800〜1850年）https://commons.wikimedia.org/wiki/File:Buitenlandse_schepen_in_de_haven_van_Nagasaki,_RP-P-1956-461.jpg 。台本の前に縮小版を開いて目で見た形（青灰の山に囲まれた湾・赤白青の横じまの旗を掲げた三本マストの大きな船・湾の入口で大きな船を引く小舟の長い列・黒と淡い青の2色刷り）を、n09・n10・n11・n13 の image_en に同じ湾の構図で書いた。解体新書の扉の絵（Commons の Kaitai Shinsho の画像3つ）は裸の人物が大きく出るので使わない",
+  "同じ構図：n09（谷・船の無い灰色の冬の湾）、n10（船が湾に入る朝）、n11・n13（山・船の着いた金色の朝の湾と港の前の列）は、同じ『港の石の岸から湾の入口を見る』構図。船の有無と明かりの違いだけで、1年待ちの谷から荷が開く日の山への落差を見せる",
+  "オランダの本が年に1度、長崎の港の前でしか開かない決まり、江戸で表紙が開かない場面、港の前の蘭学者の列、通詞が港で待つ場面、港の前で訳が始まる場面は作り話"
+ ],
+ "cuts": [
+  {
+   "id": "n01",
+   "hook": "蘭書は\n年に1日",
+   "narration": "蘭書が年1日しか読めないと、解体新書は長崎で訳される。玄白も並ぶ。",
+   "tts_text": "らんしょが年いちにちしか読めないと、かいたいしんしょは長崎で訳される。げんぱくも並ぶ。",
+   "highlight": [
+    "解体新書は長崎で訳される"
+   ],
+   "image_en": "Sugita Genpaku stands in a long line of Edo-period scholars on a stone harbor quay at dawn, hugging a thick closed leather-bound Western book to his chest with both arms, staring ahead with desperate wide eyes; behind the line a bay ringed by blue-grey hills and a tall three-masted Dutch sailing ship with red-white-blue striped flags. His face and the book in the middle of the frame, wide sky above.",
+   "shots": [
+    "n01",
+    "n01@face"
+   ],
+   "chars": [
+    "genpaku"
+   ],
+   "anim": "kling",
+   "image": "Sugita Genpaku stands in a long line of Edo-period scholars on a stone harbor quay at dawn, hugging a thick closed leather-bound Western book to his chest with both arms, staring ahead with desperate wide eyes; behind the line a bay ringed by blue-grey hills and a tall three-masted Dutch sailing ship with red-white-blue striped flags. His face and the book in the middle of the frame, wide sky above.",
+   "motion": true
+  },
+  {
+   "id": "n02",
+   "narration": "1641年、オランダ商館は長崎の出島へ移された。",
+   "highlight": [
+    "出島"
+   ],
+   "image_en": "Edo-period officials in formal kamishimo and Dutch merchants in dark coats and wide hats watch porters carry wooden crates across a short stone bridge onto a small fan-shaped artificial island in Nagasaki bay, white-walled storehouses on the island, cloudy evening light.",
+   "shots": [
+    "n02",
+    "n02@close"
+   ],
+   "chars": [],
+   "image": "Edo-period officials in formal kamishimo and Dutch merchants in dark coats and wide hats watch porters carry wooden crates across a short stone bridge onto a small fan-shaped artificial island in Nagasaki bay, white-walled storehouses on the island, cloudy evening light."
+  },
+  {
+   "id": "n03",
+   "narration": "オランダの船が着くのは、年に1回だけ。",
+   "highlight": [
+    "年に1回"
+   ],
+   "real": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Buitenlandse_schepen_in_de_haven_van_Nagasaki%2C_RP-P-1956-461.jpg",
+   "image_en": "Nagasaki bay ringed by blue-grey hills, seen from the shore: a single tall three-masted Dutch sailing ship with red-white-blue striped flags is towed into the harbor mouth by a long row of small Japanese rowing boats; muted black and pale blue woodblock-print colors.",
+   "shots": [
+    "n03",
+    "n03@close"
+   ],
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Buitenlandse_schepen_in_de_haven_van_Nagasaki%2C_RP-P-1956-461.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Buitenlandse_schepen_in_de_haven_van_Nagasaki%2C_RP-P-1956-461.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Buitenlandse_schepen_in_de_haven_van_Nagasaki%2C_RP-P-1956-461.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Buitenlandse_schepen_in_de_haven_van_Nagasaki%2C_RP-P-1956-461.jpg",
+    "源": "url",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "n04",
+   "narration": "この世界では、蘭書を開けるのは荷が開く日の港だけ。",
+   "tts_text": "この世界では、らんしょを開けるのは荷が開く日の港だけ。",
+   "highlight": [
+    "荷が開く日"
+   ],
+   "image_en": "On a Nagasaki harbor quay, porters pry open a wooden cargo crate unloaded from a Dutch ship; inside, stacks of thick leather-bound Western books glow with warm golden light, and townspeople lean in around it with astonished faces. Book spines turned away, no letters visible.",
+   "shots": [
+    "n04",
+    "n04@close"
+   ],
+   "chars": [],
+   "image": "On a Nagasaki harbor quay, porters pry open a wooden cargo crate unloaded from a Dutch ship; inside, stacks of thick leather-bound Western books glow with warm golden light, and townspeople lean in around it with astonished faces. Book spines turned away, no letters visible."
+  },
+  {
+   "id": "n05",
+   "narration": "1771年、江戸で玄白たちは腑分けを見た。",
+   "tts_text": "1771年、江戸でげんぱくたちはふわけを見た。",
+   "highlight": [
+    "1771年"
+   ],
+   "image_en": "Sugita Genpaku and two other Edo-period doctors in dark haori kneel on straw mats at an outdoor execution ground on the edge of Edo under a grey spring sky, leaning forward with tense serious faces toward a low wooden platform covered with a plain white cloth; nothing on the platform is shown.",
+   "shots": [
+    "n05",
+    "n05@face"
+   ],
+   "chars": [
+    "genpaku"
+   ],
+   "image": "Sugita Genpaku and two other Edo-period doctors in dark haori kneel on straw mats at an outdoor execution ground on the edge of Edo under a grey spring sky, leaning forward with tense serious faces toward a low wooden platform covered with a plain white cloth; nothing on the platform is shown."
+  },
+  {
+   "id": "n06",
+   "narration": "持っていたと伝わる、蘭書ターヘル・アナトミア。",
+   "tts_text": "持っていたと伝わる、らんしょターヘル・アナトミア。",
+   "highlight": [
+    "ターヘル・アナトミア"
+   ],
+   "image_en": "Close view of a doctor's hands in black haori sleeves holding a thick leather-bound Western anatomy book with brass corner fittings, its cover closed and plain with no letters, grey spring light at an outdoor field.",
+   "shots": [
+    "n06",
+    "n06@close"
+   ],
+   "chars": [],
+   "image": "Close view of a doctor's hands in black haori sleeves holding a thick leather-bound Western anatomy book with brass corner fittings, its cover closed and plain with no letters, grey spring light at an outdoor field."
+  },
+  {
+   "id": "n07",
+   "narration": "でも江戸では、表紙が開かない。",
+   "highlight": [
+    "開かない"
+   ],
+   "image_en": "Sugita Genpaku kneeling on a straw mat strains with both hands to pull open the cover of a thick leather-bound Western book, teeth clenched and veins on his forehead, but the cover stays shut tight as if sealed; two other doctors stare in disbelief. Grey sky over an Edo field.",
+   "shots": [
+    "n07",
+    "n07@face"
+   ],
+   "chars": [
+    "genpaku"
+   ],
+   "image": "Sugita Genpaku kneeling on a straw mat strains with both hands to pull open the cover of a thick leather-bound Western book, teeth clenched and veins on his forehead, but the cover stays shut tight as if sealed; two other doctors stare in disbelief. Grey sky over an Edo field."
+  },
+  {
+   "id": "n08",
+   "narration": "開け、開いてくれ。",
+   "voice": "genpaku",
+   "image_en": "Extreme close-up of Sugita Genpaku's face, eyes wide and pleading, pressing his forehead against the closed cover of the thick Western book held in his trembling hands.",
+   "shots": [
+    "n08",
+    "n08@close"
+   ],
+   "chars": [
+    "genpaku"
+   ],
+   "image": "Extreme close-up of Sugita Genpaku's face, eyes wide and pleading, pressing his forehead against the closed cover of the thick Western book held in his trembling hands."
+  },
+  {
+   "id": "n09",
+   "narration": "次に開けるのは、1年後の1日だけ。",
+   "highlight": [
+    "1年後"
+   ],
+   "image_en": "Nagasaki bay ringed by blue-grey hills, seen from the same stone quay toward the harbor mouth, in cold grey winter twilight: the bay is completely empty with no ship at all, gulls over flat water, and a closed leather-bound Western book lies alone on the wet stones of the empty quay.",
+   "shots": [
+    "n09",
+    "n09@close"
+   ],
+   "chars": [],
+   "image": "Nagasaki bay ringed by blue-grey hills, seen from the same stone quay toward the harbor mouth, in cold grey winter twilight: the bay is completely empty with no ship at all, gulls over flat water, and a closed leather-bound Western book lies alone on the wet stones of the empty quay."
+  },
+  {
+   "id": "n10",
+   "narration": "1年後、荷が開く朝。",
+   "image_en": "Nagasaki bay ringed by blue-grey hills, seen from the same stone quay toward the harbor mouth at sunrise: a tall three-masted Dutch sailing ship with red-white-blue striped flags is towed in by a long row of small Japanese rowing boats, golden morning light on the water.",
+   "shots": [
+    "n10",
+    "n10@right"
+   ],
+   "chars": [],
+   "image": "Nagasaki bay ringed by blue-grey hills, seen from the same stone quay toward the harbor mouth at sunrise: a tall three-masted Dutch sailing ship with red-white-blue striped flags is towed in by a long row of small Japanese rowing boats, golden morning light on the water."
+  },
+  {
+   "id": "n11",
+   "narration": "長崎の港の前に、本を抱えた蘭学者の列ができた。",
+   "highlight": [
+    "蘭学者の列"
+   ],
+   "image_en": "Nagasaki bay ringed by blue-grey hills, seen from the same stone quay toward the harbor mouth in golden morning light, the three-masted Dutch ship with red-white-blue striped flags anchored; along the quay stretches a very long line of Edo-period scholars in haori, each hugging a thick closed Western book, the line winding back into the town.",
+   "shots": [
+    "n11",
+    "n11@left"
+   ],
+   "chars": [],
+   "image": "Nagasaki bay ringed by blue-grey hills, seen from the same stone quay toward the harbor mouth in golden morning light, the three-masted Dutch ship with red-white-blue striped flags anchored; along the quay stretches a very long line of Edo-period scholars in haori, each hugging a thick closed Western book, the line winding back into the town."
+  },
+  {
+   "id": "n12",
+   "narration": "待つのは、蘭書を読める通詞。",
+   "tts_text": "待つのは、らんしょを読めるつうじ。",
+   "highlight": [
+    "通詞"
+   ],
+   "image_en": "The Nagasaki Dutch interpreter stands at the front of the harbor quay beside an opened cargo crate, adjusting his small spectacles and beckoning the first person in line forward with a calm smile, golden morning light.",
+   "shots": [
+    "n12",
+    "n12@face"
+   ],
+   "chars": [
+    "tsuji"
+   ],
+   "image": "The Nagasaki Dutch interpreter stands at the front of the harbor quay beside an opened cargo crate, adjusting his small spectacles and beckoning the first person in line forward with a calm smile, golden morning light."
+  },
+  {
+   "id": "n13",
+   "narration": "解体新書の訳は、港の前の列で始まった。",
+   "highlight": [
+    "港の前の列"
+   ],
+   "image_en": "Nagasaki bay ringed by blue-grey hills, seen from the same stone quay toward the harbor mouth in bright golden morning light, the three-masted Dutch ship with red-white-blue striped flags anchored behind: at the head of a long line of scholars, Sugita Genpaku kneels on the stones and the thick Western book finally falls open in his hands, glowing pages of anatomy drawings without letters; the interpreter points at a page, and the whole line behind leans forward with shining wide eyes.",
+   "shots": [
+    "n13",
+    "n13@face"
+   ],
+   "chars": [
+    "genpaku",
+    "tsuji"
+   ],
+   "anim": "kling",
+   "peak": true,
+   "image": "Nagasaki bay ringed by blue-grey hills, seen from the same stone quay toward the harbor mouth in bright golden morning light, the three-masted Dutch ship with red-white-blue striped flags anchored behind: at the head of a long line of scholars, Sugita Genpaku kneels on the stones and the thick Western book finally falls open in his hands, glowing pages of anatomy drawings without letters; the interpreter points at a page, and the whole line behind leans forward with shining wide eyes.",
+   "motion": true
+  },
+  {
+   "id": "n14",
+   "narration": "実際は江戸で訳し、1774年に解体新書が出た。",
+   "highlight": [
+    "1774年"
+   ],
+   "image_en": "Sugita Genpaku and two other doctors sit around a low desk in a lantern-lit Edo room at night, the Western book open between them beside piles of handwritten Japanese paper sheets, brushes in hand, tired but smiling. Papers seen from the side, no readable writing.",
+   "shots": [
+    "n14",
+    "n14@close"
+   ],
+   "chars": [
+    "genpaku"
+   ],
+   "image": "Sugita Genpaku and two other doctors sit around a low desk in a lantern-lit Edo room at night, the Western book open between them beside piles of handwritten Japanese paper sheets, brushes in hand, tired but smiling. Papers seen from the side, no readable writing."
+  },
+  {
+   "id": "n15",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えて。",
+   "image_en": "Sugita Genpaku stands on the Nagasaki stone quay at dusk holding the open Western book, looking back over his shoulder with a quiet smile, the three-masted Dutch ship and blue-grey hills behind him, lanterns lighting along the harbor.",
+   "shots": [
+    "n15"
+   ],
+   "chars": [
+    "genpaku"
+   ],
+   "image": "Sugita Genpaku stands on the Nagasaki stone quay at dusk holding the open Western book, looking back over his shoulder with a quiet smile, the three-masted Dutch ship and blue-grey hills behind him, lanterns lighting along the harbor."
+  }
+ ],
+ "tempo": 1.35,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}
