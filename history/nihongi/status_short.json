@@ -1,1 +1,12 @@
-{}
+{
+ "work": "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/S215_r026",
+ "done": [
+  "pick",
+  "write"
+ ],
+ "started": "2026-12-23T05:06:50+09:00",
+ "tries": 1,
+ "code": "2b4c86d485c1",
+ "stage": "gate_script",
+ "gate_fails": 1
+}
