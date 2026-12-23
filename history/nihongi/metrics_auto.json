@@ -2694,11 +2694,35 @@
  },
  "S193_r042": {
   "type": null,
-  "video_id": "UE7DR2ov9F0"
+  "video_id": "UE7DR2ov9F0",
+  "h72": {
+   "views": 127,
+   "averageViewPercentage": 64.05,
+   "averageViewDuration": 37,
+   "subscribersGained": 0,
+   "直す所": [
+    "最初の30秒で30%以上が離脱 → つかみの型を変える（ネタ帳の次の3本で別の型のつかみ）",
+    "1分の時点で残りが50%未満 → 前置きをさらに短くし、1文目から本編の場面に入る",
+    "11%あたりで急に落ちる（10%）→ その章を後ろに回し、クイズか山場を手前に置く"
+   ],
+   "取った日": "2026-12-23",
+   "再生（公開ページ）": 634
+  }
  },
  "S194_r092": {
   "type": null,
-  "video_id": "6izM0X0BW0U"
+  "video_id": "6izM0X0BW0U",
+  "h72": {
+   "views": 191,
+   "averageViewPercentage": 168.53,
+   "averageViewDuration": 91,
+   "subscribersGained": 0,
+   "直す所": [
+    "13%あたりで急に落ちる（16%）→ その章を後ろに回し、クイズか山場を手前に置く"
+   ],
+   "取った日": "2026-12-23",
+   "再生（公開ページ）": 724
+  }
  },
  "L119_w008": {
   "type": null,
@@ -2723,5 +2747,13 @@
  "L121_long_s139": {
   "type": null,
   "video_id": "AUAJ4q5waJw"
+ },
+ "S207_r006": {
+  "type": null,
+  "video_id": "wji0Gf69aNk"
+ },
+ "S212_r055": {
+  "type": null,
+  "video_id": "AsHXBPWFGEQ"
  }
 }
