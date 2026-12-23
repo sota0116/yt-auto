@@ -2641,5 +2641,17 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-24",
+  "回": "S216_n032",
+  "カット": "n06",
+  "題": "https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/upimage/big/376.jpg",
+  "url": "https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/upimage/big/376.jpg",
+  "説明ページ": "https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/upimage/big/376.jpg",
+  "検索語": "https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/upimage/big/376.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]
