@@ -166,6 +166,8 @@ def main():
     at = datetime.datetime.fromisoformat(a.at).replace(tzinfo=JST)
     if at < datetime.datetime.now(JST) + datetime.timedelta(minutes=30):
         sys.exit(f"【止まりました】予約の時刻 {at:%m/%d %H:%M} が近すぎるか過ぎています")
+    from gate_motion import require  # 2026-12-24：5秒以上のカクつきが2か所以上ある横動画は上げない（同じ動画は測り直さない）
+    require(video)
     long_day_guard.check(CH, at)  # 横動画は同じ日に2本以上出さない
     for t, wk in day_slots.near(CH, at, long=True)[:1]:
         print(f"（注意）{wk}（{t:%m/%d %H:%M}）と3時間あいていません")

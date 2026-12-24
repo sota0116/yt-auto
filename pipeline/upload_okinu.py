@@ -82,6 +82,15 @@ def main():
     for p in (video, thumb):
         if not os.path.exists(p):
             sys.exit(f"【止まりました】ファイルがありません：{p}")
+    # 横動画は、完成動画ゲート（gate_video_okinu.py）がこの動画で合格していないと上げない（2026-12-24。
+    # 041 は制作係が「カクつきとカードの連続が基準を外れたまま」と書いて予約まで進んだ）。抜け道のフラグは作らない
+    if seconds(video) > 180:
+        gp = os.path.join(work, "_gate_video.json")
+        g = json.load(open(gp, encoding="utf-8")) if os.path.exists(gp) else {}
+        if g.get("動画") != os.path.basename(video) or os.path.getmtime(gp) < os.path.getmtime(video):
+            sys.exit(f"【止まりました】この動画の完成動画ゲートの結果がありません（python -X utf8 pipeline\\gate_video_okinu.py <作業フォルダ> --video {a.video} を通す）")
+        if not g.get("合格"):
+            sys.exit(f"【止まりました】完成動画ゲートが不合格です。直して通してから上げる：{'／'.join(g.get('NG', []))}")
     title, desc = s["title"], s["desc"]
     if len(title) > 100 or len(desc) > 5000 or any(c in title + desc for c in "<>"):
         sys.exit("【止まりました】タイトルか説明が長すぎるか、< > が入っています")

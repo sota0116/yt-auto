@@ -152,6 +152,8 @@ def main():
     if at < datetime.datetime.now(JST) + datetime.timedelta(minutes=30):
         sys.exit(f"【止まりました】予約の時刻 {at:%m/%d %H:%M} が近すぎるか過ぎています")
     if a.long:
+        from gate_motion import require  # 2026-12-24：5秒以上のカクつきが2か所以上ある横動画は上げない（同じ動画は測り直さない）
+        require(os.path.join(work, a.video))  # 1440p に引き上げる前の元の動画で測る
         long_day_guard.check(CH, at)  # 横動画は同じ日に2本以上出さない（2026-10-29）
         for t, w in day_slots.near(CH, at, long=True)[:1]:
             print(f"（注意）{w}（{t:%m/%d %H:%M}）と3時間あいていません。ショートを動かす（day_slots.py）")
