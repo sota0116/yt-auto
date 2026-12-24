@@ -68,7 +68,7 @@
   "seconds": 511,
   "title_now": "【もしも歴史】江戸の小判が、しゃべれたら｜元禄の改鋳で500万両が消えた世界線",
   "synthetic_on": null,
-  "views_now": 66,
+  "views_now": 67,
   "published": true,
   "published_at": "2026-11-04T20:00:31+09:00"
  },
@@ -645,7 +645,7 @@
   "seconds": 488,
   "title_now": "もしも本能寺の変がなかったら｜秀吉は天下人になれず、大坂城も建たなかった【もしも歴史】",
   "synthetic_on": null,
-  "views_now": 115,
+  "views_now": 116,
   "published": true,
   "published_at": "2026-11-21T20:00:07+09:00"
  },
@@ -1239,7 +1239,7 @@
   "seconds": 506,
   "title_now": "もしも武田信玄が生きていたら｜長篠の鉄砲は1発も撃たれなかった【もしも歴史】",
   "synthetic_on": null,
-  "views_now": 2888,
+  "views_now": 2916,
   "published": true,
   "published_at": "2026-12-01T20:00:36+09:00"
  },
@@ -1613,7 +1613,7 @@
   "seconds": 495,
   "title_now": "もしも大坂の陣で豊臣家が生き残っていたら｜秀吉の金の天守が今も大阪に立っていた【もしも歴史】",
   "synthetic_on": null,
-  "views_now": 311,
+  "views_now": 320,
   "published": true,
   "published_at": "2026-12-08T20:00:36+09:00"
  },
@@ -2010,7 +2010,7 @@
   "seconds": 461,
   "title_now": "もしも村八分の家に「付き合う人数」が見えたら｜0の家に村中が手桶を持って走った【もしも歴史】",
   "synthetic_on": null,
-  "views_now": 473,
+  "views_now": 475,
   "published": true,
   "published_at": "2026-12-18T20:00:19+09:00"
  },
@@ -2455,12 +2455,14 @@
   "comment": "",
   "thumb_set": true,
   "thumb": "thumb_a.jpg",
-  "privacy_now": "private",
-  "publish_at": "2026-12-24T11:00:00Z",
+  "privacy_now": "public",
+  "publish_at": null,
   "seconds": 455,
   "title_now": "もしも忠臣蔵で討ち入りしなかったら｜泉岳寺に浪士の墓は1つも並ばなかった【もしも歴史】",
   "synthetic_on": null,
-  "views_now": 0
+  "views_now": 1,
+  "published": true,
+  "published_at": "2026-12-24T20:00:01+09:00"
  },
  {
   "work": "S209_r101",
@@ -2502,7 +2504,7 @@
   "seconds": 59,
   "title_now": "もしも食べ放題好きの大学生が、東海道の旅籠に泊まったら。42キロ歩いた翌朝、膳は4品だけ #もしも #日本史 #江戸時代",
   "synthetic_on": null,
-  "views_now": 747,
+  "views_now": 829,
   "published": true,
   "published_at": "2026-12-23T13:10:07+09:00"
  },
@@ -2550,7 +2552,7 @@
   "publish_until": "2027-01-02",
   "publish_time": "07:00",
   "privacy_now": "private",
-  "publish_at": null,
+  "publish_at": "2027-01-01T07:00:00+09:00",
   "seconds": 38,
   "title_now": "もしも初売り好きの会社員が、江戸の元日を歩いたら。大通りの店は全部閉まり、町じゅう寝正月 #もしも #日本史 #江戸時代",
   "synthetic_on": null,
@@ -2576,7 +2578,7 @@
   "seconds": 40,
   "title_now": "もしも信長が焼く前の一乗谷で暮らしたら。町の人は夜のうちに山へ逃げ、燃えたのは空っぽの町 #もしも #日本史 #戦国時代",
   "synthetic_on": null,
-  "views_now": 20,
+  "views_now": 21,
   "published": true,
   "published_at": "2026-12-24T07:00:24+09:00"
  },
@@ -2645,7 +2647,7 @@
   "comment": "",
   "neta_id": "R111",
   "privacy_now": "private",
-  "publish_at": "2026-12-25T07:00:00+09:00",
+  "publish_at": "2026-12-24T22:00:00Z",
   "seconds": 41,
   "title_now": "もしも幕末の大名に「本当の財力」が見えたら。37万石の長州だけ札が何倍にもふくらみ、攻める大名が足を止めた #もしも #日本史 #幕末",
   "synthetic_on": null,
