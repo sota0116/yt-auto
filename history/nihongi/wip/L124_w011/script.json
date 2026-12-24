@@ -1,0 +1,1221 @@
+{
+ "週次の決定": {
+  "W20261214-nihongi-1": "入れない",
+  "W20261221-nihongi-1": "入れた"
+ },
+ "format": "long",
+ "distort": "分かれ道",
+ "era": "幕末",
+ "title": "もしも井伊直弼が暗殺されなかったら｜4歳の子が15代将軍になった【もしも歴史】",
+ "promise": "桜田門外の変（1860年）がなぜ起きたか、その朝なにがあったかと、井伊直弼が生きていたら、和宮の婚儀・参勤交代・家茂の跡継ぎ・江戸の町がどう変わったかが、1本で分かる",
+ "desc": "もしも、井伊直弼が桜田門外で襲われなかったら。家茂の跡を継いで将軍になるのは、慶喜ではなく4歳の亀之助だったかもしれません。\n使った記録は、事件の日に井伊家が幕府へ出した届け書の写し（和歌山県立文書館）と、日本大百科全書・世界大百科事典などの事典の記述です。\n※井伊直弼が桜田門外で襲われなかったことから先は作り話です。それより前は史実をもとにしています。\n\n変えたのは「襲われなかった」1点だけ。雪の朝の桜田門、大老の2年と安政の大獄、銃声の鳴らない朝、帰ってきた遣米使節、1862年の和宮の婚儀と参勤交代、大坂城の知らせ、4歳の将軍、そして本当の歴史の亀之助と横浜の銅像を、年の順に追います。\n\nあなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※作り話の場面：鉄砲の音が鳴らず行列が門をくぐる朝、井伊が水戸への締めつけを強める場面、帰国した小栗忠順と井伊の会話、井伊が島津久光らの求めを退け参勤交代が残る江戸、1866年の井伊の長州攻めと跡継ぎ選び、4歳の亀之助が15代将軍になる場面、慶喜が将軍になれない場面、2つの未来。\n届け書の文・襲った人数・井伊の生涯と安政の大獄・和宮の婚儀・文久の改革・遣米使節・家茂の死・徳川家達・掃部山の銅像は、事典（日本大百科全書・世界大百科事典・日本人名大辞典など）、和歌山県立文書館の資料、横浜市西区の案内などをもとにしています（人数や年には諸説あります）。家茂が亀之助を跡継ぎに望んだ話は、伝えられる話です。月日は当時の暦です。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "もしも歴史",
+  "歴史IF",
+  "日本史",
+  "幕末",
+  "井伊直弼",
+  "桜田門外の変",
+  "安政の大獄",
+  "徳川家茂",
+  "徳川慶喜",
+  "徳川家達",
+  "大老"
+ ],
+ "thumb": {
+  "top": "もしも井伊直弼が襲われなかったら",
+  "big": "慶喜は将軍になれない",
+  "hl_top": "襲われなかった",
+  "hl_big": "なれない",
+  "bg": "H01"
+ },
+ "thumb_note": "週次の決定 W20261221-nihongi-1：背景は H01（明るい雪の朝の江戸城の縁側。白い雪と青い空で場所が一目で分かる明るさ。井伊直弼が家茂の書き置きの巻物を両手で広げる動作。顔だけの正面の立ち絵にしない）。上段は「もしも井伊直弼が／襲われなかったら」の語の切れ目で2行以内。題＝4歳の子が将軍になる筋、サムネ＝誰でも知る最後の将軍・慶喜に起きたこと、と役を分けた。見る理由：隠れた答えを知りたい｜井伊直弼が生きていたら、最後の将軍として知られる慶喜は将軍になれず、4歳の子が将軍になっていたと分かる｜返すカット H07（4歳の将軍）・H09（慶喜は将軍になれず）｜元にした伸びた回 mKAP67NRMpo（分かれ道）・nvPSwMjE6_0（主役1人が物を持つサムネ）",
+ "futures": {
+  "良い": "1868年、上野の山で戦は起きず、寛永寺の境内が春の花見の人でにぎわう。",
+  "悪い": "1868年、幕府と薩摩・長州の戦が江戸の町へ広がり、上野の山も町も火に包まれる。"
+ },
+ "competitor_note": "TTP：章の並び（分かれ道の日の朝から年月日を言って入る→分かれ道→日付の順に追う→結び）は mKAP67NRMpo と競合メモ『試すこと3』、題の型「もしも〜｜結果を言い切る」は 089yfq1vli4 と手順書 §7、概要欄の頭の段に記録の種類と作り話の断りを置く形は mKAP67NRMpo と競合メモ『試すこと2』、締めの『どっちの日本』は Bj-RZHBg_dA の『どう見ていたと思うか』と同じ向き。見せ方の違い：開いて見た本物の錦絵『桜田門外の変』（1860年・雪の堀と石垣）と同じ形を、作り話の桜田門の4カット（A02・B02・D02・D06）に同じ構図で書き、鉄砲の音が鳴るか鳴らないかだけで世界線の分かれ目を絵で見せる。事件の日の井伊家の届け書（『少々けがをしたので帰った』）を、事典ではなく文書館の資料の大意で見せる",
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯や夕日の暖かい色。表情は大げさに。横長の画面で1枚の絵に1つの場面（コマ割り・枠を付けない）。人物は真ん中より少し右。有名なアニメ・漫画・ゲームの絵柄に似せない。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "bgm": null,
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "characters_dir": "../../characters",
+ "characters": {
+  "ii": {
+   "name": "井伊直弼（40代〜50代）",
+   "desc_en": "Ii Naosuke, a Japanese daimyo and chief minister in his mid-forties: full round face with heavy cheeks, calm narrow eyes under thick black brows, small firm mouth, shaved pate with a neat black chonmage topknot, formal black kamishimo with stiff wide shoulders over a black kimono with small white crests."
+  },
+  "seki": {
+   "name": "関鉄之助（30代・水戸の浪士）",
+   "desc_en": "Seki Tetsunosuke, a Mito samurai in his mid-thirties: lean hard face, deep-set fierce eyes, short stubble, black chonmage topknot, plain dark grey travelling kimono under a straw rain cape, a long sword at his hip."
+  },
+  "iemochi": {
+   "name": "徳川家茂（10代〜20歳）",
+   "desc_en": "Tokugawa Iemochi, a young Japanese shogun in his late teens: slim gentle oval face, soft kind eyes, black chonmage topknot, formal pale lavender court robe with a black lacquered court cap."
+  },
+  "yoshinobu": {
+   "name": "一橋慶喜（20代）",
+   "desc_en": "Hitotsubashi Yoshinobu, a Japanese lord in his late twenties: long narrow intelligent face, sharp eyes, thin lips, black chonmage topknot, dark green kimono with grey hakama."
+  },
+  "oguri": {
+   "name": "小栗忠順（30代）",
+   "desc_en": "Oguri Tadamasa, a Japanese shogunate official in his early thirties: thin face with a strong square jaw, sharp determined eyes, black chonmage topknot, dark navy kamishimo over a grey kimono."
+  },
+  "kamenosuke": {
+   "name": "田安亀之助（4歳）",
+   "desc_en": "Tayasu Kamenosuke, a small Japanese boy of about four: round chubby cheeks, big dark curious eyes, short child's hair tied at the top, a tiny formal white kimono with pale blue hakama."
+  }
+ },
+ "voices": {
+  "ii": 11,
+  "seki": 12,
+  "oguri": 52
+ },
+ "fiction": true,
+ "world_rules": [
+  "変えたのは、安政7年3月3日の朝、井伊直弼が桜田門外で襲われなかった1点だけ",
+  "襲われなかったより前（井伊の生い立ち・1858年の大老就任・条約の調印・家茂を跡継ぎにしたこと・戊午の密勅・安政の大獄・慶喜と斉昭の処分・水戸藩への密勅の返納の命令・3月3日の朝の大雪と登城）は史実どおり。B章の襲撃と届け書は、分かれ道の前に本当に起きたこととして語る",
+  "襲われなかった所から先（鉄砲が鳴らず行列が門をくぐる朝、関鉄之助らが散る、井伊が水戸への締めつけを強める、井伊と小栗の会話、井伊が島津久光らの求めを退ける、参勤交代が残る、1866年の跡継ぎ選び、亀之助が15代将軍になる、慶喜が将軍になれない、2つの未来）は作り話",
+  "語り手が背景として言う、1860年8月の斉昭の死、遣米使節の渡米と帰国、1862年の和宮の婚儀、島津久光と勅使の来訪、1866年7月の家茂の死（大坂城・21歳）は、この世界でも同じに起きたとして語る",
+  "家茂が亀之助を跡継ぎに望んだことは『伝わる』話として語り、言い切らない。書き置きの中身は語り手が言い、井伊は書き置きを読んで知る",
+  "本当の歴史と比べて言うのは語り手だけ（章の終わりに1文まで。I章は本当の歴史の章として頭の1文で切り替える）。井伊・関・小栗は、本当の歴史で先に起きること（自分が討たれること・大政奉還）を知らない"
+ ],
+ "world_terms": [
+  "本当の歴史",
+  "この世界",
+  "知",
+  "書き置き",
+  "伝わる",
+  "鉄砲"
+ ],
+ "facts": [
+  "桜田門外の変（コトバンク『桜田門外の変』の各事典の本文で確認 https://kotobank.jp/word/桜田門外の変）：日本大百科全書は1860年（安政7）3月3日、『雪の桜田門外』、18名（水戸藩士17名、薩摩藩士1名の有村次左衛門）。世界大百科事典（改訂新版）は『関を総指揮とする水戸藩士17人』と有村、『幕府は政局の動揺をおそれ，しばらく井伊の死を秘した』、『幕府政治は公武合体の方向へ転換していった』。山川日本史小辞典は『大老の死は幕府権威を失墜させ』。共同通信は『江戸城桜田門前』。国土交通省の多言語解説（https://www.mlit.go.jp/tagengo-db/R1-01551.html）は襲撃者を17人と書く（数え方の違い）。台本は『あわせて18人』",
+  "和歌山県立文書館『前代未聞之珍事〔桜田門外の変につき〕』の大意（北家文書ア‐178。PDF の本文で確認 https://www.lib.wakayama-c.ed.jp/monjyo/archive/kyouiku/sakuradamongainohen/doc/taii.pdf）：『上巳の節句祝儀のご登城』『午前九時前頃、大雪が降っている最中』『桜田門外松平親良様のお屋敷辺りの道の両側に侍風の者三人ずつ』『大雪のため、かっぱ等を着用していて刀等を抜けずにいた』『見物人の中から十人余りが刀を抜き』。井伊家の届け書の大意：『狼藉者が鉄砲を打ち、二十人ばかりが刀を抜いて駕籠めがけて切り込んできた』『私は取り押さえの指図をしていたうちに、少々怪我しましたので、ひとまず帰りました』。台本 B02・B03・B05〜B07・B11 の根拠。B11 は大意の文を短くして言う",
+  "井伊直弼（コトバンク『井伊直弼』 https://kotobank.jp/word/井伊直弼、国土交通省 多言語解説 R1-01551）：1815年生まれ、1860年3月3日没、46歳。彦根藩主の14男（国交省）。1831年から約15年、彦根城内の屋敷で暮らし埋木舎と名づけた。1850年藩主、1858年（安政5）4月23日大老。6月19日に勅許を得ないまま日米修好通商条約に調印、6月25日に将軍継嗣を徳川慶福（家茂）に決めた。8月8日に戊午の密勅が水戸藩に下る。茶道は石州流、著書『茶湯一会集』。『一期一会』の語は本文に無かったので台本で言わない",
+  "安政の大獄（コトバンク『安政の大獄』）：処罰者は百余名（旺文社・ブリタニカ）／75名（日本大百科全書）と分かれる。台本は『100人をこえ』（国交省の解説も over 100）。吉田松陰・橋本左内・頼三樹三郎が死罪。一橋慶喜は1859年8月に隠居・慎、斉昭は永蟄居。朝廷と幕府が水戸藩に密勅の返納を命じた",
+  "徳川斉昭（コトバンク）：万延元年（1860）8月15日、水戸で没（日本大百科全書・ブリタニカ）。1859年に水戸で永蟄居",
+  "万延元年遣米使節（コトバンク）：正使 新見正興、副使 村垣範正、目付 小栗忠順。日米修好通商条約の批准書交換のため。米艦ポーハタン号。ワシントンで5月17日にブキャナン大統領と会見、22日に批准書交換。品川沖に和暦9月27日に帰着。小栗忠順（コトバンク）：1865年ごろ、フランスの借款で横須賀製鉄所を始めた（事典で年が分かれるので『ごろ』）",
+  "和宮（コトバンク『和宮』）：日本大百科全書は『1858年（安政5）以降、大老の井伊直弼らを中心に江戸降嫁が画策され始め』、実現は安藤信正。1862年（文久2）2月11日に江戸で家茂と婚儀。公武合体策の一環",
+  "文久の改革（コトバンク）：1862年。山川日本史小辞典は大老暗殺後、島津久光と勅使大原重徳が到着し、一橋慶喜・松平慶永ら旧一橋派が政権を握ったとする。マイペディアは慶喜を将軍後見職、慶永を政事総裁職、参勤交代を3年に1度・在府100日、大名の妻子の帰国を許可",
+  "彦根藩（コトバンク『彦根藩』）：1862年（文久2）に10万石を減知（日本大百科全書・世界大百科事典・ブリタニカ。山川は20万石になったと書く）。戊辰戦争では新政府軍・官軍として転戦。台本は『領地を10万石も削られていた』",
+  "徳川家茂（コトバンク『徳川家茂』）：1858年に将軍。1862年に和宮と婚儀。1866年7月20日、第2次長州征討（長州戦争）中に大坂城で病死。21歳（日本大百科全書・日本人名大辞典）。子の有無は事典の本文に無いので台本で言わない（『跡継ぎは決まっていなかった』とだけ言う）",
+  "家茂が亀之助を望んだ話（検索の抜粋で確認。サライ.jp https://serai.jp/hobby/1033055 ほか）：江戸を出るとき家茂は田安亀之助を万一の時の跡継ぎにと言ったという話があり、幼すぎるとして慶喜に将軍を頼んだ。事典の本文には無いので、台本は『望んでいたと伝わる』。亀之助の年は抜粋で『当時わずか4歳』『三歳』と分かれる（1863年7月生まれなので満3歳・数えで4歳）。台本は『4歳』",
+  "徳川家達（コトバンク『徳川家達』）：1863年生まれ、田安慶頼の三男、幼名亀之助。1868年に宗家を継ぎ家達と改名、駿府70万石（駿河・遠江・三河）。貴族院議長は明治36〜昭和8年（日本大百科全書は『30年間』）。大正3年（1914）組閣の内命を辞退（新訂政治家人名事典・世界大百科事典）。1940年没",
+  "上野戦争（コトバンク）：1868年（慶応4）5月15日、上野の寛永寺に立てこもった彰義隊を新政府軍が攻め、1日で壊滅。江戸城は無血開城（同項）。寛永寺の焼失は本文に無いので台本で言わない",
+  "掃部山公園の井伊直弼像（横浜市西区の案内 https://www.city.yokohama.lg.jp/nishi/kurashi/machizukuri_kankyo/jimusho/koen/kamonyama.html と検索の抜粋）：旧彦根藩士の有志が土地を買い、1909年（明治42）の横浜開港50年の記念に銅像を建てた。第二次世界大戦の金属回収で供出され、1954年に2代目を再建",
+  "本物の画像（台本の前に Commons の API で幅と許可を確かめた。開いて見た物は形も書いた）：『Sakuradamon incident 1860.jpg』2957px・パブリックドメイン。開いて見た形＝左に淡い水色の堀、雪をかぶった高い灰色の石垣と、その上の雪の積もった松、右端に門、白い雪の地面に金の飾りの駕籠と赤い柄の道具。この形を作り話の桜田門の A02・B02・D02・D06 に同じ文で書いた。『Ii Naosuke.jpg』2062px・パブリックドメイン（1860年・狩野永岳・彦根城博物館蔵）。開いて見た形＝丸く豊かな頬・小さな口・黒い装束・木の笏・緑の畳。この顔の形を characters の ii に書いた。『Sakuradamon01s3200.jpg』3200px・CC BY 2.5。『View of Sakuradamon from former Ii family residence 2022-09-22.jpg』4032px・CC0。『Tokugawa Iesato.jpg』は740px で800px 未満なので使わない。ほかは検索語（プログラムが引く）",
+  "使わない：『一期一会』（出どころの本文に無い）、井伊の死の公表の日付（出どころが見つからない）、寛永寺の伽藍の焼失（本文に無い）、柄袋（読んだ出どころに無い）、家茂の子の有無、亀之助の『三歳』"
+ ],
+ "cuts": [
+  {
+   "id": "A01",
+   "narration": "もしも井伊直弼が暗殺されなかったら、将軍の座には4歳の子どもが座った。",
+   "image_en": "Close-up of Ii Naosuke's face looking straight ahead with calm, heavy-lidded resolve, faint snowflakes drifting past, cold blue-green dawn light falling from above inside a dim castle corridor. Place the main person slightly right of center.",
+   "image": "Close-up of Ii Naosuke in blue-green dawn light",
+   "chars": [
+    "ii"
+   ],
+   "label": "4歳の将軍",
+   "strong": true,
+   "anim": "kling",
+   "tts_text": "もしもいいなおすけが暗殺されなかったら、将軍の座には4歳の子どもが座った。",
+   "motion": true
+  },
+  {
+   "id": "A02",
+   "narration": "1860年、雪の朝。江戸城の桜田門の外で、大老が討たれた。",
+   "image_en": "Heavy snow falling at dawn outside Edo Castle: a pale blue moat on the left, high grey stone walls topped with snow-laden pine trees, a great castle gate at the right end, an empty white snowy road along the moat, cold blue-green light from above. No people.",
+   "image": "Snowy Sakurada gate, pale blue moat, snow pines on stone walls",
+   "chars": [],
+   "label": "1860年",
+   "anim": "kling",
+   "tts_text": "1860年、雪の朝。江戸城の桜田門の外で、大老が討たれた。",
+   "motion": true
+  },
+  {
+   "id": "A03",
+   "narration": "幕府でいちばん上の役が、城の門の前で命を落としたのだ。",
+   "image_en": "Close-up of Ii Naosuke in profile, eyes lowered, sitting very still by a paper window where pale blue-green snow light falls on his face, breath visible in the cold. Place the main person slightly right of center.",
+   "image": "Ii Naosuke in profile by a snowy window",
+   "chars": [
+    "ii"
+   ],
+   "label": "大老"
+  },
+  {
+   "id": "A04",
+   "narration": "変えるのは1つだけ。井伊直弼が、桜田門外で襲われなかった。",
+   "same_as": "A02",
+   "tts_text": "変えるのは1つだけ。いいなおすけが、さくらだもんがいで襲われなかった。",
+   "chars": []
+  },
+  {
+   "id": "A05",
+   "narration": "桜田門外の変の朝までは本当の歴史。その先が作り話です。",
+   "same_as": "A03",
+   "tts_text": "さくらだもんがいの変の朝までは本当の歴史。その先が作り話です。",
+   "chars": []
+  },
+  {
+   "id": "A06",
+   "narration": "では、生きのびた大老は、日本をどう変えたのか。",
+   "image_en": "A long procession of samurai with a palanquin seen from far above, crossing a white snowy road beside a frozen pale blue castle moat in misty blue-green dawn light, tiny figures, silent.",
+   "image": "Procession by the snowy moat from above",
+   "chars": [],
+   "label": "生きのびた大老は、日本をどう変えたのか",
+   "strong": true
+  },
+  {
+   "id": "B01",
+   "chapter": "雪の朝の桜田門",
+   "narration": "安政7年の3月3日。上巳の節句で、大名たちがそろって城へ上る日だった。",
+   "image_en": "Many daimyo processions with palanquins and spear bearers converging on the stone walls of Edo Castle in falling snow, early morning, banners blank.",
+   "image": "Daimyo processions converging on Edo Castle in snow",
+   "chars": [],
+   "label": "上巳の節句",
+   "tts_text": "あんせい7年の3月3日。じょうしの節句で、大名たちがそろって城へ上る日だった。"
+  },
+  {
+   "id": "B02",
+   "narration": "朝9時前。井伊家の行列が、屋敷を出て堀ぞいの道を進む。",
+   "image_en": "The Ii family procession of about sixty retainers in straw rain capes walking along a white snowy road: a pale blue moat on the left, high grey stone walls topped with snow-laden pine trees, a great castle gate at the right end, a black lacquered palanquin with gold fittings in the middle, heavy snow.",
+   "image": "Ii procession along the snowy moat toward the gate",
+   "chars": [],
+   "label": "朝9時前"
+  },
+  {
+   "id": "B03",
+   "narration": "大雪だった。供の侍たちは、雪よけのかっぱを着こんでいた。",
+   "tts_text": "大雪だった。ともの侍たちは、雪よけのかっぱを着こんでいた。",
+   "image_en": "Retainers walking bent against heavy snow, wrapped in thick straw and oiled-paper rain capes that cover their arms and sword hilts, snow piling on their hats.",
+   "image": "Retainers wrapped in rain capes in heavy snow",
+   "chars": []
+  },
+  {
+   "id": "B04",
+   "narration": "道の両わきには、行列を見物する人たちが立っていた。",
+   "real": "https://commons.wikimedia.org/wiki/File:Sakuradamon_incident_1860.jpg",
+   "image_en": "Townspeople in straw hats standing on both sides of a snowy road watching a daimyo procession pass by a castle moat.",
+   "chars": [],
+   "real_src": {
+    "題": "File:Sakuradamon incident 1860.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Sakuradamon_incident_1860.jpg/1920px-Sakuradamon_incident_1860.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Sakuradamon_incident_1860.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Sakuradamon_incident_1860.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "B05",
+   "narration": "駕籠が近づいたとき、鉄砲の音が鳴った。",
+   "image_en": "A black lacquered palanquin stopped in the snow, retainers turning their heads in shock toward a puff of white gun smoke rising from the roadside crowd.",
+   "image": "Palanquin stops, gun smoke rises from the crowd",
+   "chars": [],
+   "label": "鉄砲の音",
+   "strong": true,
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "B06",
+   "narration": "見物人の中から、10人あまりが刀を抜いて切り込んだ。",
+   "image_en": "Men throwing off their straw rain capes and rushing out of the crowd with drawn swords through falling snow, silhouettes against the white, no blood.",
+   "image": "Attackers rush out of the crowd in falling snow",
+   "chars": [],
+   "label": "10人あまり"
+  },
+  {
+   "id": "B07",
+   "narration": "かっぱを着こんだ供の侍は、すぐには刀を抜けなかった。",
+   "tts_text": "かっぱを着こんだともの侍は、すぐには刀を抜けなかった。",
+   "image_en": "A retainer tangled in his heavy straw rain cape, desperately struggling to reach the sword hidden under it, panicked face, snow swirling.",
+   "image": "Retainer tangled in his rain cape, unable to draw",
+   "chars": []
+  },
+  {
+   "id": "B08",
+   "narration": "襲ったのは、水戸と薩摩の浪士、あわせて18人。",
+   "image_en": "A line of grim ronin in snow-covered rain capes standing in the snow with swords lowered, seen from behind, the castle stone walls beyond.",
+   "image": "Line of ronin in the snow from behind",
+   "chars": [],
+   "label": "18人"
+  },
+  {
+   "id": "B09",
+   "narration": "井伊直弼は、駕籠の中で討たれた。46歳だった。",
+   "image_en": "An empty black lacquered palanquin left alone in the trampled snow with its sliding door open, a dropped straw hat beside it, snow falling quietly, no people, no blood.",
+   "image": "Empty palanquin left in the snow",
+   "chars": [],
+   "label": "46歳",
+   "tts_text": "いいなおすけは、駕籠の中で討たれた。46歳だった。"
+  },
+  {
+   "id": "B10",
+   "narration": "その日のうちに、井伊家は幕府へ届けを出している。",
+   "image_en": "A hand writing on a sheet of paper with a brush at a low desk lit by a dim lantern, the paper turned away so no writing is visible, snow outside the window.",
+   "image": "A hand writing a report by lantern light",
+   "chars": []
+  },
+  {
+   "id": "B11",
+   "narration": "そこには、こう書かれていた。少しけがをしたので、ひとまず帰りました。",
+   "image_en": "A folded official letter lying on a black lacquered tray in a quiet castle office, two officials staring at it with tense pale faces, lantern light.",
+   "image": "Officials staring at a folded report",
+   "chars": [],
+   "label": "少しけがをしたので",
+   "strong": true,
+   "highlight": [
+    "少しけが"
+   ]
+  },
+  {
+   "id": "B12",
+   "narration": "大老が討たれたとなれば、幕府の重みに関わる。幕府はしばらく、井伊の死を伏せた。",
+   "image_en": "Heavy wooden doors of a castle hall sliding shut in the snow, a guard standing before them with a stern face, deep blue evening.",
+   "image": "Castle doors shutting in the snowy evening",
+   "chars": [],
+   "label": "死を伏せた"
+  },
+  {
+   "id": "C01",
+   "chapter": "大老の2年",
+   "narration": "なぜ、井伊直弼は狙われたのか。話は2年前にさかのぼる。",
+   "image_en": "Ii Naosuke, sitting alone in a dim castle chamber, staring at a closed folding fan in his hands, thoughtful. Place the main person slightly right of center.",
+   "image": "Ii Naosuke alone with a fan",
+   "chars": [
+    "ii"
+   ],
+   "label": "2年前",
+   "tts_text": "なぜ、いいなおすけは狙われたのか。話は2年前にさかのぼる。"
+  },
+  {
+   "id": "C02",
+   "narration": "直弼は、彦根藩主の家の14男に生まれた。家を継ぐ見込みは、ほとんど無かった。",
+   "image_en": "A white Japanese castle keep on a green hill above a wide calm lake, early summer, small houses below.",
+   "image": "Hikone castle above the lake",
+   "chars": [],
+   "label": "14男",
+   "tts_text": "なおすけは、ひこね藩主の家の14男に生まれた。家を継ぐ見込みは、ほとんど無かった。"
+  },
+  {
+   "id": "C03",
+   "narration": "城の中の小さな屋敷で、15年ほど暮らした。名は埋木舎。",
+   "real": "Umoreginoya Hikone",
+   "image_en": "A small modest samurai house with a tiled roof and a plain wooden gate inside castle grounds, quiet, pine trees.",
+   "chars": [],
+   "label": "埋木舎",
+   "tts_text": "城の中の小さな屋敷で、15年ほど暮らした。名は、うもれぎのや。",
+   "real_src": {
+    "題": "File:Umoreginoya02s3872.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Umoreginoya02s3872.jpg/1920px-Umoreginoya02s3872.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Umoreginoya02s3872.jpg",
+    "検索語": "Umoreginoya Hikone",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C04",
+   "narration": "暮らしの中で茶の湯に打ちこみ、茶の本、茶湯一会集も書いている。",
+   "image_en": "Ii Naosuke, younger, kneeling in a small tea room whisking tea in a dark bowl with great concentration, soft window light. Place the main person slightly right of center.",
+   "image": "Young Ii Naosuke whisking tea",
+   "chars": [
+    "ii"
+   ],
+   "label": "茶湯一会集",
+   "tts_text": "暮らしの中で茶の湯に打ちこみ、茶の本、ちゃのゆいちえしゅうも書いている。"
+  },
+  {
+   "id": "C05",
+   "narration": "兄の死で、思いがけず藩主に。そして1858年、大老になった。",
+   "real": "https://commons.wikimedia.org/wiki/File:Ii_Naosuke.jpg",
+   "image_en": "Ii Naosuke, in a black formal court robe holding a wooden baton, seated on a green tatami mat, solemn. Place the main person slightly right of center.",
+   "chars": [],
+   "label": "1858年",
+   "real_src": {
+    "題": "File:Ii Naosuke.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Ii_Naosuke.jpg/1920px-Ii_Naosuke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Ii_Naosuke.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Ii_Naosuke.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C06",
+   "narration": "その年の6月。アメリカとの条約に、天皇の許しを待たずに調印した。",
+   "image_en": "Ii Naosuke, at a low desk pressing his seal onto a large blank document, jaw set, officials bowing low around him. Place the main person slightly right of center.",
+   "image": "Ii Naosuke sealing a document",
+   "chars": [
+    "ii"
+   ],
+   "label": "天皇の許しなし",
+   "strong": true
+  },
+  {
+   "id": "C07",
+   "narration": "日米修好通商条約。港を開いて、商いを始める約束だ。",
+   "real": "Treaty of Amity and Commerce United States Japan 1858",
+   "image_en": "Western merchant ships anchored in a Japanese harbor, small Japanese boats carrying crates, bright day.",
+   "chars": [],
+   "label": "日米修好通商条約",
+   "tts_text": "にちべいしゅうこうつうしょうじょうやく。港を開いて、商いを始める約束だ。",
+   "real_src": {
+    "題": "File:Treaty of Amity and Commerce between Japan and the United States 29 July 1858.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Treaty_of_Amity_and_Commerce_between_Japan_and_the_United_States_29_July_1858.jpg/1920px-Treaty_of_Amity_and_Commerce_between_Japan_and_the_United_States_29_July_1858.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Treaty_of_Amity_and_Commerce_between_Japan_and_the_United_States_29_July_1858.jpg",
+    "検索語": "Treaty of Amity and Commerce United States Japan 1858",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C08",
+   "narration": "同じ月、次の将軍を紀州の徳川慶福に決めた。のちの家茂だ。",
+   "image_en": "Tokugawa Iemochi, a boy lord sitting very upright on a raised dais in a grand hall, nervous but dignified. Place the main person slightly right of center.",
+   "image": "Young Iemochi on a dais",
+   "chars": [
+    "iemochi"
+   ],
+   "label": "家茂",
+   "tts_text": "同じ月、次の将軍を、きしゅうの、とくがわよしとみに決めた。のちのいえもちだ。"
+  },
+  {
+   "id": "C09",
+   "narration": "このとき、将軍に推す声が強かったのは、一橋慶喜だった。",
+   "image_en": "Hitotsubashi Yoshinobu, standing in a garden looking away with a cool, unreadable face. Place the main person slightly right of center.",
+   "image": "Yoshinobu in a garden",
+   "chars": [
+    "yoshinobu"
+   ],
+   "label": "一橋慶喜",
+   "tts_text": "このとき、将軍に推す声が強かったのは、ひとつばしよしのぶだった。"
+  },
+  {
+   "id": "C10",
+   "narration": "では、その家茂が、のちに自分の跡継ぎに望んだのは誰か。",
+   "same_as": "C08",
+   "label": "家茂が望んだ跡継ぎは？",
+   "tease": true,
+   "tts_text": "では、そのいえもちが、のちに自分の跡継ぎに望んだのは誰か。",
+   "chars": []
+  },
+  {
+   "id": "C11",
+   "narration": "条約に怒る声は大きくなり、天皇の不満を伝える文が水戸藩に下る。",
+   "image_en": "A court messenger in black robes handing a sealed lacquered letter box to kneeling Mito samurai at night, torchlight.",
+   "image": "Court messenger hands a letter box to Mito samurai",
+   "chars": [],
+   "label": "水戸藩へ"
+  },
+  {
+   "id": "C12",
+   "narration": "井伊は、反対する人たちを一気に罰した。安政の大獄だ。",
+   "image_en": "Ii Naosuke, standing in a dark hall pointing coldly forward while officials rush out carrying arrest orders, harsh shadows. Place the main person slightly right of center.",
+   "image": "Ii Naosuke ordering arrests",
+   "chars": [
+    "ii"
+   ],
+   "label": "安政の大獄",
+   "strong": true,
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "C13",
+   "narration": "罰せられた人は100人をこえ、吉田松陰や橋本左内らが命を落とした。",
+   "image_en": "A long row of empty straw sandals and bundles left outside a prison gate in the rain, grey, no people.",
+   "image": "Empty sandals outside a prison gate in rain",
+   "chars": [],
+   "label": "100人"
+  },
+  {
+   "id": "C14",
+   "narration": "一橋慶喜も、隠居と謹慎を命じられた。",
+   "image_en": "Hitotsubashi Yoshinobu, sitting alone in a closed room with shutters drawn, calm but bitter. Place the main person slightly right of center.",
+   "image": "Yoshinobu confined in a shuttered room",
+   "chars": [
+    "yoshinobu"
+   ],
+   "tts_text": "ひとつばしよしのぶも、隠居と謹慎を命じられた。"
+  },
+  {
+   "id": "C15",
+   "narration": "水戸の斉昭も、国もとで閉じこめられた。",
+   "image_en": "An elderly lord with a stern face sitting in a dim room behind closed sliding doors in a castle, a single lamp.",
+   "image": "Old lord confined in a dim room",
+   "chars": [],
+   "tts_text": "水戸のなりあきも、国もとで閉じこめられた。"
+  },
+  {
+   "id": "C16",
+   "narration": "さらに幕府は、水戸藩に、天皇の文を返せと迫った。",
+   "image_en": "Mito samurai gripping their sword hilts in a snowy courtyard at night, faces furious, breath steaming.",
+   "image": "Furious Mito samurai in the snow at night",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "C17",
+   "narration": "水戸の侍たちの怒りは、あの雪の朝へ向かっていった。",
+   "image_en": "Seki Tetsunosuke, pulling on a straw rain cape in a snowy alley before dawn, determined fierce eyes. Place the main person slightly right of center.",
+   "image": "Seki puts on a rain cape before dawn",
+   "chars": [
+    "seki"
+   ]
+  },
+  {
+   "id": "D02",
+   "chapter": "銃声の鳴らない朝",
+   "narration": "もう一度、上巳の節句の朝。井伊家の行列が、雪の道を桜田門へ進む。",
+   "tts_text": "もう一度、じょうしの節句の朝。いいけの行列が、雪の道を桜田門へ進む。",
+   "image_en": "The Ii family procession walking toward the gate in heavy snow: a pale blue moat on the left, high grey stone walls topped with snow-laden pine trees, a great castle gate at the right end, a black lacquered palanquin with gold fittings in the middle, white snowy road, onlookers on the roadside.",
+   "image": "Procession heading to the gate, same moat composition",
+   "chars": []
+  },
+  {
+   "id": "D03",
+   "narration": "道のわきでは、関鉄之助らが、雪にまみれて駕籠を待っていた。",
+   "image_en": "Seki Tetsunosuke, crouching among onlookers on the snowy roadside, snow on his rain cape, eyes fixed on the approaching palanquin. Place the main person slightly right of center.",
+   "image": "Seki waiting among onlookers",
+   "chars": [
+    "seki"
+   ],
+   "tts_text": "道のわきでは、せきてつのすけらが、雪にまみれて駕籠を待っていた。"
+  },
+  {
+   "id": "D04",
+   "narration": "この世界では、その朝、鉄砲の音は鳴らなかった。",
+   "image_en": "A gloved hand trembling on an old matchlock gun hidden under a straw cape, the slow match dark and wet with snow, no smoke.",
+   "image": "Wet matchlock under a straw cape",
+   "chars": [],
+   "label": "鉄砲が鳴らない",
+   "strong": true
+  },
+  {
+   "id": "D05",
+   "narration": "合図を待つ男たちの前を、駕籠は静かに通りすぎた。",
+   "image_en": "The black lacquered palanquin passing quietly right in front of the crouching men on the snowy roadside, the bearers' feet crunching snow, the men frozen in place.",
+   "image": "Palanquin passes the frozen men",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "D06",
+   "narration": "行列は、桜田門をくぐった。",
+   "image_en": "The whole procession disappearing through the great castle gate in the snow: a pale blue moat on the left, high grey stone walls topped with snow-laden pine trees, the gate at the right end, the black palanquin with gold fittings entering, the snowy road behind left empty and clean.",
+   "image": "Procession enters the gate, road left clean",
+   "chars": [],
+   "label": "門をくぐった"
+  },
+  {
+   "id": "D07",
+   "narration": "井伊直弼は、何も知らないまま城へ上った。",
+   "image_en": "Ii Naosuke, stepping out of the palanquin onto a stone path inside the castle, brushing snow from his sleeve with an untroubled face. Place the main person slightly right of center.",
+   "image": "Ii steps out inside the castle",
+   "chars": [
+    "ii"
+   ],
+   "tts_text": "いいなおすけは、何も知らないまま城へ上った。"
+  },
+  {
+   "id": "D08",
+   "narration": "引け。合図は来ぬ。",
+   "image_en": "Seki Tetsunosuke, standing up slowly in the snow, gritting his teeth, turning away from the castle gate. Place the main person slightly right of center.",
+   "image": "Seki turns away gritting his teeth",
+   "chars": [
+    "seki"
+   ],
+   "voice": "seki"
+  },
+  {
+   "id": "D09",
+   "narration": "男たちは、雪の中へ散っていった。",
+   "image_en": "Footprints scattering in many directions across the snowy road by the moat, the figures far away and fading into the falling snow.",
+   "image": "Footprints scattering in the snow",
+   "chars": []
+  },
+  {
+   "id": "D10",
+   "narration": "城の中では、節句の祝いが、いつもどおりに進んだ。大老の顔にも、変わった様子は無い。",
+   "image_en": "A grand castle hall where rows of daimyo in formal kamishimo bow toward the raised dais, warm light from braziers, peaceful.",
+   "image": "Daimyo bowing in the castle hall",
+   "chars": []
+  },
+  {
+   "id": "D11",
+   "narration": "本当の歴史では、この朝、井伊の駕籠は門をくぐれなかった。",
+   "same_as": "B09",
+   "tts_text": "本当の歴史では、この朝、いいの駕籠は門をくぐれなかった。",
+   "chars": []
+  },
+  {
+   "id": "E01",
+   "chapter": "生きている大老",
+   "narration": "やがて城に、浪士たちが大老を狙っていたという知らせが入る。",
+   "image_en": "Ii Naosuke, reading a report by lantern light, his round face hardening with cold anger. Place the main person slightly right of center.",
+   "image": "Ii reads a report with cold anger",
+   "chars": [
+    "ii"
+   ]
+  },
+  {
+   "id": "E02",
+   "narration": "水戸の者どもを、残らず調べよ。",
+   "same_as": "E01",
+   "voice": "ii",
+   "chars": []
+  },
+  {
+   "id": "E03",
+   "narration": "井伊は、水戸への締めつけを、さらに強めた。",
+   "image_en": "Shogunate officials with lanterns searching houses in a snowy samurai district at night, Mito retainers kneeling in the snow.",
+   "image": "Officials search houses at night",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "E04",
+   "narration": "その年の8月、斉昭が水戸で亡くなる。閉じこめられたままだった。",
+   "image_en": "A quiet castle room with an empty cushion and a single extinguished lamp, late summer cicada light through the shutters, no people.",
+   "image": "Empty cushion in a quiet room",
+   "chars": [],
+   "label": "8月",
+   "tts_text": "その年の8月、なりあきが水戸で亡くなる。閉じこめられたままだった。"
+  },
+  {
+   "id": "E05",
+   "narration": "このころアメリカには、幕府の使節が渡っていた。条約の書を取り交わすためだ。",
+   "real": "Japanese Embassy to the United States 1860",
+   "image_en": "Japanese envoys in formal kamishimo standing on the deck of a large American steam warship at sea.",
+   "chars": [],
+   "real_src": {
+    "題": "File:Memorial to the Kanrin Maru.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Memorial_to_the_Kanrin_Maru.jpg",
+    "説明ページ": "https://commons.wikimedia.org/w/index.php?curid=5584510",
+    "検索語": "Japanese Embassy to the United States 1860",
+    "源": "openverse",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "E06",
+   "narration": "その中に、目付の小栗忠順がいた。",
+   "image_en": "Oguri Tadamasa, standing on a ship's deck in the wind, looking ahead with sharp curious eyes. Place the main person slightly right of center.",
+   "image": "Oguri on a ship's deck",
+   "chars": [
+    "oguri"
+   ],
+   "label": "小栗忠順",
+   "tts_text": "その中に、目付の、おぐりただまさがいた。"
+  },
+  {
+   "id": "E07",
+   "narration": "使節は、ワシントンでブキャナン大統領に会い、国務省で条約の書を取り交わした。",
+   "image_en": "Japanese envoys in kamishimo bowing politely in a grand Western room with tall windows before an elderly American president in a black suit.",
+   "image": "Envoys meet the American president",
+   "chars": []
+  },
+  {
+   "id": "E08",
+   "narration": "その年の秋、使節は品川の沖へ帰ってきた。横浜を出てから、9か月ほどの旅だった。",
+   "image_en": "A large steamship anchored off a Japanese coast in autumn, small boats rowing out, red maple trees on the shore.",
+   "image": "Steamship anchored off Shinagawa in autumn",
+   "chars": []
+  },
+  {
+   "id": "E09",
+   "narration": "この世界で迎えたのは、生きている大老だった。",
+   "image_en": "Ii Naosuke, receiving Oguri Tadamasa who kneels before him in a castle hall, Ii leaning forward with interest. Place the main person slightly right of center.",
+   "image": "Ii receives Oguri",
+   "chars": [
+    "ii",
+    "oguri"
+   ]
+  },
+  {
+   "id": "E10",
+   "narration": "アメリカでは、鉄の船を造る所を見てまいりました。",
+   "same_as": "E09",
+   "voice": "oguri",
+   "chars": []
+  },
+  {
+   "id": "E11",
+   "narration": "ならば、日本でも造れ。",
+   "image_en": "Ii Naosuke, striking his closed fan against his palm with a decisive look. Place the main person slightly right of center.",
+   "image": "Ii strikes his fan decisively",
+   "chars": [
+    "ii"
+   ],
+   "voice": "ii"
+  },
+  {
+   "id": "E12",
+   "narration": "井伊は、小栗に、船を造る工場の話を任せた。",
+   "image_en": "Oguri Tadamasa, standing on a windswept hill above a deep blue bay, pointing down at the shore where workers measure the ground with ropes. Place the main person slightly right of center.",
+   "image": "Oguri points at a bay where workers measure ground",
+   "chars": [
+    "oguri"
+   ],
+   "anim": "kling",
+   "tts_text": "いいは、おぐりに、船を造る工場の話を任せた。",
+   "motion": true
+  },
+  {
+   "id": "E13",
+   "narration": "本当の歴史では、小栗が横須賀で製鉄所を始めるのは、1865年ごろだ。",
+   "real": "Yokosuka Iron Works",
+   "image_en": "A shipyard on a bay with a stone dry dock, chimneys and wooden workshops, a steamship being built, 19th century Japan.",
+   "chars": [],
+   "label": "1865年ごろ",
+   "tts_text": "本当の歴史では、おぐりが横須賀で製鉄所を始めるのは、1865年ごろだ。",
+   "real_src": {
+    "題": "View of Yokoska [Yokosuka] Naval Dock - 1871",
+    "url": "https://live.staticflickr.com/692/22048731234_027792e61d_b.jpg",
+    "説明ページ": "https://www.flickr.com/photos/21364318@N05/22048731234",
+    "検索語": "Yokosuka Iron Works",
+    "源": "openverse",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "F01",
+   "chapter": "参勤交代が残った江戸",
+   "narration": "1862年。江戸城で、将軍家茂と和宮の婚儀があった。",
+   "image_en": "Tokugawa Iemochi, in formal court robes at a wedding ceremony in a gold-screened castle hall, a bride in layered white and red robes beside him with her face hidden by a veil. Place the main person slightly right of center.",
+   "image": "Iemochi's wedding in a gold-screened hall",
+   "chars": [
+    "iemochi"
+   ],
+   "label": "1862年",
+   "tts_text": "1862年。江戸城で、将軍いえもちと、かずのみやの婚儀があった。"
+  },
+  {
+   "id": "F02",
+   "narration": "天皇の妹を将軍の妻に迎える話は、井伊の時代から進められていた。朝廷と幕府を結ぶ、公武合体だ。",
+   "image_en": "Ii Naosuke, bowing slightly with satisfaction at the edge of the wedding hall, watching from a distance. Place the main person slightly right of center.",
+   "image": "Ii watches the wedding with satisfaction",
+   "chars": [
+    "ii"
+   ],
+   "label": "公武合体"
+  },
+  {
+   "id": "F04",
+   "narration": "同じ年、薩摩の島津久光が、天皇の使いと共に、幕府に改めを求めて来る。",
+   "real": "Shimazu Hisamitsu portrait",
+   "image_en": "A stern lord in dark robes arriving at a castle gate with a court envoy in black court dress, many retainers behind them.",
+   "chars": [],
+   "tts_text": "同じ年、さつまの、しまづひさみつが、天皇の使いと共に、幕府に改めを求めて来る。",
+   "real_src": {
+    "題": "File:Shimazu Hisamitsu.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Shimazu_Hisamitsu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Shimazu_Hisamitsu.jpg",
+    "検索語": "Shimazu Hisamitsu portrait",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "F05",
+   "narration": "求めの1つは、一橋慶喜を、将軍の後見にすること。",
+   "image_en": "A court envoy in black court dress reading from a blank scroll in a castle audience hall, shogunate officials listening with tight faces.",
+   "image": "Court envoy reads demands in the hall",
+   "chars": [],
+   "tts_text": "求めの1つは、ひとつばしよしのぶを、将軍の後見にすること。"
+  },
+  {
+   "id": "F06",
+   "narration": "もう1つは、大名が江戸に通う、参勤交代をゆるめることだった。",
+   "image_en": "A long daimyo procession with spear bearers and palanquins marching along a highway lined with pine trees toward distant Edo, dusty sunlight.",
+   "image": "Daimyo procession on the highway to Edo",
+   "label": "参勤交代",
+   "chars": []
+  },
+  {
+   "id": "F07",
+   "narration": "幕府の決まりは、幕府が決める。",
+   "image_en": "Ii Naosuke, sitting firmly in the audience hall, staring down the court envoy with an iron expression. Place the main person slightly right of center.",
+   "image": "Ii stares down the envoy",
+   "chars": [
+    "ii"
+   ],
+   "voice": "ii",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "F08",
+   "narration": "この世界では、井伊が求めを退けた。慶喜は謹慎のままだ。",
+   "image_en": "Hitotsubashi Yoshinobu, still in his shuttered room, listening to footsteps leaving outside, a faint bitter smile. Place the main person slightly right of center.",
+   "image": "Yoshinobu still confined",
+   "chars": [
+    "yoshinobu"
+   ],
+   "tts_text": "この世界では、いいが求めを退けた。よしのぶは謹慎のままだ。"
+  },
+  {
+   "id": "F09",
+   "narration": "大名の妻や子どもも、江戸の屋敷に残った。",
+   "image_en": "Women and children of a daimyo house in fine kimono in the garden of a large Edo mansion with tall white walls, spring.",
+   "image": "Daimyo families remain in an Edo mansion",
+   "chars": []
+  },
+  {
+   "id": "F10",
+   "narration": "江戸の大名屋敷の通りは、駕籠と供の侍で、にぎわい続けた。",
+   "image_en": "A broad Edo street lined with long white-walled daimyo mansions and black gates, crowded with palanquins and retainers, bright spring day.",
+   "image": "Edo mansion street crowded with palanquins",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "F11",
+   "narration": "けれど、京でも長州でも、井伊を恨む声は大きくなっていった。",
+   "image_en": "Young samurai arguing heatedly in a dim Kyoto inn room at night, fists on the floor, lantern light.",
+   "image": "Young samurai arguing in a Kyoto inn",
+   "chars": []
+  },
+  {
+   "id": "F12",
+   "narration": "本当の歴史では、この年、参勤交代は3年に1度にゆるめられた。",
+   "image_en": "Long lines of daimyo families with palanquins and baggage leaving Edo along a highway, the city behind them, autumn.",
+   "image": "Daimyo families leaving Edo",
+   "chars": [],
+   "label": "3年に1度"
+  },
+  {
+   "id": "G01",
+   "chapter": "大坂城の知らせ",
+   "narration": "年がたつほど、長州は幕府に従わなくなっていく。",
+   "image_en": "Samurai of Choshu drilling with Western rifles on a beach under grey clouds, cannons on the shore.",
+   "image": "Choshu samurai drilling with rifles",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "G02",
+   "narration": "1866年の夏。幕府は、長州へ兵を出した。2度目の長州攻めだ。",
+   "image_en": "A shogunate army marching along a mountain road in summer heat, banners blank, dust rising.",
+   "image": "Shogunate army marching in summer",
+   "chars": [],
+   "label": "1866年"
+  },
+  {
+   "id": "G03",
+   "narration": "井伊直弼は、51歳になっていた。",
+   "image_en": "Ii Naosuke, older, grey streaks in his hair, studying a map spread on the floor in a war council room, tired eyes. Place the main person slightly right of center.",
+   "image": "Older Ii studies a map",
+   "chars": [
+    "ii"
+   ],
+   "label": "51歳",
+   "tts_text": "いいなおすけは、51歳になっていた。"
+  },
+  {
+   "id": "G04",
+   "narration": "その戦のさなか、大坂城から知らせが届く。",
+   "image_en": "A messenger running across a castle courtyard at dusk holding a letter, a tall dark castle keep behind him.",
+   "image": "Messenger runs across a castle courtyard",
+   "chars": []
+  },
+  {
+   "id": "G05",
+   "narration": "将軍家茂が、大坂城で亡くなった。21歳だった。",
+   "real": "Tokugawa Iemochi portrait",
+   "image_en": "A quiet castle chamber at night with an empty bedding, a single candle burning low, attendants bowing deeply in grief.",
+   "chars": [],
+   "label": "21歳",
+   "tts_text": "将軍いえもちが、おおさかじょうで亡くなった。21歳だった。",
+   "real_src": {
+    "題": "[TOKUGAWA, Yoshichika -- UGAKI, Kazushige]",
+    "url": "https://www.dl.ndl.go.jp/api/iiif/11918890/R0000001/full/1920,/0/default.jpg",
+    "説明ページ": "http://dl.ndl.go.jp/info:ndljp/pid/11918890",
+    "検索語": "Tokugawa Iemochi portrait",
+    "源": "japan_search",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "G06",
+   "narration": "跡継ぎは、まだ決まっていなかった。",
+   "image_en": "A raised dais in a huge castle hall standing completely empty, cold grey light, a few officials kneeling far away.",
+   "image": "Empty dais in a cold hall",
+   "chars": [],
+   "label": "跡継ぎなし"
+  },
+  {
+   "id": "G07",
+   "narration": "城の中では、一橋慶喜を将軍に、という声が一気に高まった。",
+   "image_en": "Hitotsubashi Yoshinobu, standing in a corridor surrounded by officials bowing to him eagerly, his face calm and confident. Place the main person slightly right of center.",
+   "image": "Officials bow eagerly to Yoshinobu",
+   "chars": [
+    "yoshinobu"
+   ],
+   "tts_text": "城の中では、ひとつばしよしのぶを将軍に、という声が一気に高まった。"
+  },
+  {
+   "id": "G08",
+   "narration": "長州との戦は思うように進まず、幕府の兵は押し返されていく。",
+   "image_en": "Shogunate soldiers retreating in disorder down a muddy hillside in rain, abandoned banners, smoke in the distance, no blood.",
+   "image": "Shogunate soldiers retreating in rain",
+   "chars": []
+  },
+  {
+   "id": "G09",
+   "narration": "わしが選んだ将軍が、わしより先に逝くとは。",
+   "image_en": "Ii Naosuke, sitting alone under a single dim lantern in a dark empty room late at night, head bowed, hands on his knees. Place the main person slightly right of center.",
+   "image": "Ii alone under a dim lantern",
+   "chars": [
+    "ii"
+   ],
+   "voice": "ii",
+   "label": "大老はひとり",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "G10",
+   "narration": "本当の歴史では、このころ彦根藩は、領地を10万石も削られていた。",
+   "image_en": "A white castle keep above a calm lake at dusk, grey clouds, quiet and lonely.",
+   "image": "Lonely castle above a lake at dusk",
+   "chars": [],
+   "label": "10万石",
+   "tts_text": "本当の歴史では、このころひこね藩は、領地を10まんごくも削られていた。"
+  },
+  {
+   "id": "H01",
+   "chapter": "4歳の将軍",
+   "narration": "次の朝、井伊は、家茂の書き置きを広げた。",
+   "image_en": "Ii Naosuke, standing on a bright wooden veranda of Edo Castle on a clear summer morning, unrolling a long blank scroll with both hands and reading it intently, a green garden with pine trees and white gravel, high white castle walls, a clear blue sky, bright daylight. Place the main person slightly right of center.",
+   "image": "Ii unrolls a scroll on a bright snowy veranda",
+   "chars": [
+    "ii"
+   ],
+   "tts_text": "次の朝、いいは、いえもちの書き置きを広げた。"
+  },
+  {
+   "id": "H02",
+   "narration": "家茂は、跡継ぎに、田安家の亀之助を望んでいたと伝わる。",
+   "image_en": "Tayasu Kamenosuke, a small boy sitting on a cushion in a sunny room playing with a wooden spinning top, curious big eyes. Place the main person slightly right of center.",
+   "image": "Little Kamenosuke with a spinning top",
+   "chars": [
+    "kamenosuke"
+   ],
+   "label": "田安亀之助",
+   "strong": true,
+   "payoff": true,
+   "tts_text": "いえもちは、跡継ぎに、たやすけの、かめのすけを望んでいたと伝わる。"
+  },
+  {
+   "id": "H03",
+   "narration": "このとき亀之助は、わずか4歳。",
+   "image_en": "Close-up of Tayasu Kamenosuke's chubby face looking up with big innocent eyes, a tiny hand holding a wooden spinning top, soft sunlight. Place the main person slightly right of center.",
+   "image": "Close-up of little Kamenosuke",
+   "chars": [
+    "kamenosuke"
+   ],
+   "label": "4歳",
+   "tts_text": "このときかめのすけは、わずか4歳。"
+  },
+  {
+   "id": "H04",
+   "narration": "幼すぎる、という声が上がった。井伊は、首を横に振った。",
+   "image_en": "Ii Naosuke, shaking his head firmly in a council room while officials protest with raised hands. Place the main person slightly right of center.",
+   "image": "Ii shakes his head at protesting officials",
+   "chars": [
+    "ii"
+   ],
+   "tts_text": "幼すぎる、という声が上がった。いいは、首を横に振った。"
+  },
+  {
+   "id": "H05",
+   "narration": "将軍の言いのこしを、守るまでだ。大老が、そばで支えればよい。",
+   "same_as": "H04",
+   "voice": "ii",
+   "chars": []
+  },
+  {
+   "id": "H06",
+   "narration": "その冬、江戸城の大広間に、大名たちが集められた。誰もが、上段を見つめている。",
+   "image_en": "A vast Edo Castle audience hall with gold sliding screens painted with pines, rows of daimyo in formal kamishimo kneeling in lines, a raised dais at the far end, winter light.",
+   "image": "Daimyo gathered in the vast audience hall",
+   "chars": []
+  },
+  {
+   "id": "H07",
+   "narration": "上段に座ったのは、4歳の将軍だった。",
+   "image_en": "Tayasu Kamenosuke, a tiny boy in formal white and pale blue robes sitting on the high dais of a vast gold-screened audience hall, his feet not reaching past the cushion, looking down wide-eyed at rows of bowing lords, with Ii Naosuke kneeling close beside him. Place the main person slightly right of center.",
+   "image": "Tiny shogun on the high dais, Ii beside him",
+   "chars": [
+    "kamenosuke",
+    "ii"
+   ],
+   "label": "4歳の将軍",
+   "strong": true,
+   "highlight": [
+    "4歳"
+   ],
+   "anim": "kling",
+   "peak": true,
+   "tts_text": "じょうだんに座ったのは、4歳の将軍だった。",
+   "motion": true
+  },
+  {
+   "id": "H08",
+   "narration": "その横に、白髪まじりの大老が控えていた。",
+   "image_en": "Close-up of Ii Naosuke, grey-streaked hair, kneeling beside the dais with a quiet proud face, a small child's sleeve visible at the edge. Place the main person slightly right of center.",
+   "image": "Ii kneels beside the dais, proud",
+   "chars": [
+    "ii"
+   ]
+  },
+  {
+   "id": "H09",
+   "narration": "一橋慶喜は、将軍になれなかった。",
+   "image_en": "Hitotsubashi Yoshinobu, kneeling far back among the lords in the audience hall, bowing with clenched hands and a stiff face. Place the main person slightly right of center.",
+   "image": "Yoshinobu bows far back, hands clenched",
+   "chars": [
+    "yoshinobu"
+   ],
+   "label": "慶喜は将軍になれず",
+   "strong": true,
+   "tts_text": "ひとつばしよしのぶは、将軍になれなかった。"
+  },
+  {
+   "id": "H10",
+   "narration": "大名たちは、上段の小さな将軍に、そろって頭を下げた。",
+   "image_en": "Rows of daimyo bowing their heads to the floor in unison toward a tiny boy on the high dais of the gold-screened hall, seen from behind the lords.",
+   "image": "Lords bow in unison to the tiny shogun",
+   "chars": [],
+   "anim": "kling",
+   "tts_text": "大名たちは、じょうだんの小さな将軍に、そろって頭を下げた。",
+   "motion": true
+  },
+  {
+   "id": "H11",
+   "narration": "本当の歴史では、慶喜が15代将軍になり、翌年、政権を朝廷に返した。",
+   "image_en": "A man in dark formal robes bowing deeply in a gold-coffered hall before kneeling retainers, solemn autumn light.",
+   "image": "A man bows in a gold-coffered hall",
+   "chars": [],
+   "label": "15代将軍",
+   "tts_text": "本当の歴史では、よしのぶが15代将軍になり、翌年、政権を朝廷に返した。"
+  },
+  {
+   "id": "I01",
+   "chapter": "本当の歴史の亀之助",
+   "narration": "では、本当の歴史の亀之助は、どうなったのか。",
+   "image_en": "A small boy in formal kimono standing alone at the gate of a large mansion, looking up at falling cherry blossoms.",
+   "image": "Small boy under falling cherry blossoms",
+   "chars": [],
+   "tts_text": "では、本当の歴史のかめのすけは、どうなったのか。"
+  },
+  {
+   "id": "I02",
+   "narration": "1868年、亀之助は徳川の家を継ぎ、名を家達と改めた。",
+   "image_en": "A small boy in formal kimono bowing before elders of the Tokugawa house in a quiet hall, early summer light.",
+   "image": "Boy accepts headship of the house",
+   "anim": "kling",
+   "chars": [],
+   "label": "1868年",
+   "tts_text": "1868年、かめのすけは徳川の家を継ぎ、名を、いえさとと改めた。",
+   "motion": true
+  },
+  {
+   "id": "I03",
+   "narration": "駿府へ移り、駿河・遠江・三河にまたがる、70万石の大名になる。",
+   "image_en": "A castle town at the foot of a great snow-capped mountain, a procession arriving, clear day.",
+   "image": "Castle town below a great mountain",
+   "chars": [],
+   "label": "70万石",
+   "tts_text": "すんぷへ移り、するが・とおとうみ・みかわにまたがる、70まんごくの大名になる。"
+  },
+  {
+   "id": "I04",
+   "narration": "大人になった家達は、貴族院の議長を30年つとめた。",
+   "real": "Tokugawa Iesato House of Peers",
+   "image_en": "A Japanese man in a dark Western frock coat with a moustache standing at a podium in a Meiji-era Western-style parliament hall.",
+   "chars": [],
+   "label": "30年",
+   "tts_text": "大人になったいえさとは、貴族院の議長を30年つとめた。",
+   "real_src": {
+    "題": "Quiet House",
+    "url": "https://db.epad.jp/view/pimage/14556",
+    "説明ページ": "https://db.epad.jp/s/5308",
+    "検索語": "Tokugawa Iesato House of Peers",
+    "源": "japan_search",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "I05",
+   "narration": "1914年には、総理大臣になる話まで来たが、断ったという。",
+   "image_en": "A man in a dark Western suit politely raising his hand to decline, in a study with bookshelves, a visitor bowing.",
+   "image": "Man politely declines an offer",
+   "chars": [],
+   "label": "1914年"
+  },
+  {
+   "id": "I06",
+   "narration": "4歳の将軍はいなかった。けれど、総理になりかけた徳川はいたのだ。",
+   "image_en": "An elderly Japanese gentleman with a grey moustache in a dark Western suit standing by a window of a Western-style mansion, looking out calmly at a garden.",
+   "image": "Elderly gentleman by a mansion window",
+   "chars": []
+  },
+  {
+   "id": "I07",
+   "narration": "そして井伊直弼の像は、今、横浜の丘に立っている。",
+   "real": "Ii Naosuke statue Kamonyama Park Yokohama",
+   "image_en": "A bronze statue of a samurai lord in formal court robes on a tall stone pedestal in a park on a hill, green trees, blue sky.",
+   "chars": [],
+   "tts_text": "そして、いいなおすけの像は、今、横浜の丘に立っている。",
+   "real_src": {
+    "題": "File:Ii Naosuke statue at Kamonyama park.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Ii_Naosuke_statue_at_Kamonyama_park.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Ii_Naosuke_statue_at_Kamonyama_park.JPG",
+    "検索語": "Ii Naosuke statue Kamonyama Park Yokohama",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "I08",
+   "narration": "開港から50年の年に、もとの彦根藩士たちが建てた。",
+   "same_as": "I07",
+   "label": "開港50年",
+   "tts_text": "開港から50年の年に、もとのひこね藩士たちが建てた。",
+   "chars": []
+  },
+  {
+   "id": "I09",
+   "narration": "その像は戦争のときに金属として出され、今の像は2代目だ。",
+   "image_en": "Workers lowering a bronze statue from its stone pedestal with ropes and a wooden frame, grey sky, onlookers watching sadly.",
+   "image": "Bronze statue lowered from its pedestal",
+   "chars": [],
+   "label": "2代目"
+  },
+  {
+   "id": "I10",
+   "narration": "桜田門は、今も皇居の前に立っている。",
+   "real": "https://commons.wikimedia.org/wiki/File:Sakuradamon01s3200.jpg",
+   "image_en": "A great old castle gate with white walls and tiled roof beside a moat and stone walls, modern Tokyo buildings beyond, clear day.",
+   "image": "Sakuradamon gate today",
+   "chars": []
+  },
+  {
+   "id": "I11",
+   "narration": "井伊家の屋敷の跡からは、今も、その門が見える。",
+   "real": "https://commons.wikimedia.org/wiki/File:View_of_Sakuradamon_from_former_Ii_family_residence_2022-09-22.jpg",
+   "image_en": "View across a wide moat toward an old castle gate in the distance, green grass and stone walls, clear day.",
+   "image": "View of the gate from the former residence",
+   "chars": []
+  },
+  {
+   "id": "J01",
+   "chapter": "どっちの日本",
+   "narration": "では、井伊直弼が生きた世界の日本は、どこへ向かったか。",
+   "image_en": "Ii Naosuke, in late middle age, standing on a hill at dusk looking over the rooftops of Edo toward Ueno hill, wind in his sleeves. Place the main person slightly right of center.",
+   "image": "Older Ii looks over Edo toward Ueno",
+   "chars": [
+    "ii"
+   ],
+   "tts_text": "では、いいなおすけが生きた世界の日本は、どこへ向かったか。"
+  },
+  {
+   "id": "J02",
+   "narration": "良い未来。1868年、上野の山で戦は起きず、寛永寺の境内は花見の人でにぎわう。",
+   "image_en": "Ueno hill seen across the wide Shinobazu pond: a temple pagoda and great temple roofs among blooming cherry trees on the hill, crowds of happy townspeople picnicking under the blossoms, bright spring day, boats on the pond.",
+   "image": "Ueno hill across the pond, cherry blossoms, crowds",
+   "chars": [],
+   "label": "良い未来",
+   "strong": true,
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "J03",
+   "narration": "港には、小栗が造らせた鉄の船が、静かに浮かんでいる。",
+   "image_en": "Oguri Tadamasa, older, standing on a stone pier proudly watching a black iron steamship float in a bay at morning. Place the main person slightly right of center.",
+   "image": "Oguri watches his iron steamship",
+   "chars": [
+    "oguri"
+   ],
+   "tts_text": "港には、おぐりが造らせた鉄の船が、静かに浮かんでいる。"
+  },
+  {
+   "id": "J04",
+   "narration": "悪い未来。1868年、幕府と薩摩・長州の戦が江戸の町へ広がり、上野の山も町も火に包まれる。",
+   "image_en": "Ueno hill seen across the wide Shinobazu pond: the temple pagoda and great temple roofs on the hill wrapped in black smoke and orange fire, the town below burning, the pond reflecting red, people fleeing in boats, no blood.",
+   "image": "Ueno hill across the pond, burning",
+   "chars": [],
+   "label": "悪い未来",
+   "strong": true,
+   "anim": "kling",
+   "tts_text": "悪い未来。1868年、幕府と、さつま・長州の戦が江戸の町へ広がり、上野の山も町も火に包まれる。",
+   "motion": true
+  },
+  {
+   "id": "J05",
+   "narration": "本当の歴史では、江戸城は戦をせずに明け渡され、上野の戦は1日で終わった。",
+   "image_en": "Ueno hill seen across the wide Shinobazu pond in quiet morning mist after rain, the temple roofs still standing, thin smoke drifting, a few people on the shore.",
+   "image": "Ueno hill across the pond in quiet mist",
+   "chars": [],
+   "label": "1日"
+  },
+  {
+   "id": "J06",
+   "narration": "あなたは、どっちの日本になったと思いますか。",
+   "image_en": "Tayasu Kamenosuke, a tiny boy on the high dais of the gold-screened hall turning to look up at Ii Naosuke beside him, one side of the hall lit by warm sunlight, the other side falling into grey shadow. Place the main person slightly right of center.",
+   "image": "Little shogun looks up at Ii, light and shadow",
+   "chars": [
+    "kamenosuke",
+    "ii"
+   ],
+   "label": "どっちの日本？",
+   "strong": true
+  },
+  {
+   "id": "J07",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えてください。",
+   "same_as": "D06",
+   "chars": []
+  },
+  {
+   "id": "J08",
+   "narration": "ここまで見てくださって、ありがとうございます。このチャンネルでは、毎回1つだけ歴史を変えてみています。よければ、チャンネル登録で応援してください。",
+   "same_as": "A03",
+   "label": "チャンネル登録",
+   "chars": []
+  },
+  {
+   "id": "J09",
+   "narration": "それでは、また次の世界線で。",
+   "same_as": "A02",
+   "chars": []
+  }
+ ],
+ "tempo": 1.15,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}
