@@ -1,0 +1,330 @@
+{
+ "format": "short",
+ "title": "もしも信長が家康に出した宴に、給食当番の小学生が座ったら。膳が6つ並んで床が見えなくなった #もしも #日本史 #戦国時代",
+ "promise": "1582年に信長が安土城で家康に出したもてなしは、着いた日の昼ごはん1回だけで、本膳から五の膳と菓子まで膳が6つ並ぶ豪華さだったと分かる。",
+ "desc": "あなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※給食当番の小学生が安土城の宴に座り、膳を並べ直す話は作り話です。天正10年（1582年）5月15日に徳川家康が安土城に着き、17日まで3日間もてなしを受けたこと、もてなし役が明智光秀だったこと（『信長公記』）、着いた日の昼の膳（本膳・二膳・三膳・与膳・五膳・御菓子）の品目と、安土城天主 信長の館の再現膳は、史実と再現の資料をもとにしています。月日は当時の暦です。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "日本史",
+  "戦国時代",
+  "織田信長",
+  "徳川家康",
+  "明智光秀",
+  "安土城",
+  "本膳料理",
+  "雑学"
+ ],
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯と夕日の暖かい色。縦長で1枚の絵に1つの場面（コマ割り・上下2分割にしない・枠を付けない）。大事な物は画面の縦30〜65%・真ん中。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "banner": [
+  "アナザー日本紀",
+  "膳6つで床が消えた"
+ ],
+ "fiction": true,
+ "world_rules": [
+  "足すルールは1つだけ：給食当番の今の小学生（作り話の10歳ほどの男の子）が、1582年5月15日の安土城の宴で、家康の隣の席に座って同じ膳を出される（作り話）",
+  "小学生は今から来たので、給食のお盆1枚の食べ方と、給食当番の配り方・並べ方を知っている。家康・光秀・家来は、小学生が今から来たことも給食も知らない",
+  "小学生は一言もしゃべらない。年・日付・膳の名前・品目・3日続いたこと・今の再現膳は、すべて語り手が言う",
+  "光秀のセリフは n07 の『二の膳にございます。』だけ。光秀はもてなし役なので、膳の順番を知っている。光秀は小学生の給食も、膳がいくつになるかの数も口にしない",
+  "膳の品目は再現の資料（信長の館の展示の紹介・安土文芸の郷の写真）で2つ以上が一致する物だけを言う（本膳の鯛の焼き物となます、二膳のうなぎの丸焼き、三膳のキジとつる汁、与膳のシギつぼ、五膳の鴨汁、菓子）。献立の細目は資料で分かれるので、言わない品は言わない",
+  "小学生が膳を並べ直し、床が見えなくなるのは作り話。膳が6つ（本膳から五膳と御菓子）なのは再現の資料による",
+  "現実へ戻る『実際』の文は n14 の1回だけ（オチのあと）。ほかの史実は、作り話の世界の背景として同じ語り口で言う",
+  "絵では数字も字も描かない。谷 n09・ひっくり返る n10・山 n11 は、n05 と同じ金の襖の広間・同じ低い正面の構図で頼み、膳が置き場なく重なるか、きれいに並んで床を埋めるかの違いだけで谷から山を見せる"
+ ],
+ "world_terms": [
+  "小学生",
+  "給食",
+  "並べ",
+  "床"
+ ],
+ "voices": {
+  "mitsuhide": 11
+ },
+ "characters_dir": "../../characters",
+ "characters": {
+  "shogakusei": {
+   "name": "給食当番の今の小学生（10歳ほど・作り話）",
+   "desc_en": "A modern Japanese schoolboy about ten years old: short neat black hair, round cheerful face, a plain white school-lunch-duty smock with long sleeves and a plain white cloth cap, plain navy shorts, white socks, with no logos, letters or name tags anywhere."
+  }
+ },
+ "competitor_note": "TTP：題材・ネタ・題の型・章の並び・つかみの型｜題材＝今の人1人が戦国の実在の人のそばで出来事を体験する（競合メモ「伸びている題材」4 PzZFoBDCask 今の個人1人）。行く人＝小学生（competitors.json 横動画上位 q6E6sXdQQxg『もしも天才小学生が戦国時代にタイムスリップしたら』224万回）。題の型＝誰でも知っている信長と家康を頭に置く『もしも〜たら。＋目に浮かぶ結果』（089yfq1vli4 の｜の後ろの言い切り）。章の並び＝着く→出てくる→困る→ひっくり返る（nvPSwMjE6_0 の順に出てくる物を追う並び）。つかみ＝0秒で、ずらしたルールと数の問い（089yfq1vli4 の0秒の問い）。ネタ＝膳が一の膳から五の膳まで並ぶ本膳料理（neta.json のオチの方向）。競合に無い見せ方：本物の安土城の絵（n02）を開いて見た形を作り話の n04・n13 に同じ文で書き、谷 n09・n10・山 n11 を同じ広間・同じ構図で頼んで、膳の並び方の違いだけで落差を見せた",
+ "facts": [
+  "家康の安土来訪と日数：serai.jp『家康の饗応の席で信長の怒りを買う光秀』（https://serai.jp/hobby/1016995 ）が『信長公記』を引き、天正10年5月15日に家康が安土に着き、もてなしを『惟任日向守に仰付けられ』、京都・堺で『珍物』を調え、『15日より17日まで３日の御事なり』とする（本文で確認）。和樂web（https://intojapanwaraku.com/rock/gourmet-rock/87643/ ）も、5月15日に家康が安土を訪れ、15日の昼から17日まで饗応が続き、饗応役は明智光秀とする（本文で確認）。台本 n02・n03・n04・n13 の根拠。光秀は『信長公記』の記述だが、neta.json に合わせて『と伝わる』と言う",
+  "着いた日の昼の膳：和樂web は、安土城天主 信長の館の展示に『十五日おちつき膳』と『晩御膳』があり、到着した日の昼（十五日おちつき膳）は『本膳』『二膳』『三膳』『与膳』『五膳』『御菓子』の計6種類からなるとする（本文で確認）。台本 n11・n12 の根拠",
+  "膳の品目（2つの資料で一致する物だけ使う）：和樂web は本膳＝たこ・鯛の焼物・菜汁・なます、二膳＝うるか・うちまる（ウナギの丸焼き）、三膳＝やきとり（キジ）・つる汁、与膳＝巻きするめ・鴫つぼ、五膳＝まながつお刺身・鴨の汁、御菓子＝ようひもち・まめあめ、とする。ナゾロジー（https://nazology.kusuguru.co.jp/archives/145105/2 、写真は安土 文芸の郷）は本膳＝タイの焼き物・コイのなます、二膳＝ウナギの丸焼き・鯉汁、三膳＝キジの焼き物・ツル汁、与膳＝鮒汁・シギつぼ、五膳＝カツオの刺身・鴨汁、菓子の膳＝美濃柿・餅、とする（どちらも本文で確認）。両方にある鯛の焼き物・なます・うなぎの丸焼き・キジ・つる汁・シギつぼ・鴨汁・菓子だけを台本で言い（n06・n08・n09・n11）、たこ・まながつお・カツオなど資料で分かれる品は言わない",
+  "献立の元の史料：献立は『続群書類従』に収められた天正十年の安土の献立によるとする紹介があるが（個人の投稿の抜粋のみ）、原文は読めていないので台本では史料名を言わない",
+  "今の再現膳：和樂web は、家康饗応膳の復元レプリカが安土城天主 信長の館（滋賀県近江八幡市）に展示されているとする（本文で確認）。台本 n14 の根拠",
+  "魚が腐っていて光秀が叱られた話は、後世の『川角太閤記』にあるだけで『信長公記』に無い（serai.jp の解説の本文で確認）。neta.json のとおり台本では使わない",
+  "本物の画像：Wikimedia Commons『File:近江国蒲生郡安土城之.jpg』（岩崎鵎雨『近江国蒲生郡安土城之図』1855年・明治29年の序、絹本着色、大阪城天守閣蔵、2178×1608px・パブリックドメイン。幅と許可は Commons の API で確認）。画像を開いて目で見た形：淡い水の湖から立ち上がる緑の木々の山、頂の石垣の上に白い何層もの天主、山すそから湖へ延びるまっすぐな長い橋、岸の松と小さな村、遠くの灰色の山。この形を作り話の n04・n13 の image_en に書いた（n02）",
+  "neta.json の fact_main を本文と1文ずつ照らした：『5月15日、徳川家康は安土城を訪れ』は和樂web・serai.jp と合う。『15日の昼から17日まで饗応を受け』は和樂web の本文と合う（serai.jp は『15日より17日まで３日』）。『饗応役は明智光秀だったといわれる』は両方と合う。本文に無い言い方は0件",
+  "給食当番の今の小学生が安土城の宴で家康の隣に座り、6つの膳を並べ直して床が見えなくなる場面は作り話"
+ ],
+ "cuts": [
+  {
+   "id": "n01",
+   "hook": "給食当番\n信長の宴",
+   "narration": "もしも給食当番が信長の宴に座ったら、膳はいくつ並ぶか。",
+   "tts_text": "もしも、きゅうしょくとうばんが、のぶながの、うたげに、すわったら、ぜんは、いくつ、ならぶか。",
+   "highlight": [
+    "給食当番",
+    "いくつ並ぶか"
+   ],
+   "image_en": "In a grand tatami banquet hall with gold-leaf sliding doors painted with pine trees, the modern schoolboy kneels on a cushion, eyes wide open in astonishment, staring at a black lacquered tray on short legs set in front of him with a grilled sea bream on it, warm lantern light. His face and the tray in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n01",
+    "n01@close"
+   ],
+   "chars": [
+    "shogakusei"
+   ],
+   "anim": "kling",
+   "image": "In a grand tatami banquet hall with gold-leaf sliding doors painted with pine trees, the modern schoolboy kneels on a cushion, eyes wide open in astonishment, staring at a black lacquered tray on short legs set in front of him with a grilled sea bream on it, warm lantern light. His face and the tray in the middle of the frame, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n02",
+   "narration": "1582年5月15日、家康が安土城に着く。",
+   "tts_text": "せんごひゃくはちじゅうにねん、ごがつ、じゅうごにち、いえやすが、あづちじょうに、つく。",
+   "highlight": [
+    "安土城"
+   ],
+   "image_en": "A green wooded mountain rising out of a pale calm lake, a white multi-storied castle tower on stone walls at the summit, a long straight wooden bridge from the foot of the mountain across the water, pine trees on the shore and small villages, distant grey mountains. The castle tower in the middle of the frame, nothing written anywhere.",
+   "real": "https://commons.wikimedia.org/wiki/File:近江国蒲生郡安土城之.jpg",
+   "shots": [
+    "n02",
+    "n02@close"
+   ],
+   "chars": [],
+   "real_src": {
+    "題": "File:近江国蒲生郡安土城之.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/%E8%BF%91%E6%B1%9F%E5%9B%BD%E8%92%B2%E7%94%9F%E9%83%A1%E5%AE%89%E5%9C%9F%E5%9F%8E%E4%B9%8B.jpg/1920px-%E8%BF%91%E6%B1%9F%E5%9B%BD%E8%92%B2%E7%94%9F%E9%83%A1%E5%AE%89%E5%9C%9F%E5%9F%8E%E4%B9%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:%E8%BF%91%E6%B1%9F%E5%9B%BD%E8%92%B2%E7%94%9F%E9%83%A1%E5%AE%89%E5%9C%9F%E5%9F%8E%E4%B9%8B.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:近江国蒲生郡安土城之.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "n03",
+   "narration": "もてなし役は、明智光秀と伝わる。",
+   "highlight": [
+    "明智光秀"
+   ],
+   "image_en": "Akechi Mitsuhide stands in a wooden castle kitchen corridor, checking a long row of black lacquered trays carried by servants with a serious, careful face, steam rising behind him. His face in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n03",
+    "n03@face"
+   ],
+   "chars": [
+    "mitsuhide"
+   ],
+   "image": "Akechi Mitsuhide stands in a wooden castle kitchen corridor, checking a long row of black lacquered trays carried by servants with a serious, careful face, steam rising behind him. His face in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n04",
+   "narration": "京都と堺から、珍しい物を取りそろえた。",
+   "tts_text": "きょうとと、さかいから、めずらしいものを、とりそろえた。",
+   "highlight": [
+    "京都と堺"
+   ],
+   "image_en": "Porters in plain kimono carry wooden boxes and baskets of fish and birds across a long straight wooden bridge over a pale calm lake toward a green wooded mountain, a white multi-storied castle tower on stone walls at the summit, pine trees on the shore, distant grey mountains. The bridge and the castle tower in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n04",
+    "n04@close"
+   ],
+   "chars": [],
+   "image": "Porters in plain kimono carry wooden boxes and baskets of fish and birds across a long straight wooden bridge over a pale calm lake toward a green wooded mountain, a white multi-storied castle tower on stone walls at the summit, pine trees on the shore, distant grey mountains. The bridge and the castle tower in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n05",
+   "narration": "その宴の席に、給食当番の小学生がひとり。",
+   "tts_text": "その、うたげの、せきに、きゅうしょくとうばんの、しょうがくせいが、ひとり。",
+   "image_en": "A wide tatami banquet hall with gold-leaf sliding doors painted with pine trees, seen from a low front view: the modern schoolboy kneels on a cushion in the middle with one plain black lacquered tray in front of him and lots of empty tatami around it; Tokugawa Ieyasu sits beside him on the left, glancing at him in calm surprise. The boy in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n05",
+    "n05@face"
+   ],
+   "chars": [
+    "shogakusei",
+    "ieyasu"
+   ],
+   "image": "A wide tatami banquet hall with gold-leaf sliding doors painted with pine trees, seen from a low front view: the modern schoolboy kneels on a cushion in the middle with one plain black lacquered tray in front of him and lots of empty tatami around it; Tokugawa Ieyasu sits beside him on the left, glancing at him in calm surprise. The boy in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n06",
+   "narration": "まず本膳。鯛の焼き物に、なます。",
+   "tts_text": "まず、ほんぜん。たいの、やきものに、なます。",
+   "highlight": [
+    "本膳"
+   ],
+   "image_en": "Close view from above of a black lacquered tray on short legs: a whole grilled sea bream on a plate, a small bowl of pale raw fish salad with shredded radish, a lidded soup bowl and a bowl of rice; the modern schoolboy's hands in white smock sleeves hold chopsticks over it. The tray in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n06",
+    "n06@close"
+   ],
+   "chars": [
+    "shogakusei"
+   ],
+   "image": "Close view from above of a black lacquered tray on short legs: a whole grilled sea bream on a plate, a small bowl of pale raw fish salad with shredded radish, a lidded soup bowl and a bowl of rice; the modern schoolboy's hands in white smock sleeves hold chopsticks over it. The tray in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n07",
+   "narration": "二の膳にございます。",
+   "tts_text": "にのぜんに、ございます。",
+   "voice": "mitsuhide",
+   "image_en": "Akechi Mitsuhide kneels on the tatami and politely sets down a second black lacquered tray with a whole grilled eel on it, bowing his head slightly with a calm, formal face; gold-leaf sliding doors behind him. His face and the tray in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n07",
+    "n07@face"
+   ],
+   "chars": [
+    "mitsuhide"
+   ],
+   "image": "Akechi Mitsuhide kneels on the tatami and politely sets down a second black lacquered tray with a whole grilled eel on it, bowing his head slightly with a calm, formal face; gold-leaf sliding doors behind him. His face and the tray in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n08",
+   "narration": "うなぎの丸焼き。三の膳は、キジとつる汁。",
+   "tts_text": "うなぎの、まるやき。さんのぜんは、きじと、つるじる。",
+   "highlight": [
+    "三の膳"
+   ],
+   "image_en": "Servants in plain kimono keep carrying more black lacquered trays toward the modern schoolboy, one with a whole grilled eel and one with grilled pheasant and a lidded soup bowl; the boy turns his head left and right with a startled open mouth. The boy and the trays in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n08",
+    "n08@left"
+   ],
+   "chars": [
+    "shogakusei"
+   ],
+   "image": "Servants in plain kimono keep carrying more black lacquered trays toward the modern schoolboy, one with a whole grilled eel and one with grilled pheasant and a lidded soup bowl; the boy turns his head left and right with a startled open mouth. The boy and the trays in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n09",
+   "narration": "四つ目の膳に、シギつぼ。置き場が、もう無い。",
+   "tts_text": "よっつめの、ぜんに、しぎつぼ。おきばが、もう、ない。",
+   "highlight": [
+    "置き場が、もう無い"
+   ],
+   "image_en": "A wide tatami banquet hall with gold-leaf sliding doors painted with pine trees, seen from a low front view: the modern schoolboy kneels in the middle, four black lacquered trays crowded around him at crooked angles, one tray balanced on his knees and one half on top of another, his chopsticks frozen in the air and his face pale and panicked; Tokugawa Ieyasu sits beside him on the left with neat trays. The boy in the middle of the frame, dim lantern light, nothing written anywhere.",
+   "shots": [
+    "n09",
+    "n09@face"
+   ],
+   "chars": [
+    "shogakusei",
+    "ieyasu"
+   ],
+   "image": "A wide tatami banquet hall with gold-leaf sliding doors painted with pine trees, seen from a low front view: the modern schoolboy kneels in the middle, four black lacquered trays crowded around him at crooked angles, one tray balanced on his knees and one half on top of another, his chopsticks frozen in the air and his face pale and panicked; Tokugawa Ieyasu sits beside him on the left with neat trays. The boy in the middle of the frame, dim lantern light, nothing written anywhere."
+  },
+  {
+   "id": "n10",
+   "narration": "小学生は、給食当番の手つきで膳を並べ直す。",
+   "tts_text": "しょうがくせいは、きゅうしょくとうばんの、てつきで、ぜんを、ならべなおす。",
+   "highlight": [
+    "並べ直す"
+   ],
+   "image_en": "A wide tatami banquet hall with gold-leaf sliding doors painted with pine trees, seen from a low front view: the modern schoolboy stands up in his white smock and cap and quickly lines up the black lacquered trays in a straight row on the tatami with a determined face, like serving school lunch; Tokugawa Ieyasu sits on the left watching with raised eyebrows. The boy in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n10",
+    "n10@close"
+   ],
+   "chars": [
+    "shogakusei",
+    "ieyasu"
+   ],
+   "image": "A wide tatami banquet hall with gold-leaf sliding doors painted with pine trees, seen from a low front view: the modern schoolboy stands up in his white smock and cap and quickly lines up the black lacquered trays in a straight row on the tatami with a determined face, like serving school lunch; Tokugawa Ieyasu sits on the left watching with raised eyebrows. The boy in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n11",
+   "narration": "鴨汁の五の膳に菓子まで。膳6つで、床が見えない。",
+   "tts_text": "かもじるの、ごのぜんに、かしまで。ぜん、むっつで、ゆかが、みえない。",
+   "highlight": [
+    "膳6つ"
+   ],
+   "image_en": "A wide tatami banquet hall with gold-leaf sliding doors painted with pine trees, seen from a low front view: the modern schoolboy kneels in the middle, completely surrounded by six black lacquered trays lined up neatly edge to edge so no tatami can be seen around him, the last tray piled with persimmons and rice cakes; he grins proudly with chopsticks raised; Tokugawa Ieyasu on the left stares at the sea of trays with wide eyes. Bright warm lantern light, the boy in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n11",
+    "n11@close",
+    "n11@face"
+   ],
+   "chars": [
+    "shogakusei",
+    "ieyasu"
+   ],
+   "anim": "kling",
+   "peak": true,
+   "image": "A wide tatami banquet hall with gold-leaf sliding doors painted with pine trees, seen from a low front view: the modern schoolboy kneels in the middle, completely surrounded by six black lacquered trays lined up neatly edge to edge so no tatami can be seen around him, the last tray piled with persimmons and rice cakes; he grins proudly with chopsticks raised; Tokugawa Ieyasu on the left stares at the sea of trays with wide eyes. Bright warm lantern light, the boy in the middle of the frame, nothing written anywhere.",
+   "motion": true
+  },
+  {
+   "id": "n12",
+   "narration": "これで、着いた日の昼ごはん1回分。",
+   "tts_text": "これで、ついたひの、ひるごはん、いっかいぶん。",
+   "highlight": [
+    "昼ごはん1回分"
+   ],
+   "image_en": "The modern schoolboy lies back on the tatami holding his full belly with a stunned smile, empty black lacquered trays around him, while servants in plain kimono already carry in a new line of trays through the gold-leaf sliding doors in the late afternoon light. The boy in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n12",
+    "n12@face"
+   ],
+   "chars": [
+    "shogakusei"
+   ],
+   "image": "The modern schoolboy lies back on the tatami holding his full belly with a stunned smile, empty black lacquered trays around him, while servants in plain kimono already carry in a new line of trays through the gold-leaf sliding doors in the late afternoon light. The boy in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n13",
+   "narration": "宴は、17日まで3日続いた。",
+   "tts_text": "うたげは、じゅうしちにちまで、みっか、つづいた。",
+   "highlight": [
+    "3日"
+   ],
+   "image_en": "Evening view of a green wooded mountain rising out of a pale calm lake, a white multi-storied castle tower on stone walls at the summit glowing with lantern light in many windows, a long straight wooden bridge from the foot of the mountain across the water, pine trees on the shore, distant grey mountains under an orange sunset. The castle tower in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n13",
+    "n13@close"
+   ],
+   "chars": [],
+   "image": "Evening view of a green wooded mountain rising out of a pale calm lake, a white multi-storied castle tower on stone walls at the summit glowing with lantern light in many windows, a long straight wooden bridge from the foot of the mountain across the water, pine trees on the shore, distant grey mountains under an orange sunset. The castle tower in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n14",
+   "narration": "実際、この膳は今、安土の信長の館で再現されている。",
+   "tts_text": "じっさい、このぜんは、いま、あづちの、のぶながのやかたで、さいげんされている。",
+   "highlight": [
+    "信長の館"
+   ],
+   "image_en": "Inside a quiet modern museum hall, a low glass case on a dark wood stand displays six black lacquered trays on short legs lined up neatly with replica dishes of grilled sea bream, grilled eel and soups, soft spotlights from above, no people, no labels or signs. The trays in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n14",
+    "n14@close"
+   ],
+   "chars": [],
+   "image": "Inside a quiet modern museum hall, a low glass case on a dark wood stand displays six black lacquered trays on short legs lined up neatly with replica dishes of grilled sea bream, grilled eel and soups, soft spotlights from above, no people, no labels or signs. The trays in the middle of the frame, nothing written anywhere."
+  },
+  {
+   "id": "n15",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えて。",
+   "image_en": "The modern schoolboy in his white smock and cap sits on the castle veranda at dusk beside Tokugawa Ieyasu, both smiling and looking out over a pale calm lake, one empty black lacquered tray between them, warm lantern light. The two in the middle of the frame, nothing written anywhere.",
+   "shots": [
+    "n15"
+   ],
+   "chars": [
+    "shogakusei",
+    "ieyasu"
+   ],
+   "image": "The modern schoolboy in his white smock and cap sits on the castle veranda at dusk beside Tokugawa Ieyasu, both smiling and looking out over a pale calm lake, one empty black lacquered tray between them, warm lantern light. The two in the middle of the frame, nothing written anywhere."
+  }
+ ],
+ "bgm": null,
+ "tempo": 1.35,
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}
