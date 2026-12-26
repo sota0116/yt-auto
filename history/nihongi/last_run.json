@@ -1,21 +1,19 @@
 {
  "ch": "nihongi",
- "started": "2026-12-26T16:17:46+09:00",
+ "started": "2026-12-27T00:13:17+09:00",
  "made": [
-  "S221_r109"
+  "S222_r105",
+  "L125_long_s141"
  ],
  "stopped": null,
  "在庫": {
-  "short": 12,
-  "long": 2
+  "short": 13,
+  "long": 1
  },
  "作る本数": {
   "short": 1,
-  "long": 0
+  "long": 1
  },
- "飛ばした回": [
-  "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/S220_r033"
- ],
- "ended": "2026-12-26T17:17:00+09:00",
+ "ended": "2026-12-27T03:18:06+09:00",
  "今月の制作費_円": 0.0
 }
