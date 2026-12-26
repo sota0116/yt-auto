@@ -1,0 +1,193 @@
+{
+ "at": "2026-12-26T19:20+09:00",
+ "pc": {
+  "mem": {
+   "freeMb": 35711,
+   "totalMb": 65277
+  },
+  "need": 1500,
+  "diskFreeGb": 99.3,
+  "apps": [
+   {
+    "name": "Chrome",
+    "mb": 5334,
+    "n": 38
+   },
+   {
+    "name": "Cursor",
+    "mb": 2471,
+    "n": 17
+   },
+   {
+    "name": "Node",
+    "mb": 419,
+    "n": 6
+   },
+   {
+    "name": "Claude",
+    "mb": 290,
+    "n": 1
+   },
+   {
+    "name": "Python",
+    "mb": 107,
+    "n": 5
+   }
+  ],
+  "jobs": [],
+  "works": [
+   {
+    "ch": "job",
+    "work": "ep05",
+    "kind": "long",
+    "stage": "write",
+    "at": "2026-12-26T07:06+09:00",
+    "auto": true
+   },
+   {
+    "ch": "psy",
+    "work": "A008",
+    "kind": "long",
+    "stage": "write",
+    "at": "2026-12-24T06:28+09:00",
+    "auto": true
+   },
+   {
+    "ch": "job",
+    "work": "ep04",
+    "kind": "long",
+    "stage": "write",
+    "at": "2026-12-24T03:53+09:00",
+    "auto": true
+   },
+   {
+    "ch": "psy",
+    "work": "A014",
+    "kind": "long",
+    "stage": "edit",
+    "at": "2026-12-24T00:10+09:00",
+    "auto": true
+   },
+   {
+    "ch": "psy",
+    "work": "A015",
+    "kind": "long",
+    "stage": "edit",
+    "at": "2026-12-23T23:36+09:00",
+    "auto": true
+   },
+   {
+    "ch": "job",
+    "work": "ep08",
+    "kind": "long",
+    "stage": "write",
+    "at": "2026-12-23T22:20+09:00",
+    "auto": true
+   }
+  ],
+  "heavy": null,
+  "autoLong": {
+   "task": "ready",
+   "state": "idle",
+   "nextAt": "2026-12-26T22:30:00",
+   "lastAt": "2026-12-26T07:49+09:00",
+   "ch": "okinu",
+   "last": "report"
+  },
+  "tasks": {
+   "auto": {
+    "state": "Ready",
+    "last": "2026-12-26T07:30:01",
+    "next": "2026-12-26T22:30:00",
+    "res": 0
+   },
+   "status": {
+    "state": "Running",
+    "last": "2026-12-26T19:20:01",
+    "next": "2026-12-26T19:50:00",
+    "res": 267009
+   },
+   "cutaway": {
+    "state": "Ready",
+    "last": "2026-12-26T02:30:01",
+    "next": "2026-12-27T02:30:00",
+    "res": 0
+   },
+   "urashiten": {
+    "state": "Ready",
+    "last": "2026-12-26T05:30:01",
+    "next": "2026-12-27T05:30:00",
+    "res": 0
+   },
+   "shorts": {
+    "state": "Ready",
+    "last": "2026-12-26T16:15:01",
+    "next": "2026-12-26T20:15:00",
+    "res": 0
+   },
+   "pdca": {
+    "state": "Ready",
+    "last": "2026-12-21T08:30:00",
+    "next": "2026-12-28T03:00:00",
+    "res": 0
+   },
+   "lucePoll": {
+    "state": "Ready",
+    "last": "2026-12-26T19:07:26",
+    "next": "2026-12-26T19:22:25",
+    "res": 0
+   },
+   "luceQueue": {
+    "state": "Ready",
+    "last": "2026-12-26T19:18:26",
+    "next": "2026-12-26T19:20:25",
+    "res": 0
+   }
+  }
+ },
+ "cloud": {
+  "at": "2026-12-26T19:20+09:00",
+  "ch": {
+   "nihongi": {
+    "ok24": 5,
+    "fail24": 3,
+    "state": "ok",
+    "at": "2026-12-26T16:14+09:00",
+    "end": "2026-12-26T17:17+09:00",
+    "wf": "daily",
+    "step": null
+   }
+  },
+  "wf": [
+   {
+    "name": "watch",
+    "state": "success",
+    "at": "2026-12-26T18:37+09:00"
+   },
+   {
+    "name": "dashboard",
+    "state": "success",
+    "at": "2026-12-26T17:58+09:00"
+   },
+   {
+    "name": "daily",
+    "state": "success",
+    "at": "2026-12-26T16:14+09:00"
+   },
+   {
+    "name": "agent",
+    "state": "skipped",
+    "at": "2026-12-26T11:21+09:00"
+   },
+   {
+    "name": "research",
+    "state": "success",
+    "at": "2026-12-26T07:11+09:00"
+   }
+  ],
+  "ok24": 5,
+  "fail24": 3,
+  "running": 0
+ },
+ "errors": []
+}
