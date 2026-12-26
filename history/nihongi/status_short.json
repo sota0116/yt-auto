@@ -10,7 +10,7 @@
   "gate_images"
  ],
  "started": "2026-12-26T06:57:21+09:00",
- "tries": 2,
+ "tries": 3,
  "code": "0c50835d94f3",
  "stage": "build",
  "gate_fails": 1,
