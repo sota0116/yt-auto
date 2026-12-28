@@ -1,0 +1,337 @@
+{
+ "format": "short",
+ "title": "もしも賤ヶ岳の戦いで「裏切る確率」が見えたら。前田利家だけ99%で、柴田勝家が自分の陣で味方を見張る #もしも #日本史 #戦国時代",
+ "promise": "賤ヶ岳の戦いで前田利家が柴田勝家の陣を離れ、4月22日に越前府中で秀吉に降ったこと、その2日後に北ノ庄城が落ちたことが、頭の上の『裏切る確率』の流れで分かる。",
+ "desc": "あなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※柴田勝家にだけ味方の武将の『裏切る確率』が見えること、勝家が兵を割いて利家の陣を見張らせ、自分で見張りを解いて利家を送り出す場面は作り話です。1583年（天正11年）の賤ヶ岳の戦い、4月21日に佐久間盛政の軍が崩れたこと、前田利家が4月22日に越前府中で秀吉に降ったこと、4月24日に北ノ庄城が落ちて勝家が自害したことは、史実をもとにしています（福井県「福井の戦国 歴史秘話」、PRESIDENT Online、サライ.jp ほか）。月日は当時の暦です。\n※豊原周延「Battle at Shizugatake, Katō Toranosuke and Yamaji Shōgen」：Wikimedia Commons（パブリックドメイン）。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "日本史",
+  "戦国時代",
+  "賤ヶ岳の戦い",
+  "前田利家",
+  "柴田勝家",
+  "北ノ庄城",
+  "雑学"
+ ],
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯と夕日の暖かい色。縦長で1枚の絵に1つの場面（コマ割り・上下2分割にしない・枠を付けない）。大事な物は画面の縦30〜65%・真ん中。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "banner": [
+  "アナザー日本紀",
+  "利家だけ99%"
+ ],
+ "bgm": null,
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "characters_dir": "../../characters",
+ "characters": {
+  "katsuie": {
+   "name": "柴田勝家（60前後・越前の大名）",
+   "desc_en": "Shibata Katsuie, a burly Japanese warlord around sixty: broad weathered face, thick grey-streaked beard and heavy eyebrows, fierce deep-set eyes, chonmage topknot, dark iron-grey armor laced with dark blue cords under a plain dark brown jinbaori surcoat."
+  },
+  "toshiie": {
+   "name": "前田利家（40代半ば・勝家の与力）",
+   "desc_en": "Maeda Toshiie, a tall lean Japanese warlord in his mid-forties: long sharp face, neat short moustache, alert narrow eyes, chonmage topknot, black lacquered armor laced with red and white cords, a long spear in hand."
+  }
+ },
+ "fiction": true,
+ "world_rules": [
+  "柴田勝家にだけ、味方の武将の頭の上に『裏切る確率』が光る札で見える。ほかの家臣も利家も、札を見られない。",
+  "勝家は自分の頭の上の札を見られない。勝家は札の数を口に出さない（n09 のセリフも数に触れない）。数を言うのは語り手だけ。",
+  "利家は自分の札が99%だと知らない。見張られている理由も知らされない。",
+  "確率は『主を裏切って離れる見込み』。主に許されて陣を出るのは裏切りに入らないので、勝家が送り出した時に利家の札は0%になる（n11）。",
+  "札は勝ち負けも日付も変えない。4月21日の盛政の軍の崩れ、4月22日の府中での降参、4月24日の北ノ庄城の落城は史実どおり。",
+  "勝家が兵を割いて利家の陣を見張らせる場面、見張りを解いて利家を送り出す場面は作り話。現実へ戻るのは n14 の「実際の利家は」の1回だけ。"
+ ],
+ "world_terms": [
+  "確率",
+  "%",
+  "頭",
+  "見え",
+  "見張",
+  "裏切",
+  "送り出"
+ ],
+ "voices": {
+  "katsuie": 53
+ },
+ "competitor_note": "TTP：題材（天下人の隣の大名＝前田利家を、賤ヶ岳から秀吉に降るまで日付の順にたどる）を競合メモの Bj-RZHBg_dA（天下人の隣の大名が天下人をどう見ていたか。neta.json の note のとおり同じ題材）から、題とつかみの型（もしも〜見えたら、〇〇だけ99%）を手順書§2の S001 裏切り確率（光秀だけ99%）から借りた。章の並び（決まりの前提→1人だけ異常値→谷→転換→史実の結末）は nvPSwMjE6_0 の「前提→手間→転換」に寄せた。見せ方で足した物：99%の札を消すのは見張りではなく、主が自分で送り出すこと（裏切りに入らないので0%）という逆さの結末を、白い旗だけが山を下りていく1枚で見せ、台本の前に開いて見た本物の周延の錦絵の形（淡い青の空・灰茶の急な斜面・黒い岩の筋・黒と緑の漆の鎧に赤白の縅）を、hook n01・見張り n05・谷 n07・山 n10 の同じ尾根の構図に書いた。文・言い回しは写していない",
+ "facts": [
+  "福井県『福井の戦国 歴史秘話 創刊号』（平成29年2月28日・福井県観光営業部ブランド営業課）https://www.pref.fukui.lg.jp/doc/brandeigyou/sengoku/sengoku01_d/fil/sengokuhiwa001.pdf （PDF の本文で確認）：『賤ヶ岳（滋賀県）の戦いで羽柴秀吉に敗れ、天正１１（１５８３）年４月２４日、北の庄城に火を放ち、お市の方とともに自害。』。台本 n02・n13 の根拠（公的な出どころ）",
+  "福井県『福井の戦国 歴史秘話 41』（執筆・協力 敦賀市立博物館）https://www.pref.fukui.lg.jp/doc/brandeigyou/brand/senngokuhiwa_d/fil/fukui_sengoku_41.pdf （PDF の本文で確認）：賤ヶ岳の戦いで勝家の本陣となったのは玄蕃尾城（内中尾山城）で、越前・敦賀と近江柳ヶ瀬の国境の内中尾山の山上にある。勝家の陣を『山の上の尾根の陣』として絵に描く根拠（声では城の名を言わない）",
+  "PRESIDENT Online 小林明（江戸文化風俗研究家）https://president.jp/articles/-/117556 （本文で確認）：『4月20日に戦端が開かれた賤ヶ岳の戦い』『天正11（1583）年4月22日、秀吉は越前国府中（福井県越前市）に至り、前田利家、徳山秀現、不破直光らが降参した。』。台本 n12 の根拠。neta.json の出どころ（president.jp）の本文と同じ",
+  "サライ.jp 末原美裕『「賤ヶ岳の戦い」とはどんな戦いだったのか』https://serai.jp/hobby/1143117 （本文で確認）：『4月20日、盛政軍は秀吉方の中川清秀が守る陣地を急襲しました。』『翌4月21日早朝、秀吉軍は盛政軍を追撃。』利家は『勝家方として参陣しましたが、戦局が秀吉方へ傾く中で戦線から離れました。』。台本 n06・n14 の根拠（20日の中川清秀の件は字数で声では言わない）",
+  "vegcale.com『大河ドラマ「豊臣兄弟!」賤ヶ岳の戦いはどこまで史実?』https://vegcale.com/2026/08/18/shizugatake-no-tatakai-shijitsu/ （本文で確認）：利家は勝家の正式な家臣ではなく『与力』の立場だった。決戦の局面で利家が戦線を離脱し、これを機に柴田軍は総崩れになったと考えられている。利家と秀吉の事前の密約は、裏付ける同時代史料は確認されていない（岩沢愿彦氏の指摘）。密約は台本で言わない。n14 は『といわれる』。与力の話は字数で声では言わない（characters の名にだけ書いた）",
+  "neta.json の fact_main を本文と1文ずつ照らした：『1583年（天正11年）4月』は福井県の PDF・president にある。『前田利家は4月22日に越前府中で秀吉に降参し』は president の本文にある（公的な出どころの本文では見つからなかったので、出どころの名と一緒に facts に書いた）。『4月24日に北ノ庄城が落ちて柴田勝家は自害した』は福井県の PDF にある。本文に無い言い方は0件",
+  "月日の暦：出どころはどれも天正11年4月の月日を和暦のまま書いている（vegcale は4月24日を1583年6月14日と注記）。台本の月日は当時の暦として言い、概要欄に『月日は当時の暦です』と書いた",
+  "本物の画像 n06：Wikimedia Commons『File:Battle at Shizugatake, Katō Toranosuke and Yamaji Shōgen by Chikanobu.jpg』（豊原周延・明治30年頃・パブリックドメイン・1149×1709）https://upload.wikimedia.org/wikipedia/commons/8/8b/Battle_at_Shizugatake%2C_Kat%C5%8D_Toranosuke_and_Yamaji_Sh%C5%8Dgen_by_Chikanobu.jpg 。台本の前に開いて目で見た形（上半分の淡い青の空・右から斜めに落ちる灰茶の急な斜面と黒い岩の筋・組み合って転げ落ちる2人の武者・黒と緑の漆の札の鎧に赤と白の縅）を、n01・n05・n07・n10 の尾根の構図と、利家の鎧の色に書いた。描かれた2人（加藤清正と山路正国）の一騎打ちは七本槍の話なので、声では言わず『秀吉軍が攻め寄せた』の絵として使う。同じ山頂の今の写真（Mount Shizu top 2009-02-08.jpg）も開いて見たが、字のある看板と顔出しの板が大きく写るので使わない",
+  "同じ構図：n01・n05・n07・n10 は、勝家の尾根の陣の上から、灰茶の急な斜面の下の段にある利家の白い旗の陣を見下ろす構図（勝家が手前の左、利家の陣が下の右）。見張りの槍の列（n05）→遠くの煙と見張りに取られた兵（谷 n07）→白い旗だけが斜面を下りていく夕方（山 n10）を、旗と兵の向きと明かりの違いだけで見せる",
+  "人物の見た目：勝家・利家の肖像は台本の前に開いて見ていないので、characters の見た目は本物の肖像に合わせた物ではない（作り話の絵の設定。利家の鎧の色だけ周延の錦絵の色に寄せた）",
+  "柴田勝家にだけ味方の『裏切る確率』が見えること、勝家が兵を割いて利家の陣を見張らせる場面、見張りを解いて利家を送り出し札が0%になる場面は作り話"
+ ],
+ "cuts": [
+  {
+   "id": "n01",
+   "hook": "裏切る\n確率",
+   "narration": "もしも裏切る確率が見えたら、勝家の陣で利家だけ99%。",
+   "tts_text": "もしも裏切る確率が見えたら、かついえの陣で、としいえだけきゅうじゅうきゅうパーセント。",
+   "highlight": [
+    "利家だけ99%"
+   ],
+   "image_en": "On a mountain ridge camp under a pale blue sky, Katsuie stands at the left front glaring down a steep grey-brown slope streaked with black rocks; on the lower ledge at the right, Toshiie stands among plain white banners, and above Toshiie's head a huge blank wooden tag blazes blood red, wider than his shoulders, while above the heads of the other generals around him float only tiny dim grey tags. Heads and tags around the middle of the frame, wide space above.",
+   "shots": [
+    "n01",
+    "n01@face"
+   ],
+   "chars": [
+    "katsuie",
+    "toshiie"
+   ],
+   "anim": "kling",
+   "image": "On a mountain ridge camp under a pale blue sky, Katsuie stands at the left front glaring down a steep grey-brown slope streaked with black rocks; on the lower ledge at the right, Toshiie stands among plain white banners, and above Toshiie's head a huge blank wooden tag blazes blood red, wider than his shoulders, while above the heads of the other generals around him float only tiny dim grey tags. Heads and tags around the middle of the frame, wide space above.",
+   "motion": true
+  },
+  {
+   "id": "n02",
+   "narration": "1583年、賤ヶ岳。勝家と秀吉の決戦。",
+   "tts_text": "せんごひゃくはちじゅうさんねん、しずがたけ。かついえと、ひでよしの決戦。",
+   "highlight": [
+    "1583年"
+   ],
+   "image_en": "Two armies face each other across green spring mountains above a calm blue lake at dawn, rows of plain dark banners on one ridge and plain golden banners on the far ridge, thin mist in the valleys between, tiny armored soldiers lined along the ridges.",
+   "shots": [
+    "n02",
+    "n02@right"
+   ],
+   "chars": [],
+   "image": "Two armies face each other across green spring mountains above a calm blue lake at dawn, rows of plain dark banners on one ridge and plain golden banners on the far ridge, thin mist in the valleys between, tiny armored soldiers lined along the ridges."
+  },
+  {
+   "id": "n03",
+   "narration": "勝家にだけ、味方の裏切る確率が見える。",
+   "tts_text": "かついえにだけ、味方の裏切る確率が見える。",
+   "highlight": [
+    "裏切る確率"
+   ],
+   "image_en": "Inside a war camp curtained with plain dark cloth on a mountain top, Katsuie sits on a camp stool and stares in shock at his kneeling generals; above each general's head floats a small blank wooden tag glowing faint grey, and the generals themselves look straight ahead, noticing nothing. Heads and tags around the middle of the frame, wide space above.",
+   "shots": [
+    "n03",
+    "n03@face"
+   ],
+   "chars": [
+    "katsuie"
+   ],
+   "image": "Inside a war camp curtained with plain dark cloth on a mountain top, Katsuie sits on a camp stool and stares in shock at his kneeling generals; above each general's head floats a small blank wooden tag glowing faint grey, and the generals themselves look straight ahead, noticing nothing. Heads and tags around the middle of the frame, wide space above."
+  },
+  {
+   "id": "n04",
+   "narration": "家臣はひと桁。前田利家だけ、99%。",
+   "tts_text": "かしんはひとけた。まえだとしいえだけ、きゅうじゅうきゅうパーセント。",
+   "highlight": [
+    "99%"
+   ],
+   "image_en": "Toshiie kneels calmly in a row of generals inside the dark-curtained war camp; above his head alone a big blank wooden tag burns bright blood red, three times larger than the small dim grey tags above the others, and Toshiie keeps his eyes lowered, unaware. Heads and tags around the middle of the frame, wide space above.",
+   "shots": [
+    "n04",
+    "n04@face"
+   ],
+   "chars": [
+    "toshiie"
+   ],
+   "image": "Toshiie kneels calmly in a row of generals inside the dark-curtained war camp; above his head alone a big blank wooden tag burns bright blood red, three times larger than the small dim grey tags above the others, and Toshiie keeps his eyes lowered, unaware. Heads and tags around the middle of the frame, wide space above."
+  },
+  {
+   "id": "n05",
+   "narration": "勝家は兵を割き、利家の陣を見張らせた。",
+   "tts_text": "かついえは兵を割き、としいえの陣を見張らせた。",
+   "highlight": [
+    "見張らせた"
+   ],
+   "image_en": "The same mountain ridge camp under a pale blue sky, seen from behind Katsuie at the left front as he points down with his war fan: a long row of his spearmen stands along the steep grey-brown slope streaked with black rocks, spears lowered toward Toshiie's plain white-banner camp on the lower ledge at the right, their backs turned to the far enemy mountains, while Toshiie's soldiers look up at them in confusion.",
+   "shots": [
+    "n05",
+    "n05@right"
+   ],
+   "chars": [
+    "katsuie"
+   ],
+   "image": "The same mountain ridge camp under a pale blue sky, seen from behind Katsuie at the left front as he points down with his war fan: a long row of his spearmen stands along the steep grey-brown slope streaked with black rocks, spears lowered toward Toshiie's plain white-banner camp on the lower ledge at the right, their backs turned to the far enemy mountains, while Toshiie's soldiers look up at them in confusion."
+  },
+  {
+   "id": "n06",
+   "narration": "4月21日、秀吉軍が攻め寄せ、勝家方の前線が崩れた。",
+   "tts_text": "しがつにじゅういちにち、ひでよしぐんが攻め寄せ、かついえがたの前線が崩れた。",
+   "highlight": [
+    "4月21日"
+   ],
+   "image_en": "Two armored samurai in black and green lacquered armor laced with red and white cords grapple and tumble down a steep grey-brown mountain slope streaked with black rocks under a pale blue sky, swords and spears flying.",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Battle_at_Shizugatake%2C_Kat%C5%8D_Toranosuke_and_Yamaji_Sh%C5%8Dgen_by_Chikanobu.jpg",
+   "shots": [
+    "n06",
+    "n06@close"
+   ],
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Battle_at_Shizugatake%2C_Kat%C5%8D_Toranosuke_and_Yamaji_Sh%C5%8Dgen_by_Chikanobu.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Battle_at_Shizugatake%2C_Kat%C5%8D_Toranosuke_and_Yamaji_Sh%C5%8Dgen_by_Chikanobu.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Battle_at_Shizugatake%2C_Kat%C5%8D_Toranosuke_and_Yamaji_Sh%C5%8Dgen_by_Chikanobu.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Battle_at_Shizugatake%2C_Kat%C5%8D_Toranosuke_and_Yamaji_Sh%C5%8Dgen_by_Chikanobu.jpg",
+    "源": "url",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "n07",
+   "narration": "見張りに兵を取られ、勝家は助けを出せない。",
+   "tts_text": "見張りに兵を取られ、かついえは助けを出せない。",
+   "highlight": [
+    "助けを出せない"
+   ],
+   "image_en": "The same mountain ridge camp, now under a grey sky: Katsuie stands alone at the left front, fists clenched and teeth gritted, watching black smoke rise from the far mountains where his allies are falling, while all his spearmen still face down the steep grey-brown slope toward Toshiie's plain white-banner camp on the lower ledge at the right; above Toshiie's head the blood-red tag burns larger than ever. Heads and tag around the middle of the frame, wide space above.",
+   "shots": [
+    "n07",
+    "n07@face"
+   ],
+   "chars": [
+    "katsuie",
+    "toshiie"
+   ],
+   "image": "The same mountain ridge camp, now under a grey sky: Katsuie stands alone at the left front, fists clenched and teeth gritted, watching black smoke rise from the far mountains where his allies are falling, while all his spearmen still face down the steep grey-brown slope toward Toshiie's plain white-banner camp on the lower ledge at the right; above Toshiie's head the blood-red tag burns larger than ever. Heads and tag around the middle of the frame, wide space above."
+  },
+  {
+   "id": "n08",
+   "narration": "勝家は利家の陣へ行き、見張りを解く。",
+   "tts_text": "かついえは、としいえの陣へ行き、見張りを解く。",
+   "highlight": [
+    "見張りを解く"
+   ],
+   "image_en": "Katsuie walks alone down into Toshiie's plain white-banner camp at dusk, raising one hand, and his spearmen behind him lift their spears upright and step back; Toshiie turns toward him in surprise. Faces around the middle of the frame.",
+   "shots": [
+    "n08",
+    "n08@close"
+   ],
+   "chars": [
+    "katsuie",
+    "toshiie"
+   ],
+   "image": "Katsuie walks alone down into Toshiie's plain white-banner camp at dusk, raising one hand, and his spearmen behind him lift their spears upright and step back; Toshiie turns toward him in surprise. Faces around the middle of the frame."
+  },
+  {
+   "id": "n09",
+   "narration": "利家、もうよい。行け。",
+   "tts_text": "としいえ、もうよい。行け。",
+   "voice": "katsuie",
+   "image_en": "Close view of Katsuie's weathered face at dusk, his fierce eyes softened and his mouth set firmly as he speaks, a plain dark curtain of the war camp behind him. Face around the middle of the frame.",
+   "shots": [
+    "n09",
+    "n09@face"
+   ],
+   "chars": [
+    "katsuie"
+   ],
+   "image": "Close view of Katsuie's weathered face at dusk, his fierce eyes softened and his mouth set firmly as he speaks, a plain dark curtain of the war camp behind him. Face around the middle of the frame."
+  },
+  {
+   "id": "n10",
+   "narration": "利家の旗だけが、陣を抜けていく。",
+   "tts_text": "としいえの旗だけが、陣を抜けていく。",
+   "highlight": [
+    "利家の旗だけ"
+   ],
+   "image_en": "The same mountain ridge camp under a pale blue sky turning to sunset gold, seen from behind Katsuie at the left front: only the plain white banners file out in one long line down the steep grey-brown slope streaked with black rocks, leaving the lower ledge at the right empty, while Katsuie's plain dark banners stay still on the ridge and his spearmen stand with spears upright, watching. Toshiie rides at the head of the white line, looking back once.",
+   "shots": [
+    "n10",
+    "n10@right"
+   ],
+   "chars": [
+    "katsuie",
+    "toshiie"
+   ],
+   "anim": "kling",
+   "peak": true,
+   "image": "The same mountain ridge camp under a pale blue sky turning to sunset gold, seen from behind Katsuie at the left front: only the plain white banners file out in one long line down the steep grey-brown slope streaked with black rocks, leaving the lower ledge at the right empty, while Katsuie's plain dark banners stay still on the ridge and his spearmen stand with spears upright, watching. Toshiie rides at the head of the white line, looking back once.",
+   "motion": true
+  },
+  {
+   "id": "n11",
+   "narration": "送り出された利家の頭は、0%に。",
+   "tts_text": "送り出された、としいえの頭は、ゼロパーセントに。",
+   "highlight": [
+    "0%"
+   ],
+   "image_en": "Toshiie on horseback at sunset on a mountain path, half turned to look back up at the ridge with a quiet, grateful face; the tag above his head has shrunk to a tiny dark grey chip with no glow at all. Head and tag around the middle of the frame, wide space above.",
+   "shots": [
+    "n11",
+    "n11@face"
+   ],
+   "chars": [
+    "toshiie"
+   ],
+   "image": "Toshiie on horseback at sunset on a mountain path, half turned to look back up at the ridge with a quiet, grateful face; the tag above his head has shrunk to a tiny dark grey chip with no glow at all. Head and tag around the middle of the frame, wide space above."
+  },
+  {
+   "id": "n12",
+   "narration": "翌22日、利家は越前府中で秀吉に降った。",
+   "tts_text": "よくにじゅうににち、としいえは、えちぜんふちゅうで、ひでよしに降った。",
+   "highlight": [
+    "22日"
+   ],
+   "image_en": "Toshiie kneels in his black lacquered armor and bows his head in the courtyard of a small town fort, laying his spear on the ground before a mounted general in a golden surcoat whose face is hidden in the shadow of his helmet, plain golden banners all around.",
+   "shots": [
+    "n12",
+    "n12@close"
+   ],
+   "chars": [
+    "toshiie"
+   ],
+   "image": "Toshiie kneels in his black lacquered armor and bows his head in the courtyard of a small town fort, laying his spear on the ground before a mounted general in a golden surcoat whose face is hidden in the shadow of his helmet, plain golden banners all around."
+  },
+  {
+   "id": "n13",
+   "narration": "24日、北ノ庄城で勝家は自害した。",
+   "tts_text": "にじゅうよっか、きたのしょうじょうで、かついえは自害した。",
+   "highlight": [
+    "北ノ庄城"
+   ],
+   "image_en": "A tall Japanese castle keep on a riverside plain burning against the night sky, orange flames climbing its many roofs, seen from far across the dark river, rows of plain golden banners silhouetted on the near bank.",
+   "shots": [
+    "n13",
+    "n13@close"
+   ],
+   "chars": [],
+   "image": "A tall Japanese castle keep on a riverside plain burning against the night sky, orange flames climbing its many roofs, seen from far across the dark river, rows of plain golden banners silhouetted on the near bank."
+  },
+  {
+   "id": "n14",
+   "narration": "実際の利家は、決戦の中で陣を離れたといわれる。",
+   "tts_text": "実際の、としいえは、決戦の中で、陣を離れたといわれる。",
+   "highlight": [
+    "陣を離れた"
+   ],
+   "image_en": "Faded old-memory colors: on a misty mountain slope, plain white banners withdraw quietly into the trees while far off on the ridge plain dark banners are left standing alone; no one waves farewell.",
+   "shots": [
+    "n14",
+    "n14@right"
+   ],
+   "chars": [],
+   "image": "Faded old-memory colors: on a misty mountain slope, plain white banners withdraw quietly into the trees while far off on the ridge plain dark banners are left standing alone; no one waves farewell."
+  },
+  {
+   "id": "n15",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えて。",
+   "image_en": "Katsuie stands alone on the mountain ridge at sunset in his dark iron-grey armor, gazing down the empty grey-brown slope where the white banners have gone, the wind moving his brown surcoat.",
+   "shots": [
+    "n15"
+   ],
+   "chars": [
+    "katsuie"
+   ],
+   "image": "Katsuie stands alone on the mountain ridge at sunset in his dark iron-grey armor, gazing down the empty grey-brown slope where the white banners have gone, the wind moving his brown surcoat."
+  }
+ ],
+ "tempo": 1.35,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}

@@ -1,0 +1,1229 @@
+{
+ "週次の決定": {
+  "W20261221-nihongi-1": "入れた",
+  "W20261228-nihongi-1": "入れない"
+ },
+ "format": "long",
+ "distort": "分かれ道",
+ "era": "幕末",
+ "title": "もしも鳥羽伏見の戦いで幕府が勝っていたら｜白虎隊の20人は50年後も生きていた【もしも歴史】",
+ "promise": "数で3倍の幕府方が、鳥羽・伏見でなぜ4日で負けたのか（錦の御旗・淀藩と津藩・慶喜の帰り船）と、もし勝っていたら、その秋の会津と白虎隊の少年たち、鶴ヶ城の天守がどうなったかが、1本で分かる",
+ "desc": "もしも、鳥羽・伏見の戦いで幕府が勝っていたら。その秋、会津の飯盛山に登った白虎隊の少年たちは、煙の無い城下を見下ろし、白髪になるまで生きたかもしれません。\n使った記録は、事典（日本大百科全書・世界大百科事典・山川日本史小辞典など）、国土交通省の多言語解説（飯盛山と白虎隊・鶴ヶ城・御香宮神社）、京都市の「伏見界わい」の案内、国立国会図書館の会津戦争の解説です。\n※鳥羽・伏見で旧幕府軍が勝ったことから先は作り話です。それより前は史実をもとにしています。\n\n変えたのは「鳥羽・伏見で幕府方が勝った」1点だけ。京を出た将軍、本当の4日間、小枝橋の夕方、京へ戻る慶喜、会津の春、飯盛山の秋、残った天守、白髪の20人、今の鶴ヶ城を、年の順に追います。\n\nあなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※作り話の場面：幕府方の列が崩れず薩摩と長州が引く夕方と朝、慶喜が開陽丸に乗らず京へ戻り議定として迎えられる場面、西郷が兵を引く場面、西の藩の兵が会津の国境に迫り江戸の幕府の兵に押し返される秋、白虎隊の20人が飯盛山から煙の無い城下を見て城へ帰る場面、天守が取り壊されずに残る会津、白髪の20人が集まる場面、2つの未来。人物のセリフも作り話です。\n大政奉還・王政復古・辞官納地と議定の話・討薩の表・兵の数・小枝橋と城南宮・伏見奉行所と御香宮・錦の御旗・淀藩と津藩・開陽丸・京都守護職・白虎隊と飯盛山・飯沼貞吉・会津の降伏・鶴ヶ城の取り壊しと再建・西南戦争は、上の事典と公的な案内をもとにしています（兵の数や日付には諸説あります。錦の御旗の話は伝えられる話です）。月日は当時の暦です。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "もしも歴史",
+  "歴史IF",
+  "日本史",
+  "幕末",
+  "鳥羽伏見の戦い",
+  "戊辰戦争",
+  "白虎隊",
+  "会津",
+  "鶴ヶ城",
+  "徳川慶喜",
+  "錦の御旗"
+ ],
+ "thumb": {
+  "top": "鳥羽伏見で幕府が勝ったら",
+  "big": "白虎隊が死なずにすんだ",
+  "hl_top": "幕府が勝った",
+  "hl_big": "死なずにすんだ",
+  "bg": "G14"
+ },
+ "thumb_note": "週次の決定 W20261221-nihongi-1：背景は G14（晴れた秋の昼の飯盛山の頂。杉の木と、盆地の城下と白い5重の天守が一目で分かる明るさ。飯沼貞吉が古い鉄砲を片手に下げ、もう片方の手で煙の無い城を指さす動作。顔だけの正面の立ち絵にしない）。上段は「鳥羽伏見で／幕府が勝ったら」の語の切れ目で2行以内。題＝50年後も生きていた筋、サムネ＝誰でも知る白虎隊に起きた一番の驚き（死なずにすんだ）と役を分けた。見る理由：隠れた答えを知りたい｜鳥羽・伏見で幕府が勝っていたら、飯盛山の白虎隊の少年たちは死なずにすんだのかが分かる｜返すカット G11（煙の無い城下）・G14（山を下りて城へ帰る）・I02（白髪の20人）｜元にした伸びた回 qAV2_iIglhw（分かれ道を日付の順にたどる）・GAHbSSF6DlI（大きな出来事の陰の少年を年を追ってたどる）",
+ "futures": {
+  "良い": "1898年の春、鶴ヶ城の天守の下で、白髪まじりの白虎隊の20人が、そろって花見をする。",
+  "悪い": "1877年、薩摩がふたたび兵を挙げ、大人になった白虎隊の20人も、西の戦へ向かっていく。"
+ },
+ "competitor_note": "TTP：題材と章の並び（分かれ道の前夜から日付の章で追い、最後に実際の結末）は qAV2_iIglhw、大きな出来事の陰の少年を年を追ってたどる見せ方は GAHbSSF6DlI、題の｜の後ろに追う時間の幅（50年後）を入れて言い切るのは競合メモ『試すこと1』（GAHbSSF6DlI・nvPSwMjE6_0・089yfq1vli4）、締めの『どっちの日本』は手順書 §7。見せ方の違い：開いて見た本物の小枝橋の古写真（低く平らな木の橋・柱と横木の欄干・左のしだれ柳）と同じ形を、作り話の鳥羽の4カット（A02・C01・D01・D08）に同じ構図で書き、開いて見た本物の天守の古写真（5重の白い天守・重なる黒い瓦屋根・荒い石垣・右の松）と同じ形を、飯盛山から見下ろす6カット（A06・G09・G11・G14・K02・K03）と天守の H02・J02に同じ構図で書いて、煙があるか無いかだけで世界線の分かれ目を絵で見せる",
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯や夕日の暖かい色。表情は大げさに。横長の画面で1枚の絵に1つの場面（コマ割り・枠を付けない）。人物は真ん中より少し右。有名なアニメ・漫画・ゲームの絵柄に似せない。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "bgm": null,
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "characters_dir": "../../characters",
+ "characters": {
+  "yoshinobu": {
+   "name": "徳川慶喜（31歳）",
+   "desc_en": "Tokugawa Yoshinobu, a Japanese lord of thirty-one: long narrow intelligent face, sharp dark eyes, thin firm lips, shaved pate with a neat black chonmage topknot, formal black haori with small white crests over a dark grey kimono and striped grey hakama."
+  },
+  "sadakichi": {
+   "name": "飯沼貞吉（15歳・白虎隊）",
+   "desc_en": "Iinuma Sadakichi, a slim Japanese boy of fifteen: earnest round face, big determined dark eyes, short black hair tied in a small topknot, a white headband, a dark navy short jacket over a grey kimono with tight dark hakama and leggings, carrying a long old muzzle-loading rifle."
+  },
+  "sadakichi_old": {
+   "name": "飯沼貞吉（60代）",
+   "desc_en": "Iinuma Sadakichi as an old Japanese man of about sixty-five: thin face with deep wrinkles, short white hair, a small white moustache, kind tired eyes, a dark grey Western suit with a high white collar."
+  },
+  "katamori": {
+   "name": "松平容保（30代・会津の殿様）",
+   "desc_en": "Matsudaira Katamori, a Japanese lord of thirty-two: pale slender oval face, calm sorrowful eyes, thin eyebrows, shaved pate with a black chonmage topknot, formal dark blue kamishimo over a white kimono."
+  },
+  "saigo": {
+   "name": "西郷隆盛（40歳ごろ）",
+   "desc_en": "Saigo Takamori, a large heavy Japanese samurai of about forty: big round face, very thick black eyebrows, large piercing eyes, short-cropped black hair, plain dark brown kimono and black hakama."
+  }
+ },
+ "voices": {
+  "yoshinobu": 11,
+  "sadakichi": 12,
+  "sadakichi_old": 12,
+  "katamori": 52,
+  "saigo": 53
+ },
+ "fiction": true,
+ "world_rules": [
+  "変えたのは、慶応4年1月3日に始まった鳥羽・伏見の戦いで、旧幕府軍（幕府方）が勝った1点だけ",
+  "開戦より前（大政奉還・王政復古・小御所会議で官位と領地を迫られたこと・慶喜が大坂城へ移ったこと・年末に議定に迎える話がまとまったこと・討薩の表・1万5千と4千の兵・1月3日の夕方に鳥羽で薩摩の大砲が鳴ったこと）は史実どおり。B章とC章は、分かれ道の前と、本当の歴史の4日間として語る",
+  "幕府方が勝った所から先（列が崩れず薩長が引く・錦の御旗が戦場に届く前に決まる・慶喜が開陽丸に乗らず京へ戻り議定になる・西郷が兵を引く・西の藩の兵が会津の国境に迫り江戸の幕府の兵に押し返される・白虎隊の20人が飯盛山から煙の無い城下を見て城へ帰る・天守が残る・白髪の20人・今も江戸時代の天守が残る会津・2つの未来）は作り話",
+  "語り手が背景として言う、京都守護職を容保が6年つとめたこと、会津が年ごとに4つの隊を作り白虎隊が15〜17歳の少年だったこと、フランスの教官が幕府の兵を鍛えたことは、この世界でも同じに起きたとして語る",
+  "本当の歴史と比べて言うのは語り手だけ（章の終わりに1文まで。C章は本当の4日間として通して語り、K章は結末を比べる1回）。少年たち・慶喜・容保・西郷は、本当の歴史で先に起きること（会津の籠城・飯盛山の自刃・天守の取り壊し）を知らない",
+  "錦の御旗が上がった話は『といわれる』として語り、言い切らない。飯沼貞吉が電信の技師になった話は『伝わる』として語る"
+ ],
+ "world_terms": [
+  "本当の歴史",
+  "この世界",
+  "知",
+  "錦の御旗",
+  "煙",
+  "伝わる",
+  "覚え"
+ ],
+ "facts": [
+  "鳥羽伏見の戦い（コトバンク『鳥羽伏見の戦』の各事典の本文で確認 https://kotobank.jp/word/鳥羽伏見の戦-2067844）：精選版日本国語大辞典は慶応4年（1868）正月3日、大坂在城兵と会津・桑名の藩兵が入京しようとして鳥羽・伏見で薩長軍と戦い、幕府軍が敗退、慶喜は江戸に帰った、戊辰戦争の発端。マイペディアは旧幕軍約1万5000人・朝廷軍約4000人余、その日のうちに敗退。世界大百科事典は約1万5000と約4000、1日で退却、淀藩や津藩の寝返り。山川日本史小辞典は元旦に慶喜が『討薩の表』を草し、翌日約1万5000人が進軍、3日夜に約4000人と衝突、翌日に朝廷から錦旗を受けて官軍が成立、淀・津両藩の寝返り、6日に敗走、7日に慶喜追討令。終わりの日は事典で分かれる（6日／西暦30日）ので台本は『6日、大坂へ逃げもどる』『4日』。台本の『3倍をこえていた』は1万5千÷4千で計算",
+  "降官納地問題（コトバンク https://kotobank.jp/word/降官納地問題-3132236、山川日本史小辞典）：12月9日の小御所会議で倒幕派が慶喜の内大臣の官位辞退と領地返上を主張。徳川慶勝・松平慶永が周旋し、年末には慶喜は前内大臣と称し、政府の費用を諸大名と同様に負担する条件で新政府の議定に迎えられることになった。鳥羽・伏見の戦はこの政治的勝利を無に帰した（会津藩や旗本の不満によって勃発）。台本 B06〜B09 の根拠。E06 の作り話はこの約束を土台にする",
+  "大政奉還（京都市の資料 PDF の本文で確認 https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000233/233972/1aoyama.pdf 青山忠正『第1回 大政奉還の真相』）：上表文の提出は慶応3年10月14日、翌15日に承認。慶喜は12月9日の政変で将軍辞任を認められるまで征夷大将軍だった。台本 B01〜B03",
+  "徳川慶喜（コトバンク https://kotobank.jp/word/徳川慶喜-19113）：天保8年（1837）9月29日生まれ（台本の31歳は1868年の満年齢で計算）。世界大百科事典は12月の王政復古クーデタで大坂城へ退く。日本大百科全書は海路江戸に帰還し上野寛永寺に移り謹慎。開陽丸（コトバンク https://kotobank.jp/word/開陽丸-458638、日本大百科全書）：1866年オランダで建造、鳥羽・伏見の戦いののち前将軍慶喜を乗せて大坂から江戸に帰港",
+  "小枝橋・城南宮・伏見奉行所・御香宮（京都市産業観光局『坂本龍馬と歩く京のまち 伏見界わい』https://ja.kyoto.travel/ryoma/area05.html。ページに諸説ありの注記）：下鳥羽・小枝橋の上で旧幕府軍と薩長軍がにらみ合い、今の鳥羽離宮跡公園の丘の上の薩摩の大砲が火を吹いて決戦の火蓋が切られた。城南宮に薩摩軍が布陣。伏見奉行所に新選組が立てこもったが惨敗し奉行所は炎上、近藤勇は負傷して大坂城へ退き土方歳三が隊の指揮をとった、御香宮神社に薩摩軍が本陣。国土交通省の多言語解説『御香宮神社』（PDF の本文で確認 https://www.mlit.go.jp/tagengo-db/common/001554316.pdf）：鳥羽・伏見の戦いの間、薩摩藩の司令部、本鳥居の東の小さな天満宮の正面にいまだに弾痕。城南宮は『鳥羽伏見の戦いの主戦地』（コトバンク 精選版日本国語大辞典）",
+  "錦旗：精選版日本国語大辞典は『天子の旗。赤地の錦の布に日月の形を並べて描いた細長い旗。勅命によって派遣される征討将軍の標識』（コトバンク https://kotobank.jp/word/錦旗-480899）。日本大百科全書『東征大総督』は1868年正月4日に朝廷が嘉彰親王を征討大将軍とした。錦旗を受けたことは山川日本史小辞典の本文。neta.json の指示どおり台本は『錦の御旗が上がったといわれる』",
+  "会津と京都守護職（国土交通省 多言語解説『The Boshin War and the Battle of Aizu』https://www.mlit.go.jp/tagengo-db/en/R4-00495.html）：容保は慶喜のいとこで信頼の厚い味方として1862年から1868年まで京都の守護職。鳥羽・伏見で薩長と戦った。会津の籠城は約1か月、城の中に約5000人。台本の『6年』は1862〜1868で計算。長州に恨まれていたことは出どころの本文に無いので台本は『といわれる』",
+  "白虎隊と飯盛山（国土交通省 多言語解説『Mt. Iimori and the Boys of the Byakkotai』https://www.mlit.go.jp/tagengo-db/en/R4-00511.html）：白虎隊は主に15〜17歳の少年の隊で、4つの隊のうちいちばん若い。戸ノ口原の戦いのあと20人がはぐれ、飯盛山から町に上がる煙を見て城が落ちて燃えていると思った。本当は城は立っていて、煙は近くの家から。19人が命を絶ち、飯沼貞吉（1854–1931）だけが近くの女性に見つけられて助かった。秋の会津には白虎隊を含め約3000の兵しか残っていなかった。国立国会図書館『会津戦争』（https://www.ndl.go.jp/en/landmarks/column/aizuwar）：籠城は1か月、1868年11月6日（明治元年9月22日）に降伏、少年たちは飯盛山から煙に包まれた城下を見た",
+  "飯沼貞吉のその後（Guidoor の墓の解説 https://www.guidoor.jp/spots/171 と検索の抜粋。2013年に孫が建てた墓）：1872年から電信技術者として九州から北海道までの電信・電話網の架設に尽力、仙台に住み、1931年没。公的な出どころの本文ではないので台本は『電信の技師になったと伝わる』",
+  "鶴ヶ城（国土交通省 多言語解説『Tsuruga Castle』https://www.mlit.go.jp/tagengo-db/en/R4-00497.html）：1874年に大部分が取り壊された。1965年に会津若松の人々の強い願いで建て直し。灰色の瓦を2011年の修復で赤に替えた",
+  "フランスの軍事顧問団（コトバンク『ロッシュ』『シャノアーヌ』）：ロッシュは1867年にフランス人軍事顧問団を招いて幕府の軍制改革をさせた。来日年は事典で1866/1867と分かれるので台本は年を言わない。パークスは薩長を支持してロッシュと対立（コトバンク『パークス』）。G12 の作り話の土台",
+  "西南戦争（コトバンク https://kotobank.jp/word/西南戦争-86325）：1877年、鹿児島の私学校派を中核とする九州の士族が西郷隆盛を擁して起こした反政府内戦。9月24日に城山で西郷戦死",
+  "本物の画像（台本の前に Commons の API で幅と許可を確かめ、開いて見た物は形を書いた）：『Koedabashi bridge Toba Fushimi 1867.jpg』2827px・パブリックドメイン。開いて見た形＝まっすぐな土の道が低く平らな木の橋を渡る、柱と横木だけの欄干、左の岸に大きなしだれ柳、向こうに低い瓦屋根の家と木々。この形を作り話の鳥羽の A02・C01・D01・D08 に同じ文で書いた。『Battle of Toba–Fushimi.jpg』3613px・パブリックドメイン。開いて見た形＝黒い洋式の服と黒いとがった帽子の薩摩の兵が、大きな車輪の大砲を撃ち、白い煙。左に昔の具足と槍の兵。この形を C05・D02 の薩摩の兵に書いた。『AizuCastle.jpg』2818px・パブリックドメイン。開いて見た形＝白い5重の天守、何段も重なる黒い瓦屋根、荒い石垣、右に松、手前に草むら。この形を飯盛山から見下ろす天守の7カットに書いた。『Tokugawa Yoshinobu organizing defenses at Osaka castle-2.jpg』2965px・パブリックドメイン（のちの錦絵。馬に乗る慶喜を描く）。『Toba Fushimi battle monument in Tobarikyusekikooen.jpg』2905px・CC BY-SA 3.0。『Saigo Takamori.jpg』3518px・パブリックドメイン。『Tokugawa Yoshinobu.jpg』は483px、『Matsudaira Katamori.jpg』は595px で800px 未満なので使わない。錦旗の絵（506px）も使わない。ほかは検索語（プログラムが引く）",
+  "使わない（出どころの本文に無い・前の回と重なる）：小枝橋での押し問答の中身、幕府方が弾を込めずに進んだという話、江戸の薩摩藩邸の焼き打ち、慶喜が大坂城を出た日の時刻、戦死者の数、白虎隊の戸ノ口原の日付の和暦と西暦、西周の議題草案・議会・慶喜の静岡の趣味（L119 で使った）"
+ ],
+ "cuts": [
+  {
+   "id": "A01",
+   "narration": "もしも鳥羽・伏見で幕府が勝ったら、白虎隊の20人は白髪になるまで生きた。",
+   "image_en": "Close-up of Iinuma Sadakichi's young face looking down from a misty hilltop with wide, hopeful eyes, cold blue-green dawn light falling from above through tall cedar trees. Place the main person slightly right of center.",
+   "image": "Close-up of Sadakichi on a misty hilltop at dawn",
+   "chars": [
+    "sadakichi"
+   ],
+   "label": "白虎隊が生きた",
+   "strong": true,
+   "anim": "kling",
+   "tts_text": "もしも、とば・ふしみで幕府が勝ったら、びゃっこたいの20人は、しらがになるまで生きた。",
+   "motion": true
+  },
+  {
+   "id": "A02",
+   "narration": "1868年1月、京都の南の鳥羽と伏見で戦が始まった。",
+   "image_en": "Blue-green dusk mist over the straight dirt road of the Toba highway running across a low flat wooden bridge with plain post-and-rail wooden railings, a large weeping willow on the left bank, a narrow river below, low tiled-roof houses and trees on the far side, faint cannon smoke rising beyond, light falling from above. No people.",
+   "image": "Koeda bridge road in blue-green dusk mist",
+   "chars": [],
+   "label": "1868年1月",
+   "anim": "kling",
+   "tts_text": "1868年1月、京都の南の、とばと、ふしみで、いくさが始まった。",
+   "motion": true
+  },
+  {
+   "id": "A03",
+   "narration": "この戦から戊辰戦争が始まり、秋には会津の少年が命を落とす。",
+   "image_en": "Close-up of Iinuma Sadakichi in profile, eyes lowered, gripping a long old rifle against his shoulder, breath visible in the cold, pale blue-green light falling from above in a quiet cedar forest. Place the main person slightly right of center.",
+   "image": "Sadakichi in profile in a blue-green cedar forest",
+   "chars": [
+    "sadakichi"
+   ],
+   "label": "戊辰戦争",
+   "tts_text": "このいくさから、ぼしんせんそうが始まり、秋には、あいづの少年が命を落とす。"
+  },
+  {
+   "id": "A04",
+   "narration": "変えるのは1つだけ。鳥羽・伏見で、旧幕府軍が勝った。",
+   "same_as": "A02",
+   "chars": [],
+   "label": "旧幕府軍が勝った",
+   "strong": true,
+   "tts_text": "変えるのは1つだけ。とば・ふしみで、きゅうばくふぐんが勝った。"
+  },
+  {
+   "id": "A05",
+   "narration": "鳥羽・伏見の開戦までは本当の歴史。その先が作り話です。",
+   "same_as": "A03",
+   "chars": [],
+   "tts_text": "とば・ふしみの開戦までは本当の歴史。その先が作り話です。"
+  },
+  {
+   "id": "A06",
+   "narration": "では、会津の少年たちは、どう生きたのか。",
+   "image_en": "Seen from the top of a wooded hill with tall cedar trees at misty blue-green dawn: a castle town spread across a wide basin below, and beyond it a tall five-tiered white castle keep with layered dark tiled roofs on a rough grey stone base, low mountains on the horizon, light falling from above. No people.",
+   "image": "Castle town and white keep seen from the cedar hill at dawn",
+   "chars": [],
+   "label": "会津の少年たちは、どう生きたのか",
+   "strong": true,
+   "tts_text": "では、あいづの少年たちは、どう生きたのか。"
+  },
+  {
+   "id": "B01",
+   "chapter": "京を出た将軍",
+   "narration": "慶応3年の10月。15代将軍の徳川慶喜は、政権を朝廷に返した。",
+   "image_en": "Close-up of Tokugawa Yoshinobu's face, calm and unreadable, kneeling in a dim castle hall where pale blue-green light falls from a high window onto his black haori. Place the main person slightly right of center.",
+   "image": "Close-up of Yoshinobu in blue-green window light",
+   "chars": [
+    "yoshinobu"
+   ],
+   "label": "大政奉還",
+   "tts_text": "けいおう3年の10月。15代将軍の、とくがわよしのぶは、政権を朝廷に返した。"
+  },
+  {
+   "id": "B02",
+   "narration": "大政奉還だ。それでも慶喜は、まだ将軍のままだった。",
+   "same_as": "B01",
+   "chars": [],
+   "tts_text": "たいせいほうかんだ。それでも、よしのぶは、まだ将軍のままだった。"
+  },
+  {
+   "id": "B03",
+   "narration": "12月9日、朝廷は王政復古を告げる。将軍の座は、無くなった。",
+   "image_en": "Court nobles in black court robes and tall black caps standing in the snowy courtyard of the Kyoto Imperial Palace at night, torches burning, samurai guards at the gate, cold blue light.",
+   "image": "Court nobles in the snowy palace courtyard at night",
+   "chars": [],
+   "label": "王政復古",
+   "tts_text": "12月9日、朝廷は、おうせいふっこを告げる。将軍の座は、無くなった。"
+  },
+  {
+   "id": "B04",
+   "narration": "その夜の会議では、慶喜に官位と領地を差し出させよ、という声が出た。",
+   "image_en": "A tense night council in a palace hall lit by candles, lords and court nobles in formal robes leaning forward and arguing, one lord pointing hard at the floor, blank papers scattered.",
+   "image": "Tense night council in a candlelit palace hall",
+   "chars": [],
+   "label": "官位と領地",
+   "tts_text": "その夜の会議では、よしのぶに、官位と領地を差し出させよ、という声が出た。"
+  },
+  {
+   "id": "B05",
+   "narration": "慶喜は京都を離れ、大坂城へ移った。",
+   "real": "https://commons.wikimedia.org/wiki/File:Tokugawa_Yoshinobu_organizing_defenses_at_Osaka_castle-2.jpg",
+   "image_en": "A Japanese lord on horseback at the gate of a great castle with high stone walls, soldiers with cannons and smoke behind him, colorful woodblock print style.",
+   "chars": [],
+   "label": "大坂城",
+   "tts_text": "よしのぶは京都を離れ、おおさかじょうへ移った。",
+   "real_src": {
+    "題": "File:Tokugawa Yoshinobu organizing defenses at Osaka castle-2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Tokugawa_Yoshinobu_organizing_defenses_at_Osaka_castle-2.jpg/1920px-Tokugawa_Yoshinobu_organizing_defenses_at_Osaka_castle-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Tokugawa_Yoshinobu_organizing_defenses_at_Osaka_castle-2.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Tokugawa_Yoshinobu_organizing_defenses_at_Osaka_castle-2.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "B06",
+   "narration": "ところが年の暮れ、話は慶喜に良い方へ動く。",
+   "image_en": "Tokugawa Yoshinobu, reading a letter by a brazier in a large castle room, a faint satisfied smile, winter evening light. Place the main person slightly right of center.",
+   "image": "Yoshinobu reads a letter by a brazier",
+   "chars": [
+    "yoshinobu"
+   ],
+   "tts_text": "ところが年の暮れ、話は、よしのぶに良い方へ動く。"
+  },
+  {
+   "id": "B07",
+   "narration": "官位は前の内大臣と名のり、政府の費用は大名と同じく出す。",
+   "image_en": "Two senior lords in formal kamishimo bowing politely to each other across a low table with blank documents, in a quiet palace room with painted sliding doors, soft lamp light.",
+   "image": "Two lords bowing over documents",
+   "chars": [],
+   "label": "前の内大臣"
+  },
+  {
+   "id": "B08",
+   "narration": "その形で、慶喜を新しい政府の議定に迎えることになった。",
+   "image_en": "Tokugawa Yoshinobu, standing at a window of a great castle looking north toward distant Kyoto hills in winter light, a quiet hopeful face. Place the main person slightly right of center.",
+   "image": "Yoshinobu looks north toward Kyoto from the castle",
+   "chars": [
+    "yoshinobu"
+   ],
+   "label": "議定",
+   "tts_text": "その形で、よしのぶを、新しい政府の、ぎじょうに迎えることになった。"
+  },
+  {
+   "id": "B09",
+   "narration": "けれど大坂城の会津の兵や旗本は、薩摩への怒りをおさえられなかった。",
+   "image_en": "Angry samurai in armor and helmets crowding a stone courtyard of a great castle at night, shaking their spears and shouting, torches flaring, harsh shadows.",
+   "image": "Angry samurai shouting in the castle courtyard",
+   "chars": [],
+   "anim": "kling",
+   "tts_text": "けれど、おおさかじょうの、あいづの兵や旗本は、さつまへの怒りを、おさえられなかった。",
+   "motion": true
+  },
+  {
+   "id": "B10",
+   "narration": "慶応4年の元日。慶喜は、薩摩を討つ文、討薩の表を書いた。",
+   "image_en": "Tokugawa Yoshinobu, writing with a brush on a long sheet of paper at a black lacquered desk, jaw set, New Year pine decorations in the corner, cold morning light. The paper is turned away so no writing is visible. Place the main person slightly right of center.",
+   "image": "Yoshinobu writes at a lacquered desk on New Year",
+   "chars": [
+    "yoshinobu"
+   ],
+   "label": "討薩の表",
+   "tts_text": "けいおう4年の元日。よしのぶは、さつまを討つ文、とうさつのひょうを書いた。"
+  },
+  {
+   "id": "B11",
+   "narration": "次の日、幕府方の兵が、京都へ向けて北へ進み始める。道は、鳥羽と伏見の2つだ。",
+   "tts_text": "次の日、幕府方の兵が、京都へ向けて北へ進み始める。道は、とばと、ふしみの2つだ。",
+   "image_en": "A long column of samurai soldiers with spears, rifles and blank banners marching north along a riverside highway in winter, dust rising, seen from a low hill.",
+   "image": "Shogunate column marching north along a river",
+   "chars": []
+  },
+  {
+   "id": "B12",
+   "narration": "その数は、およそ1万5千人。会津と桑名の藩兵も加わっていた。",
+   "tts_text": "その数は、およそ1万5千人。あいづと、くわなの藩兵も加わっていた。",
+   "image_en": "A vast army of samurai and riflemen filling a wide winter plain to the horizon, countless blank banners, seen from high above.",
+   "image": "Vast shogunate army filling a plain",
+   "chars": [],
+   "label": "1万5千人",
+   "strong": true
+  },
+  {
+   "id": "B13",
+   "narration": "京都で待つ薩摩と長州の兵は、4千人ほどだった。",
+   "image_en": "A small line of soldiers in black Western-style uniforms and tall pointed black hats waiting behind earthworks with rifles and a few large-wheeled cannons, at dusk, outnumbered.",
+   "image": "Small line of Satsuma soldiers behind earthworks",
+   "chars": [],
+   "label": "4千人",
+   "tts_text": "京都で待つ、さつまと、ちょうしゅうの兵は、4千人ほどだった。"
+  },
+  {
+   "id": "B14",
+   "narration": "数では、幕府方が3倍をこえていた。",
+   "image_en": "Shogunate samurai officers on horseback laughing confidently at the head of a huge army on a winter road, pointing ahead with their war fans, morning sun.",
+   "image": "Confident shogunate officers at the head of the army",
+   "chars": [],
+   "label": "3倍"
+  },
+  {
+   "id": "C01",
+   "chapter": "本当の4日間",
+   "narration": "1月3日の夕方。京都の南、鳥羽の小枝橋。",
+   "image_en": "Evening: the straight dirt road of the Toba highway running across a low flat wooden bridge with plain post-and-rail wooden railings, a large weeping willow on the left bank, a narrow river below, low tiled-roof houses and trees on the far side; samurai of the shogunate crowd the near end of the bridge while soldiers in black Western-style uniforms block the far end, orange sunset sky.",
+   "image": "Two armies face each other across the Koeda bridge",
+   "chars": [],
+   "label": "1月3日",
+   "tts_text": "1月3日の夕方。京都の南、とばの、こえだばし。"
+  },
+  {
+   "id": "C02",
+   "narration": "鳥羽街道を北へ進む幕府方を、薩摩の兵が橋の上で止めた。",
+   "image_en": "Shogunate samurai officers on horseback arguing at the near end of a wooden bridge, facing a row of soldiers in black Western-style uniforms and tall pointed black hats who refuse to let them pass, tense faces, dusk.",
+   "image": "Officers argue at the bridge, Satsuma blocks",
+   "chars": [],
+   "tts_text": "とば街道を北へ進む幕府方を、さつまの兵が、橋の上で止めた。"
+  },
+  {
+   "id": "C03",
+   "narration": "これが、のちに撮られた小枝橋のあたりの写真だ。",
+   "real": "https://commons.wikimedia.org/wiki/File:Koedabashi_bridge_Toba_Fushimi_1867.jpg",
+   "image_en": "Old photograph of a low flat wooden bridge with a straight dirt road and plain wooden railings, a weeping willow on the left, low houses beyond.",
+   "chars": [],
+   "label": "小枝橋",
+   "tts_text": "これが、のちに撮られた、こえだばしの、あたりの写真だ。",
+   "real_src": {
+    "題": "File:Koedabashi bridge Toba Fushimi 1867.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Koedabashi_bridge_Toba_Fushimi_1867.jpg/1920px-Koedabashi_bridge_Toba_Fushimi_1867.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Koedabashi_bridge_Toba_Fushimi_1867.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Koedabashi_bridge_Toba_Fushimi_1867.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C04",
+   "narration": "やがて、丘の上の薩摩の大砲が火をふいた。",
+   "real": "https://commons.wikimedia.org/wiki/File:Battle_of_Toba–Fushimi.jpg",
+   "image_en": "Soldiers in black Western uniforms and tall pointed black hats firing a large-wheeled cannon, white smoke billowing, old woodblock print.",
+   "chars": [],
+   "label": "薩摩の大砲",
+   "strong": true,
+   "tts_text": "やがて、丘の上の、さつまの大砲が火をふいた。",
+   "real_src": {
+    "題": "File:Battle of Toba–Fushimi.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Battle_of_Toba%E2%80%93Fushimi.jpg/1920px-Battle_of_Toba%E2%80%93Fushimi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Battle_of_Toba%E2%80%93Fushimi.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Battle_of_Toba–Fushimi.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C05",
+   "narration": "同じころ伏見でも、撃ち合いが始まる。",
+   "image_en": "Night street of a riverside town lit by burning houses, soldiers in black Western uniforms and tall pointed black hats firing rifles from behind a shrine wall, white gun smoke, no blood.",
+   "image": "Gunfight in the Fushimi streets at night",
+   "chars": [],
+   "anim": "kling",
+   "tts_text": "同じころ、ふしみでも、撃ち合いが始まる。",
+   "motion": true
+  },
+  {
+   "id": "C06",
+   "narration": "伏見奉行所には、会津の兵と新選組が立てこもった。率いたのは、土方歳三だ。",
+   "image_en": "Samurai in light-blue haori with white mountain-shaped patterns on the sleeves and Aizu samurai in armor holding the walls of a large magistrate's compound at night, firing back, sparks and smoke.",
+   "image": "Shinsengumi and Aizu defending the magistrate's office",
+   "chars": [],
+   "label": "新選組",
+   "tts_text": "ふしみぶぎょうしょには、あいづの兵と、しんせんぐみが立てこもった。率いたのは、ひじかたとしぞうだ。"
+  },
+  {
+   "id": "C07",
+   "narration": "向かいの御香宮神社には、薩摩の本陣が置かれていた。",
+   "real": "Gokonomiya shrine Fushimi Kyoto",
+   "image_en": "An old Shinto shrine gate with a tiled roof and colorful carved beams in a quiet town, stone lanterns.",
+   "chars": [],
+   "label": "御香宮",
+   "tts_text": "向かいの、ごこうのみやじんじゃには、さつまの本陣が置かれていた。",
+   "real_src": {
+    "題": "File:Gokonomiya haiden.jpeg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Gokonomiya_haiden.jpeg/1920px-Gokonomiya_haiden.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Gokonomiya_haiden.jpeg",
+    "検索語": "Gokonomiya shrine Fushimi Kyoto",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C08",
+   "narration": "その境内の小さな社には、今も弾のあとが残るという。",
+   "image_en": "Close-up of the weathered wooden front of a small shrine building with small round bullet holes in the old boards, soft daylight. No people.",
+   "image": "Bullet holes in an old shrine wall",
+   "chars": [],
+   "label": "弾のあと"
+  },
+  {
+   "id": "C09",
+   "narration": "幕府方は、1日で押し返された。伏見奉行所は、炎に包まれた。",
+   "tts_text": "幕府方は、1日で押し返された。ふしみぶぎょうしょは、炎に包まれた。",
+   "image_en": "Shogunate samurai retreating in disorder along a dark road at night, abandoned blank banners in the mud, fires glowing behind, no blood.",
+   "image": "Shogunate troops retreating at night",
+   "chars": [],
+   "label": "1日",
+   "strong": true
+  },
+  {
+   "id": "C10",
+   "narration": "翌日、朝廷は嘉彰親王を、征討の大将軍に任じた。",
+   "image_en": "A young imperial prince in court robes receiving a ceremonial sword on a tray from a court noble in a palace hall, solemn, morning light.",
+   "image": "Imperial prince receives a ceremonial sword",
+   "chars": [],
+   "tts_text": "翌日、朝廷は、よしあきしんのうを、征討の大将軍に任じた。"
+  },
+  {
+   "id": "C11",
+   "narration": "薩摩と長州の陣には、錦の御旗が上がったといわれる。",
+   "image_en": "A tall narrow red brocade banner with golden sun and silver moon circles, no writing, raised high above soldiers in black Western uniforms and tall pointed black hats, wind snapping it, morning light.",
+   "image": "Red brocade imperial banner raised over the troops",
+   "chars": [],
+   "label": "錦の御旗",
+   "strong": true,
+   "anim": "kling",
+   "tts_text": "さつまと、ちょうしゅうの陣には、にしきのみはたが上がったといわれる。",
+   "motion": true
+  },
+  {
+   "id": "C12",
+   "narration": "天皇の軍のしるしだ。旗に向かえば、天皇に弓を引くことになる。",
+   "image_en": "Shogunate samurai stopping in their tracks and staring up in shock at a distant red brocade banner on a hill, some lowering their spears, grey morning.",
+   "image": "Shogunate samurai stare at the distant banner",
+   "chars": []
+  },
+  {
+   "id": "C13",
+   "narration": "淀藩は城の門を閉じ、退いてきた幕府方を入れなかった。",
+   "image_en": "Retreating shogunate soldiers pounding on the tall closed wooden gate of a castle surrounded by water, guards on the walls above looking away, dusk.",
+   "image": "Retreating soldiers at a closed castle gate",
+   "chars": [],
+   "label": "淀藩",
+   "tts_text": "よどはんは、城の門を閉じ、退いてきた幕府方を入れなかった。"
+  },
+  {
+   "id": "C14",
+   "narration": "津藩も、幕府方に背を向けた。",
+   "image_en": "Cannons on a hillside turning to fire down on a road full of shogunate soldiers below, the gunners' faces cold, smoke drifting.",
+   "image": "Cannons on a hill turning on the shogunate column",
+   "chars": [],
+   "label": "津藩",
+   "tts_text": "つはんも、幕府方に背を向けた。"
+  },
+  {
+   "id": "C15",
+   "narration": "6日、幕府方は大坂へ逃げもどる。7日には、慶喜を討てという命令が出た。",
+   "tts_text": "6日、幕府方は、おおさかへ逃げもどる。7日には、よしのぶを討てという命令が出た。",
+   "image_en": "Exhausted shogunate soldiers trudging into Osaka at dusk under grey clouds, the great castle on its high stone walls ahead.",
+   "image": "Exhausted soldiers trudging back to Osaka",
+   "chars": [],
+   "label": "1月6日"
+  },
+  {
+   "id": "C16",
+   "narration": "そして慶喜は、軍艦の開陽丸で、海から江戸へ帰ってしまった。",
+   "real": "Kaiyo Maru replica Esashi",
+   "image_en": "A black three-masted Western-style steam warship anchored in a bay at night, small boats rowing out to it.",
+   "chars": [],
+   "label": "開陽丸",
+   "tts_text": "そして、よしのぶは、軍艦の、かいようまるで、海から江戸へ帰ってしまった。",
+   "real_src": {
+    "題": "Aichi Kogyo - Kariya Plant",
+    "url": "https://www.dl.ndl.go.jp/api/iiif/11903987/R0000001/full/1920,/0/default.jpg",
+    "説明ページ": "http://dl.ndl.go.jp/info:ndljp/pid/11903987",
+    "検索語": "Kaiyo Maru replica Esashi",
+    "源": "japan_search",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "C17",
+   "narration": "戦は、このあと会津まで広がっていく。会津の城は、ひと月の籠城の末に降伏した。",
+   "image_en": "A map-like view of autumn mountains and a basin in northeast Japan with thin smoke columns rising far away, grey sky. No people.",
+   "image": "Autumn mountains of Aizu with distant smoke",
+   "chars": [],
+   "tts_text": "いくさは、このあと、あいづまで広がっていく。あいづの城は、ひと月の、ろうじょうの末に降伏した。"
+  },
+  {
+   "id": "C18",
+   "narration": "では、白虎隊でただ1人助かった少年は、のちに何になったのか。",
+   "same_as": "A03",
+   "chars": [],
+   "label": "1人助かった少年は？",
+   "tease": true,
+   "tts_text": "では、びゃっこたいで、ただ1人助かった少年は、のちに何になったのか。"
+  },
+  {
+   "id": "D01",
+   "chapter": "小枝橋の夕方",
+   "narration": "もう一度、1月3日の夕方。鳥羽の小枝橋。",
+   "image_en": "Evening: the straight dirt road of the Toba highway running across a low flat wooden bridge with plain post-and-rail wooden railings, a large weeping willow on the left bank, a narrow river below, low tiled-roof houses and trees on the far side; shogunate samurai packed at the near end, orange sunset sky, the first cannon smoke rising from a hill beyond.",
+   "image": "Koeda bridge at sunset, first cannon smoke",
+   "chars": [],
+   "tts_text": "もう一度、1月3日の夕方。とばの、こえだばし。"
+  },
+  {
+   "id": "D02",
+   "narration": "薩摩の大砲が鳴る。ここまでは、同じだ。",
+   "image_en": "Soldiers in black Western uniforms and tall pointed black hats firing a large-wheeled cannon from a hilltop at dusk, white smoke billowing, a wooden bridge below.",
+   "image": "Satsuma cannon fires from the hilltop",
+   "chars": [],
+   "tts_text": "さつまの大砲が鳴る。ここまでは、同じだ。"
+  },
+  {
+   "id": "D03",
+   "narration": "この世界では、幕府方の列は崩れなかった。",
+   "image_en": "Shogunate samurai in armor crouching behind their shields and holding their line firmly on the road as cannon smoke passes over them, gritted teeth, dusk.",
+   "image": "Shogunate line holds under cannon smoke",
+   "chars": [],
+   "label": "崩れなかった",
+   "strong": true
+  },
+  {
+   "id": "D04",
+   "narration": "1万5千の兵が、橋のたもとから次々に押し寄せる。",
+   "image_en": "Wave after wave of shogunate soldiers with spears and rifles surging across a low wooden bridge into the smoke, blank banners streaming, dramatic dusk light.",
+   "image": "Shogunate soldiers surge across the bridge",
+   "chars": [],
+   "anim": "kling",
+   "label": "1万5千",
+   "motion": true
+  },
+  {
+   "id": "D05",
+   "narration": "伏見では、新選組と会津の兵が、奉行所から打って出た。",
+   "image_en": "Samurai in light-blue haori with white mountain-shaped patterns on the sleeves and Aizu samurai in armor charging out through the gate of a large compound at night, swords and rifles raised, smoke and firelight.",
+   "image": "Shinsengumi charge out of the magistrate's gate",
+   "chars": [],
+   "tts_text": "ふしみでは、しんせんぐみと、あいづの兵が、ぶぎょうしょから打って出た。"
+  },
+  {
+   "id": "D06",
+   "narration": "夜が明けるころ、薩摩と長州の兵は、京都の方へ引き始めた。",
+   "image_en": "Soldiers in black Western uniforms and tall pointed black hats pulling back their cannons along a road toward a distant city at grey dawn, heads down.",
+   "image": "Satsuma and Choshu troops pull back at dawn",
+   "chars": [],
+   "tts_text": "夜が明けるころ、さつまと、ちょうしゅうの兵は、京都の方へ引き始めた。"
+  },
+  {
+   "id": "D07",
+   "narration": "錦の御旗が戦場に届くより先に、勝負は決まった。",
+   "image_en": "A rolled red brocade banner lying unopened on a lacquered stand in an empty palace corridor, morning light falling on it. No people.",
+   "image": "Rolled brocade banner left unopened in a corridor",
+   "chars": [],
+   "label": "旗より先に",
+   "tts_text": "にしきのみはたが戦場に届くより先に、勝負は決まった。"
+  },
+  {
+   "id": "D08",
+   "narration": "4日の朝、小枝橋の上には、幕府方の旗が並んでいた。",
+   "image_en": "Bright morning: the straight dirt road of the Toba highway running across a low flat wooden bridge with plain post-and-rail wooden railings, a large weeping willow on the left bank, a narrow river below, low tiled-roof houses and trees on the far side; rows of shogunate samurai with plain blank banners standing calmly on the bridge, thin smoke fading.",
+   "image": "Shogunate banners lined on the Koeda bridge at morning",
+   "chars": [],
+   "tts_text": "4日の朝、こえだばしの上には、幕府方の旗が並んでいた。"
+  },
+  {
+   "id": "D09",
+   "narration": "本当の歴史では、鳥羽の公園に、この戦の碑が立っている。",
+   "real": "https://commons.wikimedia.org/wiki/File:Toba_Fushimi_battle_monument_in_Tobarikyusekikooen.jpg",
+   "image_en": "A tall stone monument standing in a quiet park with trees, daylight.",
+   "chars": [],
+   "tts_text": "本当の歴史では、とばの公園に、このいくさの碑が立っている。",
+   "real_src": {
+    "題": "File:Toba Fushimi battle monument in Tobarikyusekikooen.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Toba_Fushimi_battle_monument_in_Tobarikyusekikooen.jpg/1920px-Toba_Fushimi_battle_monument_in_Tobarikyusekikooen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Toba_Fushimi_battle_monument_in_Tobarikyusekikooen.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Toba_Fushimi_battle_monument_in_Tobarikyusekikooen.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "E01",
+   "chapter": "京へ戻った慶喜",
+   "narration": "大坂城の慶喜のもとに、勝ったという知らせが届いた。",
+   "image_en": "Tokugawa Yoshinobu, standing up quickly in a large castle room as a messenger kneels before him, his eyes widening, morning light through the shoji. Place the main person slightly right of center.",
+   "image": "Yoshinobu stands up at the news of victory",
+   "chars": [
+    "yoshinobu"
+   ],
+   "tts_text": "おおさかじょうの、よしのぶのもとに、勝ったという知らせが届いた。"
+  },
+  {
+   "id": "E02",
+   "narration": "船は出さぬ。京へ戻る。",
+   "same_as": "E01",
+   "voice": "yoshinobu",
+   "chars": []
+  },
+  {
+   "id": "E03",
+   "narration": "大坂の沖の開陽丸は、いかりを下ろしたまま動かなかった。",
+   "image_en": "A black three-masted Western-style steam warship lying quietly at anchor in a calm bay at morning, sails furled, no smoke from the funnel, small fishing boats nearby.",
+   "image": "Kaiyo Maru lies quietly at anchor",
+   "chars": [],
+   "tts_text": "おおさかの沖の、かいようまるは、いかりを下ろしたまま、動かなかった。"
+  },
+  {
+   "id": "E04",
+   "narration": "慶喜は行列をととのえ、淀川ぞいの道を、京へ向かった。",
+   "image_en": "A long procession of samurai with spears and a black lacquered palanquin marching north along a riverside road toward distant Kyoto hills, bright winter day.",
+   "image": "Yoshinobu's procession heads to Kyoto",
+   "chars": [],
+   "anim": "kling",
+   "tts_text": "よしのぶは行列をととのえ、よどがわぞいの道を、京へ向かった。",
+   "motion": true
+  },
+  {
+   "id": "E05",
+   "narration": "京では、公家たちの顔色が変わった。薩摩の勝ちを見こんでいた者も多かった。",
+   "tts_text": "京では、公家たちの顔色が変わった。さつまの勝ちを見こんでいた者も多かった。",
+   "image_en": "Court nobles in black court robes whispering nervously behind their fans in a palace corridor, glancing toward the gate, pale faces.",
+   "image": "Nervous court nobles whisper behind fans",
+   "chars": []
+  },
+  {
+   "id": "E06",
+   "narration": "年の暮れの約束どおり、慶喜は議定として迎えられる。",
+   "image_en": "Tokugawa Yoshinobu, walking into a palace hall with painted sliding doors while court nobles and lords bow low on both sides, calm proud face. Place the main person slightly right of center.",
+   "image": "Yoshinobu enters the palace hall as lords bow",
+   "chars": [
+    "yoshinobu"
+   ],
+   "label": "議定",
+   "tts_text": "年の暮れの約束どおり、よしのぶは、ぎじょうとして迎えられる。"
+  },
+  {
+   "id": "E07",
+   "narration": "錦の御旗が、徳川に向けて上がることは無かった。",
+   "same_as": "D07",
+   "chars": [],
+   "label": "錦の御旗は上がらず",
+   "strong": true,
+   "tts_text": "にしきのみはたが、とくがわに向けて上がることは無かった。"
+  },
+  {
+   "id": "E08",
+   "narration": "薩摩の西郷隆盛は、兵をまとめて京を出た。",
+   "image_en": "Saigo Takamori, standing at the head of a column of soldiers in black Western uniforms on a road leaving Kyoto, looking back over his shoulder with a heavy face, cold evening. Place the main person slightly right of center.",
+   "image": "Saigo leads his troops out of Kyoto",
+   "chars": [
+    "saigo"
+   ],
+   "tts_text": "さつまの、さいごうたかもりは、兵をまとめて京を出た。"
+  },
+  {
+   "id": "E09",
+   "narration": "国へ引く。ここは、いったん負けじゃ。",
+   "image_en": "Close-up of Saigo Takamori, thick eyebrows drawn together, jaw clenched, wind in his sleeves, grey evening sky. Place the main person slightly right of center.",
+   "image": "Close-up of Saigo, jaw clenched",
+   "chars": [
+    "saigo"
+   ],
+   "voice": "saigo"
+  },
+  {
+   "id": "E10",
+   "narration": "長州の兵も、西へ帰っていった。京の町に、戦の煙は上がらなかった。",
+   "image_en": "A column of soldiers in black Western uniforms marching west along a mountain road at sunset, their long shadows stretching behind them.",
+   "image": "Choshu troops march west at sunset",
+   "chars": [],
+   "tts_text": "ちょうしゅうの兵も、西へ帰っていった。京の町に、いくさのけむりは上がらなかった。"
+  },
+  {
+   "id": "E11",
+   "narration": "慶喜は、年の暮れに出た二条城へ戻った。",
+   "real": "Nijo Castle Ninomaru Palace Kyoto",
+   "image_en": "A grand old Japanese palace building with layered tiled roofs and an ornate gate inside castle walls, clear day.",
+   "chars": [],
+   "label": "二条城",
+   "tts_text": "よしのぶは、年の暮れに出た、にじょうじょうへ戻った。",
+   "real_src": {
+    "題": "Nijo Castle, Ninomaru Palace. Kyoto",
+    "url": "https://live.staticflickr.com/3775/18860306745_d4a3e2e9d9_b.jpg",
+    "説明ページ": "https://www.flickr.com/photos/62938898@N00/18860306745",
+    "検索語": "Nijo Castle Ninomaru Palace Kyoto",
+    "源": "openverse",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "E12",
+   "narration": "本当の歴史では、慶喜は江戸に帰り、上野の寛永寺で謹慎した。",
+   "image_en": "A man in plain dark robes sitting alone with bowed head in a bare temple room, the shoji closed, a single candle, cold grey light. Faded old-memory colors.",
+   "image": "A man in confinement in a temple room",
+   "chars": [],
+   "label": "寛永寺で謹慎",
+   "tts_text": "本当の歴史では、よしのぶは江戸に帰り、うえのの、かんえいじで、きんしんした。"
+  },
+  {
+   "id": "F01",
+   "chapter": "会津の春",
+   "narration": "会津の殿様、松平容保は、京都を守る役を6年つとめてきた。",
+   "image_en": "Matsudaira Katamori, kneeling on a veranda of a Kyoto mansion looking at a spring garden with a quiet sorrowful face, soft morning light. Place the main person slightly right of center.",
+   "image": "Katamori on a Kyoto veranda in spring",
+   "chars": [
+    "katamori"
+   ],
+   "label": "6年",
+   "tts_text": "あいづの殿様、まつだいらかたもりは、京都を守る役を、6年つとめてきた。"
+  },
+  {
+   "id": "F02",
+   "narration": "慶喜のいとこで、いちばんの味方だった。京都には、会津の兵が大勢いた。",
+   "image_en": "Matsudaira Katamori, and Tokugawa Yoshinobu sitting side by side in a palace room, talking quietly, trust between them. Place the main person slightly right of center.",
+   "image": "Katamori and Yoshinobu talk quietly",
+   "chars": [
+    "katamori",
+    "yoshinobu"
+   ],
+   "tts_text": "よしのぶの、いとこで、いちばんの味方だった。京都には、あいづの兵が大勢いた。"
+  },
+  {
+   "id": "F03",
+   "narration": "京都で長州と戦ったこともあり、長州からは強く恨まれていたといわれる。",
+   "image_en": "Young samurai in a dim inn room at night glaring and gripping their sword hilts, lantern light on their furious faces.",
+   "image": "Furious young samurai in a dim inn",
+   "chars": [],
+   "tts_text": "京都で、ちょうしゅうと戦ったこともあり、ちょうしゅうからは、強く恨まれていたといわれる。"
+  },
+  {
+   "id": "F04",
+   "narration": "春、容保は国もとの会津へ帰った。",
+   "image_en": "A lord's procession winding through snowy mountain passes in early spring toward a wide basin, the white castle keep tiny in the distance.",
+   "image": "Katamori's procession returns through spring mountains",
+   "chars": [],
+   "tts_text": "春、かたもりは、国もとの、あいづへ帰った。"
+  },
+  {
+   "id": "F05",
+   "narration": "会津は、会津の手で守る。",
+   "image_en": "Matsudaira Katamori, standing on the stone wall of a castle looking out over a town in a basin, determined eyes, spring wind. Place the main person slightly right of center.",
+   "image": "Katamori on the castle wall, determined",
+   "chars": [
+    "katamori"
+   ],
+   "voice": "katamori",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "F06",
+   "narration": "会津は、兵を年ごとに4つの隊に分けた。",
+   "image_en": "Four groups of Aizu samurai of different ages lined up in a castle courtyard, from grey-haired elders to young boys, an officer reviewing them, spring.",
+   "image": "Four age groups lined up in the courtyard",
+   "chars": [],
+   "label": "4つの隊",
+   "tts_text": "あいづは、兵を、年ごとに4つの隊に分けた。"
+  },
+  {
+   "id": "F07",
+   "narration": "いちばん若いのが白虎隊。15歳から17歳の少年たちだ。",
+   "image_en": "A row of teenage samurai boys in dark navy short jackets and white headbands standing at attention with long rifles in a castle courtyard, proud nervous faces.",
+   "image": "Row of Byakkotai boys at attention",
+   "chars": [],
+   "label": "白虎隊",
+   "strong": true,
+   "tts_text": "いちばん若いのが、びゃっこたい。15歳から17歳の少年たちだ。"
+  },
+  {
+   "id": "F08",
+   "narration": "その中に、飯沼貞吉という少年がいた。",
+   "image_en": "Iinuma Sadakichi, standing in the row of boys, glancing sideways with a shy determined smile, spring sunlight. Place the main person slightly right of center.",
+   "image": "Sadakichi in the row of boys",
+   "chars": [
+    "sadakichi"
+   ],
+   "label": "飯沼貞吉",
+   "tts_text": "その中に、いいぬまさだきちという少年がいた。"
+  },
+  {
+   "id": "F09",
+   "narration": "少年たちは、城の下で鉄砲の撃ち方を習った。弾を込める手は、まだぎこちない。",
+   "image_en": "Iinuma Sadakichi, aiming a long old rifle at a straw target on a training ground below the white castle keep, an older instructor correcting his elbow. Place the main person slightly right of center.",
+   "image": "Sadakichi practices shooting below the castle",
+   "chars": [
+    "sadakichi"
+   ]
+  },
+  {
+   "id": "F10",
+   "narration": "この春の会津には、まだ戦の音は無かった。",
+   "image_en": "A peaceful castle town in a basin in spring, cherry blossoms along a moat, children running, the tall white keep standing above. No soldiers.",
+   "image": "Peaceful Aizu town in spring",
+   "chars": [],
+   "tts_text": "この春の、あいづには、まだ、いくさの音は無かった。"
+  },
+  {
+   "id": "G01",
+   "chapter": "飯盛山の秋",
+   "narration": "夏の終わり、会津に知らせが届く。",
+   "image_en": "A messenger on a sweating horse galloping into a castle gate at late summer dusk, guards running, cicada-filled trees.",
+   "image": "Messenger gallops into the castle gate",
+   "chars": [],
+   "tts_text": "夏の終わり、あいづに知らせが届く。"
+  },
+  {
+   "id": "G02",
+   "narration": "西の藩の兵が、会津の国境に迫っているという。",
+   "image_en": "A column of soldiers in black Western uniforms and tall pointed black hats climbing a mountain pass in the rain, cannons dragged behind them.",
+   "image": "Western troops climb a mountain pass in rain",
+   "chars": [],
+   "label": "国境に迫る",
+   "tts_text": "西の藩の兵が、あいづの国境に迫っているという。"
+  },
+  {
+   "id": "G03",
+   "narration": "会津の兵の多くは、国境の守りに出ていった。",
+   "image_en": "Aizu samurai in armor marching out of the castle gate toward distant mountains, families watching from the roadside, grey sky.",
+   "image": "Aizu troops march out to the borders",
+   "chars": [],
+   "tts_text": "あいづの兵の多くは、国境の守りに出ていった。"
+  },
+  {
+   "id": "G04",
+   "narration": "城と町に残る兵は、少なかった。年寄りと少年が多い。",
+   "image_en": "A nearly empty castle courtyard with only a few old men and boys standing guard, wind blowing dry leaves, grey light.",
+   "image": "Nearly empty castle courtyard",
+   "chars": []
+  },
+  {
+   "id": "G05",
+   "narration": "白虎隊にも、出陣の命令が下った。貞吉は、母に見送られて家を出た。",
+   "image_en": "Iinuma Sadakichi, tying his white headband tightly with trembling hands while other boys load their rifles around him, tense pale faces, dawn. Place the main person slightly right of center.",
+   "image": "Sadakichi ties his headband before marching",
+   "chars": [
+    "sadakichi"
+   ],
+   "label": "出陣",
+   "tts_text": "びゃっこたいにも、出陣の命令が下った。さだきちは、母に見送られて家を出た。"
+  },
+  {
+   "id": "G06",
+   "narration": "冷たい雨の中、少年たちは峠のふもとで夜を明かした。",
+   "image_en": "Teenage boys in dark navy jackets huddled together under a dripping cedar tree in cold rain at night, clutching rifles, soaked and shivering.",
+   "image": "Boys huddle under a cedar in cold rain",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "G07",
+   "narration": "遠くで、鉄砲の音が続いている。音は、だんだん近づいてくる。",
+   "image_en": "Iinuma Sadakichi, lifting his head in the rain and staring toward flashes of gunfire on a dark mountainside, eyes wide with fear. Place the main person slightly right of center.",
+   "image": "Sadakichi stares at distant gunfire in the rain",
+   "chars": [
+    "sadakichi"
+   ]
+  },
+  {
+   "id": "G08",
+   "narration": "仲間とはぐれた20人が、山道を城の方へ急いだ。誰も、口をきかない。",
+   "image_en": "A small group of soaked boys with rifles hurrying along a muddy mountain path through cedar forest in grey morning mist, looking back over their shoulders.",
+   "image": "Twenty boys hurry along a muddy mountain path",
+   "chars": [],
+   "label": "20人"
+  },
+  {
+   "id": "G09",
+   "narration": "町を見下ろす山、飯盛山に、少年たちはたどり着いた。",
+   "image_en": "Seen from behind: exhausted boys with rifles reaching the top of a wooded hill with tall cedar trees, grey mist still hiding the view of a castle town spread across a wide basin below and a tall five-tiered white castle keep with layered dark tiled roofs on a rough grey stone base beyond.",
+   "image": "Boys reach the hilltop, view hidden by mist",
+   "chars": [],
+   "label": "飯盛山",
+   "tts_text": "町を見下ろす山、いいもりやまに、少年たちは、たどり着いた。"
+  },
+  {
+   "id": "G10",
+   "narration": "城は、燃えていないか。",
+   "image_en": "Close-up of Iinuma Sadakichi, rain on his face, eyes squeezed with dread as he pushes through wet branches toward the edge of the hill. Place the main person slightly right of center.",
+   "image": "Sadakichi pushes through wet branches in dread",
+   "chars": [
+    "sadakichi"
+   ],
+   "voice": "sadakichi"
+  },
+  {
+   "id": "G11",
+   "narration": "目の前には、煙ひとつ無い城下と、立ったままの城があった。",
+   "image_en": "Clear bright autumn noon seen from the top of a wooded hill with tall cedar trees: a peaceful castle town spread across a wide basin below with no smoke at all, and beyond it a tall five-tiered white castle keep with layered dark tiled roofs on a rough grey stone base standing intact, a pine tree by the castle, low mountains on the horizon; the boys in the foreground seen from behind, frozen in amazement.",
+   "image": "Boys see the intact castle and smokeless town",
+   "chars": [],
+   "label": "城は立っている",
+   "strong": true,
+   "highlight": [
+    "煙ひとつ無い"
+   ],
+   "anim": "kling",
+   "peak": true,
+   "tts_text": "目の前には、けむりひとつ無い城下と、立ったままの城があった。",
+   "motion": true
+  },
+  {
+   "id": "G12",
+   "narration": "国境では、フランス式に鍛えた幕府の兵が、江戸から駆けつけていた。",
+   "image_en": "Shogunate soldiers in dark blue Western-style uniforms with rifles and bayonets advancing in neat lines on a mountain slope, a French officer in a kepi beside them, autumn leaves.",
+   "image": "French-trained shogunate troops advance on a slope",
+   "chars": [],
+   "tts_text": "国境では、フランス式に鍛えた幕府の兵が、江戸から駆けつけていた。"
+  },
+  {
+   "id": "G13",
+   "narration": "西の藩の兵は、国境から引いていった。城下には、弾は1発も落ちなかった。",
+   "same_as": "G02",
+   "chars": []
+  },
+  {
+   "id": "G14",
+   "narration": "少年たちは、山を下りて、城へ帰った。門の前では、家族が泣いて待っていた。",
+   "image_en": "Bright clear autumn day on the top of a wooded hill with tall cedar trees: Iinuma Sadakichi holding a long old rifle in one hand and pointing with the other at a tall five-tiered white castle keep with layered dark tiled roofs on a rough grey stone base standing beyond a smokeless castle town in a wide basin, his friends cheering and starting down the slope, warm sunlight. Place the main person slightly right of center.",
+   "image": "Sadakichi points at the intact castle, friends cheer",
+   "chars": [
+    "sadakichi"
+   ],
+   "label": "城へ帰った",
+   "strong": true
+  },
+  {
+   "id": "G15",
+   "narration": "本当の歴史では、この日、町は煙に包まれ、少年19人がこの山で命を絶った。",
+   "real": "Byakkotai graves Iimoriyama Aizuwakamatsu",
+   "image_en": "A quiet row of small old stone grave markers on a wooded hill with incense smoke and offered flowers, autumn. No people.",
+   "chars": [],
+   "label": "19人",
+   "tts_text": "本当の歴史では、この日、町はけむりに包まれ、少年19人が、この山で命を絶った。",
+   "real_src": {
+    "題": "Footprints",
+    "url": "https://live.staticflickr.com/2372/2203532783_b3b8c784d5_b.jpg",
+    "説明ページ": "https://www.flickr.com/photos/10926483@N00/2203532783",
+    "検索語": "Byakkotai graves Iimoriyama Aizuwakamatsu",
+    "源": "openverse",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "H01",
+   "chapter": "残った天守",
+   "narration": "戦の無かった会津に、冬が来る。城下では、いつもの年越しの支度が進んだ。",
+   "image_en": "A snowy castle town in a basin at dusk, warm lights in the windows, the tall white keep dusted with snow, peaceful.",
+   "image": "Snowy Aizu town at dusk",
+   "chars": [],
+   "anim": "kling",
+   "tts_text": "いくさの無かった、あいづに、冬が来る。城下では、いつもの年越しの支度が進んだ。",
+   "motion": true
+  },
+  {
+   "id": "H02",
+   "narration": "鶴ヶ城の天守は、5つの屋根を重ねた白い城だ。",
+   "image_en": "A tall five-tiered white castle keep with layered dark tiled roofs on a rough grey stone base, a pine tree on the right, snow on the roofs, clear winter sky, the walls clean and unharmed.",
+   "image": "The white five-tiered keep of Tsuruga castle in snow",
+   "chars": [],
+   "label": "鶴ヶ城",
+   "tts_text": "つるがじょうの天守は、5つの屋根を重ねた白い城だ。"
+  },
+  {
+   "id": "H03",
+   "narration": "この世界では、その白い壁に、弾のあとは1つも無い。",
+   "image_en": "Close-up of the smooth white plaster wall and dark tiled eaves of a castle keep in clean winter sunlight, no damage at all. No people.",
+   "image": "Smooth white castle wall without damage",
+   "chars": [],
+   "label": "弾のあと0"
+  },
+  {
+   "id": "H04",
+   "narration": "春が来ると、城の堀に桜が映った。",
+   "image_en": "Cherry blossoms reflected in a castle moat in spring, the white keep above, townspeople strolling on the bank.",
+   "image": "Cherry blossoms reflected in the moat",
+   "chars": []
+  },
+  {
+   "id": "H05",
+   "narration": "飯沼貞吉たち20人も、少しずつ大人になっていく。",
+   "image_en": "Iinuma Sadakichi, a little taller, standing with his friends under the cherry trees by the moat, laughing together, spring sunlight. Place the main person slightly right of center.",
+   "image": "Sadakichi and friends laugh under cherry trees",
+   "chars": [
+    "sadakichi"
+   ],
+   "tts_text": "いいぬまさだきちたち20人も、少しずつ大人になっていく。"
+  },
+  {
+   "id": "H06",
+   "narration": "城下の学びやに通い、読み書きと算術を学んだ。",
+   "image_en": "Young samurai boys kneeling in rows at low desks in a wooden school hall, writing with brushes, a teacher walking between them, morning light. The papers are turned away so no writing is visible.",
+   "image": "Boys study in a wooden school hall",
+   "chars": []
+  },
+  {
+   "id": "H07",
+   "narration": "本当の歴史では、天守は戦で傷つき、1874年に取り壊された。",
+   "real": "https://commons.wikimedia.org/wiki/File:AizuCastle.jpg",
+   "image_en": "Old photograph of a damaged five-tiered white castle keep with holes in its walls on a rough stone base, a pine tree on the right, tall grass in front.",
+   "chars": [],
+   "label": "1874年",
+   "real_src": {
+    "題": "File:AizuCastle.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/AizuCastle.jpg/1920px-AizuCastle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:AizuCastle.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:AizuCastle.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "I01",
+   "chapter": "白髪の20人",
+   "narration": "それから、50年あまり。時代は、大正になっていた。",
+   "image_en": "Autumn leaves falling on an old stone path leading up a wooded hill with tall cedar trees, soft late afternoon light. No people.",
+   "image": "Stone path up the cedar hill in autumn",
+   "chars": [],
+   "label": "50年後"
+  },
+  {
+   "id": "I02",
+   "narration": "城の下の茶屋に、白髪の男たちが集まった。数えると、ちょうど20人。",
+   "image_en": "A group of white-haired old men in Western suits and kimono sitting together on benches of a tea house below a white castle keep, cups of tea, laughing, autumn afternoon.",
+   "image": "White-haired old men gather at a tea house",
+   "chars": [],
+   "label": "白髪の20人",
+   "strong": true,
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "I03",
+   "narration": "あの秋、飯盛山に登った20人だ。",
+   "image_en": "Iinuma Sadakichi as an old man, sitting among the white-haired friends at the tea house, looking up at the hill behind with a gentle smile. Place the main person slightly right of center.",
+   "image": "Old Sadakichi looks up at the hill",
+   "chars": [
+    "sadakichi_old"
+   ],
+   "tts_text": "あの秋、いいもりやまに登った20人だ。"
+  },
+  {
+   "id": "I04",
+   "narration": "あの日、山の上から見た城を、今も覚えておる。",
+   "image_en": "Close-up of old Iinuma Sadakichi's wrinkled face, eyes moist, gazing toward the white castle keep in warm autumn light. Place the main person slightly right of center.",
+   "image": "Close-up of old Sadakichi, eyes moist",
+   "chars": [
+    "sadakichi_old"
+   ],
+   "voice": "sadakichi_old"
+  },
+  {
+   "id": "I05",
+   "narration": "20人は、昔の話をしながら、日が暮れるまで茶を飲んだ。",
+   "same_as": "I02",
+   "chars": []
+  },
+  {
+   "id": "I06",
+   "narration": "本当の歴史でただ1人助かった飯沼貞吉は、電信の技師になったと伝わる。",
+   "tts_text": "本当の歴史で、ただ1人助かった、いいぬまさだきちは、電信の技師になったと伝わる。",
+   "image_en": "Workers raising tall wooden telegraph poles and stringing wires along a country road in Meiji-era Japan, an engineer in a dark Western suit directing them, wide sky. Faded old-memory colors.",
+   "image": "Meiji workers raise telegraph poles",
+   "chars": [],
+   "label": "電信の技師",
+   "strong": true,
+   "payoff": true
+  },
+  {
+   "id": "J01",
+   "chapter": "今の鶴ヶ城",
+   "narration": "そして、今。会津若松の町には、新しい建物が並ぶ。",
+   "tts_text": "そして、今。あいづわかまつの町には、新しい建物が並ぶ。",
+   "image_en": "A modern street of Aizu-Wakamatsu with low buildings and cars at a distance, and the tall five-tiered white castle keep rising behind green trees, clear day.",
+   "image": "Modern Aizu-Wakamatsu with the keep behind trees",
+   "chars": [],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "J02",
+   "narration": "この世界の会津若松には、江戸時代の天守が、そのまま立っている。",
+   "image_en": "A tall five-tiered white castle keep with layered dark tiled roofs on a rough grey stone base, a pine tree on the right, old weathered wood and plaster, tourists photographing it from below, bright day.",
+   "image": "The original Edo-period keep with tourists",
+   "chars": [],
+   "label": "江戸の天守",
+   "strong": true,
+   "tts_text": "この世界の、あいづわかまつには、江戸時代の天守が、そのまま立っている。"
+  },
+  {
+   "id": "J03",
+   "narration": "柱も瓦も、少年たちが見上げた時のままだ。国の宝として守られている。",
+   "image_en": "Close-up of old dark wooden pillars and worn grey roof tiles of a castle keep with moss in the cracks, soft daylight. No people.",
+   "image": "Old pillars and worn tiles of the keep",
+   "chars": []
+  },
+  {
+   "id": "J04",
+   "narration": "飯盛山は、町を見下ろす、見晴らしのいい山のままだ。春には親子が登っていく。",
+   "tts_text": "いいもりやまは、町を見下ろす、見晴らしのいい山のままだ。春には親子が登っていく。",
+   "image_en": "A sunny wooded hill with tall cedar trees and a stone stairway, families with children climbing it happily, a town below.",
+   "image": "Families climb the sunny cedar hill",
+   "chars": []
+  },
+  {
+   "id": "J05",
+   "narration": "本当の歴史では、今の天守は1965年の建て直しで、2011年に赤い瓦になった。",
+   "real": "Tsuruga Castle red roof tiles Aizuwakamatsu",
+   "image_en": "A tall white castle keep with red-brown roof tiles on a high stone base under a blue sky, green trees.",
+   "chars": [],
+   "label": "1965年",
+   "tts_text": "本当の歴史では、今の天守は1965年の建て直しで、2011年に、赤いかわらになった。",
+   "real_src": {
+    "題": "鶴ヶ城周辺景観",
+    "url": "https://cb-contents.s3.ap-northeast-1.amazonaws.com/contents/eedf1aad-af5b-49c4-95be-3d2e193fb981/eedf1aad-af5b-49c4-95be-3d2e193fb981_thumbnail.jpg",
+    "説明ページ": "https://cb.bunka.go.jp/ja/contents/60ddfc2e-a032-49f3-95fe-9d0e18088645",
+    "検索語": "Tsuruga Castle red roof tiles Aizuwakamatsu",
+    "源": "japan_search",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "K01",
+   "chapter": "どっちの日本",
+   "narration": "では、鳥羽・伏見で幕府が勝った日本は、どこへ向かったか。",
+   "image_en": "Tokugawa Yoshinobu, standing on the veranda of a palace at dusk looking west over the roofs of Kyoto, wind in his sleeves, uncertain face. Place the main person slightly right of center.",
+   "image": "Yoshinobu looks west over Kyoto at dusk",
+   "chars": [
+    "yoshinobu"
+   ],
+   "tts_text": "では、とば・ふしみで幕府が勝った日本は、どこへ向かったか。"
+  },
+  {
+   "id": "K02",
+   "narration": "良い未来。1898年の春、天守の下で、白髪まじりの20人がそろって花見をする。",
+   "image_en": "Bright spring day seen from the top of a wooded hill with tall cedar trees: a castle town spread across a wide basin below full of blooming cherry trees, and beyond it a tall five-tiered white castle keep with layered dark tiled roofs on a rough grey stone base; in the foreground a group of middle-aged men with greying hair having a picnic under cherry blossoms, laughing.",
+   "image": "Greying men picnic under cherry blossoms, keep beyond",
+   "chars": [],
+   "label": "良い未来",
+   "strong": true,
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "K03",
+   "narration": "悪い未来。1877年、薩摩がふたたび兵を挙げ、大人になった20人も西の戦へ向かう。",
+   "image_en": "Grey stormy day seen from the top of a wooded hill with tall cedar trees: a castle town spread across a wide basin below, a long column of soldiers in dark uniforms marching out of the town toward the western mountains, and beyond it a tall five-tiered white castle keep with layered dark tiled roofs on a rough grey stone base, women watching from the hill.",
+   "image": "Soldiers march west from the town, keep beyond",
+   "chars": [],
+   "label": "悪い未来",
+   "strong": true,
+   "anim": "kling",
+   "tts_text": "悪い未来。1877年、さつまが、ふたたび兵を挙げ、大人になった20人も、西のいくさへ向かう。",
+   "motion": true
+  },
+  {
+   "id": "K04",
+   "narration": "本当の歴史でも1877年、西郷隆盛は鹿児島で兵を挙げた。西南戦争だ。",
+   "real": "https://commons.wikimedia.org/wiki/File:Saigo_Takamori.jpg",
+   "image_en": "Portrait of a large Japanese man with thick eyebrows and big eyes in a dark kimono, old print.",
+   "chars": [],
+   "label": "西南戦争",
+   "tts_text": "本当の歴史でも1877年、さいごうたかもりは、かごしまで兵を挙げた。せいなんせんそうだ。",
+   "real_src": {
+    "題": "File:Saigo Takamori.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Saigo_Takamori.jpg/1920px-Saigo_Takamori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Saigo_Takamori.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Saigo_Takamori.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "K05",
+   "narration": "あなたは、どっちの日本になったと思いますか。",
+   "image_en": "Iinuma Sadakichi, the boy standing on the cedar hilltop looking down at the castle town, one side of the basin lit by warm spring sunlight and the other side falling into grey storm shadow. Place the main person slightly right of center.",
+   "image": "Sadakichi on the hilltop, light and shadow",
+   "chars": [
+    "sadakichi"
+   ],
+   "label": "どっちの日本？",
+   "strong": true
+  },
+  {
+   "id": "K06",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えてください。",
+   "same_as": "D08",
+   "chars": []
+  },
+  {
+   "id": "K07",
+   "narration": "ここまで見てくださって、ありがとうございます。このチャンネルでは、毎回1つだけ歴史を変えてみています。よければ、チャンネル登録で応援してください。",
+   "same_as": "A06",
+   "label": "チャンネル登録",
+   "chars": []
+  },
+  {
+   "id": "K08",
+   "narration": "それでは、また次の世界線で。",
+   "same_as": "G11",
+   "chars": []
+  }
+ ],
+ "tempo": 1.15,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}
