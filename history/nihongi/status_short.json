@@ -1,14 +1,1 @@
-{
- "work": "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/S227_r119",
- "done": [
-  "pick",
-  "write",
-  "gate_script",
-  "voice"
- ],
- "started": "2026-12-29T10:00:57+09:00",
- "tries": 1,
- "code": "1558285b5bdb",
- "stage": "images",
- "updated": "2026-12-29T10:15:21+09:00"
-}
+{}
