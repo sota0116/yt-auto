@@ -1,0 +1,306 @@
+{
+ "format": "short",
+ "title": "もしも今の大学生が池田屋事件の前夜にいたら。新選組が踏み込むと、宿は空っぽ #もしも #日本史 #幕末",
+ "promise": "1864年の池田屋事件の前の晩に、今の大学生が池田屋にいて志士に知らせると、新選組が踏み込んだ座敷が空っぽになり、実際の夜との違い（死者は7人とも9人とも）が分かる。",
+ "desc": "あなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※今の大学生が池田屋で目を覚まし、志士に新選組が来ると知らせて、踏み込んだ座敷が空っぽになる話は作り話です。元治元年6月5日（1864年7月8日）に京都・三条小橋の旅籠池田屋で新選組が志士を襲ったこと（池田屋事件）、同じ日の朝に新選組が古高俊太郎を捕らえたこと、踏み込んだのが近藤勇・沖田総司ら4人、志士が20人以上だったこと、志士の死者の数が7人とも9人ともいわれることは、史実をもとにしています（京都市『坂本龍馬と歩く京のまち』、霊山歴史館の企画展の紹介、和樂web ほか）。月日は当時の暦です。\n※歌川広重『東海道五十三次之内 大尾 京師 三条大橋』：Wikimedia Commons（メトロポリタン美術館・CC0）。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "日本史",
+  "幕末",
+  "池田屋事件",
+  "新選組",
+  "近藤勇",
+  "タイムスリップ",
+  "雑学"
+ ],
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯と夕日の暖かい色。縦長で1枚の絵に1つの場面（コマ割り・上下2分割にしない・枠を付けない）。大事な物は画面の縦30〜65%・真ん中。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "banner": [
+  "アナザー日本紀",
+  "池田屋が空っぽに"
+ ],
+ "bgm": null,
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "characters_dir": "../../characters",
+ "characters": {
+  "student": {
+   "name": "今の大学生（20歳前後・名の無い1人）",
+   "desc_en": "A modern Japanese university student about twenty: slim build, short messy black hair, round black-rimmed glasses, honest anxious face, plain grey hooded sweatshirt with no letters or logos, dark blue jeans, white sneakers, a plain black backpack on one shoulder."
+  }
+ },
+ "fiction": true,
+ "world_rules": [
+  "今の大学生1人だけが、1864年の京へ来ている。大学生は日本史の授業で習ったので『6月5日の夜、池田屋に新選組が踏み込む』ことだけを知っている。人数・時刻・死者の数は知らない（数を言うのは語り手だけ）。",
+  "大学生は古高俊太郎が捕まったことを、宿で聞いた騒ぎで知る（n03・n04 の語りは語り手の文。大学生は名前を口に出さない）。",
+  "志士たちは今夜のことを知らない。大学生のひと言（n09）で初めて知り、信じて宿を出る（作り話）。",
+  "新選組は大学生のことも、志士が知らせを受けたことも知らない。だから予定どおり池田屋へ踏み込む。",
+  "ずらしたのは『今の大学生が前の晩から池田屋にいる』の1つだけ。6月5日の朝の古高の捕縛、近藤勇ら4人の踏み込み、志士が20人以上という人数は史実どおり。志士が逃げて座敷が空っぽになるのは作り話。"
+ ],
+ "world_terms": [
+  "夜",
+  "来る",
+  "来ます",
+  "知らせ",
+  "言えば",
+  "大学生"
+ ],
+ "voices": {
+  "student": 12
+ },
+ "competitor_note": "TTP：題材と骨格（今の者1人が事件の前夜に実在の人のそばにいて、翌朝を知っているのは自分だけ・知らせる先で結末が分かれる）を競合メモの c1CLA5GPX8o（1日36,430・登録者の417.29倍。本能寺の変を前もって信長に伝えたら）と、ネタの候補1（池田屋事件の前夜の京）から借りた。題の型は手順書 §3 の「もしも〜。目に浮かぶ結果」、題の頭に今の立場（大学生）を置く形は c1CLA5GPX8o（女子高生）。つかみの型は手順書 §3 の『もしも〜たら、〜はどうなる』。見せ方で足した物：谷（n06 志士で埋まった座敷）と山（n11 踏み込んだ座敷が空っぽ）を同じ座敷・同じ戸口からの構図で頼み、人の有無だけで落差を見せる。分かれ道（n07）と締め（n14）は hook と同じ宿の戸口から2本の道を見る構図にした。文・言い回し・絵は写していない",
+ "facts": [
+  "京都市産業観光局『坂本龍馬と歩く京のまち 三条〜四条界わい』https://ja.kyoto.travel/ryoma/area02.html （本文で確認）：『古高（ふるたか）俊太郎の捕縛で発覚したクーデター計画を阻止すべく、元治元年（1864）6月5日、新選組が池田屋で密談していた志士を急襲する。突入した新選組は近藤勇、沖田総司ら4人。志士たちは20人以上だったが、9人の死者を出し大多数が捕縛された。』所在は『京都市中京区三条通木屋町西入中島町』。台本 n02・n06・n11・n13 の根拠。クーデター計画は台本で言わない",
+  "日本博物館協会 museum.or.jp『新選組と京の動乱 〜池田屋事件、禁門の変160年〜』（霊山歴史館の企画展・2024年）https://www.museum.or.jp/event/116324 （本文で確認）：『元治元年（１８６４）６月５日、新選組の武田観柳斎ら８人は、不審な行動をしていた商人の桝屋喜右衛門を捕縛しました。』『本名は古高俊太郎だと自白しました。』『これが池田屋事件に発展します。』『同年６月４日（池田屋事件の前日）、長州藩は失地回復を目指して率兵上洛することを決定しました。』台本 n03 の根拠（朝と言う所は和樂web の『6月5日早朝』で確かめた）",
+  "和樂web『池田屋事件』https://intojapanwaraku.com/rock/culture-rock/18171/ と5ページ目 https://intojapanwaraku.com/rock/culture-rock/18171/5/ （本文で確認）：『元治元年（1864）6月5日、祇園祭宵々山の夜。』『6月5日早朝、…古高俊太郎（ふるたかしゅんたろう）を捕え尋問した』『出動人数は局長近藤勇以下34人』。近藤の手紙の数は『打取7人、手負2人、召取23人』で『事件翌日にかけて会津藩などとともに行った残党狩りを含めての数』。池田屋で何人が討たれたかの正確な記録は無く、推定は闘死4・脱出後に絶命4・捕縛3・脱出5。台本 n13 は京都市の9人と近藤の手紙の打取7人を並べて『7人とも9人ともいわれる』にした",
+  "Wikipedia『Ikedaya incident』https://en.wikipedia.org/wiki/Ikedaya_incident （本文で確認）：1864年7月8日、京都・三条河原町の池田屋。新選組の参加は34人（近藤の組10人・土方の組24人）。志士の死者8人・捕縛23人と書く。京に火を放つ計画があったかは歴史家の間で分かれる。死者の数が出どころで分かれる（7・8・9）ので、台本は幅で言い、放火の計画は言わない。同じ本文（書き直しで読み直した）：『Because of the arrest, the Chōshū retainers decided to gather at Ikedaya, and they tried to take countermeasures.』（古高を取り返す相談だったという話は、桂小五郎の後年の話として書かれる）。台本 n04 の根拠。取り返す相談は説なので声で言わない",
+  "neta.json の fact_main を本文と1文ずつ照らした：『元治元年6月5日（1864年7月8日）』は京都市・霊山歴史館の紹介・Wikipedia にある。『三条小橋の旅籠池田屋』は和樂web（『三条小橋西の旅籠池田屋』）にある（公的な京都市のページは『三条通木屋町西入』）。『尊王攘夷派の志士』の『尊王攘夷派』は読めた公的な本文に無く、台本では『志士』とだけ言った。『打取7人・手負2人・召取23人』と『残党狩りを含み』は和樂web にある（公的な出どころの本文では見つからず）",
+  "本物の画像 n04（書き直しで n03 から n04 へ移した。三条の池田屋へ志士が集まる場面の背景）：Wikimedia Commons『File:東海道五十三次之内 大尾 京師 三条大橋-Kyoto, Sanjo Ohashi MET DP122235.jpg』（歌川広重・1833〜34年ごろ・メトロポリタン美術館・CC0・1884×1271）。題の『大尾』は東海道五十三次の終わりの意味。台本の前に開いて目で見た形（多くの黒い木の脚に支えられた朱の欄干の長い橋・浅い青い川と白い砂州・橋を渡る駕籠と傘の旅人・青い瓦の町並み・後ろの赤茶の山）を、n04 と n14 の image_en に書いた",
+  "前の回との重なり（改善ログ 2026-12-29 L126 の『次』を入れた）：同じ時代の前の回を grep で照らした。S158（近藤勇の身分の札・produced.json）は近藤勇の本物の肖像と『百姓から幕臣』を使い、L126 は鳥羽・伏見の新選組を使っていた。今回は近藤の肖像・身分・鳥羽伏見を使わず、本物の画像は三条大橋の浮世絵にした",
+  "月日の暦：出どころはどれも元治元年6月5日を和暦の月日で書き、西暦は7月8日。台本の月日は当時の暦として言い、概要欄に『月日は当時の暦です』と書いた",
+  "今の大学生が6月4日の夜から池田屋にいること、志士に知らせて志士が裏口から逃げ、新選組が踏み込んだ座敷が空っぽになる場面は作り話"
+ ],
+ "cuts": [
+  {
+   "id": "n01",
+   "hook": "大学生が\n池田屋へ",
+   "narration": "もしも今の大学生が池田屋にいたら、新選組は空振りか。",
+   "tts_text": "もしも、今の大学生が、いけだやにいたら、しんせんぐみは、からぶりか。",
+   "highlight": [
+    "池田屋",
+    "空振り"
+   ],
+   "image_en": "At dusk the student stands frozen in the open front doorway of an old two-story wooden Kyoto inn with dark lattice windows and blank paper lanterns, looking out with wide shocked eyes; in front of him the narrow street splits into two lanes, the left lane lit by cold pale blue light and the right lane lit by warm orange lantern light. Face around the middle of the frame, wide space above.",
+   "shots": [
+    "n01",
+    "n01@face"
+   ],
+   "chars": [
+    "student"
+   ],
+   "anim": "kling",
+   "image": "At dusk the student stands frozen in the open front doorway of an old two-story wooden Kyoto inn with dark lattice windows and blank paper lanterns, looking out with wide shocked eyes; in front of him the narrow street splits into two lanes, the left lane lit by cold pale blue light and the right lane lit by warm orange lantern light. Face around the middle of the frame, wide space above.",
+   "motion": true
+  },
+  {
+   "id": "n02",
+   "narration": "授業で習う池田屋事件の前夜、京の宿で目覚める。",
+   "tts_text": "授業で習う、いけだや事件の前夜、京の宿で目覚める。",
+   "highlight": [
+    "池田屋"
+   ],
+   "image_en": "The student sits up on a thin futon in a lantern-lit tatami guest room of an old Kyoto inn at night, a low folding screen and a round paper window behind him, staring at his own hoodie and sneakers in disbelief.",
+   "shots": [
+    "n02",
+    "n02@face"
+   ],
+   "chars": [
+    "student"
+   ],
+   "image": "The student sits up on a thin futon in a lantern-lit tatami guest room of an old Kyoto inn at night, a low folding screen and a round paper window behind him, staring at his own hoodie and sneakers in disbelief."
+  },
+  {
+   "id": "n03",
+   "narration": "6月5日の朝、新選組が古高俊太郎を捕らえた。",
+   "tts_text": "ろくがついつかの朝、しんせんぐみが、ふるたかしゅんたろうを捕らえた。",
+   "highlight": [
+    "古高俊太郎"
+   ],
+   "image_en": "Morning on a narrow Kyoto street of dark wooden merchant houses: several men in pale sky-blue haori with white zigzag mountain-pattern sleeve edges lead away a merchant in a plain brown kimono with his hands tied by rope, his face turned down; townspeople peek from behind half-closed shutters.",
+   "shots": [
+    "n03",
+    "n03@close"
+   ],
+   "chars": [],
+   "image": "Morning on a narrow Kyoto street of dark wooden merchant houses: several men in pale sky-blue haori with white zigzag mountain-pattern sleeve edges lead away a merchant in a plain brown kimono with his hands tied by rope, his face turned down; townspeople peek from behind half-closed shutters."
+  },
+  {
+   "id": "n04",
+   "narration": "志士は捕縛を受け、池田屋に集まると決めた。",
+   "tts_text": "ししは、ほばくを受け、いけだやに集まると決めた。",
+   "highlight": [
+    "池田屋に集まる"
+   ],
+   "image_en": "A long wooden bridge with red railings on many dark wooden legs crosses a shallow blue river with white sandbars; travelers with a palanquin and paper umbrellas walk across, a town of blue tile roofs and a rust-red mountain behind.",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1%E4%B9%8B%E5%86%85_%E5%A4%A7%E5%B0%BE_%E4%BA%AC%E5%B8%AB_%E4%B8%89%E6%9D%A1%E5%A4%A7%E6%A9%8B-Kyoto%2C_Sanjo_Ohashi_MET_DP122235.jpg",
+   "shots": [
+    "n04",
+    "n04@right"
+   ],
+   "chars": [],
+   "real_src": {
+    "題": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1%E4%B9%8B%E5%86%85_%E5%A4%A7%E5%B0%BE_%E4%BA%AC%E5%B8%AB_%E4%B8%89%E6%9D%A1%E5%A4%A7%E6%A9%8B-Kyoto%2C_Sanjo_Ohashi_MET_DP122235.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1%E4%B9%8B%E5%86%85_%E5%A4%A7%E5%B0%BE_%E4%BA%AC%E5%B8%AB_%E4%B8%89%E6%9D%A1%E5%A4%A7%E6%A9%8B-Kyoto%2C_Sanjo_Ohashi_MET_DP122235.jpg",
+    "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1%E4%B9%8B%E5%86%85_%E5%A4%A7%E5%B0%BE_%E4%BA%AC%E5%B8%AB_%E4%B8%89%E6%9D%A1%E5%A4%A7%E6%A9%8B-Kyoto%2C_Sanjo_Ohashi_MET_DP122235.jpg",
+    "検索語": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1%E4%B9%8B%E5%86%85_%E5%A4%A7%E5%B0%BE_%E4%BA%AC%E5%B8%AB_%E4%B8%89%E6%9D%A1%E5%A4%A7%E6%A9%8B-Kyoto%2C_Sanjo_Ohashi_MET_DP122235.jpg",
+    "源": "url",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "n05",
+   "narration": "大学生は青ざめる。夜には、この宿に新選組が来る。",
+   "tts_text": "大学生は青ざめる。夜には、この宿に、しんせんぐみが来る。",
+   "highlight": [
+    "新選組が来る"
+   ],
+   "image_en": "Close view of the student at the lattice window of the inn's upper floor, gripping the wooden bars, his face gone pale with sweat on his forehead as he watches the morning street below.",
+   "shots": [
+    "n05",
+    "n05@face"
+   ],
+   "chars": [
+    "student"
+   ],
+   "image": "Close view of the student at the lattice window of the inn's upper floor, gripping the wooden bars, his face gone pale with sweat on his forehead as he watches the morning street below."
+  },
+  {
+   "id": "n06",
+   "narration": "日が暮れると、志士が20人以上集まってきた。",
+   "tts_text": "日が暮れると、ししが、にじゅうにん以上集まってきた。",
+   "highlight": [
+    "20人以上"
+   ],
+   "image_en": "Seen from the sliding doorway, the same lantern-lit tatami guest room with the low folding screen and the round paper window is packed with more than twenty young samurai in plain dark kimonos and topknots, sitting close and whispering over sake cups; the student kneels small at the near left corner, looking up at them.",
+   "shots": [
+    "n06",
+    "n06@close"
+   ],
+   "chars": [
+    "student"
+   ],
+   "image": "Seen from the sliding doorway, the same lantern-lit tatami guest room with the low folding screen and the round paper window is packed with more than twenty young samurai in plain dark kimonos and topknots, sitting close and whispering over sake cups; the student kneels small at the near left corner, looking up at them."
+  },
+  {
+   "id": "n07",
+   "narration": "知らせる先は2つ。新選組か、志士か。",
+   "tts_text": "知らせる先は、ふたつ。しんせんぐみか、ししか。",
+   "highlight": [
+    "新選組か、志士か"
+   ],
+   "image_en": "Night at the open front doorway of the old two-story wooden inn with dark lattice windows and blank paper lanterns: the student stands on the threshold seen from behind, his backpack on one shoulder, facing the street that splits into two lanes, the left lane lit by cold pale blue light and the right lane lit by warm orange lantern light. Figure around the middle of the frame.",
+   "shots": [
+    "n07",
+    "n07@close"
+   ],
+   "chars": [
+    "student"
+   ],
+   "image": "Night at the open front doorway of the old two-story wooden inn with dark lattice windows and blank paper lanterns: the student stands on the threshold seen from behind, his backpack on one shoulder, facing the street that splits into two lanes, the left lane lit by cold pale blue light and the right lane lit by warm orange lantern light. Figure around the middle of the frame."
+  },
+  {
+   "id": "n08",
+   "narration": "新選組に言えば、この座敷で斬り合いが始まる。",
+   "tts_text": "しんせんぐみに言えば、この座敷で、斬り合いが始まる。",
+   "highlight": [
+    "斬り合い"
+   ],
+   "image_en": "The student squeezes his eyes shut and clutches his head with both hands in the dark corridor of the inn, while through a half-open sliding door behind him the crowded lantern-lit room of young samurai laughs, unaware.",
+   "shots": [
+    "n08",
+    "n08@face"
+   ],
+   "chars": [
+    "student"
+   ],
+   "image": "The student squeezes his eyes shut and clutches his head with both hands in the dark corridor of the inn, while through a half-open sliding door behind him the crowded lantern-lit room of young samurai laughs, unaware."
+  },
+  {
+   "id": "n09",
+   "narration": "日が暮れたら、新選組がここへ来ます！",
+   "tts_text": "日が暮れたら、しんせんぐみが、ここへ来ます！",
+   "voice": "student",
+   "image_en": "The student bursts into the lantern-lit guest room and shouts with his arm stretched out, eyes wide; the young samurai in dark kimonos all turn toward him at once, sake cups stopped in mid-air.",
+   "shots": [
+    "n09",
+    "n09@face"
+   ],
+   "chars": [
+    "student"
+   ],
+   "image": "The student bursts into the lantern-lit guest room and shouts with his arm stretched out, eyes wide; the young samurai in dark kimonos all turn toward him at once, sake cups stopped in mid-air."
+  },
+  {
+   "id": "n10",
+   "narration": "志士たちは、裏口から夜の町へ散った。",
+   "tts_text": "ししたちは、うらぐちから、夜の町へ散った。",
+   "highlight": [
+    "裏口"
+   ],
+   "image_en": "Young samurai in plain dark kimonos slip one by one out of a small back door of the inn into a dark narrow alley beside a quiet canal, hands on their sword hilts, disappearing into the night; the student holds the door open.",
+   "shots": [
+    "n10",
+    "n10@right"
+   ],
+   "chars": [
+    "student"
+   ],
+   "image": "Young samurai in plain dark kimonos slip one by one out of a small back door of the inn into a dark narrow alley beside a quiet canal, hands on their sword hilts, disappearing into the night; the student holds the door open."
+  },
+  {
+   "id": "n11",
+   "narration": "近藤勇ら4人が踏み込むと、座敷は空っぽ。",
+   "tts_text": "こんどういさみら、よにんが踏み込むと、座敷は空っぽ。",
+   "highlight": [
+    "空っぽ"
+   ],
+   "image_en": "Seen from the same sliding doorway, the same lantern-lit tatami guest room with the low folding screen and the round paper window is completely empty; four men in pale sky-blue haori with white zigzag mountain-pattern sleeve edges and white headbands stand stunned in the doorway at the near side, seen from behind, swords still in their scabbards, only scattered sake cups and cushions left on the floor.",
+   "shots": [
+    "n11",
+    "n11@close"
+   ],
+   "chars": [],
+   "anim": "kling",
+   "peak": true,
+   "image": "Seen from the same sliding doorway, the same lantern-lit tatami guest room with the low folding screen and the round paper window is completely empty; four men in pale sky-blue haori with white zigzag mountain-pattern sleeve edges and white headbands stand stunned in the doorway at the near side, seen from behind, swords still in their scabbards, only scattered sake cups and cushions left on the floor.",
+   "motion": true
+  },
+  {
+   "id": "n12",
+   "narration": "残っていたのは、まだ温かい茶碗だけ。",
+   "highlight": [
+    "茶碗だけ"
+   ],
+   "image_en": "Close view of a few small tea bowls and sake cups left on the tatami floor of the empty lantern-lit room, a thin thread of steam still rising from one bowl, a pale sky-blue sleeve with a white zigzag edge reaching toward it.",
+   "shots": [
+    "n12",
+    "n12@close"
+   ],
+   "chars": [],
+   "image": "Close view of a few small tea bowls and sake cups left on the tatami floor of the empty lantern-lit room, a thin thread of steam still rising from one bowl, a pale sky-blue sleeve with a white zigzag edge reaching toward it."
+  },
+  {
+   "id": "n13",
+   "narration": "実際は、志士の死者は7人とも9人ともいわれる。",
+   "tts_text": "実際は、ししの死者は、ななにんとも、きゅうにんともいわれる。",
+   "highlight": [
+    "7人とも9人とも"
+   ],
+   "image_en": "Faded old-memory colors: the old two-story wooden inn on a quiet street at night, its lattice windows dark and its blank paper lantern unlit, a few men in pale sky-blue haori standing guard at the closed door.",
+   "shots": [
+    "n13",
+    "n13@right"
+   ],
+   "chars": [],
+   "image": "Faded old-memory colors: the old two-story wooden inn on a quiet street at night, its lattice windows dark and its blank paper lantern unlit, a few men in pale sky-blue haori standing guard at the closed door."
+  },
+  {
+   "id": "n14",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えて。",
+   "image_en": "At dawn the student stands on the threshold of the old two-story wooden inn's front doorway, seen from behind, looking at the street that splits into two lanes, one lit by cold pale blue light and one by warm orange light; far beyond, a long wooden bridge with red railings crosses the river under a rust-red mountain.",
+   "shots": [
+    "n14"
+   ],
+   "chars": [
+    "student"
+   ],
+   "image": "At dawn the student stands on the threshold of the old two-story wooden inn's front doorway, seen from behind, looking at the street that splits into two lanes, one lit by cold pale blue light and one by warm orange light; far beyond, a long wooden bridge with red railings crosses the river under a rust-red mountain."
+  }
+ ],
+ "tempo": 1.35,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}
