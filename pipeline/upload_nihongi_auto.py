@@ -44,7 +44,7 @@ def description(work, kind):
             d = d.replace(m.group(0), m.group(0).rstrip("。") + "、" + "、".join(miss))
         else:
             d = d.rstrip() + "\n\n音声：" + "、".join(names)
-    if "PR" in d:
+    if re.search(r"(?<![A-Za-z])PR(?![A-Za-z])|ＰＲ", d):
         sys.exit("【止まりました】説明文に PR の文字があります（手順書 §10）")
     if len(s["title"]) > 100 or len(d) > 5000 or any(c in s["title"] + d for c in "<>"):
         sys.exit("【止まりました】タイトルか説明が長すぎるか、< > が入っています")

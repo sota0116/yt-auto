@@ -24,14 +24,14 @@ elif [ "$mode" = "sub" ]; then
   else
     out=$(CLAUDE_CODE_OAUTH_TOKEN="${MAIN_TOKEN:-}" timeout 180 claude -p "1 とだけ答えて" --model haiku 2>&1)
     rc=$?
-    if [ $rc -eq 0 ] && ! printf '%s' "$out" | grep -qiE "limit|hit your|invalid|unauthori|401|403|credit|error"; then
+    if [ $rc -eq 0 ] && ! printf '%s' "$out" | grep -qiE "limit|hit your|invalid|unauthori|401|403|credit|error|disabled Claude subscription access"; then
       pick=main
       why="元のアカウントで試して通った"
     else
       pick=sub
       kind="その他"
       printf '%s' "$out" | grep -qiE "limit|hit your|credit" && kind="使用量の上限"
-      printf '%s' "$out" | grep -qiE "invalid|unauthori|401|403" && kind="鍵が通らない"
+      printf '%s' "$out" | grep -qiE "invalid|unauthori|401|403|disabled Claude subscription access" && kind="鍵が通らない"
       why="元のアカウントが使えない（終了コード $rc・$kind）"
     fi
   fi

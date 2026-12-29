@@ -231,7 +231,7 @@ def run(work, stage, args, ch, ok=(0,), timeout=4 * 3600, env=None):
         add_cost(ch, work, stage, yen_in(r.stdout))
     tail = "\n".join(x for x in out.strip().splitlines()[-20:])  # クラウドのログで落ちた理由まで読めるように（2026-10-25 に4行から増やした）
     print(f"[{stage}] 終了コード {r.returncode}・{(time.time() - t0) / 60:.1f}分\n{tail}", flush=True)
-    if "OAuth token revoked" in out or "Failed to authenticate" in out:
+    if "OAuth token revoked" in out or "Failed to authenticate" in out or "disabled Claude subscription access" in out:
         # 台本の失敗ではない。前は「台本ゲートで3回不合格」と出て失敗の数に入り、その回を飛ばすおそれがあった（2026-10-30 全チャンネルで起きた）
         raise Wait(f"{stage} で Claude のログインが切れています（GitHub の Secrets の CLAUDE_CODE_OAUTH_TOKEN を入れ直すと、次の実行で続きから作ります）")
     # 「You've hit your org's monthly spend limit」も拾う（2026-11-07 psy/spi/nihongi で取りこぼし、台本ゲートの不合格に数えていた）
@@ -526,17 +526,24 @@ def unpark(ch, kind=None):
 
 def bad_frame_cuts(work):
     """完成動画ゲート（_gate_video.json）で落ちたのが画面だけの時、落ちた画面の秒からカットを引き、{絵のカットの id: 作り直しの英語の指示} を返す。
-    秒は組み立てが残した _build/<id>_v.wav（1カットの声＋間）の長さを足して決める（build_long_psy.py と同じ並び）。
+    秒は組み立てが残した _build/<id>_v.wav（ショートは _build_short/<id>_v.wav）の長さを足して決める。
     長さ・声の大きさ・無音・動く絵の不合格が混じる時、カットが引けない時、図やカードのカットの時は {}（絵の作り直しでは直らない）"""
     g = jload(os.path.join(work, "_gate_video.json"), {})
     bad = g.get("不合格") or []
     if not bad or not all(b.startswith("画面") for b in bad):
         return {}
-    cuts = jload(os.path.join(work, "script.json"), {}).get("cuts", [])
+    s = jload(os.path.join(work, "script.json"), {})
+    cuts = s.get("cuts", [])
+    is_short = s.get("format") == "short" and os.path.isdir(os.path.join(work, "_build_short"))
+    bdir, altdir = ("_build_short", "_build") if is_short else ("_build", "_build_short")
     by_id, spans, t = {c.get("id"): c for c in cuts}, [], 0.0
-    for c in (c for c in cuts if c.get("narration")):
-        p = os.path.join(work, "_build", c["id"] + "_v.wav")
+    for c in cuts:
+        p = os.path.join(work, bdir, c["id"] + "_v.wav")
         if not os.path.exists(p):
+            p = os.path.join(work, altdir, c["id"] + "_v.wav")
+        if not os.path.exists(p):
+            if not c.get("narration"):
+                continue
             return {}
         with wave.open(p) as w:
             d = w.getnframes() / w.getframerate()
@@ -571,8 +578,10 @@ def swap_bad_frames(work, fixes):
     for bad in fixes:
         if bad not in ids:
             continue
+        need_mp4 = os.path.exists(os.path.join(img, bad + ".mp4"))
+        ok_for = lambda i: ok(i) and (not need_mp4 or os.path.exists(os.path.join(img, i + ".mp4")))
         k = ids.index(bad)
-        near = next((ids[j] for j in list(range(k - 1, -1, -1)) + list(range(k + 1, len(ids))) if ok(ids[j])), None)
+        near = next((ids[j] for j in list(range(k - 1, -1, -1)) + list(range(k + 1, len(ids))) if ok_for(ids[j])), None)
         if not near:
             continue
         os.makedirs(old, exist_ok=True)
@@ -887,17 +896,20 @@ def _make_one(ch, st, upload, kind, continuing=False):
     def restore_real():
         """実画像（real）のカットは台本から image を外して png だけを置くので、作業フォルダが作り直されて png が消えると「絵がないカット」で
         毎回止まる（2026-11-19 nihongi L111 が8カットで止まり続けた）。絵の段へ戻す前に、real の検索語で取り直す。1枚でも置けたら True"""
+        sp2 = os.path.join(work, "script.json")
+        s = jload(sp2, {})
+        missing = [c for c in s.get("cuts", [])
+                   if c.get("real") and not c.get("image") and not c.get("same_as")
+                   and not os.path.exists(os.path.join(work, "images", c["id"] + ".png"))]
+        if not missing:
+            return False
         try:
             import real_images
         except Exception:
             return False
-        sp2 = os.path.join(work, "script.json")
-        s = jload(sp2, {})
         size = (1080, 1920) if s.get("format") == "short" else (1920, 1080)
-        avoid, ok = set(), False
-        for c in s.get("cuts", []):
-            if not c.get("real") or c.get("image") or c.get("same_as") or os.path.exists(os.path.join(work, "images", c["id"] + ".png")):
-                continue
+        avoid, placed, fallback = set(), False, False
+        for c in missing:
             try:
                 src = real_images.place(work, c, size, avoid)
             except Exception:
@@ -905,16 +917,23 @@ def _make_one(ch, st, upload, kind, continuing=False):
             if src:
                 avoid.add(src["題"])
                 c["real_src"] = src
-                ok = True
-        if ok:
+                placed = True
+            elif c.get("image_en"):
+                c["image"] = c["image_en"]
+                c.pop("real_src", None)
+                fallback = True
+        if placed or fallback:
             jsave(sp2, s)
-        return ok
+        return placed and not fallback
 
     def build():
+        if restore_real():
+            print("■ 消えていた実画像を取り直してから組み立てます", flush=True)
         try:
             run(work, "build", build_args(), ch)
         except Stop as e:
-            if "絵がないカット" in str(e):
+            msg = str(e)
+            if "絵がないカット" in msg or re.search(r"絵 images/\S+ がありません", msg):
                 if restore_real():
                     print("■ 消えていた実画像を取り直したので、組み直す", flush=True)
                     run(work, "build", build_args(), ch)
@@ -1269,7 +1288,7 @@ def main():
         heartbeat(ch)
         print(json.dumps(res, ensure_ascii=False))
     # 「途中」「待ち」は失敗ではない（Issue の判断は notify.py が last_run を見る）。前は GitHub の画面で全部失敗に見え、本当の失敗と見分けられなかった（2026-10-31）
-    sys.exit(1 if res["stopped"] and not res["stopped"].startswith("PAUSED") and not res.get("待ち") else 0)
+    sys.exit(1 if res["stopped"] and not res["stopped"].startswith("PAUSED") and not res.get("待ち") and not res.get("途中") else 0)
 
 
 if __name__ == "__main__":

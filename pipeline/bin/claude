@@ -41,7 +41,7 @@ attempt() {  # $1=鍵 残り=claude の引数
 blocked() {  # 上限・ログイン切れで失敗したか（失敗した時だけ見る。台本の中身の「limit」には反応しない）
   if [ "$rc" -eq 0 ] && ! grep -Eq '"is_error" *: *true' "$tmp/out"; then return 1; fi
   { tail -c 8000 "$tmp/out"; tail -c 8000 "$tmp/err"; } | grep -Eqi \
-    "hit your [^\"]*limit|usage limit|spend limit|limit reached|rate_limit_error|credit balance is too low|OAuth token (revoked|has expired)|Failed to authenticate|authentication_error|Please run /login"
+    "hit your [^\"]*limit|usage limit|spend limit|limit reached|rate_limit_error|credit balance is too low|OAuth token (revoked|has expired)|Failed to authenticate|authentication_error|Please run /login|disabled Claude subscription access"
 }
 
 attempt "$first" "$@"
