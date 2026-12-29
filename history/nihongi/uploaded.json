@@ -1239,7 +1239,7 @@
   "seconds": 506,
   "title_now": "もしも武田信玄が生きていたら｜長篠の鉄砲は1発も撃たれなかった【もしも歴史】",
   "synthetic_on": null,
-  "views_now": 3534,
+  "views_now": 3617,
   "published": true,
   "published_at": "2026-12-01T20:00:36+09:00"
  },
@@ -2359,7 +2359,7 @@
   "seconds": 46,
   "title_now": "もしも旗本の頭に借金が見えたら。定信の棄捐令の日、江戸じゅうの数字が一斉に0両 #もしも #日本史 #江戸時代",
   "synthetic_on": null,
-  "views_now": 562,
+  "views_now": 565,
   "published": true,
   "published_at": "2026-12-27T20:00:01+09:00"
  },
@@ -2382,7 +2382,7 @@
   "seconds": 44,
   "title_now": "もしも将軍の娘の嫁入り代が見えたら。東大の赤門を建てた前田家だけ、数字が桁違い #もしも #日本史 #江戸時代",
   "synthetic_on": null,
-  "views_now": 135,
+  "views_now": 147,
   "published": true,
   "published_at": "2026-12-28T07:00:15+09:00"
  },
@@ -2405,7 +2405,7 @@
   "seconds": 59,
   "title_now": "もしも参勤交代の人質に、江戸の年数が見えたら。殿は国で0、奥方だけ54年 #もしも #日本史 #幕末",
   "synthetic_on": null,
-  "views_now": 177,
+  "views_now": 194,
   "published": true,
   "published_at": "2026-12-28T13:10:20+09:00"
  },
@@ -2451,7 +2451,7 @@
   "seconds": 43,
   "title_now": "もしも秀吉に大名の「天下への野心」が見えたら。本能寺の変の日、毛利の陣だけ0% #もしも #日本史 #戦国時代",
   "synthetic_on": null,
-  "views_now": 176,
+  "views_now": 233,
   "published": true,
   "published_at": "2026-12-29T07:00:05+09:00"
  },
@@ -2499,7 +2499,7 @@
   "seconds": 43,
   "title_now": "もしも江戸の銭湯代が頭の上に見えたら。幕末に24文へ跳ねる列で、鳶の親方だけ8文 #もしも #日本史 #幕末",
   "synthetic_on": null,
-  "views_now": 60,
+  "views_now": 216,
   "published": true,
   "published_at": "2026-12-29T13:10:10+09:00"
  },
@@ -2622,7 +2622,7 @@
   "seconds": 461,
   "title_now": "もしも今の会社員が大正時代の洋食屋で全部頼んだら｜10銭のカレーにカツがのった【もしも歴史】",
   "synthetic_on": null,
-  "views_now": 405,
+  "views_now": 424,
   "published": true,
   "published_at": "2026-12-26T20:00:18+09:00"
  },
@@ -2671,7 +2671,7 @@
   "seconds": 41,
   "title_now": "もしも幕末の大名に「本当の財力」が見えたら。37万石の長州だけ札が何倍にもふくらみ、攻める大名が足を止めた #もしも #日本史 #幕末",
   "synthetic_on": null,
-  "views_now": 643,
+  "views_now": 644,
   "published": true,
   "published_at": "2026-12-25T07:00:09+09:00"
  },
@@ -2716,12 +2716,14 @@
   ],
   "comment": "",
   "neta_id": "N018",
-  "privacy_now": "private",
-  "publish_at": "2026-12-29T11:00:00Z",
+  "privacy_now": "public",
+  "publish_at": null,
   "seconds": 38,
   "title_now": "もしも修学旅行の中学生が、都の平城京に迷い込んだら。大通りは車線20本より広かった #もしも #日本史 #奈良時代",
   "synthetic_on": null,
-  "views_now": 0
+  "views_now": 20,
+  "published": true,
+  "published_at": "2026-12-29T20:00:09+09:00"
  },
  {
   "work": "S219_r059",
@@ -2897,7 +2899,7 @@
   "thumb_set": true,
   "thumb": "thumb_a.jpg",
   "privacy_now": "private",
-  "publish_at": "2027-01-02T20:00:00+09:00",
+  "publish_at": "2027-01-02T11:00:00Z",
   "seconds": 505,
   "title_now": "もしも鳥羽伏見の戦いで幕府が勝っていたら｜白虎隊の20人は50年後も生きていた【もしも歴史】",
   "synthetic_on": null,
@@ -2919,7 +2921,7 @@
   "comment": "",
   "neta_id": "R119",
   "privacy_now": "private",
-  "publish_at": "2027-01-05T07:00:00+09:00",
+  "publish_at": "2027-01-04T22:00:00Z",
   "seconds": 44,
   "title_now": "もしも今の大学生が池田屋事件の前夜にいたら。新選組が踏み込むと、宿は空っぽ #もしも #日本史 #幕末",
   "synthetic_on": null,
