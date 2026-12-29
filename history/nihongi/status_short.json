@@ -1,1 +1,18 @@
-{}
+{
+ "work": "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/S229_r066",
+ "done": [
+  "pick",
+  "write",
+  "gate_script",
+  "voice",
+  "images"
+ ],
+ "started": "2026-12-30T03:56:23+09:00",
+ "tries": 0,
+ "code": "c06b8bbfaa3b",
+ "stage": "motion",
+ "updated": "2026-12-30T04:55:11+09:00",
+ "busy": {
+  "motion": 1
+ }
+}

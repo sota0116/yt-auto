@@ -3133,5 +3133,29 @@
   "源": "url",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-30",
+  "回": "S228_r063",
+  "カット": "n03",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/NDL994930_%E6%B1%9F%E6%88%B8%E5%90%8D%E6%89%80%E5%9B%B3%E4%BC%9A_%E4%B8%80.pdf/page51-1920px-NDL994930_%E6%B1%9F%E6%88%B8%E5%90%8D%E6%89%80%E5%9B%B3%E4%BC%9A_%E4%B8%80.pdf.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/NDL994930_%E6%B1%9F%E6%88%B8%E5%90%8D%E6%89%80%E5%9B%B3%E4%BC%9A_%E4%B8%80.pdf/page51-1920px-NDL994930_%E6%B1%9F%E6%88%B8%E5%90%8D%E6%89%80%E5%9B%B3%E4%BC%9A_%E4%B8%80.pdf.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/NDL994930_%E6%B1%9F%E6%88%B8%E5%90%8D%E6%89%80%E5%9B%B3%E4%BC%9A_%E4%B8%80.pdf/page51-1920px-NDL994930_%E6%B1%9F%E6%88%B8%E5%90%8D%E6%89%80%E5%9B%B3%E4%BC%9A_%E4%B8%80.pdf.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/NDL994930_%E6%B1%9F%E6%88%B8%E5%90%8D%E6%89%80%E5%9B%B3%E4%BC%9A_%E4%B8%80.pdf/page51-1920px-NDL994930_%E6%B1%9F%E6%88%B8%E5%90%8D%E6%89%80%E5%9B%B3%E4%BC%9A_%E4%B8%80.pdf.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-30",
+  "回": "S229_r066",
+  "カット": "n02",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/WUL-bunko31_e0707_%E8%B1%86%E8%85%90%E7%99%BE%E7%8F%8D.pdf/page3-1920px-WUL-bunko31_e0707_%E8%B1%86%E8%85%90%E7%99%BE%E7%8F%8D.pdf.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/WUL-bunko31_e0707_%E8%B1%86%E8%85%90%E7%99%BE%E7%8F%8D.pdf/page3-1920px-WUL-bunko31_e0707_%E8%B1%86%E8%85%90%E7%99%BE%E7%8F%8D.pdf.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/WUL-bunko31_e0707_%E8%B1%86%E8%85%90%E7%99%BE%E7%8F%8D.pdf/page3-1920px-WUL-bunko31_e0707_%E8%B1%86%E8%85%90%E7%99%BE%E7%8F%8D.pdf.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/WUL-bunko31_e0707_%E8%B1%86%E8%85%90%E7%99%BE%E7%8F%8D.pdf/page3-1920px-WUL-bunko31_e0707_%E8%B1%86%E8%85%90%E7%99%BE%E7%8F%8D.pdf.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]
