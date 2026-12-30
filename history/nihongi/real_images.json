@@ -3157,5 +3157,17 @@
   "源": "url",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-31",
+  "回": "S231_r072",
+  "カット": "n05",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Sumida_tsutsumi_hanami_no_zu_LCCN2009615472.jpg/1920px-Sumida_tsutsumi_hanami_no_zu_LCCN2009615472.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Sumida_tsutsumi_hanami_no_zu_LCCN2009615472.jpg/1920px-Sumida_tsutsumi_hanami_no_zu_LCCN2009615472.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Sumida_tsutsumi_hanami_no_zu_LCCN2009615472.jpg/1920px-Sumida_tsutsumi_hanami_no_zu_LCCN2009615472.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Sumida_tsutsumi_hanami_no_zu_LCCN2009615472.jpg/1920px-Sumida_tsutsumi_hanami_no_zu_LCCN2009615472.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]
