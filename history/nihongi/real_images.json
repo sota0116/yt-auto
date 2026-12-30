@@ -3169,5 +3169,17 @@
   "源": "url",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2026-12-31",
+  "回": "S232_r076",
+  "カット": "n03",
+  "題": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/NDL-DC_1307751-Utagawa_Kunisada-%E4%B8%A1%E5%9B%BD%E6%A9%8B%E5%A4%95%E6%B6%BC%E5%85%89%E6%99%AF-cmb.jpg/1920px-NDL-DC_1307751-Utagawa_Kunisada-%E4%B8%A1%E5%9B%BD%E6%A9%8B%E5%A4%95%E6%B6%BC%E5%85%89%E6%99%AF-cmb.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/NDL-DC_1307751-Utagawa_Kunisada-%E4%B8%A1%E5%9B%BD%E6%A9%8B%E5%A4%95%E6%B6%BC%E5%85%89%E6%99%AF-cmb.jpg/1920px-NDL-DC_1307751-Utagawa_Kunisada-%E4%B8%A1%E5%9B%BD%E6%A9%8B%E5%A4%95%E6%B6%BC%E5%85%89%E6%99%AF-cmb.jpg",
+  "説明ページ": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/NDL-DC_1307751-Utagawa_Kunisada-%E4%B8%A1%E5%9B%BD%E6%A9%8B%E5%A4%95%E6%B6%BC%E5%85%89%E6%99%AF-cmb.jpg/1920px-NDL-DC_1307751-Utagawa_Kunisada-%E4%B8%A1%E5%9B%BD%E6%A9%8B%E5%A4%95%E6%B6%BC%E5%85%89%E6%99%AF-cmb.jpg",
+  "検索語": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/NDL-DC_1307751-Utagawa_Kunisada-%E4%B8%A1%E5%9B%BD%E6%A9%8B%E5%A4%95%E6%B6%BC%E5%85%89%E6%99%AF-cmb.jpg/1920px-NDL-DC_1307751-Utagawa_Kunisada-%E4%B8%A1%E5%9B%BD%E6%A9%8B%E5%A4%95%E6%B6%BC%E5%85%89%E6%99%AF-cmb.jpg",
+  "源": "url",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]
