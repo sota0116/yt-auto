@@ -5,14 +5,21 @@
   "write",
   "gate_script",
   "voice",
-  "images"
+  "images",
+  "motion",
+  "gate_images",
+  "build"
  ],
  "started": "2027-01-01T02:19:10+09:00",
- "tries": 0,
+ "tries": 1,
  "code": "c06b8bbfaa3b",
- "stage": "motion",
- "updated": "2027-01-01T04:36:31+09:00",
+ "stage": "gate_video",
+ "updated": "2027-01-01T06:35:58+09:00",
  "busy": {
   "motion": 1
- }
+ },
+ "video_swapped": {
+  "A01": "A02"
+ },
+ "video_redo": 2
 }
