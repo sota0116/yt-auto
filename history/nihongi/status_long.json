@@ -1,1 +1,18 @@
-{}
+{
+ "work": "/home/runner/work/yt-auto/yt-auto/channels/nihongi/videos/L127_r041",
+ "done": [
+  "pick",
+  "write",
+  "gate_script",
+  "voice",
+  "images"
+ ],
+ "started": "2027-01-01T02:19:10+09:00",
+ "tries": 0,
+ "code": "c06b8bbfaa3b",
+ "stage": "motion",
+ "updated": "2027-01-01T04:36:31+09:00",
+ "busy": {
+  "motion": 1
+ }
+}

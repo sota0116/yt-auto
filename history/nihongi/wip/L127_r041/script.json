@@ -1,0 +1,1226 @@
+{
+ "週次の決定": {
+  "W20261221-nihongi-1": "入れた",
+  "W20261228-nihongi-1": "入れた"
+ },
+ "format": "long",
+ "distort": "時代ワープ",
+ "era": "戦国",
+ "title": "もしも千利休の茶会に今の高校生が招かれたら｜膳は汁とおかず2品だけだった【もしも歴史】",
+ "promise": "千利休が茶会で出した料理は、汁1つにおかず2つと菓子だけだった。同じ日の茶会を書いた2冊の記録で、なます・白鳥の汁・串鮑・ふの焼きの中身と、今の豪華な懐石との違いが分かる",
+ "desc": "もしも今の野球部の高校生が1人、千利休の茶会に招かれて、利休が出した食事を食べたら。1590年9月20日、京都・聚楽の利休の茶会で出たのは、なます・白鳥の汁・串鮑の3品と、菓子のふの焼きと焼き栗。記録に残る利休の茶会の料理は、ご飯と汁に少しのおかずが付く簡素な物だったといわれます。\n\nあなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※今の高校生が利休の茶会に出る話、高校生が利休に切腹の日を話す場面、2枚目のふの焼き、宗湛が日記に書き足す場面、2つの結末は作り話です。献立は『利休百会記』と『神屋宗湛日記』の記述（日本家政学会誌の論文の引用）を、ふの焼き・北野大茶湯・利休の切腹は虎屋・山口県文書館・事典などをもとにしています（説の分かれる所は「といわれる」としています）。月日は当時の暦です。\n※映像とナレーションはAIを使って作っています。",
+ "tags": [
+  "もしも",
+  "もしも歴史",
+  "歴史IF",
+  "日本史",
+  "戦国時代",
+  "千利休",
+  "茶の湯",
+  "懐石",
+  "ふの焼き",
+  "豊臣秀吉",
+  "タイムスリップ"
+ ],
+ "competitor_note": "TTP：題材「今の者1人が大事件（利休の切腹）の前に実在の本人のそばへ行き、運命を教えるかで結末が2つに分かれる」と、章の並び（はじめに／迷い込む／クイズ／本人が見ていた日本／明かす／結末A・B）｜c1CLA5GPX8o・BdkjEmn9vjw（競合メモ『伸びている題材』1と『試すこと1』）。題の型は「もしも〜｜結果」（L125 と同じ §7 の形）。競合に無い見せ方：同じ日の茶会を書いた2冊の記録（利休の短い記録と宗湛の細かい日記）を並べて献立を1品ずつ出し、山場で作り話の側の日記に1字書き足される所を見せる。谷 H10 と山 I05 は同じ茶室の同じ構図で、膳の上が空か2枚目のふの焼きかの違いだけで落差を見せる",
+ "thumb": {
+  "top": "利休の茶会に高校生が招かれたら",
+  "big": "汁の中身は白鳥だった",
+  "hl_top": "高校生",
+  "hl_big": "白鳥",
+  "bg": "E03"
+ },
+ "futures": {
+  "良い": "1591年の春、利休は堺の屋敷にとどまり、客にふの焼きを焼いて出していた。",
+  "悪い": "利休は2月28日に聚楽の屋敷で切腹し、宗湛の日記に書き足した1字だけが残った。"
+ },
+ "fiction": true,
+ "world_rules": [
+  "足すルールは1つだけ：今の野球部の高校生が1人、天正18年9月20日の昼、京都・聚楽の千利休の茶会に、神屋宗湛と並んで客として招かれ、利休が出した食事を食べる",
+  "高校生が持って来たのは、体と、教科書で読んだ利休の最期の記憶だけ。利休が翌年2月に切腹することを知っているのは高校生と語り手だけ。H09 で高校生が口にするまで、利休も宗湛も知らない",
+  "利休と宗湛は今の時代を知らない。『クレープ』『キロカロリー』の言葉は通じない",
+  "利休百会記・料理物語・4つの茶会記の数・北野大茶湯の茶屋の数・切腹の理由の説を知っているのは語り手だけ。宗湛が知っているのは、自分が書いている日記の中身だけ",
+  "2枚目のふの焼き・宗湛が日記に1字書き足すこと・2つの結末は作り話。献立（なます・白鳥汁・串鮑・ふの焼き・焼き栗）と、利休の切腹までの出来事は本当の歴史"
+ ],
+ "world_terms": [
+  "切腹",
+  "2月",
+  "来年",
+  "教科書",
+  "クレープ",
+  "キロカロリー",
+  "日記",
+  "記録",
+  "知って"
+ ],
+ "style": "劇画寄りの歴史漫画。太く力強い主線、陰の濃い塗り、行灯や夕日の暖かい色。表情は大げさに。横長の画面で1枚の絵に1つの場面（コマ割り・枠を付けない）。人物は真ん中より少し右。有名なアニメ・漫画・ゲームの絵柄に似せない。絵の中に文字を入れない",
+ "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
+ "bgm": null,
+ "voicevox": {
+  "speaker": 13,
+  "name": "青山龍星（ノーマル）",
+  "credit": "VOICEVOX:青山龍星"
+ },
+ "characters_dir": "../../characters",
+ "characters": {
+  "koukousei": {
+   "name": "今の野球部の高校生（17歳）",
+   "desc_en": "A modern Japanese high-school boy about seventeen in the baseball club: tall athletic build, very short buzz-cut black hair, tanned cheerful face with thick eyebrows, plain white short-sleeved school shirt untucked, plain black school trousers, white sneakers, no badge, no logo and no letters anywhere."
+  },
+  "rikyu": {
+   "name": "千利休（60代の終わり）",
+   "desc_en": "Sen no Rikyu, a Japanese tea master in his late sixties: long calm face with heavy drooping eyelids, thin downturned lips, clean-shaven, a soft black cloth hood with a flat square top, a loose wide charcoal-black robe over a thin white collar, a small teal cord at the waist, often holding a closed folding fan."
+  },
+  "sotan": {
+   "name": "神屋宗湛（博多の商人・30代の終わり）",
+   "desc_en": "Kamiya Sotan, a wealthy Hakata merchant about forty: round shrewd face, close-shaven head like a lay monk, small neat moustache, plain brown kimono under a dark brown haori, carries a small bound blank notebook and a writing brush."
+  }
+ },
+ "voices": {
+  "koukousei": 12,
+  "rikyu": 53,
+  "sotan": 11
+ },
+ "facts": [
+  "へえの主役（neta の fact_main と照らした）：東京藝大 藝茶 GEICHA「利休の懐石料理」（geicha.geidai.ac.jp/?p=925）の本文「茶席で食べる料理を、「懐石」と呼びます。」「現代の料亭が出す懐石は、珍しい材料を使った、手の込んだものです。」「しかし室町時代の茶席では、素麺や葛きりなど、簡素な料理を食べていました。」「記録に残る千利休の懐石も、ご飯と味噌汁にちょっとしたおかずが付くという、簡単なものです。」「豪華な懐石は、江戸時代から近代に発達したものなのです。」。neta の『簡素な物だったといわれる』は本文と合う。『一汁三菜』の語は本文に無いので声で言わない。KADOKAWA『利休の懐石』（筒井紘一）の紹介ページの本文は「利休の懐石を詳しく検証。茶道研究の第一人者がその歴史を明らかにする。」だけ（目次に『一汁三菜に徹した利休茶会』の章があると検索の抜粋で見たが、本文は読めていない）。neta の『利休より前は客が弁当を持ち寄った』は読めた本文のどれにも無いので使わない",
+  "献立（山場までの土台）：秋山照子「『松屋会記』・『天王寺屋会記』・『神屋宗湛日記』・『今井宗久茶湯日記抜書』にみる中世末期から近世初頭の会席（第1報）会席の菓子」日本家政学会誌 51(9) 799-808（2000。jstage.jst.go.jp/article/jhej1987/51/9/51_9_799/_pdf。PDF の本文を Read で読んだ）の p.807 本文「天正18年9月20日昼（資料dは10月），聚楽第の利休の茶会における会記の比較では，利休の『なます　白鳥汁　くし鮑　菓子ふのやき　やきぐり』と料理名のみの簡潔な記載に対して，宗湛は『串蚫フトニ　汁ウバニ鳥ノカマホコ入フクサニ　ナマスクリシヤウカマナカツヲ　菓子ヤキクリ五ツフノヤキ内ニミソツケテ』など，食品，調理法，汁の仕立て，菓子の内容から器具，食器についても綿密に記録されている」。台本の『汁1つにおかず2つ』は、この料理名（なます・白鳥汁・くし鮑）を数えた物。ご飯は会記の引用に無いので、膳の絵とA・Cの語りでは藝大の解説（ご飯と汁）に合わせ、『記録に残る料理』としては3品だけ言う。宗湛の日記で月が10月なのは E09 で言う",
+  "神屋宗湛：同じ論文 p.800「神屋宗湛は秀吉が九州平定のため博多衆の懐柔を意図して重用したとされる。上洛の折々に数々の茶会に参席し」。同 p.807 の比較の文から、9月20日の聚楽の利休の茶会を宗湛が日記に書いている。この茶会の客を宗湛1人とする記録があると検索の抜粋で見た（本文は未読）ので、台本では人数を言わない",
+  "茶会の菓子：同じ論文の要旨と p.801・805「資料4書の茶会記における菓子の延使用回数2,037回，うち，加工菓子類は556回・27.3%，食品類は1,454回・71.4%」「中でもくりは327回・22.5%と高い頻度」。台本は『餅や饅頭のような作った菓子は4分の1ほど』『いちばん多く出たのは栗』と言う（栗の322回・327回は表と本文で1つずれるので数は言わない）",
+  "利休百会記：山口県文書館『アーカイブズガイド』3-1-6 桃山文化 茶の湯（archives.pref.yamaguchi.lg.jp/cms/wp-content/uploads/2025/07/3-1-6-010.pdf。PDF の本文を Read で読んだ）「写真は，1590（天正18）年8月から翌年閏1月にかけて千利休が催した茶会の記録です。…懐石献立や菓子が詳細に記されています。一般には『利休百会記』という名で知られ」「秀吉が利休とともに1587（天正15）年に京都北野で催した北野大茶湯は，茶の湯に関心をもつ者に貴賎・貧富の差なく参加を呼びかけ，公家や茶人が設けた茶屋は1,600にものぼったといわれています」。所蔵は毛利家文庫『利休茶湯控』、活字は『茶道古典全集6』",
+  "ふの焼き：農林水産省 近畿農政局『100年フードデータベース 安土のふなやき』（maff.go.jp/kinki/keiei/tiiki_syokuhin/wasyoku/attach/pdf/100nenfood-10.pdf。PDF の本文を Read で読んだ）「「利休百会記」によると「ふの焼」という茶菓子が88回中68回使われたと記録されています」。虎屋の人物と菓子のページ（toraya-group.co.jp/corporate/bunko/historical-personage/bunko-historical-personage-027。要約で読んだ）も88回のうち68回、当時の菓子は昆布・栗・饅頭など素朴な物が多かった、製法は一つではなく小麦粉を水で溶いて薄く焼き味噌を塗って丸める作り方が知られる、と書く。台本は『といわれる』。同じ虎屋のページの要約に『寛政5年(1793)には後桜町上皇の御所へ御膳餡を巻いた「ふの焼」を届けた』とあり、F13・F14 の根拠にした（本文は要約でしか読めていない）。農水省の同じ PDF の本文『発信地であった蒲生地区（近江八幡市安土町）では、「ふなやき」として地域限定グルメとして愛されています』を F15 の根拠にした。利休が堺の商人の家に生まれ、信長と秀吉に茶頭として仕えたことも虎屋のページの要約（G03b）",
+  "毛利輝元：山口県文書館の同じ PDF の本文『毛利輝元とその家臣（8月18日，9月21日，同22日，1月15日，閏1月11日）』『毛利輝元は，当時小田原の北条氏を攻めに出陣した秀吉の留守を守って京都にいました』（G06b・G06c）",
+  "白鳥：利休の記録の料理名は『白鳥汁』（上の論文）。宗湛の記録は『鳥ノカマホコ入』。白鳥が料理に使われた例として、サライ.jp（serai.jp/gourmet/196751）の本文「寛永20年（1643）刊行の『料理物語』には白鳥や鴨、雉子、鶉など18種類の野鳥を使った料理が紹介されています」。原本は見ていないので台本は『〜がのっているという』。D02 の問題の答えは、利休の記録の料理名そのもの",
+  "利休の最期：コトバンク『千利休』（kotobank.jp/word/千利休-18237）の日本大百科全書の本文「2月13日堺へ下向、蟄居を命ぜられている」「28日聚楽屋敷で自刃」、日本人名大辞典「天正19年2月28日,秀吉の命で切腹」、百科事典マイペディア「享年70歳」。切腹の理由は日本大百科全書が『山門木像の件と、不当な高値で茶器を売買したことが表向きの罪状』『原因については定説がない』とする。台本は『とがめられたという』『定説は無い』。9月20日から翌年2月28日は閏1月をはさんで約半年なので『半年後』と言う",
+  "茶頭：虎屋のページの要約で『織田信長と豊臣秀吉に茶頭として仕えました』。秀吉の関白はこの時期（1585〜1591年末）で、宗湛のセリフに使う",
+  "今と比べる値：堺市の公式ページ『あなたに必要な1日のエネルギー量の目安は？』（city.sakai.lg.jp/kenko/kenko/kenkozoshin/eiyo/eiyoseibun/ichinichi.html）の本文、厚生労働省『日本人の食事摂取基準（2025年版）』から抜粋した15〜17歳男性の推定エネルギー必要量（低い2,500・ふつう2,850・高い3,150 kcal）。運動部の高校生は『高い』の3,150 を使う。3,150÷3≒1,050 は計算なので『およそ1000キロカロリー』",
+  "本物の画像（台本の前に Commons の API で幅と許可を確かめた）：B03＝『Jurakudai-Palace-Kyoto-Folding-Screen.jpg』（PD・1765px・三井文庫の聚楽第図屏風。開いて見た：金の雲の間に白い壁と黒い瓦の何層もの天守と御殿、緑の木々）。B07＝『Sen no Rikyu JPN.jpg』（PD・3723px・長谷川等伯の利休像に春屋宗園の賛。開いて見た：上が平らな黒い頭巾、黒に近い灰色のゆったりした衣に白いえり、腰に青緑の紐、閉じた扇、緑の畳と柄のある縁。この形を characters の rikyu と H・I の絵に書いた）。G03＝『Toyotomi Hideyoshi (Kodaiji).jpg』（PD・1000px・高台寺の秀吉像。開いては見ていない）。G05＝『Kitano-tenmangu 02.jpg』（CC BY 3.0・2272px・今の北野天満宮。北野大茶湯の北野の今の姿として出す）。G10＝『Japanese - Tea Bowl - Walters 492119 - Profile.jpg』（PD・1800px。開いて見た：黒い釉に赤茶がにじむ、筒に近い形の楽焼の茶碗。年代は言わない）。H05＝『Daitokuji (Kita-Ku Kyoto) Sanmon hdsr S5 01.jpg』（CC BY 4.0・4000px。開いて見た：松の間に立つ朱の柱の2階建ての山門、灰色の瓦）。J02＝『Kaiseki 001.jpg』（CC BY 2.0・3648px。開いて見た：白木の箱に、だし巻き・海老・蓮根・こんにゃく・紅葉の葉・青磁の小皿の刺身が詰まった今の懐石）。J06＝『Unidentified artist - Portrait of Sen no Rikyū with his Death Poem - 2020.396.20 - Metropolitan Museum of Art.jpg』（PD・1832px・1600〜1633年の間の作とメトロポリタン美術館の情報にある）",
+  "同じ構図：谷 H10（灰色の光・空の膳・利休の手が止まる）と山 I05（金色の光・2枚目のふの焼きを手にした高校生・ほほえむ利休）を、茶室を客の側から畳の高さで正面に見る同じ構図（左に高校生、右に利休、間に小さな黒い膳、後ろに障子の窓）で頼み、膳の上と明かりの違いだけで落差を見せる。C01・E03 も同じ茶室の同じ黒い膳",
+  "使わない：『南方録』（後の時代の書で、偽書説がある）、利休の『にじり口』『待庵』（聚楽の屋敷の茶室の形は確かめていない）、黄金の茶室（読めた本文に無い）、安土の家康の饗応の献立（掲示板の転載しか見つからなかった）、利休の娘の話（逸話）、『一汁三菜』の言葉"
+ ],
+ "cuts": [
+  {
+   "id": "A01",
+   "chapter": "はじめに",
+   "narration": "野球部の高校生が千利休の茶会で食べたら、おかずは2品、汁は白鳥だった。",
+   "tts_text": "野球部の高校生が、せんのりきゅうの茶会で食べたら、おかずは2品、汁ははくちょうだった。",
+   "image_en": "Close-up of the high-school boy kneeling in a dim small Japanese tea room, staring in disbelief at a tiny black lacquer tray holding a soup bowl and two small dishes, cool blue-green light falling from a high paper window above. Place the main person slightly right of center.",
+   "image": "close-up boy staring at tiny tea tray, blue-green light",
+   "chars": [
+    "koukousei"
+   ],
+   "label": "おかず2品・白鳥の汁",
+   "strong": true,
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "A02",
+   "narration": "1590年9月20日の昼、京都・聚楽の利休の茶室。",
+   "tts_text": "1590年9月20日の昼、京都、じゅらくの、りきゅうの茶室。",
+   "image_en": "A quiet tea garden of a Kyoto residence in pale morning mist: stepping stones, a low stone water basin, a small thatched tea room with paper windows, blue-green light coming down from above through tall pines. No people.",
+   "image": "misty tea garden and small tea room, blue-green light",
+   "chars": [],
+   "label": "1590年9月20日",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "A03",
+   "narration": "利休はこの半年後、秀吉の命で切腹する。",
+   "tts_text": "りきゅうはこの半年後、ひでよしの命で切腹する。",
+   "image_en": "Close-up of the tea master kneeling in a dim tea room, eyes lowered, calm and silent, cool blue-green light from a high paper window above. Place the main person slightly right of center.",
+   "image": "close-up Rikyu, calm, eyes lowered, blue-green light",
+   "chars": [
+    "rikyu"
+   ],
+   "label": "半年後に切腹",
+   "strong": true
+  },
+  {
+   "id": "A04",
+   "narration": "そこに、今の高校生が1人。",
+   "image_en": "Close-up of the high-school boy's bewildered face kneeling stiffly on tatami in the tea room, eyes wide, his school shirt out of place, pale blue-green light from above. Place the main person slightly right of center.",
+   "image": "close-up bewildered boy on tatami",
+   "chars": [
+    "koukousei"
+   ]
+  },
+  {
+   "id": "A05",
+   "narration": "足すルールは1つだけ。高校生が1人、利休の茶会に招かれる。",
+   "tts_text": "足すルールは1つだけ。高校生が1人、りきゅうの茶会に招かれる。",
+   "image_en": "The high-school boy kneeling awkwardly in the small tea room facing the tea master, who sits calmly with a closed fan beside the iron kettle, pale blue-green light from the paper window. Place the main person slightly right of center.",
+   "image": "boy facing Rikyu in tea room",
+   "chars": [
+    "koukousei",
+    "rikyu"
+   ],
+   "label": "ルールは1つ"
+  },
+  {
+   "id": "A06",
+   "narration": "高校生のほかは、本当の歴史です。",
+   "same_as": "A02",
+   "chars": []
+  },
+  {
+   "id": "A07",
+   "narration": "では、高校生は利休の膳で腹いっぱいになれるのか。",
+   "tts_text": "では、高校生は、りきゅうのぜんで、腹いっぱいになれるのか。",
+   "same_as": "A01",
+   "label": "利休の膳で腹いっぱいになれるか",
+   "strong": true,
+   "chars": []
+  },
+  {
+   "id": "B01",
+   "chapter": "聚楽の茶室へ",
+   "narration": "天正18年9月20日。高校生が目を開けると、京都の町だった。",
+   "tts_text": "てんしょう18年9月20日。高校生が目を開けると、京都の町だった。",
+   "image_en": "The high-school boy waking up and sitting on a dirt street of old Kyoto, townspeople in plain kimono staring at his white shirt, wooden houses with tiled roofs around, morning light. Place the main person slightly right of center.",
+   "image": "boy waking on old Kyoto street, people stare",
+   "chars": [
+    "koukousei"
+   ],
+   "label": "天正18年",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "B02",
+   "narration": "見上げると、白い壁と黒い瓦の大きな城がそびえていた。",
+   "image_en": "Looking up from a Kyoto street at a huge palace-castle with white walls, dark tiled multi-layered roofs and gilded ridge ornaments, golden clouds of morning around it. No people in focus.",
+   "image": "huge white-walled palace castle over Kyoto",
+   "chars": []
+  },
+  {
+   "id": "B03",
+   "narration": "秀吉が京都に建てた、聚楽第だ。当時の屏風に、その姿が残る。",
+   "tts_text": "ひでよしが京都に建てた、じゅらくだいだ。当時のびょうぶに、その姿が残る。",
+   "real": "https://commons.wikimedia.org/wiki/File:Jurakudai-Palace-Kyoto-Folding-Screen.jpg",
+   "image_en": "A gold-leaf Japanese folding screen of the Momoyama period showing a great palace with white walls and a multi-storied dark-roofed keep among golden clouds and green trees. No writing.",
+   "chars": [],
+   "label": "聚楽第",
+   "real_src": {
+    "題": "File:Jurakudai-Palace-Kyoto-Folding-Screen.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Jurakudai-Palace-Kyoto-Folding-Screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Jurakudai-Palace-Kyoto-Folding-Screen.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Jurakudai-Palace-Kyoto-Folding-Screen.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "B04",
+   "narration": "門の前で、博多の商人、神屋宗湛が手招きした。",
+   "tts_text": "門の前で、はかたの商人、かみやそうたんが手招きした。",
+   "image_en": "The Hakata merchant beckoning with a smile at the wooden gate of a Kyoto residence, his notebook tucked under his arm, the high-school boy approaching hesitantly. Place the main person slightly right of center.",
+   "image": "Sotan beckoning boy at residence gate",
+   "chars": [
+    "sotan",
+    "koukousei"
+   ]
+  },
+  {
+   "id": "B05",
+   "narration": "利休さまの茶会じゃ。お前さんも、ついて来なされ。",
+   "tts_text": "りきゅうさまの茶会じゃ。おまえさんも、ついて来なされ。",
+   "image_en": "Close-up of the Hakata merchant speaking warmly and gesturing toward an inner garden path behind the gate. Place the main person slightly right of center.",
+   "image": "Sotan speaking, gesturing to garden path",
+   "chars": [
+    "sotan"
+   ],
+   "voice": "sotan"
+  },
+  {
+   "id": "B06",
+   "narration": "宗湛は、秀吉が博多の商人の中から重く用いた人だといわれる。",
+   "tts_text": "そうたんは、ひでよしが、はかたの商人の中から重く用いた人だといわれる。",
+   "image_en": "The Hakata merchant bowing low on tatami before a large audience hall with gold sliding doors, faded old-memory colors. Place the main person slightly right of center.",
+   "image": "Sotan bowing in golden hall, faded",
+   "chars": [
+    "sotan"
+   ],
+   "label": "神屋宗湛"
+  },
+  {
+   "id": "B06b",
+   "narration": "宗湛は京都に上るたびに、いくつもの茶会に出ていた。",
+   "tts_text": "そうたんは京都にのぼるたびに、いくつもの茶会に出ていた。",
+   "image_en": "The Hakata merchant walking briskly along a Kyoto street lined with tiled-roof residences, notebook under his arm, followed by the curious high-school boy. Place the main person slightly right of center.",
+   "image": "Sotan walking Kyoto street with boy",
+   "chars": [
+    "sotan",
+    "koukousei"
+   ]
+  },
+  {
+   "id": "B07",
+   "narration": "茶会の主は、千利休。このとき69歳。秀吉の茶頭として仕えた人だ。",
+   "tts_text": "茶会のあるじは、せんのりきゅう。このとき69歳。ひでよしの、さどうとして仕えた人だ。",
+   "real": "https://commons.wikimedia.org/wiki/File:Sen_no_Rikyu_JPN.jpg",
+   "image_en": "An old Japanese hanging-scroll portrait of a seated tea master in a flat-topped black hood and a wide dark robe with a white collar, holding a closed fan, on a green tatami mat. No writing.",
+   "chars": [],
+   "label": "千利休",
+   "real_src": {
+    "題": "File:Sen no Rikyu JPN.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sen_no_Rikyu_JPN.jpg/1920px-Sen_no_Rikyu_JPN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Sen_no_Rikyu_JPN.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Sen_no_Rikyu_JPN.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "B08",
+   "narration": "高校生は、この人の最期を、教科書で読んで知っている。",
+   "image_en": "The high-school boy stopping on the stepping stones of the tea garden, staring at the small tea room with a troubled face, one hand gripping his shirt. Place the main person slightly right of center.",
+   "image": "boy stops on stepping stones, troubled",
+   "chars": [
+    "koukousei"
+   ]
+  },
+  {
+   "id": "B09",
+   "narration": "その時、腹が鳴った。朝から何も食べていない。",
+   "image_en": "The high-school boy clutching his stomach and grimacing on the garden path while the Hakata merchant turns back and laughs. Place the main person slightly right of center.",
+   "image": "boy clutching growling stomach, Sotan laughs",
+   "chars": [
+    "koukousei",
+    "sotan"
+   ]
+  },
+  {
+   "id": "B10",
+   "narration": "茶会って、ごちそうが出るんですよね？",
+   "image_en": "Close-up of the high-school boy asking with hopeful shining eyes, hands pressed together, sunlight through pine branches. Place the main person slightly right of center.",
+   "image": "boy asking hopefully",
+   "chars": [
+    "koukousei"
+   ],
+   "voice": "koukousei"
+  },
+  {
+   "id": "B11",
+   "narration": "運動部の高校生が1日に使う力の目安は、3150キロカロリー。",
+   "tts_text": "運動部の高校生が1日に使う力の目安は、3150キロカロリー。",
+   "image_en": "Faded memory image of a modern school cafeteria: the high-school boy in practice clothes devouring a huge bowl of rice and a big plate of fried chicken, the tray piled high. Place the main person slightly right of center.",
+   "image": "memory: boy devouring huge meal at school",
+   "chars": [
+    "koukousei"
+   ],
+   "label": "1日3150kcal"
+  },
+  {
+   "id": "B12",
+   "narration": "1食に直せば、およそ1000キロカロリーだ。",
+   "same_as": "B11",
+   "label": "1食 約1000kcal",
+   "chars": []
+  },
+  {
+   "id": "B13",
+   "narration": "高校生は、山盛りの膳を思い浮かべながら、茶室に座った。",
+   "tts_text": "高校生は、山盛りのぜんを思い浮かべながら、茶室に座った。",
+   "image_en": "The high-school boy kneeling in the small tea room with a dreamy grin, and above him a glowing daydream of a feast of many lacquer trays piled with fish, rice and meat. Place the main person slightly right of center.",
+   "image": "boy daydreaming of huge feast in tea room",
+   "chars": [
+    "koukousei"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "C01",
+   "chapter": "1品目　なます",
+   "narration": "利休が、小さな黒い膳を、高校生の前にそっと置いた。",
+   "tts_text": "りきゅうが、小さな黒いぜんを、高校生の前にそっと置いた。",
+   "image_en": "The small tea room seen straight on from the guest side at tatami height: the tea master on the right gently placing a small black lacquer tray on the tatami before the high-school boy on the left, a paper-screen window behind, soft daylight. Place the main person slightly right of center.",
+   "image": "Rikyu places small black tray before boy",
+   "chars": [
+    "rikyu",
+    "koukousei"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "C02",
+   "narration": "膳の上は、ご飯と汁と、小さな器が少し。",
+   "tts_text": "ぜんの上は、ご飯と汁と、小さなうつわが少し。",
+   "image_en": "Top-down close view of a small black lacquer tray: a lidded bowl of white rice, a lidded soup bowl and a tiny dish, much empty black space around them. No people.",
+   "image": "small black tray, rice, soup, tiny dish",
+   "chars": [],
+   "label": "ご飯と汁と少し"
+  },
+  {
+   "id": "C03",
+   "narration": "え、これで全部ですか？",
+   "image_en": "Close-up of the high-school boy with his mouth hanging open and chopsticks frozen in the air, staring down at the tiny tray. Place the main person slightly right of center.",
+   "image": "boy mouth open, chopsticks frozen",
+   "chars": [
+    "koukousei"
+   ],
+   "voice": "koukousei"
+  },
+  {
+   "id": "C04",
+   "narration": "1品目は、なますだった。",
+   "image_en": "Close view of a small ceramic dish of namasu: thin slices of raw white fish with shreds of ginger and pieces of chestnut, lightly dressed, on the black tray. No people.",
+   "image": "namasu dish close-up",
+   "chars": [],
+   "label": "なます"
+  },
+  {
+   "id": "C05",
+   "narration": "宗湛の日記では、栗と生姜と、まながつおが入っていた。",
+   "tts_text": "そうたんの日記では、くりと、しょうがと、まながつおが入っていた。",
+   "image_en": "The Hakata merchant kneeling beside the boy and quickly writing in his small notebook with a brush while glancing at the namasu dish, intent face. Place the main person slightly right of center.",
+   "image": "Sotan writing notes about namasu",
+   "chars": [
+    "sotan"
+   ],
+   "label": "栗・生姜・まながつお"
+  },
+  {
+   "id": "C06",
+   "narration": "なますは、生の魚や野菜を細く切り、酢であえた料理だ。",
+   "image_en": "Hands of a cook in an old kitchen slicing raw fish thinly on a wooden board, a bowl of vinegar and shredded ginger beside it. Faded old-memory colors. No faces.",
+   "image": "cook slicing raw fish, vinegar bowl",
+   "chars": []
+  },
+  {
+   "id": "C07",
+   "narration": "今の高校生の昼なら、唐揚げが山盛りの弁当だ。",
+   "tts_text": "今の高校生の昼なら、からあげが山盛りの弁当だ。",
+   "image_en": "One continuous scene on the tatami: beside the tiny namasu dish sits a big modern lunch box overflowing with fried chicken and rice, both drawn at the same size, the plain lid turned away so no label shows. No people.",
+   "image": "tiny namasu beside huge fried chicken lunch box",
+   "chars": []
+  },
+  {
+   "id": "C08",
+   "narration": "なますは、ひと口で消えた。高校生は箸を持ったまま、利休を見た。",
+   "tts_text": "なますは、ひとくちで消えた。高校生は、はしを持ったまま、りきゅうを見た。",
+   "image_en": "The high-school boy holding his chopsticks over the empty little dish, looking up pleadingly at the tea master, who calmly prepares the next bowl. Place the main person slightly right of center.",
+   "image": "boy with empty dish looks at Rikyu",
+   "chars": [
+    "koukousei",
+    "rikyu"
+   ]
+  },
+  {
+   "id": "C09",
+   "narration": "記録に残る利休の茶会の料理は、ご飯と汁に、少しのおかずといわれる。",
+   "tts_text": "記録に残る、りきゅうの茶会の料理は、ご飯と汁に、少しのおかずといわれる。",
+   "image_en": "A simple meal on a black lacquer tray in soft window light: rice, miso soup and one small side dish, quiet and plain. Faded old-memory colors. No people.",
+   "image": "plain rice, miso soup, one side dish",
+   "chars": [],
+   "label": "ご飯と汁に少しのおかず"
+  },
+  {
+   "id": "C10",
+   "narration": "このころの茶会の料理は、会席の字で書かれ、のちに懐石と書かれるようになる。",
+   "tts_text": "このころの茶会の料理は、会う席と書く、かいせきの字で書かれ、のちに、ふところの石と書く、かいせきの字になる。",
+   "image_en": "Close view of a brush resting on an old record book beside the small black lacquer tray with its empty dishes, the page blank, soft window light. No people.",
+   "image": "brush on old record book beside empty tray",
+   "chars": [],
+   "label": "会席 → 懐石"
+  },
+  {
+   "id": "D01",
+   "chapter": "2品目　白鳥の汁",
+   "narration": "2品目は、汁だった。湯気の中に、白い塊が浮いている。",
+   "tts_text": "2品目は、汁だった。湯気の中に、白いかたまりが浮いている。",
+   "image_en": "The high-school boy lifting the lid of a black lacquer soup bowl, steam rising, small white round dumplings floating in cloudy miso soup. Place the main person slightly right of center.",
+   "image": "boy lifts soup lid, white dumplings in soup",
+   "chars": [
+    "koukousei"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "D02",
+   "narration": "ここで問題です。この汁に入っていた鳥は、何でしょう。",
+   "image_en": "Close view of the steaming soup bowl in warm light, a few white bird-meat dumplings visible in the soup. No people.",
+   "image": "steaming soup bowl close-up",
+   "chars": [],
+   "label": "問題：何の鳥？",
+   "tease": true
+  },
+  {
+   "id": "D03",
+   "narration": "利休の記録では、白鳥汁。白鳥の汁だ。",
+   "tts_text": "りきゅうの記録では、はくちょうじる。はくちょうの汁だ。",
+   "image_en": "A pair of white swans gliding on a misty lake at dawn, reeds in the foreground. No people.",
+   "image": "white swans on misty lake",
+   "chars": [],
+   "label": "白鳥汁",
+   "strong": true,
+   "payoff": true
+  },
+  {
+   "id": "D04",
+   "narration": "白鳥！？あの、湖にいる白い鳥ですか？",
+   "tts_text": "はくちょう！？あの、湖にいる白い鳥ですか？",
+   "image_en": "Close-up of the high-school boy recoiling in shock with the soup bowl in both hands, eyes bulging. Place the main person slightly right of center.",
+   "image": "boy shocked holding soup bowl",
+   "chars": [
+    "koukousei"
+   ],
+   "voice": "koukousei"
+  },
+  {
+   "id": "D05",
+   "narration": "1643年の料理の本、料理物語。白鳥など18種類の野鳥の料理がのっているという。",
+   "tts_text": "1643年の料理の本、りょうりものがたり。はくちょうなど18種類の野鳥の料理がのっているという。",
+   "image_en": "An old Japanese cookbook lying open on a low desk beside a plucked wild bird and a kitchen knife, its pages blank. Faded old-memory colors. No people.",
+   "image": "old cookbook with blank pages, wild bird",
+   "chars": [],
+   "label": "料理物語 1643年"
+  },
+  {
+   "id": "D06",
+   "narration": "宗湛の日記は、もっと細かい。鳥のかまぼこを入れた汁と書いている。",
+   "tts_text": "そうたんの日記は、もっと細かい。鳥のかまぼこを入れた汁と書いている。",
+   "image_en": "The Hakata merchant sipping the soup with half-closed eyes, his brush and notebook ready on his knee. Place the main person slightly right of center.",
+   "image": "Sotan sipping soup, notebook on knee",
+   "chars": [
+    "sotan"
+   ],
+   "label": "鳥のかまぼこ"
+  },
+  {
+   "id": "D07",
+   "narration": "今の汁に入る鳥といえば、鶏。湖の白鳥を食べる人は、まずいない。",
+   "tts_text": "今の汁に入る鳥といえば、にわとり。湖のはくちょうを食べる人は、まずいない。",
+   "image_en": "One continuous scene on a table: a modern bowl of chicken soup with sliced green onion next to the old black lacquer bowl with white bird dumplings, both the same size. No people.",
+   "image": "modern chicken soup beside old bird soup",
+   "chars": []
+  },
+  {
+   "id": "D08",
+   "narration": "高校生は、汁を飲み干した。うまい。でも、腹はまだ鳴っている。",
+   "image_en": "The high-school boy tilting the empty soup bowl up to drink the last drop, eyes closed in pleasure, one hand on his growling stomach. Place the main person slightly right of center.",
+   "image": "boy drains soup bowl, hand on stomach",
+   "chars": [
+    "koukousei"
+   ]
+  },
+  {
+   "id": "E01",
+   "chapter": "3品目　串鮑と2つの記録",
+   "narration": "3品目は、串に刺した鮑だった。",
+   "tts_text": "3品目は、くしに刺したあわびだった。",
+   "image_en": "Close view of a small plate with a few pieces of simmered abalone on a bamboo skewer, glossy brown, on the black tray. No people.",
+   "image": "skewered simmered abalone",
+   "chars": [],
+   "label": "串鮑",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "E02",
+   "narration": "宗湛は、串鮑を太く煮た物と書いた。",
+   "tts_text": "そうたんは、くしあわびを、太く煮た物と書いた。",
+   "image_en": "Close-up of the Hakata merchant's hand writing quickly with a brush in his small notebook, the skewered abalone plate beside it, the page blank. No faces.",
+   "image": "Sotan's hand writing, abalone beside",
+   "chars": [
+    "sotan"
+   ]
+  },
+  {
+   "id": "E03",
+   "narration": "膳の料理は、これで終わり。汁が1つに、おかずが2つ。",
+   "tts_text": "ぜんの料理は、これで終わり。汁が1つに、おかずが2つ。",
+   "image_en": "Bright tea room in clear daylight through paper windows, green tatami and a hanging scroll alcove: the high-school boy holding up the small black lacquer tray with both hands at chest height, staring in disbelief at one soup bowl and two tiny empty dishes. Place the main person slightly right of center.",
+   "image": "boy holds up tiny tray in bright tea room",
+   "chars": [
+    "koukousei"
+   ],
+   "label": "汁1つ・おかず2つ",
+   "strong": true
+  },
+  {
+   "id": "E04",
+   "narration": "おかわりって、ありますか？",
+   "image_en": "Close-up of the high-school boy holding out his empty rice bowl with both hands, pleading eyes. Place the main person slightly right of center.",
+   "image": "boy holding out empty bowl, pleading",
+   "chars": [
+    "koukousei"
+   ],
+   "voice": "koukousei"
+  },
+  {
+   "id": "E05",
+   "narration": "利休は、ゆっくり首を横に振った。",
+   "tts_text": "りきゅうは、ゆっくり首を横に振った。",
+   "image_en": "Close-up of the tea master slowly shaking his head with a faint calm smile, eyes lowered, the iron kettle steaming behind him. Place the main person slightly right of center.",
+   "image": "Rikyu slowly shaking head",
+   "chars": [
+    "rikyu"
+   ]
+  },
+  {
+   "id": "E06",
+   "narration": "この日の茶会は、利休と宗湛の2人が書き残している。",
+   "tts_text": "この日の茶会は、りきゅうと、そうたんの2人が書き残している。",
+   "image_en": "Two old Japanese record books lying open side by side on a low wooden desk, one with only a few short columns, the other densely filled, the strokes blurred and unreadable. Faded old-memory colors. No people.",
+   "image": "two old record books side by side",
+   "chars": [],
+   "label": "2つの記録"
+  },
+  {
+   "id": "E07",
+   "narration": "利休の記録は、料理の名だけ。なます、白鳥汁、くし鮑。",
+   "tts_text": "りきゅうの記録は、料理の名だけ。なます、はくちょうじる、くしあわび。",
+   "image_en": "The tea master writing a few short strokes with a brush on a sheet of paper at a low desk, lamplight, a calm face. Place the main person slightly right of center.",
+   "image": "Rikyu writing a few strokes",
+   "chars": [
+    "rikyu"
+   ],
+   "label": "なます・白鳥汁・くし鮑"
+  },
+  {
+   "id": "E08",
+   "narration": "宗湛の日記は、材料も、煮方も、菓子の数まで細かい。",
+   "tts_text": "そうたんの日記は、材料も、煮かたも、菓子の数まで細かい。",
+   "image_en": "The Hakata merchant writing furiously with a brush, page after page of his notebook spread around him, a satisfied grin. Place the main person slightly right of center.",
+   "image": "Sotan writing many pages",
+   "chars": [
+    "sotan"
+   ]
+  },
+  {
+   "id": "E09",
+   "narration": "月も分かれる。宗湛の日記では、この茶会は10月だ。",
+   "tts_text": "月も分かれる。そうたんの日記では、この茶会は10月だ。",
+   "same_as": "E06",
+   "label": "9月か10月か",
+   "chars": []
+  },
+  {
+   "id": "E10",
+   "narration": "高校生は、空になった膳を見つめた。腹の虫が、また鳴いた。",
+   "tts_text": "高校生は、空になったぜんを見つめた。腹の虫が、また鳴いた。",
+   "image_en": "The high-school boy slumped over the empty black tray, shoulders drooping, staring at the empty dishes in grey light. Place the main person slightly right of center.",
+   "image": "boy slumped over empty tray",
+   "chars": [
+    "koukousei"
+   ]
+  },
+  {
+   "id": "F01",
+   "chapter": "菓子　ふの焼きと焼き栗",
+   "narration": "そこへ、菓子が運ばれてきた。",
+   "image_en": "The tea master setting down a small wooden tray holding a few roasted chestnuts and thin rolled pale-brown wheat crepes before the boy, whose face lights up. Place the main person slightly right of center.",
+   "image": "Rikyu sets down sweets tray, boy lights up",
+   "chars": [
+    "rikyu",
+    "koukousei"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "F02",
+   "narration": "宗湛の日記では、焼き栗が5つ。",
+   "tts_text": "そうたんの日記では、焼きぐりが5つ。",
+   "image_en": "Close view of five roasted chestnuts with cracked shells on a small wooden tray. No people.",
+   "image": "five roasted chestnuts",
+   "chars": [],
+   "label": "焼き栗5つ"
+  },
+  {
+   "id": "F03",
+   "narration": "それに、ふの焼き。中に味噌を塗ってあった。",
+   "tts_text": "それに、ふのやき。中に、みそを塗ってあった。",
+   "image_en": "Close view of a thin pale-brown wheat crepe rolled up, its cut end showing a thin layer of dark miso inside, on a small wooden tray. No people.",
+   "image": "rolled thin wheat crepe with miso inside",
+   "chars": [],
+   "label": "ふの焼き"
+  },
+  {
+   "id": "F04",
+   "narration": "小麦粉を水でといて薄く焼き、味噌を塗って丸めた菓子といわれる。",
+   "tts_text": "小麦粉を水でといて薄く焼き、みそを塗って丸めた菓子といわれる。",
+   "image_en": "Hands pouring thin wheat batter onto a hot iron plate over charcoal, a ladle and a small pot of dark miso beside it. Faded old-memory colors. No faces.",
+   "image": "hands pouring batter on iron plate",
+   "chars": []
+  },
+  {
+   "id": "F05",
+   "narration": "これ、クレープじゃん！",
+   "image_en": "Close-up of the high-school boy holding up the rolled wheat crepe and laughing in delight, cheeks full. Place the main person slightly right of center.",
+   "image": "boy laughing holding crepe",
+   "chars": [
+    "koukousei"
+   ],
+   "voice": "koukousei"
+  },
+  {
+   "id": "F06",
+   "narration": "今のクレープは生クリームと果物。こちらは味噌だ。",
+   "tts_text": "今のクレープは、生クリームと果物。こちらは、みそだ。",
+   "image_en": "One continuous scene on a wooden tray: a modern crepe with whipped cream and strawberries beside the old rolled wheat crepe with dark miso, both the same size. No people.",
+   "image": "modern cream crepe beside miso crepe",
+   "chars": []
+  },
+  {
+   "id": "F07",
+   "narration": "1590年8月から翌年の閏1月まで、利休の茶会をまとめた記録が残る。",
+   "tts_text": "1590年8月から翌年の、うるう1月まで、りきゅうの茶会をまとめた記録が残る。",
+   "image_en": "An old Japanese record book open on a desk with columns of faint brush writing blurred beyond reading, a tea scoop and a closed fan beside it. Faded old-memory colors. No people.",
+   "image": "old tea record book with tea scoop",
+   "chars": [],
+   "label": "利休百会記"
+  },
+  {
+   "id": "F08",
+   "narration": "利休百会記だ。88回の茶会のうち68回で、ふの焼きが出たという。",
+   "tts_text": "りきゅうひゃっかいきだ。88回の茶会のうち、68回で、ふのやきが出たという。",
+   "image_en": "A long row of small wooden sweets trays lined up on tatami, almost every one holding a rolled wheat crepe. No people.",
+   "image": "row of trays, nearly all with crepes",
+   "chars": [],
+   "label": "88回中68回",
+   "strong": true
+  },
+  {
+   "id": "F09",
+   "narration": "高校生は、ふの焼きをほおばった。味噌の香りが、口に広がる。",
+   "tts_text": "高校生は、ふのやきをほおばった。みその香りが、口に広がる。",
+   "image_en": "The high-school boy biting into the rolled wheat crepe with eyes closed in delight, the tea master watching quietly in the background. Place the main person slightly right of center.",
+   "image": "boy biting crepe happily",
+   "chars": [
+    "koukousei",
+    "rikyu"
+   ]
+  },
+  {
+   "id": "F10",
+   "narration": "このころの茶会の菓子は、栗や柿のような木の実と果物が多い。",
+   "tts_text": "このころの茶会の菓子は、くりや、かきのような、木の実と果物が多い。",
+   "image_en": "A low tray piled with chestnuts, dried persimmons and kelp knots in soft light. Faded old-memory colors. No people.",
+   "image": "tray of chestnuts, persimmons, kelp",
+   "chars": []
+  },
+  {
+   "id": "F11",
+   "narration": "4つの茶会記の菓子を数えた研究がある。餅や饅頭のように作った菓子は、4分の1ほどだ。",
+   "tts_text": "4つの茶会記の菓子を数えた研究がある。もちや、まんじゅうのように作った菓子は、4分の1ほどだ。",
+   "same_as": "F10",
+   "label": "作った菓子は4分の1",
+   "chars": []
+  },
+  {
+   "id": "F12",
+   "narration": "いちばん多く出たのは、栗だった。",
+   "tts_text": "いちばん多く出たのは、くりだった。",
+   "same_as": "F02",
+   "label": "いちばんは栗",
+   "chars": []
+  },
+  {
+   "id": "F13",
+   "narration": "ふの焼きは、その後も残った。1793年には、京都の虎屋が上皇の御所へ届けている。",
+   "tts_text": "ふのやきは、その後も残った。1793年には、京都のとらやが、上皇の御所へ届けている。",
+   "image_en": "An Edo-period confectioner's servant carrying a lacquered sweets box with both hands through the gate of a Kyoto palace, autumn light. Faded old-memory colors. Place the main person slightly right of center.",
+   "image": "confectioner's servant carrying sweets box to palace",
+   "chars": [],
+   "label": "1793年"
+  },
+  {
+   "id": "F14",
+   "narration": "中に巻いたのは、味噌ではなく、あんだったという。",
+   "tts_text": "中に巻いたのは、みそではなく、あんだったという。",
+   "image_en": "Close view of a thin pale wheat crepe rolled around smooth dark sweet bean paste on a small lacquer plate. No people.",
+   "image": "crepe rolled around bean paste",
+   "chars": []
+  },
+  {
+   "id": "F15",
+   "narration": "今も滋賀の安土には、ふなやきという焼き菓子が残る。",
+   "tts_text": "今も滋賀の、あづちには、ふなやきという焼き菓子が残る。",
+   "image_en": "Close view of three round thin pale-brown griddle cakes on a dark plate on a modern home table, soft daylight. No people.",
+   "image": "modern funayaki griddle cakes on plate",
+   "chars": [],
+   "label": "安土のふなやき",
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "G01",
+   "chapter": "利休が生きた茶の湯",
+   "narration": "茶を待つあいだ、宗湛が小声で話しかけた。",
+   "tts_text": "茶を待つあいだ、そうたんが、小声で話しかけた。",
+   "image_en": "The Hakata merchant leaning toward the high-school boy and whispering behind his hand in the quiet tea room. Place the main person slightly right of center.",
+   "image": "Sotan whispering to boy",
+   "chars": [
+    "sotan",
+    "koukousei"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "G02",
+   "narration": "関白さまは、にぎやかな茶会がお好きでな。",
+   "tts_text": "かんぱくさまは、にぎやかな茶会がお好きでな。",
+   "image_en": "Close-up of the Hakata merchant whispering with a knowing grin, eyebrows raised. Place the main person slightly right of center.",
+   "image": "Sotan whispering, grin",
+   "chars": [
+    "sotan"
+   ],
+   "voice": "sotan"
+  },
+  {
+   "id": "G03",
+   "narration": "関白、豊臣秀吉。利休を茶頭にした天下人だ。",
+   "tts_text": "かんぱく、とよとみひでよし。りきゅうを、さどうにした天下人だ。",
+   "real": "https://commons.wikimedia.org/wiki/File:Toyotomi_Hideyoshi_(Kodaiji).jpg",
+   "image_en": "An old Japanese hanging-scroll portrait of a seated warlord in formal court robes and a tall black cap. No writing.",
+   "chars": [],
+   "label": "豊臣秀吉",
+   "real_src": {
+    "題": "File:Toyotomi Hideyoshi (Kodaiji).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Toyotomi_Hideyoshi_%28Kodaiji%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Toyotomi_Hideyoshi_(Kodaiji).jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Toyotomi_Hideyoshi_(Kodaiji).jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "G03b",
+   "narration": "利休は堺の商人の家に生まれ、秀吉の前には、織田信長にも茶頭として仕えた。",
+   "tts_text": "りきゅうは、さかいの商人の家に生まれ、ひでよしの前には、おだのぶながにも、さどうとして仕えた。",
+   "image_en": "A busy harbor town street of merchant houses with tiled roofs and storehouses by the sea, ships with sails in the bay. Faded old-memory colors.",
+   "image": "Sakai merchant harbor town",
+   "chars": [],
+   "label": "堺の商人の家"
+  },
+  {
+   "id": "G04",
+   "narration": "1587年、秀吉は利休とともに、京都の北野で大茶会を開いた。",
+   "tts_text": "1587年、ひでよしは、りきゅうとともに、京都のきたので、大茶会を開いた。",
+   "image_en": "A vast pine grove in Kyoto crowded with hundreds of small tea huts and people of all ranks, smoke from many kettles rising, festive. Faded old-memory colors.",
+   "image": "pine grove crowded with tea huts",
+   "chars": [],
+   "label": "北野大茶湯"
+  },
+  {
+   "id": "G05",
+   "narration": "身分や貧しさに関係なく、茶の湯の好きな人を誰でも招いたという。",
+   "real": "https://commons.wikimedia.org/wiki/File:Kitano-tenmangu_02.jpg",
+   "image_en": "A Shinto shrine in Kyoto with a large gate, stone lanterns and trees in daylight.",
+   "chars": [],
+   "label": "今の北野天満宮",
+   "real_src": {
+    "題": "File:Kitano-tenmangu 02.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Kitano-tenmangu_02.jpg/1920px-Kitano-tenmangu_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Kitano-tenmangu_02.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Kitano-tenmangu_02.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "G06",
+   "narration": "立ち並んだ茶屋は、1600にもなったといわれる。",
+   "tts_text": "立ち並んだ、ちゃやは、1600にもなったといわれる。",
+   "same_as": "G04",
+   "label": "茶屋1600",
+   "chars": []
+  },
+  {
+   "id": "G06b",
+   "narration": "利休百会記には、毛利輝元の名も何度も出てくる。",
+   "tts_text": "りきゅうひゃっかいきには、もうりてるもとの名も、何度も出てくる。",
+   "image_en": "A stern samurai lord in formal dark kamishimo kneeling as a guest in a small tea room, receiving a tea bowl with both hands. Faded old-memory colors. Place the main person slightly right of center.",
+   "image": "samurai lord receiving tea bowl as guest",
+   "chars": [],
+   "label": "毛利輝元"
+  },
+  {
+   "id": "G06c",
+   "narration": "秀吉が小田原の北条を攻めに出ている間、京都の留守を守っていたのが輝元だ。",
+   "tts_text": "ひでよしが、おだわらの、ほうじょうを攻めに出ている間、京都の留守を守っていたのが、てるもとだ。",
+   "image_en": "Samurai guards with long spears standing at a great palace gate in Kyoto while a long army column marches away toward the east in the distance. Faded old-memory colors.",
+   "image": "guards at Kyoto palace gate, army marching away",
+   "chars": []
+  },
+  {
+   "id": "G07",
+   "narration": "さかのぼって室町時代の茶席では、素麺や葛きりを食べていたという。",
+   "tts_text": "さかのぼって、むろまち時代の茶席では、そうめんや、くずきりを食べていたという。",
+   "image_en": "A plain bowl of cold thin noodles and a glass-clear dish of kuzukiri jelly strips on a lacquer tray in a dim old tea room. Faded old-memory colors. No people.",
+   "image": "somen and kuzukiri in old tea room",
+   "chars": []
+  },
+  {
+   "id": "G08",
+   "narration": "利休の膳も、ご飯と汁に少しのおかず。高校生が食べた通りだ。",
+   "tts_text": "りきゅうのぜんも、ご飯と汁に少しのおかず。高校生が食べた通りだ。",
+   "same_as": "E03",
+   "chars": []
+  },
+  {
+   "id": "G09",
+   "narration": "利休が、黒い茶碗で茶を練りはじめた。",
+   "tts_text": "りきゅうが、黒いちゃわんで、茶を練りはじめた。",
+   "image_en": "The tea master kneeling before an iron kettle, whisking thick green tea in a black tea bowl with slow precise motions, steam rising, soft window light. Place the main person slightly right of center.",
+   "image": "Rikyu whisking thick tea in black bowl",
+   "chars": [
+    "rikyu"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "G10",
+   "narration": "今に残る、楽焼の黒い茶碗。",
+   "tts_text": "今に残る、らくやきの黒いちゃわん。",
+   "real": "https://commons.wikimedia.org/wiki/File:Japanese_-_Tea_Bowl_-_Walters_492119_-_Profile.jpg",
+   "image_en": "A black glazed Japanese tea bowl with reddish-brown patches, nearly cylindrical, on a plain grey background. No people.",
+   "image": "black raku tea bowl",
+   "chars": [],
+   "label": "楽焼の茶碗"
+  },
+  {
+   "id": "G11",
+   "narration": "高校生は茶をすすった。腹が少し空いている分、苦さと香りがまっすぐ届いた。",
+   "tts_text": "高校生は茶をすすった。腹が少しすいている分、苦さと香りが、まっすぐ届いた。",
+   "image_en": "The high-school boy holding the black tea bowl in both hands and sipping, eyes widening in surprise at the taste, soft light. Place the main person slightly right of center.",
+   "image": "boy sipping tea, eyes widen",
+   "chars": [
+    "koukousei"
+   ]
+  },
+  {
+   "id": "H01",
+   "chapter": "言うか、黙るか",
+   "narration": "茶碗を返すとき、高校生は利休の静かな顔を見て、息をのんだ。",
+   "tts_text": "ちゃわんを返すとき、高校生は、りきゅうの静かな顔を見て、息をのんだ。",
+   "image_en": "The high-school boy handing back the black tea bowl to the tea master, freezing as he looks at the old man's calm face, cold grey light falling in. Place the main person slightly right of center.",
+   "image": "boy freezes returning tea bowl",
+   "chars": [
+    "koukousei",
+    "rikyu"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "H02",
+   "narration": "教科書の1行が、頭から離れない。",
+   "image_en": "Faded memory image of a modern classroom desk: the boy's hand resting on an open history textbook whose pages are blank, a pencil beside it. No faces.",
+   "image": "memory: hand on blank textbook",
+   "chars": []
+  },
+  {
+   "id": "H03",
+   "narration": "1591年2月13日。利休は堺へ下り、家にこもるよう命じられる。",
+   "tts_text": "1591年2月13日。りきゅうは、さかいへ下り、家にこもるよう命じられる。",
+   "image_en": "A lone river boat leaving Kyoto on a grey winter morning, an old man in a black hood seated quietly under the roof. Faded old-memory colors. Place the main person slightly right of center.",
+   "image": "lone boat leaving Kyoto, old man in hood",
+   "chars": [
+    "rikyu"
+   ],
+   "label": "1591年2月13日"
+  },
+  {
+   "id": "H04",
+   "narration": "2月28日、聚楽の屋敷で、利休は切腹する。70歳だった。",
+   "tts_text": "2月28日、じゅらくの屋敷で、りきゅうは切腹する。70歳だった。",
+   "image_en": "An empty tea room at dusk with a single white paper window, a closed folding fan lying alone on the tatami, solemn and quiet. Faded old-memory colors. No people.",
+   "image": "empty tea room, closed fan on tatami",
+   "chars": [],
+   "label": "2月28日",
+   "strong": true
+  },
+  {
+   "id": "H05",
+   "narration": "理由の1つとされるのが、京都の大徳寺の山門だ。",
+   "tts_text": "理由の1つとされるのが、京都の、だいとくじの、さんもんだ。",
+   "real": "https://commons.wikimedia.org/wiki/File:Daitokuji_(Kita-Ku_Kyoto)_Sanmon_hdsr_S5_01.jpg",
+   "image_en": "A two-storied red-pillared Buddhist temple gate with grey tiled roofs standing among pine trees under a blue sky.",
+   "chars": [],
+   "label": "大徳寺の山門",
+   "real_src": {
+    "題": "File:Daitokuji (Kita-Ku Kyoto) Sanmon hdsr S5 01.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Daitokuji_%28Kita-Ku_Kyoto%29_Sanmon_hdsr_S5_01.jpg/1920px-Daitokuji_%28Kita-Ku_Kyoto%29_Sanmon_hdsr_S5_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Daitokuji_(Kita-Ku_Kyoto)_Sanmon_hdsr_S5_01.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Daitokuji_(Kita-Ku_Kyoto)_Sanmon_hdsr_S5_01.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "H06",
+   "narration": "山門の上に、利休自身の木像を置いたことが、とがめられたという。",
+   "tts_text": "さんもんの上に、りきゅう自身の木像を置いたことが、とがめられたという。",
+   "image_en": "Inside the upper floor of a temple gate, a small wooden statue of a seated old man in a hood stands in shadow, dust in a beam of light. Faded old-memory colors. No living people.",
+   "image": "wooden statue in temple gate upper floor",
+   "chars": []
+  },
+  {
+   "id": "H06b",
+   "narration": "もう1つは、茶道具を高い値で売ったことだという。",
+   "tts_text": "もう1つは、ちゃどうぐを、高い値で売ったことだという。",
+   "image_en": "A plain tea caddy and a tea bowl set on a silk cloth in front of a merchant counting a heap of gold pieces on a low table, lamplight. Faded old-memory colors. No faces in focus.",
+   "image": "tea utensils beside heap of gold",
+   "chars": []
+  },
+  {
+   "id": "H07",
+   "narration": "ただ、本当の理由には、定説が無い。",
+   "image_en": "A row of old closed scroll boxes and bound books on a dark shelf, one box half open and empty, dust in the air. Faded old-memory colors. No people.",
+   "image": "closed scroll boxes, one empty",
+   "chars": [],
+   "label": "定説は無い"
+  },
+  {
+   "id": "H08",
+   "narration": "あと半年もない。膝の上で、高校生の手が震えた。",
+   "tts_text": "あと半年もない。ひざの上で、高校生の手が震えた。",
+   "image_en": "Close-up of the high-school boy's clenched hands trembling on his knees on the tatami, his shirt sleeves, cold grey light. No face.",
+   "image": "boy's trembling hands on knees",
+   "chars": [
+    "koukousei"
+   ]
+  },
+  {
+   "id": "H09",
+   "narration": "利休さん、来年の2月は、京都にいちゃだめです。",
+   "tts_text": "りきゅうさん、来年の2月は、京都にいちゃだめです。",
+   "image_en": "Close-up of the high-school boy leaning forward on his knees, tears in his eyes, speaking desperately toward the tea master. Place the main person slightly right of center.",
+   "image": "boy pleading with tears",
+   "chars": [
+    "koukousei"
+   ],
+   "voice": "koukousei"
+  },
+  {
+   "id": "H10",
+   "narration": "利休の手が、一瞬だけ止まった。",
+   "tts_text": "りきゅうの手が、一瞬だけ止まった。",
+   "image_en": "The small tea room seen straight on from the guest side at tatami height in dim cold grey light: the high-school boy kneeling on the left with his head bowed, the tea master kneeling on the right with his hand frozen above the kettle lid, an empty small black lacquer tray on the tatami between them, a dark paper-screen window behind. Place the main person slightly right of center.",
+   "image": "same tea room: dim, empty tray, Rikyu's hand frozen",
+   "chars": [
+    "koukousei",
+    "rikyu"
+   ],
+   "label": "言ってしまった"
+  },
+  {
+   "id": "H11",
+   "narration": "隣で、宗湛が筆を落とした。",
+   "tts_text": "となりで、そうたんが、ふでを落とした。",
+   "image_en": "Close view of a writing brush falling from the Hakata merchant's hand onto his open notebook, a splash of ink, his shocked face blurred behind. Place the main person slightly right of center.",
+   "image": "Sotan drops brush, shocked",
+   "chars": [
+    "sotan"
+   ]
+  },
+  {
+   "id": "I01",
+   "chapter": "2枚目のふの焼き",
+   "narration": "利休は、何も聞き返さなかった。",
+   "tts_text": "りきゅうは、何も聞き返さなかった。",
+   "image_en": "Close-up of the tea master's calm face, eyes gently closed for a moment, a faint warm light beginning to enter from the window. Place the main person slightly right of center.",
+   "image": "Rikyu eyes closed, calm",
+   "chars": [
+    "rikyu"
+   ]
+  },
+  {
+   "id": "I02",
+   "narration": "静かに立ち上がり、奥から小さな器を1つ持ってきた。",
+   "tts_text": "静かに立ち上がり、奥から小さなうつわを1つ持ってきた。",
+   "image_en": "The tea master walking back into the tea room carrying a small covered lacquer dish in both hands, warm light growing through the paper window. Place the main person slightly right of center.",
+   "image": "Rikyu returns with small covered dish",
+   "chars": [
+    "rikyu"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "I03",
+   "narration": "中には、ふの焼きが、もう1枚。",
+   "tts_text": "中には、ふのやきが、もう1枚。",
+   "image_en": "Close view of the lid lifted from a small black lacquer dish revealing one rolled thin wheat crepe with miso inside, glowing in warm light. No faces.",
+   "image": "dish lid lifted: one more crepe",
+   "chars": []
+  },
+  {
+   "id": "I04",
+   "narration": "腹は、まだ減っておろう。",
+   "tts_text": "はらは、まだ減っておろう。",
+   "image_en": "Close-up of the tea master gently smiling and offering the small dish forward with both hands. Place the main person slightly right of center.",
+   "image": "Rikyu smiling, offering dish",
+   "chars": [
+    "rikyu"
+   ],
+   "voice": "rikyu"
+  },
+  {
+   "id": "I05",
+   "narration": "高校生は2枚目のふの焼きを口に入れた。涙と一緒に、のみこんだ。",
+   "tts_text": "高校生は、2枚目のふのやきを口に入れた。涙と一緒に、のみこんだ。",
+   "image_en": "The small tea room seen straight on from the guest side at tatami height in warm golden light: the high-school boy kneeling on the left biting the second rolled wheat crepe with tears running down his smiling face, the tea master kneeling on the right gently smiling, the small black lacquer tray between them now holding the open dish, a bright paper-screen window behind. Place the main person slightly right of center.",
+   "image": "same tea room: golden light, boy eats second crepe in tears, Rikyu smiles",
+   "chars": [
+    "koukousei",
+    "rikyu"
+   ],
+   "label": "2枚目のふの焼き",
+   "strong": true,
+   "anim": "kling",
+   "peak": true,
+   "highlight": [
+    "2枚目"
+   ],
+   "motion": true
+  },
+  {
+   "id": "I06",
+   "narration": "宗湛は、落とした筆を拾った。そして日記に、1字だけ書き足した。",
+   "tts_text": "そうたんは、落としたふでを拾った。そして日記に、1字だけ書き足した。",
+   "image_en": "The Hakata merchant picking up his brush with a moved smile and adding one small stroke to his notebook, the boy and the tea master blurred in warm light behind. Place the main person slightly right of center.",
+   "image": "Sotan adds one stroke to notebook",
+   "chars": [
+    "sotan"
+   ]
+  },
+  {
+   "id": "I07",
+   "narration": "ふの焼き、二。利休の茶会で、ただ1度のおかわりだった。",
+   "tts_text": "ふのやき、に。りきゅうの茶会で、ただ1度の、おかわりだった。",
+   "same_as": "I05",
+   "label": "ふの焼き、二",
+   "chars": []
+  },
+  {
+   "id": "J01",
+   "chapter": "2つの結末",
+   "narration": "目を開けると、高校生は今の家の台所にいた。",
+   "image_en": "The high-school boy standing in a modern home kitchen at evening, looking at his own empty hands with a dazed expression, appliances turned so no display is visible. Place the main person slightly right of center.",
+   "image": "boy back in modern kitchen, dazed",
+   "chars": [
+    "koukousei"
+   ],
+   "anim": "kling",
+   "motion": true
+  },
+  {
+   "id": "J02",
+   "narration": "今、料亭で出る懐石は、珍しい材料を使った手の込んだ料理だ。",
+   "tts_text": "今、りょうていで出るかいせきは、珍しい材料を使った、手の込んだ料理だ。",
+   "real": "https://commons.wikimedia.org/wiki/File:Kaiseki_001.jpg",
+   "image_en": "A modern Japanese kaiseki assortment in a plain wooden box: rolled omelet, shrimp, lotus root, konjac, sashimi in a small blue-and-white dish and a red maple leaf. No people.",
+   "chars": [],
+   "label": "今の懐石",
+   "real_src": {
+    "題": "File:Kaiseki 001.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Kaiseki_001.jpg/1920px-Kaiseki_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "説明ページ": "https://commons.wikimedia.org/wiki/File:Kaiseki_001.jpg",
+    "検索語": "https://commons.wikimedia.org/wiki/File:Kaiseki_001.jpg",
+    "源": "wikimedia_commons",
+    "判定": "fallback",
+    "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+   }
+  },
+  {
+   "id": "J03",
+   "narration": "豪華な懐石は、江戸時代から近代に広まった物だという。",
+   "tts_text": "ごうかなかいせきは、えど時代から近代に広まった物だという。",
+   "image_en": "One continuous scene on a table: a modern lavish kaiseki box full of colorful dishes beside a small plain black lacquer tray with one soup bowl and two tiny dishes, both drawn at the same scale. No people.",
+   "image": "lavish modern kaiseki beside tiny old tray",
+   "chars": []
+  },
+  {
+   "id": "J04",
+   "narration": "実際の歴史では、利休は1591年2月28日、聚楽の屋敷で切腹した。",
+   "tts_text": "実際の歴史では、りきゅうは、1591年2月28日、じゅらくの屋敷で切腹した。",
+   "image_en": "A quiet Kyoto residence garden in early spring dusk, a plum tree in bloom, the small tea room closed and dark. Faded old-memory colors. No people.",
+   "image": "closed tea room at spring dusk",
+   "chars": []
+  },
+  {
+   "id": "J05",
+   "narration": "利休の死から数十年のうちに、辞世をそえた肖像が描かれている。",
+   "tts_text": "りきゅうの死から、数十年のうちに、じせいをそえた肖像が描かれている。",
+   "real": "https://commons.wikimedia.org/wiki/File:Unidentified_artist_-_Portrait_of_Sen_no_Rikyū_with_his_Death_Poem_-_2020.396.20_-_Metropolitan_Museum_of_Art.jpg",
+   "image_en": "An old Japanese hanging-scroll portrait of a seated elderly tea master in a dark hood and robe. No writing.",
+   "image": "Rikyu portrait with death poem, MET",
+   "chars": [],
+   "label": "利休の肖像"
+  },
+  {
+   "id": "J06",
+   "narration": "良い未来。1591年の春、利休は堺の屋敷にとどまり、客にふの焼きを焼いていた。",
+   "tts_text": "良い未来。1591年の春、りきゅうは、さかいの屋敷にとどまり、客に、ふのやきを焼いていた。",
+   "image_en": "The tea master in his flat-topped black hood cooking a thin wheat crepe on a small iron plate over charcoal in a sunny Sakai tea room in spring, plum blossoms outside, smiling guests waiting. Place the main person slightly right of center.",
+   "image": "Rikyu cooking crepe in spring, guests smile",
+   "chars": [
+    "rikyu"
+   ],
+   "label": "良い未来"
+  },
+  {
+   "id": "J07",
+   "narration": "悪い未来。利休は2月28日に切腹し、宗湛の日記の1字だけが残った。",
+   "tts_text": "悪い未来。りきゅうは2月28日に切腹し、そうたんの日記の1字だけが残った。",
+   "image_en": "The Hakata merchant alone at night in a dim room, holding his open notebook and staring at one small stroke on the page, a single candle, a closed fan lying on the tatami. Place the main person slightly right of center.",
+   "image": "Sotan alone with notebook, candle",
+   "chars": [
+    "sotan"
+   ],
+   "label": "悪い未来"
+  },
+  {
+   "id": "J08",
+   "narration": "あなたは、利休がどっちの春を迎えたと思いますか。",
+   "tts_text": "あなたは、りきゅうが、どっちの春を迎えたと思いますか。",
+   "image_en": "The high-school boy at his modern kitchen table, holding a homemade rolled wheat crepe and looking out the window at a spring sky, thinking. Place the main person slightly right of center.",
+   "image": "boy with homemade crepe, thinking",
+   "chars": [
+    "koukousei"
+   ],
+   "label": "どっちの春？"
+  },
+  {
+   "id": "J09",
+   "narration": "あなたなら、どこで歴史を変える？コメントで教えてください。",
+   "image_en": "The high-school boy, the tea master and the Hakata merchant kneeling side by side in the warm tea room, each holding a rolled wheat crepe and smiling. Place the main person slightly right of center.",
+   "image": "three in tea room holding crepes",
+   "chars": [
+    "koukousei",
+    "rikyu",
+    "sotan"
+   ]
+  },
+  {
+   "id": "J10",
+   "narration": "ここまで見てくださって、ありがとうございます。このチャンネルでは、毎回1つだけ歴史を変えてみています。よければ、チャンネル登録で応援してください。",
+   "same_as": "A02",
+   "label": "チャンネル登録",
+   "chars": []
+  },
+  {
+   "id": "J11",
+   "narration": "それでは、また次の世界線で。",
+   "image_en": "The empty tea garden at sunset, the small tea room with a warm lantern glow behind the paper window, a small black lacquer tray left on the stepping stone. No people.",
+   "image": "tea garden at sunset, lantern glow",
+   "chars": []
+  }
+ ],
+ "tempo": 1.15,
+ "style_en": "Japanese historical gekiga manga illustration: bold confident ink outlines, heavy dramatic shadows, rich warm colors of paper lanterns and sunset, painted backgrounds of feudal Japan, intense exaggerated facial expressions. Hand-drawn look, never glossy or 3D. Original style that does not resemble any famous anime, manga or video game."
+}
