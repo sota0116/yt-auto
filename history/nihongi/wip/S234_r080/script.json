@@ -1,15 +1,15 @@
 {
  "format": "short",
- "title": "もしも小学生が江戸で今川焼きを買ったら。2つ4文の屋台に、あんこが入った #もしも #日本史 #江戸時代",
- "promise": "今川焼きの名は1777年の本にもう載っていて、幕末には6つのくぼみの小さな鉄板で焼き、2つ4文ほどで子ども相手に売られていたとされると分かる。",
- "desc": "あなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※今の小学生が幕末の江戸の屋台で今川焼きを買い、屋台にあんこ入りを頼む話は作り話です。1777年（安永6年）の評判記『富貴地座位』に本所の「今川やき」の名が載ること、幕末の風俗を描いた清水晴風『街の姿』をもとにした絵に、6つのくぼみの小さな鉄板で焼く屋台が描かれ、2つで4文ほどだったとされること、今の生地になったのは明治に入ってからということは、史実をもとにしています（小学館 HugKum「今川焼の歴史」、Retty グルメニュース・近代食文化研究会「たい焼き誕生史」）。起こりには諸説あり、江戸の今川焼きの中身ははっきりしていません。\n※歌川広重『名所江戸百景 両ごく回向院元柳橋』：Wikimedia Commons（パブリックドメイン）。\n※映像とナレーションはAIを使って作っています。",
+ "title": "もしも今川焼き職人が江戸の屋台に立ったら。2つ4文のまま、あんこ入りに子どもが群がった #もしも #日本史 #江戸時代",
+ "promise": "幕末の江戸の今川焼きは、6つのくぼみの小さな鉄板で焼く2つ4文ほどの子ども相手の菓子で、屋台の絵にはあんこの器が見当たらず、名前は1777年の本にもう載っていると分かる。",
+ "desc": "あなたなら、どこで歴史を変える？ コメントで教えてください。\n\n※今の今川焼き職人が幕末の江戸に来て、2つ4文の屋台の隣で焼く話は作り話です。1777年（安永6年）の評判記『富貴地座位』に本所の「今川やき」の名が載ること、幕末の風俗を描いた清水晴風『街の姿』をもとにした絵に、6つのくぼみの小さな鉄板で焼き、2つで4文ほどの子ども相手の屋台が描かれ、生地の器はあってもあんこの器は見当たらないといわれることは、史実をもとにしています。起こりには諸説あり、江戸の今川焼きの中身ははっきりしません。\n※歌川広重『名所江戸百景 両ごく回向院元柳橋』：Wikimedia Commons（パブリックドメイン）。\n※映像とナレーションはAIを使って作っています。",
  "tags": [
   "もしも",
   "日本史",
   "江戸時代",
   "今川焼き",
+  "大判焼き",
   "屋台",
-  "江戸の食べ物",
   "タイムスリップ",
   "雑学"
  ],
@@ -17,7 +17,7 @@
  "avoid": "絵の中の文字・数字・ロゴ・看板の字、コマ割り、枠、吹き出し、血・けが",
  "banner": [
   "アナザー日本紀",
-  "屋台にあんこが入った"
+  "4文であんこ入り"
  ],
  "bgm": null,
  "voicevox": {
@@ -27,108 +27,75 @@
  },
  "characters_dir": "../../characters",
  "characters": {
-  "shogakusei": {
-   "name": "今の小学生（10歳ごろ・名の無い1人・幕末の江戸に来る）",
-   "desc_en": "A Japanese boy about ten who came from today: short modern black hair with no topknot, round cheeks, big curious eyes, wearing a plain red hooded sweatshirt, dark blue shorts and white sneakers, with no letters, numbers or logos anywhere."
+  "shokunin": {
+   "name": "今の今川焼き職人（40歳ごろ・名の無い1人・幕末の江戸に来る）",
+   "desc_en": "A modern Japanese imagawayaki sweets cook about forty who came from today: short neat black hair with no topknot, friendly round face with a few smile lines, plain white cook's jacket with rolled sleeves, plain white cook's cap and a plain navy apron, with no letters, numbers or logos anywhere."
   },
-  "oyaji": {
-   "name": "今川焼きの屋台の親父（50歳ごろ・名の無い1人）",
-   "desc_en": "An Edo-period street-stall cook about fifty: thin wiry build, weathered kind face with a short grey stubble, chonmage topknot with shaved pate, a plain white headband, a faded indigo short work coat with the sleeves tied back by a white cord."
+  "edooyaji": {
+   "name": "江戸の今川焼きの屋台の親父（50歳ごろ・名の無い1人）",
+   "desc_en": "An Edo-period street-stall cook about fifty: thin wiry build, weathered calm face with short grey stubble, chonmage topknot with shaved pate, plain white headband, faded indigo short work coat with the sleeves tied back by a white cord."
   }
  },
  "fiction": true,
  "world_rules": [
-  "今の小学生1人だけが、幕末の江戸の本所の川べりに来ている（作り話）。ずらしたのは『今の小学生が江戸の今川焼きの屋台に来る』の1つだけ。",
-  "今の今川焼きに、あんこが入っているのを知っているのは小学生だけ。屋台の親父と江戸の子どもたちは、小学生が今から来たことも、今の今川焼きも知らない。",
-  "1777年の『富貴地座位』・清水晴風の『街の姿』・絵の屋台にあんこの入れ物が見当たらないこと・明治に今の生地になったことは、語り手だけが言う。小学生も親父も、本の名や絵のことを知らず、口にしない。",
-  "小学生のセリフは n11『あれ、あんこが入ってない…』だけ。今の今川焼きを知っているから言える。",
-  "小学生が手伝いで4文をもらう・親父にあんこを頼む・あんこ入りに子どもが群がる場面は作り話。",
-  "現実へ戻るのは n15 の『今の生地になったのは、明治からという』の1回だけ。"
+  "ずらしたのは『今の今川焼き職人が1人、幕末の江戸の本所の川べりに来て、江戸の屋台の隣で焼く』の1つだけ（作り話）。今の大きな鉄板とあんこは、職人が持ってきた物。",
+  "職人だけが今の今川焼き（大きくて、あんこがたっぷり）を知っている。江戸の親父と子どもたちは、職人が今から来たことも、今の今川焼きも知らない。",
+  "広重の絵と1777年の『富貴地座位』のことは語り手だけが言う。職人も親父も子どもも、絵や本のことを口にしない。",
+  "職人のセリフは n11『この大きさに、あんこを入れりゃいい。』だけ。江戸の1つをかじって、小さいことと、中が生地だけなことを自分で見たから言える。",
+  "職人の大きな1つが4文では買えない・子どもが江戸の屋台へ戻る・職人が6つのくぼみにあんこを入れる・2つ4文のあんこ入りに子どもが群がる、は作り話。",
+  "現実へ戻るのは n14『実際、その名は1777年の本にもう載っている。』の1回だけ。"
  ],
  "world_terms": [
-  "小学生",
+  "職人",
   "あんこ",
-  "知",
+  "4文",
+  "今の",
   "本",
-  "絵",
-  "親父"
+  "広重"
  ],
  "voices": {
-  "shogakusei": 12
+  "shokunin": 11
  },
- "competitor_note": "TTP：題材と骨格（今の子ども1人が江戸時代へタイムスリップし、当時の暮らしに入る）を競合メモ『伸びている題材』の c1CLA5GPX8o（女子高生が大事件の前夜へ・1日32,591）・BdkjEmn9vjw（1日18,958）から、当時の仕組みを名の無い新米1人の目で順にたどる並び（川べりに着く→屋台に並ぶ→買って食べる→次の日）を qnz9gUzlMcY（1日9,026）・k6iZSuilfdM（1日5,140）から借りた。題の型は competitors.json 横動画上位の q6E6sXdQQxg『もしも天才小学生が戦国時代にタイムスリップしたら』（224.9万回）の『もしも＋小学生＋昔へ』を、手順書 §3 の「もしも〜。目に浮かぶ結果」に入れた。見せ場は指摘 S116 の『今の武器が過去で逆さになる所』（あんこ入りが当たり前の小学生が、生地だけの今川焼きをかじる）。見せ方で足した物：谷 n10（生地だけの今川焼きをかじって固まる小学生）と山 n14（同じ屋台の6つのくぼみの鉄板に、あんこ入りが焼きあがり子どもが群がる）を、同じ『屋台の鉄板を子どもの目の高さの正面から見る』構図で頼み、鉄板の上の中身と明かりと人の数だけで落差を見せる。台本の前に開いて見た本物の広重『両ごく回向院元柳橋』n04 の形（赤茶の太い木組みの高い櫓・薄青の空と赤い地平・白い富士・広い薄青の川に白い帆の舟・遠くの反り橋）を、作り話の川べりの n05・n10・n14 に同じ文で書いた。文・言い回し・絵は写していない",
+ "competitor_note": "TTP：題材（今の者1人が江戸時代へタイムスリップし、当時の暮らしに入る）を競合メモ『伸びている題材』の c1CLA5GPX8o（1日30,883）・BdkjEmn9vjw（1日24,759）から、題の型『もしも＋今の立場＋昔へ』を competitors.json 横動画上位の q6E6sXdQQxg『もしも天才小学生が戦国時代にタイムスリップしたら』（224.9万回）・cpZ8UOw6fwY『もしも江戸時代にタイムスリップしたら』（101.2万回）から借り、手順書 §3 の『もしも〜。目に浮かぶ結果』に入れた。見せ場は指摘 S116 の『今と昔のどちらが勝つかの勝負』（今の大きなあんこ入りが、4文しか持たない江戸の子どもに売れない→小さな鉄板であんこ入りにして勝つ）。見せ方で足した物：谷 n10（江戸の屋台に戻る子ども・空の職人の台）と山 n13（同じ並びで職人の台に群がる子ども）を、n03 と同じ『2つの屋台を子どもの目の高さの真正面から見る』構図で頼み、山は2つ4文の小さな1つを割ってあんこが見える手元に寄せる。文・言い回し・絵は写していない",
  "facts": [
-  "小学館 HugKum「今川焼の歴史」https://hugkum.sho.jp/337752 （本文で確認）：『江戸時代後期に出版された評判記『富貴地座位』が、「今川焼」という名前が初めて確認された文献』で、評判記は〔1777〕とある。当時の川柳から形は丸かったと推測されるが、今の卵を使った生地とは言い切れず、小麦粉だけでつくった、きんつばのようなものだったかもしれない。『明治時代に入って今川焼は現在の生地となり』、夏目漱石の『野分』に出るなど全国へ広がった。台本 n02・n15 の根拠。1777年は安永6年",
-  "Retty グルメニュース・近代食文化研究会「たい焼きは『今川焼』の何がどう進化したのか？文献から読み解く『たい焼き誕生史』」（2019年4月25日）https://retty.news/35789/ （本文で確認）：1777年の『富貴地座位』江戸名物菓子之部に『今川やき 那須屋弥平 本所』とあり、資料上の初出。江戸時代の今川焼の材料・焼き方は分かっておらず、『神田今川橋近くの店が由来』などの説には裏付けが無い。幕末の風俗を描いた『街の姿』（清水晴風画）をもとにした今川焼の屋台の絵（三谷一馬による模写）に、6つのくぼみがある小さな鉄板で焼く屋台が描かれ、小さな今川焼2つが4文で、当時の子どものおこづかいと同じほどだったので、子ども向けの駄菓子商売だったと考えられる。屋台には小麦粉生地の容器が1つだけあり、小豆あんの容器は見当たらないので、あんが入っていなかった可能性がある。参考文献に『徳川文芸類聚 第十二』所収の『富貴地座位』中巻、三谷一馬『江戸物売図聚』、清水晴風『世渡風俗圖會』。台本 n02・n03・n07・n08・n12 の根拠。おこづかいとあんこは『とされる』『という』の形で言う",
-  "Wikipedia「今川焼き」（本文で確認・二次の確かめ）：1777年の『富貴地座位』に『今川やき 那須屋弥平 本所』の名が見えるが、当時の形は不明。清水晴風『街の姿』で、6つの窪みがある小さな鉄板で焼かれ、2つで4文だったとされる。出典は上の Retty の記事。国立国会図書館サーチに『街の姿 : 晴風翁物売り物貰い図譜 江戸篇』（太平書屋・1983年・稿本の複製）がある https://ndlsearch.ndl.go.jp/books/R100000002-I000001630932 。原本のページ画像は今回見ていない",
-  "neta.json の fact_main を本文と1文ずつ照らした：『1777年（安永6年）刊の『富貴地座位』に「今川やき」の名』は HugKum と Retty の本文にある。『幕末の清水晴風『街の姿』に、6つのくぼみの小さな鉄板で焼く、2つ4文ほどの子ども相手の屋台の様子が描かれたとされる』は Retty の本文にある（Retty は、見た絵が三谷一馬の模写と書く）。neta の出どころ tabi-mag.jp は 403 で読めなかった。『今川橋のたもとで誕生』は HugKum は言い切るが、Retty は裏付けが無いとするので、声で言わない",
-  "本物の画像 n04：歌川広重『名所江戸百景 両ごく回向院元柳橋』（1857年・パブリックドメイン・Brooklyn Museum 所蔵）https://upload.wikimedia.org/wikipedia/commons/9/99/100_views_edo_005.jpg （Commons のページで 803×1200px・Public domain を確かめ、台本の前に開いて見た）。本所の回向院から川を見た絵。見た形：左に赤茶の太い木組みの高い櫓、薄青の空と赤い地平、真ん中に白い富士、広い薄青の川に白い帆の舟が2つ、遠くに反り橋と灰色の屋根、手前に緑の木。この形を作り話の川べりの n05・n10・n14 の image_en に同じ文で書いた。1857年の絵なので、声では『本所は、広重も描いた川の町。』とだけ言う",
-  "今の小学生が幕末の本所の川べりに来る・手伝いで4文をもらう・生地だけの今川焼きをかじる・親父にあんこを頼み、あんこ入りに子どもが群がる、は作り話"
+  "小学館 HugKum「今川焼の歴史」https://hugkum.sho.jp/337752 （本文で確認）：『江戸時代後期に出版された評判記『富貴地座位』が、「今川焼」という名前が初めて確認された文献』。出典に『評判記・富貴地座位〔１７７７〕中「今川やき 那須や彌平 本所」』。台本 n14 の根拠（1777年は安永6年）",
+  "Retty グルメニュース「たい焼きは『今川焼き』の何がどう進化したのか？文献から読み解く『たい焼き誕生史』」https://retty.news/35789/ （本文で確認・書き直しの時に読み直した）：『1777年の『富貴地座位』江戸名物菓子之部に「今川やき 那須屋弥平 本所」』が資料上の初出。『街の姿』（清水晴風画）をもとにした今川焼の屋台の絵（三谷一馬による模写）で、6つのくぼみがある小さな鉄板で焼き、2つで4文、当時の子供のおこずかいが4文なので子供相手の駄菓子商売だったようだ、とする。屋台には小麦粉生地と柄杓の容器が1つだけで、小豆餡の容器は見当たらず（人形焼の屋台には餡と生地の2つがある）、幕末の今川焼には餡が入っていなかったのかもしれない、とする。台本 n03〜n06・n14 の根拠。こづかいは『という』で言い、あんこの有無は言い切らない",
+  "Wikipedia「今川焼き」（本文で確認・二次の確かめ）：『富貴地座位』（1777年）に『今川やき 那須屋弥平 本所』、清水晴風『街の姿』で『6つのくぼみがある小さな鉄板で今川焼きが焼かれており、2つで4文だったという』。出典は上の Retty の記事",
+  "neta.json の fact_main を本文と1文ずつ照らした：『1777年（安永6年）刊の『富貴地座位』に「今川やき」の名』は HugKum と Retty の本文にある。『幕末の清水晴風『街の姿』に、6つのくぼみの小さな鉄板で焼く、2つ4文ほどの子ども相手の屋台の様子が描かれたとされる』は Retty の本文にある（Retty が見たのは三谷一馬の模写）。neta の出どころ tabi-mag.jp は 403 で読めなかった。HugKum は『今川橋のたもとで誕生』と言い切るが、Retty は裏付けの資料が無い説とするので、声で言わない",
+  "本物の画像 n02：歌川広重『名所江戸百景 両ごく回向院元柳橋』（1857年・Brooklyn Museum 所蔵・パブリックドメイン）https://upload.wikimedia.org/wikipedia/commons/9/99/100_views_edo_005.jpg 。本所の回向院から川を見た絵。見た形：左に赤茶の太い木組みの高い櫓と白い幣、薄青の空と赤い地平、真ん中に白い富士、広い薄青の川に白い帆の舟が2つ、遠くに石の反り橋と灰色の屋根と柳、手前に緑の木。この川の形を作り話の n03・n10・n13 の image_en に同じ文で書いた",
+  "今の今川焼き職人が幕末の本所の川べりに来る・江戸の1つをかじる・大きなあんこ入りが4文で買えない・6つのくぼみにあんこを入れ、2つ4文のままあんこ入りに子どもが群がる、は作り話"
  ],
  "cuts": [
   {
    "id": "n01",
-   "hook": "小学生が\n江戸の屋台",
-   "narration": "もしも小学生が江戸に来たら、今川焼きにあんこが入った。",
-   "tts_text": "もしも小学生が江戸に来たら、いまがわやきに、あんこが入った。",
+   "hook": "今川焼き屋\n江戸に出店",
+   "narration": "今の今川焼き屋が江戸に来ると、江戸の屋台が客を失う。",
+   "tts_text": "いまの、いまがわやき屋が江戸に来ると、江戸の屋台が客を失う。",
    "highlight": [
-    "あんこ"
+    "客を失う"
    ],
-   "image_en": "The boy from today stands frozen in shock in front of a small Edo street stall at dusk, staring at a small iron griddle with six round hollows where tiny round cakes are baking, while Edo children in patched kimono crowd around him; paper lantern light, steam rising.",
+   "image_en": "The cook from today stands frozen in surprise at dusk beside a tiny Edo street stall, staring at its small black iron griddle with six round hollows where tiny round cakes are baking, while Edo children in patched kimono crowd the stall; paper lantern light, steam rising.",
    "shots": [
     "n01",
     "n01@face"
    ],
    "chars": [
-    "shogakusei",
-    "oyaji"
+    "shokunin",
+    "edooyaji"
    ],
    "anim": "kling",
-   "image": "The boy from today stands frozen in shock in front of a small Edo street stall at dusk, staring at a small iron griddle with six round hollows where tiny round cakes are baking, while Edo children in patched kimono crowd around him; paper lantern light, steam rising.",
+   "image": "The cook from today stands frozen in surprise at dusk beside a tiny Edo street stall, staring at its small black iron griddle with six round hollows where tiny round cakes are baking, while Edo children in patched kimono crowd the stall; paper lantern light, steam rising.",
    "motion": true
   },
   {
    "id": "n02",
-   "narration": "1777年の本に、もう今川やきの名が載る。",
-   "tts_text": "せんななひゃくななじゅうななねんの本に、もう、いまがわやきの名が載る。",
-   "highlight": [
-    "1777年"
-   ],
-   "image_en": "Close view of an old Edo-period woodblock-printed book lying open on a low wooden desk by lantern light, its pages turned so that no writing can be seen, a small round baked cake on a plate beside it.",
+   "narration": "幕末、広重が描いた本所の川べり。",
+   "tts_text": "ばくまつ、ひろしげが描いた、ほんじょの川べり。",
+   "real": "https://upload.wikimedia.org/wikipedia/commons/9/99/100_views_edo_005.jpg",
+   "image_en": "A view from a high riverside temple ground in Edo: a tall scaffold tower of thick reddish-brown timbers on the left, a pale blue sky with a red horizon, white Mount Fuji in the middle, a wide pale blue river with two boats with white sails, a distant stone arched bridge, grey roofs and willows, green trees in front. No people in the foreground.",
    "shots": [
     "n02",
     "n02@close"
-   ],
-   "chars": [],
-   "image": "Close view of an old Edo-period woodblock-printed book lying open on a low wooden desk by lantern light, its pages turned so that no writing can be seen, a small round baked cake on a plate beside it."
-  },
-  {
-   "id": "n03",
-   "narration": "載った店は、本所にあった。",
-   "tts_text": "載った店は、ほんじょにあった。",
-   "highlight": [
-    "本所"
-   ],
-   "image_en": "A small Edo confectionery shop front on a quiet riverside street in the afternoon, a plain blank cloth curtain at the doorway, a shopkeeper turning small round cakes on a griddle inside, townspeople walking past.",
-   "shots": [
-    "n03",
-    "n03@close"
-   ],
-   "chars": [],
-   "image": "A small Edo confectionery shop front on a quiet riverside street in the afternoon, a plain blank cloth curtain at the doorway, a shopkeeper turning small round cakes on a griddle inside, townspeople walking past."
-  },
-  {
-   "id": "n04",
-   "narration": "本所は、広重も描いた川の町。",
-   "tts_text": "ほんじょは、ひろしげも描いた川の町。",
-   "highlight": [
-    "広重"
-   ],
-   "real": "https://upload.wikimedia.org/wikipedia/commons/9/99/100_views_edo_005.jpg",
-   "image_en": "A view from a high riverside temple ground in Edo: a tall scaffold tower of thick reddish-brown timbers on the left, a pale blue sky with a red horizon, white Mount Fuji in the middle, a wide pale blue river with two boats with white sails, a distant arched bridge and grey roofs, green trees in front.",
-   "shots": [
-    "n04",
-    "n04@close"
    ],
    "chars": [],
    "real_src": {
@@ -142,202 +109,218 @@
    }
   },
   {
+   "id": "n03",
+   "narration": "子どもが群がる屋台の今川焼きは、2つで4文。",
+   "tts_text": "子どもが群がる屋台の、いまがわやきは、ふたつで、よんもん。",
+   "highlight": [
+    "2つで4文"
+   ],
+   "image_en": "Two small wooden street stalls stand side by side on the riverside, seen straight from the front at a child's eye level: on the left the tiny Edo stall with the Edo cook and a crowd of Edo children in patched kimono holding out copper coins, on the right an empty bare wooden stall where the cook from today is just setting down a heavy modern griddle case; behind them a wide pale blue river with two boats with white sails and a distant stone arched bridge, warm afternoon light.",
+   "shots": [
+    "n03",
+    "n03@left"
+   ],
+   "chars": [
+    "shokunin",
+    "edooyaji"
+   ],
+   "image": "Two small wooden street stalls stand side by side on the riverside, seen straight from the front at a child's eye level: on the left the tiny Edo stall with the Edo cook and a crowd of Edo children in patched kimono holding out copper coins, on the right an empty bare wooden stall where the cook from today is just setting down a heavy modern griddle case; behind them a wide pale blue river with two boats with white sails and a distant stone arched bridge, warm afternoon light."
+  },
+  {
+   "id": "n04",
+   "narration": "こづかいほどの値だという。",
+   "highlight": [
+    "こづかい"
+   ],
+   "image_en": "An Edo child's small hand holds out four round copper coins with square holes toward the Edo cook, who hands back two tiny round golden cakes on a scrap of plain paper.",
+   "shots": [
+    "n04",
+    "n04@close"
+   ],
+   "chars": [
+    "edooyaji"
+   ],
+   "image": "An Edo child's small hand holds out four round copper coins with square holes toward the Edo cook, who hands back two tiny round golden cakes on a scrap of plain paper."
+  },
+  {
    "id": "n05",
-   "narration": "幕末、その川べりに小学生が来る。",
-   "tts_text": "ばくまつ、その川べりに小学生が来る。",
-   "highlight": [
-    "小学生"
-   ],
-   "image_en": "The boy from today stands lost on a dirt riverside street in Edo at sunset, looking around with wide eyes; behind him a wide pale blue river with two boats with white sails, a distant arched bridge and grey roofs, white Mount Fuji under a red horizon, and a tall scaffold tower of thick reddish-brown timbers at the left.",
-   "shots": [
-    "n05",
-    "n05@face"
-   ],
-   "chars": [
-    "shogakusei"
-   ],
-   "image": "The boy from today stands lost on a dirt riverside street in Edo at sunset, looking around with wide eyes; behind him a wide pale blue river with two boats with white sails, a distant arched bridge and grey roofs, white Mount Fuji under a red horizon, and a tall scaffold tower of thick reddish-brown timbers at the left."
-  },
-  {
-   "id": "n06",
-   "narration": "子どもたちが、小さな屋台に群がる。",
-   "highlight": [
-    "小さな屋台"
-   ],
-   "image_en": "A crowd of Edo children in patched kimono and straw sandals jostle around a tiny wooden street stall by the river, holding out coins on their palms toward the stall cook, while the boy from today peeks from behind them.",
-   "shots": [
-    "n06",
-    "n06@right"
-   ],
-   "chars": [
-    "shogakusei",
-    "oyaji"
-   ],
-   "image": "A crowd of Edo children in patched kimono and straw sandals jostle around a tiny wooden street stall by the river, holding out coins on their palms toward the stall cook, while the boy from today peeks from behind them."
-  },
-  {
-   "id": "n07",
    "narration": "6つのくぼみの、小さな鉄板で焼く。",
    "tts_text": "むっつのくぼみの、小さな鉄板で焼く。",
    "highlight": [
     "6つのくぼみ"
    ],
-   "image_en": "Close view from above of a small black iron griddle with exactly six round hollows set over a small charcoal brazier, pale batter bubbling in each hollow, the stall cook's hand pouring batter from a single wooden bucket; no other containers on the stall.",
+   "image_en": "Close view from above of a small black iron griddle with exactly six round hollows over a small charcoal brazier, pale batter bubbling in each hollow, the Edo cook's hand pouring batter with a ladle.",
    "shots": [
-    "n07",
-    "n07@close"
+    "n05",
+    "n05@close"
    ],
    "chars": [
-    "oyaji"
+    "edooyaji"
    ],
-   "image": "Close view from above of a small black iron griddle with exactly six round hollows set over a small charcoal brazier, pale batter bubbling in each hollow, the stall cook's hand pouring batter from a single wooden bucket; no other containers on the stall."
+   "image": "Close view from above of a small black iron griddle with exactly six round hollows over a small charcoal brazier, pale batter bubbling in each hollow, the Edo cook's hand pouring batter with a ladle."
+  },
+  {
+   "id": "n06",
+   "narration": "台の上には、生地の桶が1つだけ。",
+   "tts_text": "台の上には、きじのおけが、ひとつだけ。",
+   "highlight": [
+    "1つだけ"
+   ],
+   "image_en": "Close view of the bare wooden counter of the tiny Edo stall: a single small wooden bucket of pale batter with a ladle in it beside the small six-hollow iron griddle, and nothing else on the counter, lantern light.",
+   "shots": [
+    "n06",
+    "n06@close"
+   ],
+   "chars": [],
+   "image": "Close view of the bare wooden counter of the tiny Edo stall: a single small wooden bucket of pale batter with a ladle in it beside the small six-hollow iron griddle, and nothing else on the counter, lantern light."
+  },
+  {
+   "id": "n07",
+   "narration": "職人がかじると、中は生地だけ。",
+   "tts_text": "職人がかじると、中は、きじだけ。",
+   "highlight": [
+    "生地だけ"
+   ],
+   "image_en": "Close-up of the cook from today biting a tiny pale round cake, the bitten edge showing only plain dough inside, his eyebrows raised in surprise.",
+   "shots": [
+    "n07",
+    "n07@face"
+   ],
+   "chars": [
+    "shokunin"
+   ],
+   "image": "Close-up of the cook from today biting a tiny pale round cake, the bitten edge showing only plain dough inside, his eyebrows raised in surprise."
   },
   {
    "id": "n08",
-   "narration": "2つで4文。子どものこづかいほどだという。",
-   "tts_text": "ふたつで、よんもん。子どものこづかいほどだという。",
+   "narration": "職人は隣で、大きなあんこ入りを焼く。",
    "highlight": [
-    "2つで4文"
+    "大きなあんこ入り"
    ],
-   "image_en": "An Edo child's small hand holds out four round copper coins with square holes toward the stall cook, who hands back two tiny round golden cakes wrapped in a piece of paper.",
+   "image_en": "The cook from today, at the bare wooden stall, proudly lifts a big thick golden round cake off his large modern iron griddle and breaks it open to show plenty of dark red bean paste inside, steam rising, a few Edo children staring at it.",
    "shots": [
     "n08",
     "n08@close"
    ],
    "chars": [
-    "oyaji"
+    "shokunin"
    ],
-   "image": "An Edo child's small hand holds out four round copper coins with square holes toward the stall cook, who hands back two tiny round golden cakes wrapped in a piece of paper."
+   "image": "The cook from today, at the bare wooden stall, proudly lifts a big thick golden round cake off his large modern iron griddle and breaks it open to show plenty of dark red bean paste inside, steam rising, a few Edo children staring at it."
   },
   {
    "id": "n09",
-   "narration": "小学生も、手伝いでもらった4文で買う。",
-   "tts_text": "小学生も、手伝いでもらった、よんもんで買う。",
+   "narration": "だが大きな1つは、4文では買えない。",
+   "tts_text": "だが大きなひとつは、よんもんでは買えない。",
    "highlight": [
-    "4文"
+    "4文では買えない"
    ],
-   "image_en": "The boy from today, sleeves wet, proudly hands four copper coins to the stall cook, who grins and picks two tiny round cakes off the griddle with his fingers; a wooden water bucket sits at the boy's feet.",
+   "image_en": "An Edo child looks down sadly at four copper coins with square holes in his small open palm, in front of the cook from today who holds one big thick cake, the child's shoulders drooping.",
    "shots": [
     "n09",
     "n09@close"
    ],
    "chars": [
-    "shogakusei",
-    "oyaji"
+    "shokunin"
    ],
-   "image": "The boy from today, sleeves wet, proudly hands four copper coins to the stall cook, who grins and picks two tiny round cakes off the griddle with his fingers; a wooden water bucket sits at the boy's feet."
+   "image": "An Edo child looks down sadly at four copper coins with square holes in his small open palm, in front of the cook from today who holds one big thick cake, the child's shoulders drooping."
   },
   {
    "id": "n10",
-   "narration": "かじると、中は生地だけ。",
-   "tts_text": "かじると、中は、きじだけ。",
+   "narration": "子どもたちは、みんな江戸の屋台へ戻る。",
    "highlight": [
-    "生地だけ"
+    "江戸の屋台へ"
    ],
-   "image_en": "The same small stall seen straight from the front at a child's eye level, the small iron griddle with six empty cold hollows in the middle, the charcoal dim, grey evening light; the boy from today stands in front of it biting a tiny pale cake and freezes with a deflated, disappointed face, the cake's inside plain dough; behind the stall a wide pale blue river with two boats with white sails and a distant arched bridge.",
+   "image_en": "The same two stalls side by side seen straight from the front at a child's eye level, now in dim grey evening light: every Edo child crowds the tiny stall on the left, while on the right the cook from today stands alone behind a pile of big cold cakes with drooping shoulders; behind them a wide pale blue river with two boats with white sails and a distant stone arched bridge.",
    "shots": [
     "n10",
-    "n10@face"
+    "n10@right"
    ],
    "chars": [
-    "shogakusei"
+    "shokunin",
+    "edooyaji"
    ],
-   "image": "The same small stall seen straight from the front at a child's eye level, the small iron griddle with six empty cold hollows in the middle, the charcoal dim, grey evening light; the boy from today stands in front of it biting a tiny pale cake and freezes with a deflated, disappointed face, the cake's inside plain dough; behind the stall a wide pale blue river with two boats with white sails and a distant arched bridge."
+   "image": "The same two stalls side by side seen straight from the front at a child's eye level, now in dim grey evening light: every Edo child crowds the tiny stall on the left, while on the right the cook from today stands alone behind a pile of big cold cakes with drooping shoulders; behind them a wide pale blue river with two boats with white sails and a distant stone arched bridge."
   },
   {
    "id": "n11",
-   "narration": "あれ、あんこが入ってない…。",
-   "voice": "shogakusei",
-   "image_en": "Close-up of the boy from today staring at the half-eaten tiny cake in his hand, eyebrows drooping, mouth turned down, the plain pale dough visible where he bit it.",
+   "narration": "この大きさに、あんこを入れりゃいい。",
+   "voice": "shokunin",
+   "image_en": "The cook from today grins and slaps his knee, holding the tiny half-eaten cake up beside his own big cake to compare their sizes.",
    "shots": [
     "n11",
     "n11@face"
    ],
    "chars": [
-    "shogakusei"
+    "shokunin"
    ],
-   "image": "Close-up of the boy from today staring at the half-eaten tiny cake in his hand, eyebrows drooping, mouth turned down, the plain pale dough visible where he bit it."
+   "image": "The cook from today grins and slaps his knee, holding the tiny half-eaten cake up beside his own big cake to compare their sizes."
   },
   {
    "id": "n12",
-   "narration": "絵の屋台にも、あんこの入れ物は見えないという。",
-   "tts_text": "絵の屋台にも、あんこの入れものは見えないという。",
+   "narration": "6つのくぼみに、あんこを落とす。",
+   "tts_text": "むっつのくぼみに、あんこを落とす。",
    "highlight": [
-    "見えない"
+    "あんこ"
    ],
-   "image_en": "A tiny Edo street stall seen from the side in soft old-memory colors: one wooden bucket of batter, a small iron griddle with six hollows, a charcoal brazier, and nothing else on the plain wooden shelf; no people.",
+   "image_en": "Close view from above of a small black iron griddle with exactly six round hollows of bubbling batter, the cook from today's hand dropping a small spoonful of dark red bean paste into each hollow.",
    "shots": [
     "n12",
     "n12@close"
    ],
-   "chars": [],
-   "image": "A tiny Edo street stall seen from the side in soft old-memory colors: one wooden bucket of batter, a small iron griddle with six hollows, a charcoal brazier, and nothing else on the plain wooden shelf; no people."
+   "chars": [
+    "shokunin"
+   ],
+   "image": "Close view from above of a small black iron griddle with exactly six round hollows of bubbling batter, the cook from today's hand dropping a small spoonful of dark red bean paste into each hollow."
   },
   {
    "id": "n13",
-   "narration": "次の日、小学生は親父にあんこを頼む。",
-   "tts_text": "次の日、小学生は、おやじにあんこを頼む。",
+   "narration": "2つ4文のまま割ると、湯気とあんこ。子どもが、職人の屋台に群がった。",
+   "tts_text": "ふたつよんもんのまま割ると、湯気とあんこ。子どもが、職人の屋台に群がった。",
    "highlight": [
-    "あんこ"
+    "あんこ",
+    "群がった"
    ],
-   "image_en": "Morning at the stall: the boy from today points eagerly at a small pot of dark sweet red bean paste the stall cook is stirring, the cook raising his eyebrows in surprise, a wooden spoon in his hand.",
+   "image_en": "The same two stalls side by side seen straight from the front at a child's eye level, now in warm golden lantern light: in the front center an Edo child's small hands break open a tiny round golden cake, steam rising and dark red bean paste showing inside, the child's face bright with amazement; behind, a crowd of Edo children presses in at the right stall where the cook from today beams over a small six-hollow iron griddle, while the Edo cook at the left stall stares over in surprise; a wide pale blue river with two boats with white sails and a distant stone arched bridge behind.",
    "shots": [
+    "n13@close",
     "n13",
-    "n13@close"
+    "n13@right"
    ],
    "chars": [
-    "shogakusei",
-    "oyaji"
+    "shokunin",
+    "edooyaji"
    ],
-   "image": "Morning at the stall: the boy from today points eagerly at a small pot of dark sweet red bean paste the stall cook is stirring, the cook raising his eyebrows in surprise, a wooden spoon in his hand."
+   "anim": "kling",
+   "peak": true,
+   "image": "The same two stalls side by side seen straight from the front at a child's eye level, now in warm golden lantern light: in the front center an Edo child's small hands break open a tiny round golden cake, steam rising and dark red bean paste showing inside, the child's face bright with amazement; behind, a crowd of Edo children presses in at the right stall where the cook from today beams over a small six-hollow iron griddle, while the Edo cook at the left stall stares over in surprise; a wide pale blue river with two boats with white sails and a distant stone arched bridge behind.",
+   "motion": true
   },
   {
    "id": "n14",
-   "narration": "6つのくぼみに、あんこ入りが焼きあがる。",
-   "tts_text": "むっつのくぼみに、あんこ入りが焼きあがる。",
+   "narration": "実際、その名は1777年の本にもう載っている。",
+   "tts_text": "実際、その名は、せんななひゃくななじゅうななねんの本に、もう載っている。",
    "highlight": [
-    "あんこ入り"
+    "1777年"
    ],
-   "image_en": "The same small stall seen straight from the front at a child's eye level, now in warm golden lantern light: the small iron griddle with six hollows in the middle is full of steaming golden cakes, one broken open to show dark red bean paste; the boy from today and a crowd of Edo children press in with bright amazed faces, the stall cook beaming behind the griddle; behind the stall a wide pale blue river with two boats with white sails and a distant arched bridge.",
+   "image_en": "Close view of an old Edo-period woodblock-printed book lying open on a low wooden desk by lantern light, the pages turned away so that no writing can be seen, a plate with two small round golden cakes beside it, soft faded old-memory colors.",
    "shots": [
     "n14",
     "n14@close"
    ],
-   "chars": [
-    "shogakusei",
-    "oyaji"
-   ],
-   "anim": "kling",
-   "peak": true,
-   "image": "The same small stall seen straight from the front at a child's eye level, now in warm golden lantern light: the small iron griddle with six hollows in the middle is full of steaming golden cakes, one broken open to show dark red bean paste; the boy from today and a crowd of Edo children press in with bright amazed faces, the stall cook beaming behind the griddle; behind the stall a wide pale blue river with two boats with white sails and a distant arched bridge.",
-   "motion": true
+   "chars": [],
+   "image": "Close view of an old Edo-period woodblock-printed book lying open on a low wooden desk by lantern light, the pages turned away so that no writing can be seen, a plate with two small round golden cakes beside it, soft faded old-memory colors."
   },
   {
    "id": "n15",
-   "narration": "今の生地になったのは、明治からという。",
-   "tts_text": "今のきじになったのは、めいじからという。",
-   "highlight": [
-    "明治"
-   ],
-   "image_en": "A Meiji-era Tokyo street in the evening, a small shop front where a man in a flat cap and kimono bakes round cakes on a big iron griddle with many hollows, customers in a mix of kimono and western coats waiting; faded old-memory colors.",
-   "shots": [
-    "n15",
-    "n15@close"
-   ],
-   "chars": [],
-   "image": "A Meiji-era Tokyo street in the evening, a small shop front where a man in a flat cap and kimono bakes round cakes on a big iron griddle with many hollows, customers in a mix of kimono and western coats waiting; faded old-memory colors."
-  },
-  {
-   "id": "n16",
    "narration": "あなたなら、どこで歴史を変える？コメントで教えて。",
-   "image_en": "The boy from today and Edo children sit in a row on the riverside bank at dusk, each holding a tiny round cake with red bean paste, smiling and blowing on them, the stall glowing behind them.",
+   "image_en": "The cook from today and Edo children sit in a row on the riverside bank at dusk, each holding a tiny round cake with red bean paste, smiling and blowing on them, the two stalls glowing behind them.",
    "shots": [
-    "n16"
+    "n15"
    ],
    "chars": [
-    "shogakusei"
+    "shokunin"
    ],
-   "image": "The boy from today and Edo children sit in a row on the riverside bank at dusk, each holding a tiny round cake with red bean paste, smiling and blowing on them, the stall glowing behind them."
+   "image": "The cook from today and Edo children sit in a row on the riverside bank at dusk, each holding a tiny round cake with red bean paste, smiling and blowing on them, the two stalls glowing behind them."
   }
  ],
  "tempo": 1.35,

@@ -4,8 +4,15 @@
   "pick",
   "write"
  ],
- "started": "2027-01-01T04:59:31+09:00",
+ "started": "2027-01-01T07:46:15+09:00",
  "tries": 1,
+ "redone": {
+  "日時": "2027-01-01T07:46:15+09:00",
+  "前の済み": [
+   "pick",
+   "write"
+  ]
+ },
  "code": "c06b8bbfaa3b",
  "stage": "gate_script",
  "gate_fails": 1
