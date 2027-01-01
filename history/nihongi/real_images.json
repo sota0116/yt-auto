@@ -3325,5 +3325,17 @@
   "源": "wikimedia_commons",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2027-01-02",
+  "回": "S237_r120",
+  "カット": "n15",
+  "題": "File:Date Masamune02.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Date_Masamune02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Date_Masamune02.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Date_Masamune02.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]
