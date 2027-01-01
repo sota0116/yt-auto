@@ -69,10 +69,10 @@
   {
    "id": "n01",
    "hook": "今川焼き屋\n江戸に出店",
-   "narration": "今の今川焼き屋が江戸に来ると、江戸の屋台が客を失う。",
-   "tts_text": "いまの、いまがわやき屋が江戸に来ると、江戸の屋台が客を失う。",
+   "narration": "今川焼き職人が江戸で焼くと、子どもの客を全部奪った。",
+   "tts_text": "いまがわやきしょくにんが江戸で焼くと、子どもの客を、ぜんぶうばった。",
    "highlight": [
-    "客を失う"
+    "全部奪った"
    ],
    "image_en": "The cook from today stands frozen in surprise at dusk beside a tiny Edo street stall, staring at its small black iron griddle with six round hollows where tiny round cakes are baking, while Edo children in patched kimono crowd the stall; paper lantern light, steam rising.",
    "shots": [

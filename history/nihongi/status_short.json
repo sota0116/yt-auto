@@ -5,7 +5,7 @@
   "write"
  ],
  "started": "2027-01-01T07:46:15+09:00",
- "tries": 1,
+ "tries": 2,
  "redone": {
   "日時": "2027-01-01T07:46:15+09:00",
   "前の済み": [
@@ -15,5 +15,5 @@
  },
  "code": "c06b8bbfaa3b",
  "stage": "gate_script",
- "gate_fails": 1
+ "gate_fails": 2
 }
