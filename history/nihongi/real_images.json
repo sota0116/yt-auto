@@ -3301,5 +3301,17 @@
   "源": "url",
   "判定": "fallback",
   "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
+ },
+ {
+  "日": "2027-01-01",
+  "回": "S235_r081",
+  "カット": "n08",
+  "題": "File:Ishigakiyama Castle Minamikuruwa Ishigaki.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Ishigakiyama_Castle_Minamikuruwa_Ishigaki.jpg/1920px-Ishigakiyama_Castle_Minamikuruwa_Ishigaki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "説明ページ": "https://commons.wikimedia.org/wiki/File:Ishigakiyama_Castle_Minamikuruwa_Ishigaki.jpg",
+  "検索語": "https://commons.wikimedia.org/wiki/File:Ishigakiyama_Castle_Minamikuruwa_Ishigaki.jpg",
+  "源": "wikimedia_commons",
+  "判定": "fallback",
+  "判定理由": "【止まりました】Gemini の前払い残高がありません。AI Studio（https://ai.studio/projects）の支払いで残高を足すと、次の実"
  }
 ]
